@@ -272,9 +272,19 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ff
 main>section:first-child[style*="margin-top:90px"]{margin-top:0!important}
 .page-header h1{color:#fff!important;-webkit-text-fill-color:#fff;background:none!important}
 .page-header a{color:#cfe0ff!important}
-@media (min-width:992px){
-  .nav-v2 .mega-dropdown,.nav-v2.scrolled .mega-dropdown{top:calc(var(--navbar-h) + var(--v2-topbar))}
-  .mega-backdrop{top:calc(var(--navbar-h) + var(--v2-topbar))}
+/* Anchor the product list directly to the header's lower edge. */
+@media (min-width:1200px){
+  .nav-v2 .mega-dropdown,
+  .nav-v2.scrolled .mega-dropdown{
+    position:absolute;
+    top:100%;
+    left:0;
+    right:0;
+    width:auto;
+    margin:0;
+    max-height:calc(100dvh - var(--navbar-h) - var(--v2-topbar));
+    overflow-y:auto;
+  }
 }
 @media (max-width:575.98px){
   .pd-keyspecs .ks-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:.7rem .9rem;padding:.9rem 0}

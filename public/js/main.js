@@ -472,105 +472,86 @@ function initBrochureModal(){
 /* ──────────────────────────────────────────────
    MEGA DROPDOWN MENU
    ────────────────────────────────────────────── */
-function initMegaMenu(){
-    const items = _qa('.mega-nav-item');
-    if(!items.length) return;
+function initMegaMenu() {
+    const desktop = w.matchMedia('(min-width: 1200px)');
 
-    const isMobile = () => w.innerWidth < 1200;
-
-    // Create backdrop element for desktop
-    let backdrop = _id('megaBackdrop');
-    if(!backdrop){
-        backdrop = d.createElement('div');
-        backdrop.id = 'megaBackdrop';
-        backdrop.className = 'mega-backdrop';
-        d.body.appendChild(backdrop);
-    }
-
-    function openItem(item){
-        // Close any other open items first
-        items.forEach(function(i){ if(i !== item) closeItem(i); });
-        item.classList.add('is-open');
+    _qa('.mega-nav-item').forEach(function (item) {
+        const navbar = item.closest('.navbar');
+        const collapse = item.closest('.navbar-collapse');
         const trigger = item.querySelector('.mega-nav-trigger');
-        if(trigger) trigger.setAttribute('aria-expanded', 'true');
-        if(!isMobile()) backdrop.classList.add('active');
-    }
+        const panel = item.querySelector('.mega-dropdown');
+        if (!navbar || !trigger || !panel) return;
 
-    function closeItem(item){
-        item.classList.remove('is-open');
-        const trigger = item.querySelector('.mega-nav-trigger');
-        if(trigger) trigger.setAttribute('aria-expanded', 'false');
-    }
-
-    function closeAll(){
-        items.forEach(closeItem);
-        backdrop.classList.remove('active');
-    }
-
-    items.forEach(function(item){
-        const trigger = item.querySelector('.mega-nav-trigger');
-        const dropdown = item.querySelector('.mega-dropdown');
-        if(!trigger || !dropdown) return;
-
-        let leaveTimer;
-
-        // Desktop: hover open
-        item.addEventListener('mouseenter', function(){
-            if(isMobile()) return;
-            clearTimeout(leaveTimer);
-            openItem(item);
-        });
-
-        item.addEventListener('mouseleave', function(){
-            if(isMobile()) return;
-            leaveTimer = setTimeout(function(){ closeItem(item); backdrop.classList.remove('active'); }, 120);
-        });
-
-        // Desktop & mobile: click/tap the trigger to navigate or toggle
-        trigger.addEventListener('click', function(e){
-            if(isMobile()){
-                // On mobile, toggle the accordion
-                e.preventDefault();
-                e.stopPropagation();
-                const isOpen = item.classList.contains('is-open');
-                if(isOpen){
-                    closeItem(item);
-                } else {
-                    openItem(item);
-                }
-            }
-            // On desktop, the link navigates naturally — allow it
-        });
-
-        // Keep open when hovering over the dropdown panel itself
-        dropdown.addEventListener('mouseenter', function(){
-            if(isMobile()) return;
-            clearTimeout(leaveTimer);
-        });
-        dropdown.addEventListener('mouseleave', function(){
-            if(isMobile()) return;
-            leaveTimer = setTimeout(function(){ closeItem(item); backdrop.classList.remove('active'); }, 120);
-        });
-    });
-
-    // Backdrop click closes all (desktop)
-    backdrop.addEventListener('click', closeAll);
-
-    // Escape key closes all
-    _on(d, 'keydown', function(e){
-        if(e.key === 'Escape') closeAll();
-    });
-
-    // Close when clicking outside on mobile
-    _on(d, 'click', function(e){
-        if(isMobile()){
-            const insideAnyItem = Array.from(items).some(function(item){ return item.contains(e.target); });
-            if(!insideAnyItem) closeAll();
+        function setOpen(open) {
+            item.classList.toggle('is-open', open);
+            trigger.setAttribute('aria-expanded', String(open));
+            panel.inert = !open;
         }
-    });
 
-    // Close mega menu on window resize to avoid stuck states
-    _on(w, 'resize', _debounce(function(){ closeAll(); }, 200));
+        function reset() {
+            setOpen(false);
+            if (desktop.matches) trigger.removeAttribute('role');
+            else trigger.setAttribute('role', 'button');
+        }
+
+        // This is a disclosure containing ordinary navigation links.
+        trigger.setAttribute('aria-controls', panel.id);
+        trigger.removeAttribute('aria-haspopup');
+        panel.setAttribute('role', 'group');
+        panel.querySelectorAll('[role="menuitem"]').forEach(function (link) {
+            link.removeAttribute('role');
+        });
+        reset();
+
+        item.addEventListener('pointerenter', function (event) {
+            if (desktop.matches && event.pointerType === 'mouse') setOpen(true);
+        });
+        // The whole header and panel form one hover area, including diagonal paths
+        // across adjacent nav items on the way to a product.
+        navbar.addEventListener('pointerleave', function (event) {
+            if (desktop.matches && event.pointerType === 'mouse' && !panel.contains(d.activeElement)) {
+                setOpen(false);
+            }
+        });
+
+        trigger.addEventListener('click', function (event) {
+            const open = item.classList.contains('is-open');
+            const touch = event.pointerType === 'touch' || w.matchMedia('(hover: none)').matches;
+            if (!desktop.matches || (touch && !open)) {
+                event.preventDefault();
+                setOpen(!open);
+            }
+        });
+
+        trigger.addEventListener('focus', function () {
+            if (desktop.matches && trigger.matches(':focus-visible')) setOpen(true);
+        });
+        trigger.addEventListener('keydown', function (event) {
+            if (event.key === 'ArrowDown') {
+                event.preventDefault();
+                setOpen(true);
+                panel.querySelector('a[href]')?.focus();
+            } else if (event.key === ' ') {
+                event.preventDefault();
+                setOpen(!item.classList.contains('is-open'));
+            }
+        });
+        item.addEventListener('focusout', function (event) {
+            if (!item.contains(event.relatedTarget)) setOpen(false);
+        });
+        _on(d, 'keydown', function (event) {
+            if (event.key !== 'Escape' || !item.classList.contains('is-open')) return;
+            if (panel.contains(d.activeElement)) trigger.focus();
+            setOpen(false);
+        });
+        _on(d, 'click', function (event) {
+            if (!item.contains(event.target) || panel.contains(event.target) && event.target.closest('a')) {
+                setOpen(false);
+            }
+        });
+        _on(collapse, 'hide.bs.collapse', function () { setOpen(false); });
+        _on(desktop, 'change', reset);
+    });
 }
 
 /* ──────────────────────────────────────────────
