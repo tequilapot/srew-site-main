@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" role="img" aria-label="Roots blower noise control: the air path and the add-ons">
+<rect width="1050" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1b2d">Roots blower noise control: the air path and the add-ons</text>
+<rect x="24" y="102" width="176" height="84" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="112.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Inlet filter</text>
+<text x="112.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">+ silencer</text>
+<rect x="230" y="102" width="176" height="84" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="318.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Roots blower</text>
+<text x="318.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">in sealed, ventilated hood</text>
+<rect x="436" y="102" width="176" height="84" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="524.0" y="149.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">Outlet silencer</text>
+<rect x="642" y="102" width="176" height="84" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="730.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Flexible joint</text>
+<text x="730.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">+ lagged pipe</text>
+<rect x="848" y="102" width="176" height="84" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="936.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">To silo aeration</text>
+<text x="936.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">and screw conveyor</text>
+<rect x="170" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="320.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Anti-vibration mounts</text>
+<text x="320.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">stop floor-borne noise</text>
+<rect x="530" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="680.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Measure dB(A)</text>
+<text x="680.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">at 1 m, rated load</text>
+<line x1="200" y1="144.0" x2="230" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="406" y1="144.0" x2="436" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="612" y1="144.0" x2="642" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="818" y1="144.0" x2="848" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="320.0" y1="272" x2="318.0" y2="186" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="530" y1="307.0" x2="406" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="434" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. SREW makes silos and screw conveyors; blowers are bought-out items.</text>
+</svg>
