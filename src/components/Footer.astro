@@ -87,7 +87,7 @@ const year = new Date().getFullYear();
 </footer>
 <div class="mbar" aria-label="Quick contact">
   <a href={SITE.phoneHref} class="mbar__call"><Icon name="phone" size={20} /><span>Call</span></a>
-  <a href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={20} /><span>WhatsApp</span></a>
+  <a href={SITE.whatsapp} class="mbar__wa" target="_blank" rel="noopener"><Icon name="chat" size={20} /><span>WhatsApp</span></a>
   <a href="/contact" class="mbar__primary"><span>Get a quote</span><Icon name="arrow" size={18} /></a>
 </div>
 <a class="wa-float" href={SITE.whatsapp} target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><Icon name="chat" size={26} /></a>
@@ -106,6 +106,10 @@ const year = new Date().getFullYear();
   }
   .mbar__call {
     background-color: #374151 !important;
+    color: #ffffff !important;
+  }
+  .mbar__wa {
+    background-color: #14532d !important;
     color: #ffffff !important;
   }
 </style>

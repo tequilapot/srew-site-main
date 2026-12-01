@@ -74,6 +74,7 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
     <div class="hdr__cta">
       <a class="hdr__phone" href={SITE.phoneHref} aria-label={`Call ${SITE.phoneDisplay}`}><Icon name="phone" size={18} /><span>{SITE.phoneDisplay}</span></a>
       <a class="btn btn--accent btn--sm" href="/contact">Get a quote</a>
+      <a class="hdr__mcall" href={SITE.phoneHref} aria-label={`Call ${SITE.phoneDisplay}`}><Icon name="phone" size={16} /><span>Call</span></a>
       <a class="hdr__video" href="/videos" aria-label="Watch plant videos"><Icon name="play" size={16} /><span>Videos</span></a>
       <button class="hdr__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav" data-burger><Icon name="menu" size={24} /></button>
     </div>
@@ -115,3 +116,24 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
     </div>
   </div>
 </div>
+
+<style>
+  .hdr__mcall {
+    display: none;
+    align-items: center;
+    gap: 5px;
+    padding: 7px 11px;
+    border-radius: 6px;
+    background-color: #374151;
+    color: #ffffff;
+    font-size: 0.85rem;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+  @media (max-width: 960px) {
+    .hdr__mcall {
+      display: inline-flex;
+    }
+  }
+</style>
