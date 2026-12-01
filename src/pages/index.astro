@@ -10,7 +10,6 @@ import Faq from '../components/Faq.astro';
 import Videos from '../components/Videos.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import HomeImg from '../components/HomeImg.astro';
-import HeroVideo from '../components/HeroVideo.astro';
 import Exports from '../components/Exports.astro';
 import { SITE, CATEGORIES, CATEGORY_ORDER, abs } from '../lib/site';
 import companyFaqs from '../data/company-faqs.json';
@@ -33,11 +32,13 @@ const CAT_RENDER: Record<string, string> = {
 };
 const featProjects = byId(['project-singareni', 'project-150-tph-crushing-plant', 'project-100-tph-cd-recycling', 'project-60-tph-mobile-crusher', 'project-mirchi-pulverizer', 'project-200-tph-stone-crusher'], projects);
 // 'Plants we have delivered' cards reuse the capacity photos from /crusher-plant-capacity where a capacity matches.
-const DELIVERED_IMG: Record<string, { src: string; alt: string; pos?: string }> = {
+const DELIVERED_IMG: Record<string, { src: string; alt: string; pos?: string; lead?: string }> = {
   'project-singareni': { src: '/images/seo/250-tph-stone-crusher-plant-site.jpg', alt: '250 TPH stone crusher plant and aggregate stockpiles at a SREW Projects site' },
   'project-150-tph-crushing-plant': { src: '/images/seo/150-tph-crusher-plant-hsi-installation.webp', alt: '150 TPH crusher plant with HSI crusher installation by SREW Projects' },
   'project-100-tph-cd-recycling': { src: '/images/seo/100-tph-stone-crusher-plant-hyderabad.webp', alt: '100 TPH crushing plant by SREW Projects, Hyderabad', pos: '50% 60%' },
   'project-200-tph-stone-crusher': { src: '/images/seo/200-tph-stone-crusher-plant-site.jpg', alt: '200 TPH stone crusher plant installation by SREW Projects' },
+  // No finished 60 TPH photo exists (the 60 TPH capacity/project shots are manufacture-stage). Closest finished mobile plant on the capacity page is the 30 TPH unit.
+  'project-60-tph-mobile-crusher': { src: '/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp', alt: 'Finished SREW mobile crushing plant (30 TPH unit, Hyderabad), the closest finished mobile plant photo on the crusher capacity page', pos: '50% 45%', lead: '60 TPH mobile crusher built by S.R.Engineering Works.' },
 };
 const counts = Object.fromEntries(CATEGORY_ORDER.map((k) => [k, products.filter((p) => p.data.category === k).length]));
 const clients = [
@@ -80,7 +81,6 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
       </div>
       <div class="hero__art">
         <HomeImg k="hero-tire-mobile-crusher" alt="SREW tyre mounted mobile crushing plant, 3D render" sizes="(max-width: 760px) 92vw, 52vw" eager high />
-        <div class="hero__video"><HeroVideo variant="float" label="Watch on site" eager sizes="(max-width: 760px) 30vw, 200px" /></div>
       </div>
     </div>
     <div class="hero__stats">

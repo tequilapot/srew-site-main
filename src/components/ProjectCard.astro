@@ -2,7 +2,7 @@
 import Icon from './Icon.astro';
 import { INDUSTRY_LABEL } from '../lib/site';
 import type { Project } from '../lib/graph';
-interface Props { p: Project; img?: { src: string; alt?: string; pos?: string } }
+interface Props { p: Project; img?: { src: string; alt?: string; pos?: string; lead?: string } }
 const { p, img } = Astro.props;
 const h = img ? { src: img.src, srcset: '', alt: img.alt || p.data.hero?.alt } : p.data.hero;
 ---
@@ -14,7 +14,7 @@ const h = img ? { src: img.src, srcset: '', alt: img.alt || p.data.hero?.alt } :
   <div class="prcard__body">
     <span class="pcard__cat">{INDUSTRY_LABEL[p.data.industry] ?? 'Project'}</span>
     <h3>{p.data.name}</h3>
-    <p>{p.data.lead}</p>
+    <p>{img?.lead || p.data.lead}</p>
     <span class="pcard__more">View project <Icon name="arrow" size={16} /></span>
   </div>
 </a>
