@@ -1,0 +1,34 @@
+---
+// International delivery credentials. Wording and countries are exactly as confirmed by the owner;
+// do not add countries, clients, dates or certificate names without confirmation.
+import Icon from './Icon.astro';
+interface Props { tone?: 'ink' | 'light' }
+const { tone = 'ink' } = Astro.props;
+const flags: Record<string, string> = {
+  Madagascar: '<rect width="36" height="24" fill="#fff"/><rect x="12" width="24" height="12" fill="#fc3d32"/><rect x="12" y="12" width="24" height="12" fill="#007e3a"/>',
+  Kenya: '<rect width="36" height="24" fill="#fff"/><rect width="36" height="6.6" fill="#000"/><rect y="8.6" width="36" height="6.8" fill="#bb0000"/><rect y="17.4" width="36" height="6.6" fill="#006600"/><ellipse cx="18" cy="12" rx="3.6" ry="8" fill="#bb0000" stroke="#000" stroke-width="1"/><ellipse cx="18" cy="12" rx="1" ry="5.6" fill="#fff"/>',
+  Uganda: '<rect width="36" height="4" fill="#000"/><rect y="4" width="36" height="4" fill="#fcdc04"/><rect y="8" width="36" height="4" fill="#d90000"/><rect y="12" width="36" height="4" fill="#000"/><rect y="16" width="36" height="4" fill="#fcdc04"/><rect y="20" width="36" height="4" fill="#d90000"/><circle cx="18" cy="12" r="5" fill="#fff"/><circle cx="18" cy="12" r="2.2" fill="#9ca69c"/>',
+};
+const countries = ['Madagascar', 'Kenya', 'Uganda'];
+---
+<section class={`xp xp--${tone}`} aria-labelledby="xp-h">
+  <div class="wrap xp__in">
+    <div class="xp__head">
+      <p class={`eyebrow ${tone === 'ink' ? 'eyebrow--light' : ''}`}>Beyond India</p>
+      <h2 id="xp-h">Our experience delivering to</h2>
+      <p class="xp__lead">Equipment designed and built at our Hyderabad works, with delivery experience beyond India.</p>
+    </div>
+    <ul class="xp__list">
+      {countries.map((c) => (
+        <li class="xp__c">
+          <svg class="xp__flag" viewBox="0 0 36 24" width="54" height="36" role="img" aria-label={`Flag of ${c}`}><Fragment set:html={flags[c]} /></svg>
+          <span><strong>{c}</strong><small>Africa</small></span>
+        </li>
+      ))}
+      <li class="xp__c xp__c--award">
+        <span class="xp__medal"><Icon name="award" size={26} /></span>
+        <span><strong>Best Engineering Team</strong><small>Certified by the Kenya team</small></span>
+      </li>
+    </ul>
+  </div>
+</section>

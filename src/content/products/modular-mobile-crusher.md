@@ -1,9 +1,9 @@
 ---
 {
  "title": "Modular Mobile Crusher | SREW Projects",
- "description": "Crushing and screening modules for project-specific plant layouts. Published range: 150–250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.",
+ "description": "Crushing and screening modules for project-specific plant layouts. Published range: 150-250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.",
  "h1": "Modular Mobile Crusher",
- "lead": "Crushing and screening modules for project-specific plant layouts. Published range: 150–250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.",
+ "lead": "Crushing and screening modules for project-specific plant layouts. Published range: 150-250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.",
  "hero": {
   "src": "/images/seo/mobile-crusher-plant-cutout.png",
   "alt": "Modular mobile crushing plant by SREW Projects",
@@ -52,7 +52,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "150–250 TPH"
+   "value": "150-250 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -60,11 +60,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -99,7 +99,7 @@
 ---
 
 <h2>Overview</h2>
-<p>Crushing and screening modules for project-specific plant layouts. Published range: 150–250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.</p>
+<p>Crushing and screening modules for project-specific plant layouts. Published range: 150-250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.</p>
 <ul>
 <li><strong>High Efficiency</strong> Optimized throughput</li>
 <li><strong>Durable</strong> Heavy-duty wear parts</li>
@@ -110,4 +110,4 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>Modular mobile crushing plant</td><td>Jaw crusher primary; crushing and screening modules</td><td>150–250 TPH</td><td>₹1,35,00,000 + GST (₹1,59,30,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>Modular mobile crushing plant</td><td>Jaw crusher primary; crushing and screening modules</td><td>150-250 TPH</td><td>₹1,35,00,000 + GST (₹1,59,30,000 incl. 18% GST)</td></tr></tbody></table>

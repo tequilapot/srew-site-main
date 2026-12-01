@@ -47,6 +47,52 @@ document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) =>
   }),
 );
 
+// YouTube Short modal: 9:16 player, iframe created on click and removed on close.
+const ytm = document.querySelector<HTMLDialogElement>('[data-ytm]');
+const ytmPlayer = ytm?.querySelector<HTMLElement>('[data-ytm-player]');
+let ytmReturn: HTMLElement | null = null;
+function closeYtm() { if (!ytm) return; if (ytm.open) ytm.close(); }
+ytm?.addEventListener('close', () => { if (ytmPlayer) ytmPlayer.innerHTML = ''; document.documentElement.classList.remove('no-scroll'); ytmReturn?.focus(); });
+ytm?.addEventListener('click', (e) => { if (e.target === ytm) closeYtm(); });
+ytm?.querySelector('[data-ytm-close]')?.addEventListener('click', closeYtm);
+document.querySelectorAll<HTMLElement>('[data-ytmodal]').forEach((b) =>
+  b.addEventListener('click', (e) => {
+    const id = b.dataset.ytmodal!;
+    if (!ytm || !ytmPlayer || typeof ytm.showModal !== 'function') { location.href = `https://www.youtube.com/shorts/${id}`; return; }
+    e.preventDefault();
+    ytmReturn = b;
+    const f = document.createElement('iframe');
+    f.src = `https://www.youtube-nocookie.com/embed/${id}?autoplay=1&rel=0&playsinline=1`;
+    f.title = b.dataset.title || 'Video';
+    f.allow = 'accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture';
+    f.allowFullscreen = true;
+    ytmPlayer.replaceChildren(f);
+    ytm.showModal();
+    document.documentElement.classList.add('no-scroll');
+  }),
+);
+
+// Lightbox for galleries and in-content photos (no library).
+const lbItems = Array.from(document.querySelectorAll<HTMLElement>('.gal a, .pfig img, .prose .fig-grid figure img, .prose .item-card figure img, .prose figure:not(.leader__photo) > img'));
+if (lbItems.length) {
+  const lb = document.createElement('dialog');
+  lb.className = 'lb';
+  lb.setAttribute('aria-label', 'Image viewer');
+  lb.innerHTML = '<button type="button" class="lb__x" aria-label="Close">&times;</button><button type="button" class="lb__nav lb__nav--p" aria-label="Previous image">&#8249;</button><button type="button" class="lb__nav lb__nav--n" aria-label="Next image">&#8250;</button><figure><img alt="" /><figcaption></figcaption></figure>';
+  document.body.appendChild(lb);
+  const img = lb.querySelector('img')!; const cap = lb.querySelector('figcaption')!;
+  let idx = 0;
+  const srcOf = (el: HTMLElement) => { const i = el.tagName === 'IMG' ? (el as HTMLImageElement) : el.querySelector('img'); return { src: (el as HTMLAnchorElement).href || i?.currentSrc || i?.src || '', alt: i?.alt || '' }; };
+  const show = (n: number) => { idx = (n + lbItems.length) % lbItems.length; const s = srcOf(lbItems[idx]); img.src = s.src; img.alt = s.alt; cap.textContent = s.alt; };
+  lbItems.forEach((el, i) => { el.setAttribute('data-lb', ''); el.addEventListener('click', (e) => { if (typeof lb.showModal !== 'function') return; e.preventDefault(); show(i); lb.showModal(); }); });
+  lb.querySelector('.lb__x')!.addEventListener('click', () => lb.close());
+  lb.querySelector('.lb__nav--p')!.addEventListener('click', () => show(idx - 1));
+  lb.querySelector('.lb__nav--n')!.addEventListener('click', () => show(idx + 1));
+  lb.addEventListener('click', (e) => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', (e) => { if (e.key === 'ArrowLeft') show(idx - 1); if (e.key === 'ArrowRight') show(idx + 1); });
+  if (lbItems.length < 2) lb.querySelectorAll<HTMLElement>('.lb__nav').forEach((b) => (b.hidden = true));
+}
+
 // Lead forms -> existing /api/leads serverless function (same contract as the legacy site).
 document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => {
   const started = Date.now();

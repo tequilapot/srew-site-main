@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Faq from '../components/Faq.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import Exports from '../components/Exports.astro';
 import { render, type CollectionEntry } from 'astro:content';
 interface Props { entry: CollectionEntry<'pages'> }
 const { entry } = Astro.props;
@@ -22,4 +23,5 @@ const crumbs = [{ name: d.h1 }];
       {!legal && <aside class="aside-sticky"><QuoteForm compact type="contact" heading="Talk to our engineers" /></aside>}
     </div>
   </div>
+  {entry.id === 'about' && <Exports />}
 </Base>

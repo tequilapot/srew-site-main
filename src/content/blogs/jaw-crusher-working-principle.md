@@ -32,7 +32,7 @@
   },
   {
    "q": "What feed size can an SREW jaw crusher take?",
-   "a": "Our SREW-J2415 (24 x 15 inch opening) takes feed up to about 340 mm for 20–60 TPH, and the SREW-J3624 (36 x 24 inch) takes up to about 500 mm for 80–150 TPH, per our published specification."
+   "a": "Our SREW-J2415 (24 x 15 inch opening) takes feed up to about 340 mm for 20-60 TPH, and the SREW-J3624 (36 x 24 inch) takes up to about 500 mm for 80-150 TPH, per our published specification."
   },
   {
    "q": "Why does a jaw crusher need a grizzly feeder?",
@@ -84,8 +84,8 @@ Start with the **largest rock size** from your quarry and your **target output**
 
 | Model | Feed opening | Max feed | Capacity | Motor |
 |---|---|---|---|---|
-| SREW-J2415 | 24" x 15" | about 340 mm | 20–60 TPH | 30 kW / 40 HP |
-| SREW-J3624 | 36" x 24" | about 500 mm | 80–150 TPH | 55–60 kW / 75–80 HP |
+| SREW-J2415 | 24" x 15" | about 340 mm | 20-60 TPH | 30 kW / 40 HP |
+| SREW-J3624 | 36" x 24" | about 500 mm | 80-150 TPH | 55-60 kW / 75-80 HP |
 
 [Jaw crushers](/jaw-crusher-manufacturer) are published from ₹7,56,000 + GST. Rock hardness, CSS and feed gradation all affect real output, so share them with us before final selection.
 

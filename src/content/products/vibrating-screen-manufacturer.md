@@ -62,7 +62,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "60–250 TPH"
+   "value": "60-250 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -70,11 +70,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -120,7 +120,7 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Deck Size</th><th>Decks</th><th>Capacity (TPH)</th><th>Motor</th></tr></thead><tbody>
-<tr><td>SREW-VS164</td><td>16 ft x 4 ft</td><td>3</td><td>60–80</td><td>15 kW / 20 HP</td></tr>
-<tr><td>SREW-VS-HD</td><td>Larger decks (to order)</td><td>2–3</td><td>100–250</td><td>15–55 kW / 20–75 HP</td></tr>
-<tr><td>High frequency 3-deck screen (₹7,00,000 + GST)</td><td>8 ft x 4 ft</td><td>3</td><td>100–200</td><td>On request</td></tr></tbody></table>
-<p><strong>Price:</strong> High frequency vibrating screen, 3 deck (8 ft x 4 ft, linear, 100–200 TPH): ₹7,00,000 + GST (₹8,26,000 incl. 18% GST) (ex-works Hyderabad).</p>
+<tr><td>SREW-VS164</td><td>16 ft x 4 ft</td><td>3</td><td>60-80</td><td>15 kW / 20 HP</td></tr>
+<tr><td>SREW-VS-HD</td><td>Larger decks (to order)</td><td>2-3</td><td>100-250</td><td>15-55 kW / 20-75 HP</td></tr>
+<tr><td>High frequency 3-deck screen (₹7,00,000 + GST)</td><td>8 ft x 4 ft</td><td>3</td><td>100-200</td><td>On request</td></tr></tbody></table>
+<p><strong>Price:</strong> High frequency vibrating screen, 3 deck (8 ft x 4 ft, linear, 100-200 TPH): ₹7,00,000 + GST (₹8,26,000 incl. 18% GST) (ex-works Hyderabad).</p>

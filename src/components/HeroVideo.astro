@@ -1,0 +1,21 @@
+---
+// Click-to-play YouTube Short card. The iframe (youtube-nocookie) is created only when the visitor
+// clicks; it opens in a 9:16 modal so the vertical Short is never letterboxed.
+import Icon from './Icon.astro';
+import hv from '../data/hero-video.json';
+interface Props { variant?: 'float' | 'panel' | 'inline'; label?: string; eager?: boolean; sizes?: string }
+const { variant = 'panel', label = 'Watch it running', eager = false, sizes = '(max-width: 760px) 40vw, 300px' } = Astro.props;
+const set = (ext: string) => `${hv.poster}-400.${ext} 400w, ${hv.poster}-720.${ext} 720w`;
+---
+<button type="button" class={`hv hv--${variant}`} data-ytmodal={hv.id} data-title={hv.title} aria-label={`Play video: ${hv.title}`}>
+  <span class="hv__frame">
+    <picture>
+      <source type="image/avif" srcset={set('avif')} sizes={sizes} />
+      <img src={`${hv.poster}-720.webp`} srcset={set('webp')} sizes={sizes} alt="" width="720" height="900" loading={eager ? 'eager' : 'lazy'} decoding="async" />
+    </picture>
+    <span class="hv__shade" aria-hidden="true"></span>
+    <span class="hv__play" aria-hidden="true"><Icon name="play" size={22} /></span>
+    <span class="hv__tag" aria-hidden="true"><Icon name="youtube" size={14} /> Short</span>
+  </span>
+  <span class="hv__cap"><small>{label}</small><strong>{hv.title}</strong></span>
+</button>

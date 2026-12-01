@@ -37,4 +37,4 @@
 
 <h2>Engineering Approach &amp; Build</h2>
 <p>The photograph shows a 100 TPH C&amp;D crushing, screening and processing line, with covered conveyors and a rotary drum.</p>
-<p>This is a separate plant from the published Hyderabad case study, which describes a C&amp;D line and sand dryer at 40–50 TPH.</p>
+<p>This is a separate plant from the published Hyderabad case study, which describes a C&amp;D line and sand dryer at 40-50 TPH.</p>

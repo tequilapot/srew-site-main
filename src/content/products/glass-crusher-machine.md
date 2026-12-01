@@ -13,7 +13,7 @@
  "faqs": [
   {
    "q": "What output size?",
-   "a": "Adjustable, typically 0–10 mm cullet."
+   "a": "Adjustable, typically 0-10 mm cullet."
   },
   {
    "q": "What is the price of a glass crusher machine?",
@@ -37,7 +37,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "1–3 TPH"
+   "value": "1-3 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -45,11 +45,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -74,13 +74,13 @@
 <h2>Glass Crusher Machine models, specifications and prices</h2>
 <table><thead>
 <tr><th>Model</th><th>Capacity</th><th>Configuration</th><th>Price (INR, + GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>SREW Projects glass crusher</td><td>1–3 TPH</td><td>Hammer rotor, 7.5–15 HP, 0–10 mm output</td><td>₹1,85,000 + GST (₹2,18,300 incl. 18% GST)</td></tr>
-<tr><td>Glass bottle crusher, 500 kg</td><td>200–500 kg/hr</td><td>Hammer type, 7.5 HP, automatic feed, 0–10 mm output; bottles, flat glass, vials</td><td>₹2,10,000 + GST (₹2,47,800 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>SREW Projects glass crusher</td><td>1-3 TPH</td><td>Hammer rotor, 7.5-15 HP, 0-10 mm output</td><td>₹1,85,000 + GST (₹2,18,300 incl. 18% GST)</td></tr>
+<tr><td>Glass bottle crusher, 500 kg</td><td>200-500 kg/hr</td><td>Hammer type, 7.5 HP, automatic feed, 0-10 mm output; bottles, flat glass, vials</td><td>₹2,10,000 + GST (₹2,47,800 incl. 18% GST)</td></tr></tbody></table>
 <p>Prices + GST, ex-works Hyderabad.</p>
 <h2>Glass Crusher Machine gallery</h2>
 
 <p><details><summary>What is the price of a glass crusher machine?</summary><p>₹1,85,000 + GST (₹2,18,300 incl. 18% GST), ex-works Hyderabad.</p>
-</details><details><summary>What output size?</summary><p>Adjustable, typically 0–10 mm cullet.</p>
+</details><details><summary>What output size?</summary><p>Adjustable, typically 0-10 mm cullet.</p>
 </details></p>
 <h2>Related equipment</h2>
 <ul>

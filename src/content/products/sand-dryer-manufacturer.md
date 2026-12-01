@@ -35,7 +35,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "5–20 TPH"
+   "value": "5-20 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -43,11 +43,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -95,4 +95,4 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>Rotary drum sand dryer</td><td>Single drum</td><td>5–20 TPH</td><td>₹13,00,000 + GST (₹15,34,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>Rotary drum sand dryer</td><td>Single drum</td><td>5-20 TPH</td><td>₹13,00,000 + GST (₹15,34,000 incl. 18% GST)</td></tr></tbody></table>

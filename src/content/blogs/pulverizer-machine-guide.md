@@ -1,12 +1,12 @@
 ---
 {
  "title": "Pulverizer Machine: Types, Uses & Price in India | SREW Projects",
- "description": "How a pulverizer machine works, where it is used (spices, minerals, glass), what to check before buying, and SREW Projects published price for a 1–5 TPH pulverizing plant.",
+ "description": "How a pulverizer machine works, where it is used (spices, minerals, glass), what to check before buying, and SREW Projects published price for a 1-5 TPH pulverizing plant.",
  "h1": "Pulverizer machine guide: how it works, uses and price",
  "lead": "A pulverizer turns coarse material into fine powder. This guide explains the main parts, the common applications and how to size one for your output.",
  "category": "Technical Guides",
  "keyword": "pulverizer machine",
- "answer": "A pulverizer machine grinds material into fine powder, typically using a high-speed hammer mill, with a cyclone and bag filter to collect the product and control dust. SREW Projects builds MS pulverizing plants for 1–5 TPH at 100–325 mesh, published from ₹7,50,000 + GST ex-works Hyderabad.",
+ "answer": "A pulverizer machine grinds material into fine powder, typically using a high-speed hammer mill, with a cyclone and bag filter to collect the product and control dust. SREW Projects builds MS pulverizing plants for 1-5 TPH at 100-325 mesh, published from ₹7,50,000 + GST ex-works Hyderabad.",
  "relatedProducts": [
   "pulverizer-machine",
   "glass-crusher-machine",
@@ -24,7 +24,7 @@
  "faqs": [
   {
    "q": "What is the price of a pulverizer machine?",
-   "a": "Our MS pulverizing plant for 1–5 TPH is published starting from ₹7,50,000 + GST (₹8,85,000 incl. 18% GST), ex-works Hyderabad. The final price depends on capacity, mesh size and the material."
+   "a": "Our MS pulverizing plant for 1-5 TPH is published starting from ₹7,50,000 + GST (₹8,85,000 incl. 18% GST), ex-works Hyderabad. The final price depends on capacity, mesh size and the material."
   },
   {
    "q": "What fineness can a pulverizer achieve?",
@@ -76,7 +76,7 @@ Our [mirchi pulverizer](/project-mirchi-pulverizer) project shows this layout: a
 
 ## SREW pulverizing plant
 
-Our [pulverizer machine](/pulverizer-machine) range is published as an MS pulverizing plant for **1–5 TPH** at **100–325 mesh**, with a 30–60 HP mill, cyclone and bag filter, **starting from ₹7,50,000 + GST** ex-works Hyderabad. Tell us the material and mesh you need and we will confirm the configuration.
+Our [pulverizer machine](/pulverizer-machine) range is published as an MS pulverizing plant for **1-5 TPH** at **100-325 mesh**, with a 30-60 HP mill, cyclone and bag filter, **starting from ₹7,50,000 + GST** ex-works Hyderabad. Tell us the material and mesh you need and we will confirm the configuration.
 
 ## Related machines
 

@@ -21,7 +21,7 @@
   },
   {
    "q": "What is the price of a sand washing machine?",
-   "a": "10 TPH spiral washer ₹2,50,000; 100 TPH bucket-wheel washer ₹17,00,000; 100–250 TPH washing plant ₹35,00,000 (+ GST, ex-works Hyderabad)."
+   "a": "10 TPH spiral washer ₹2,50,000; 100 TPH bucket-wheel washer ₹17,00,000; 100-250 TPH washing plant ₹35,00,000 (+ GST, ex-works Hyderabad)."
   }
  ],
  "videos": [
@@ -63,7 +63,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "10–250 TPH"
+   "value": "10-250 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -71,11 +71,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -102,8 +102,8 @@
 <tr><th>Model</th><th>Capacity</th><th>Configuration</th><th>Price (INR, + GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>Spiral sand washing machine</td><td>10 TPH</td><td>Single screw, 5 HP</td><td>₹2,50,000 + GST (₹2,95,000 incl. 18% GST)</td></tr>
 <tr><td>Bucket wheel sand washer</td><td>100 TPH</td><td>30 HP, three phase, MS body</td><td>₹17,00,000 + GST (₹20,06,000 incl. 18% GST)</td></tr>
-<tr><td>Dewatering screen DWS-1536</td><td>80–150 TPH</td><td>PU deck, twin vibrating motors</td><td>₹5,50,000 + GST (₹6,49,000 incl. 18% GST)</td></tr>
-<tr><td>Sand washing plant with dewatering screen</td><td>100–250 TPH</td><td>Washer + cyclone + dewatering screen + pumps</td><td>₹35,00,000 + GST (₹41,30,000 incl. 18% GST)</td></tr>
+<tr><td>Dewatering screen DWS-1536</td><td>80-150 TPH</td><td>PU deck, twin vibrating motors</td><td>₹5,50,000 + GST (₹6,49,000 incl. 18% GST)</td></tr>
+<tr><td>Sand washing plant with dewatering screen</td><td>100-250 TPH</td><td>Washer + cyclone + dewatering screen + pumps</td><td>₹35,00,000 + GST (₹41,30,000 incl. 18% GST)</td></tr>
 <tr><td>Slurry pump for sand washing plant</td><td>Hydrocyclone feed</td><td>Vertical, 10 HP, for sand slurry</td><td>₹8,500 + GST (₹10,030 incl. 18% GST)</td></tr></tbody></table>
 <p>Prices + GST, ex-works Hyderabad.</p>
 <h2>Sand Washing Machine gallery</h2>
@@ -112,7 +112,7 @@
 <figure><img alt="Sand Washing Machine by SREW Projects Hyderabad, spiral sand washing machine side hyderabad" decoding="async" loading="lazy" src="/images/seo/spiral-sand-washing-machine-side-hyderabad.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, spiral sand washing machine side hyderabad</figcaption></figure>
 <figure><img alt="Sand Washing Machine by SREW Projects Hyderabad, rotary drum scrubber sand washing" decoding="async" loading="lazy" src="/images/seo/rotary-drum-scrubber-sand-washing.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, rotary drum scrubber sand washing</figcaption></figure>
 <figure><img alt="Sand Washing Machine by SREW Projects Hyderabad, slurry pump sand washing plant" decoding="async" loading="lazy" src="/images/seo/slurry-pump-sand-washing-plant.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, slurry pump sand washing plant</figcaption></figure></div>
-<p><details><summary>What is the price of a sand washing machine?</summary><p>10 TPH spiral washer ₹2,50,000; 100 TPH bucket-wheel washer ₹17,00,000; 100–250 TPH washing plant ₹35,00,000 (+ GST, ex-works Hyderabad).</p>
+<p><details><summary>What is the price of a sand washing machine?</summary><p>10 TPH spiral washer ₹2,50,000; 100 TPH bucket-wheel washer ₹17,00,000; 100-250 TPH washing plant ₹35,00,000 (+ GST, ex-works Hyderabad).</p>
 </details><details><summary>Spiral or bucket wheel?</summary><p>Spiral washers give stronger scrubbing for clayey sand; bucket-wheel washers lose fewer fines and use less power.</p>
 </details><details><summary>Do you supply complete washing plants?</summary><p>Yes, up to 250 TPH, including dewatering screens and slurry pumps.</p>
 </details></p>
@@ -121,6 +121,6 @@
 <li><a href="/dewatering-screen">Dewatering Screen</a></li>
 <li><a href="/vsi-crusher-m-sand">VSI Crusher / Sand Making Machine</a></li>
 <li><a href="/stone-crusher-plant">Stone Crusher Plant</a></li>
-<li><a href="/crusher-plant-capacity">Crusher Plant 2–250 TPH</a></li></ul>
+<li><a href="/crusher-plant-capacity">Crusher Plant 2-250 TPH</a></li></ul>
 <p><a href="/series-sand-washer">View Series Sand Washer specifications and indicative price</a></p>
 <p><strong>See also:</strong> <a href="/project-150-tph-crushing-plant">150 TPH crushing, screening and washing plant</a></p>

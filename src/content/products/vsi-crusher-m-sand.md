@@ -56,7 +56,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "30–250 TPH"
+   "value": "30-250 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -64,11 +64,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -116,8 +116,8 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Max Feed (mm)</th><th>Capacity (TPH)</th><th>Motor</th><th>Crusher Weight</th></tr></thead><tbody>
-<tr><td>SREW-V500</td><td>30</td><td>30–40</td><td>55 kW / 75 HP</td><td>~4.2 t</td></tr>
-<tr><td>SREW-V1000</td><td>30</td><td>65–90</td><td>75 kW / 100 HP</td><td>~4.6 t</td></tr>
-<tr><td>SREW-V1200</td><td>43</td><td>80–140</td><td>90 kW / 125 HP</td><td>~6.4 t</td></tr>
-<tr><td>SREW-V2500</td><td>45</td><td>180–250</td><td>187 kW / 250 HP</td><td>~9.7 t</td></tr></tbody></table>
-<p><strong>Price:</strong> VSI crusher / sand making machine 30–90 TPH: ₹12,00,000 + GST (₹14,16,000 incl. 18% GST) (ex-works Hyderabad).</p>
+<tr><td>SREW-V500</td><td>30</td><td>30-40</td><td>55 kW / 75 HP</td><td>~4.2 t</td></tr>
+<tr><td>SREW-V1000</td><td>30</td><td>65-90</td><td>75 kW / 100 HP</td><td>~4.6 t</td></tr>
+<tr><td>SREW-V1200</td><td>43</td><td>80-140</td><td>90 kW / 125 HP</td><td>~6.4 t</td></tr>
+<tr><td>SREW-V2500</td><td>45</td><td>180-250</td><td>187 kW / 250 HP</td><td>~9.7 t</td></tr></tbody></table>
+<p><strong>Price:</strong> VSI crusher / sand making machine 30-90 TPH: ₹12,00,000 + GST (₹14,16,000 incl. 18% GST) (ex-works Hyderabad).</p>
