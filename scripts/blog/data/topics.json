@@ -150,23 +150,33 @@
    "vsi"
   ],
   "fit": "core",
-  "primary_keyword": "dewatering screen",
-  "primary_volume_in": 140,
-  "primary_sd": 28,
+  "primary_keyword": "m sand washing plant",
+  "primary_volume_in": 70,
+  "primary_sd": 33,
   "secondary_keywords": [
    {
-    "kw": "sludge dewatering screen",
-    "volume_in": 10,
-    "sd": 13
+    "kw": "sand washing machine",
+    "volume_in": 480,
+    "sd": 8
    },
    {
-    "kw": "sand dewatering screen",
+    "kw": "dewatering screen",
+    "volume_in": 140,
+    "sd": 28
+   },
+   {
+    "kw": "sand washing plant",
+    "volume_in": null,
+    "sd": null
+   },
+   {
+    "kw": "hydrocyclone sand washing",
     "volume_in": 10,
-    "sd": 13
+    "sd": 35
    }
   ],
   "question_keywords": [],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "dewatering-screen",
    "sand-washing-machine",
@@ -182,7 +192,13 @@
    "screen",
    "msand"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "m-sand-washing-dewatering-plant-buyers-checklist",
+  "url": "https://www.srewprojects.com/blogs/m-sand-washing-dewatering-plant-buyers-checklist",
+  "h1": "The buyer's checklist for turnkey M-Sand washing and dewatering plants",
+  "body_words": 597,
+  "total_words": 871,
+  "status": "published"
  },
  {
   "number": 4,
@@ -195,28 +211,28 @@
    "plant"
   ],
   "fit": "core",
-  "primary_keyword": "200 tph stone crusher plant design",
-  "primary_volume_in": 20,
-  "primary_sd": 7,
+  "primary_keyword": "stone crusher plant",
+  "primary_volume_in": 2400,
+  "primary_sd": 12,
   "secondary_keywords": [
    {
-    "kw": "200 tph stone crusher plant price",
+    "kw": "200 tph stone crusher plant design",
+    "volume_in": 20,
+    "sd": 7
+   },
+   {
+    "kw": "crusher plant capacity",
+    "volume_in": null,
+    "sd": null
+   },
+   {
+    "kw": "100 tph crusher plant",
+    "volume_in": null,
+    "sd": null
+   },
+   {
+    "kw": "250 tph stone crusher plant",
     "volume_in": 10,
-    "sd": 5
-   },
-   {
-    "kw": "stone quarry",
-    "volume_in": 4400,
-    "sd": 39
-   },
-   {
-    "kw": "quarry stone",
-    "volume_in": 390,
-    "sd": 41
-   },
-   {
-    "kw": "quarry of stone",
-    "volume_in": 260,
     "sd": 30
    }
   ],
@@ -247,7 +263,7 @@
     "sd": 40
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "stone-crusher-plant",
    "crusher-plant-capacity",
@@ -263,7 +279,13 @@
    "plant",
    "cost"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "size-stone-crushing-plant-100-200-300-tph",
+  "url": "https://www.srewprojects.com/blogs/size-stone-crushing-plant-100-200-300-tph",
+  "h1": "How to size a stone crushing plant: matching 100, 200 and 300 TPH to quarry output",
+  "body_words": 618,
+  "total_words": 878,
+  "status": "published"
  },
  {
   "number": 5,
@@ -4404,29 +4426,29 @@
    "plant"
   ],
   "fit": "core",
-  "primary_keyword": "m sand washing plant",
-  "primary_volume_in": 70,
-  "primary_sd": 33,
+  "primary_keyword": "m sand plant",
+  "primary_volume_in": 590,
+  "primary_sd": 17,
   "secondary_keywords": [
    {
-    "kw": "m sand washing machine",
-    "volume_in": 30,
-    "sd": 32
+    "kw": "m sand plant cost",
+    "volume_in": 210,
+    "sd": 22
    },
    {
-    "kw": "silica sand washing plant",
-    "volume_in": 40,
-    "sd": 18
+    "kw": "m sand manufacturing plant cost",
+    "volume_in": 140,
+    "sd": 22
    },
    {
-    "kw": "sand washing machine",
-    "volume_in": 480,
-    "sd": 8
+    "kw": "m sand washing plant",
+    "volume_in": 70,
+    "sd": 33
    },
    {
-    "kw": "silica sand washing",
-    "volume_in": 50,
-    "sd": 18
+    "kw": "vsi crusher",
+    "volume_in": 720,
+    "sd": 28
    }
   ],
   "question_keywords": [
@@ -4436,7 +4458,7 @@
     "sd": 34
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "sand-washing-machine",
    "series-sand-washer",
@@ -4452,7 +4474,13 @@
    "washing",
    "msand"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "setup-100-250-tph-m-sand-crushing-washing-plant",
+  "url": "https://www.srewprojects.com/blogs/setup-100-250-tph-m-sand-crushing-washing-plant",
+  "h1": "Step-by-step guide to setting up a 100 to 250 TPH M-Sand crushing and washing plant",
+  "body_words": 631,
+  "total_words": 900,
+  "status": "published"
  },
  {
   "number": 64,
@@ -4465,18 +4493,33 @@
    "dryer"
   ],
   "fit": "core",
-  "primary_keyword": "drying flowers with silica sand",
+  "primary_keyword": "sand dryer machine",
   "primary_volume_in": 140,
-  "primary_sd": 34,
+  "primary_sd": 43,
   "secondary_keywords": [
    {
-    "kw": "silica sand drying flowers",
-    "volume_in": 90,
+    "kw": "sand dryer manufacturers in india",
+    "volume_in": 20,
     "sd": 34
+   },
+   {
+    "kw": "silica sand dryer",
+    "volume_in": 20,
+    "sd": 23
+   },
+   {
+    "kw": "rotary drum sand dryer",
+    "volume_in": null,
+    "sd": null
+   },
+   {
+    "kw": "dry mortar sand",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "sand-dryer-manufacturer",
    "silo-storage-systems",
@@ -4490,7 +4533,13 @@
    "dryer",
    "silo"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "turnkey-sand-drying-plant-setup-land-machinery-fuel-capex",
+  "url": "https://www.srewprojects.com/blogs/turnkey-sand-drying-plant-setup-land-machinery-fuel-capex",
+  "h1": "Turnkey sand drying plant setup: land, machinery, burner fuel and capex explained",
+  "body_words": 655,
+  "total_words": 957,
+  "status": "published"
  },
  {
   "number": 65,
@@ -8654,29 +8703,24 @@
    "plant"
   ],
   "fit": "core",
-  "primary_keyword": "primary jaw crusher",
-  "primary_volume_in": 70,
+  "primary_keyword": "jaw crusher",
+  "primary_volume_in": 3600,
   "primary_sd": 22,
   "secondary_keywords": [
    {
-    "kw": "jaw crusher",
-    "volume_in": 3600,
-    "sd": 22
+    "kw": "jaw crusher working principle",
+    "volume_in": 260,
+    "sd": 14
    },
    {
-    "kw": "jaw plate",
-    "volume_in": 320,
-    "sd": 11
+    "kw": "jaw crusher nip angle",
+    "volume_in": null,
+    "sd": null
    },
    {
     "kw": "jaw crusher machine",
     "volume_in": 1000,
     "sd": 19
-   },
-   {
-    "kw": "jaw crusher diagram",
-    "volume_in": 880,
-    "sd": 27
    }
   ],
   "question_keywords": [
@@ -8706,7 +8750,7 @@
     "sd": 34
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "jaw-crusher-manufacturer",
    "grease-jaw-crusher",
@@ -8722,7 +8766,13 @@
    "jaw",
    "plant"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "jaw-crusher-eccentric-throw-rpm-nip-angle",
+  "url": "https://www.srewprojects.com/blogs/jaw-crusher-eccentric-throw-rpm-nip-angle",
+  "h1": "Eccentric throw, RPM and nip angle in primary jaw crushers, explained",
+  "body_words": 624,
+  "total_words": 893,
+  "status": "published"
  },
  {
   "number": 124,
@@ -8737,29 +8787,29 @@
    "automation"
   ],
   "fit": "partial",
-  "primary_keyword": "roots blower",
-  "primary_volume_in": 1600,
-  "primary_sd": 30,
+  "primary_keyword": "sand dryer machine",
+  "primary_volume_in": 140,
+  "primary_sd": 43,
   "secondary_keywords": [
    {
-    "kw": "roots blower compressor",
-    "volume_in": 390,
-    "sd": 22
+    "kw": "rotary dryer vfd",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "roots blower manufacturer",
-    "volume_in": 210,
-    "sd": 33
+    "kw": "id fan vfd",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "roots blower india",
-    "volume_in": 10,
-    "sd": 29
+    "kw": "sand dryer automation",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "roots blower supplier",
-    "volume_in": 170,
-    "sd": 32
+    "kw": "silica sand dryer",
+    "volume_in": 20,
+    "sd": 23
    }
   ],
   "question_keywords": [
@@ -8789,7 +8839,7 @@
     "sd": 5
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -8805,7 +8855,13 @@
    "silo",
    "conveyor"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "vfd-rotary-sand-dryer-drum-speed-blower-airflow",
+  "url": "https://www.srewprojects.com/blogs/vfd-rotary-sand-dryer-drum-speed-blower-airflow",
+  "h1": "How VFDs optimise rotary sand dryer drum speed and fan airflow",
+  "body_words": 606,
+  "total_words": 853,
+  "status": "published"
  },
  {
   "number": 125,
@@ -12574,29 +12630,24 @@
    "rmc"
   ],
   "fit": "outside",
-  "primary_keyword": "concrete mixer",
-  "primary_volume_in": 5400,
-  "primary_sd": 11,
+  "primary_keyword": "twin shaft concrete mixer",
+  "primary_volume_in": null,
+  "primary_sd": null,
   "secondary_keywords": [
    {
-    "kw": "machine concrete mixer",
-    "volume_in": 22200,
-    "sd": 48
+    "kw": "concrete mixer",
+    "volume_in": 5400,
+    "sd": 11
    },
    {
-    "kw": "readymade concrete mixer",
-    "volume_in": 9900,
-    "sd": 18
+    "kw": "mixer liner",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "concrete mixer truck",
-    "volume_in": 4400,
-    "sd": 20
-   },
-   {
-    "kw": "twin shaft mixer batching plant",
-    "volume_in": 50,
-    "sd": 24
+    "kw": "batching plant maintenance",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [
@@ -12626,7 +12677,7 @@
     "sd": 19
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "editorial (no Ubersuggest data for this exact phrase)",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -12641,7 +12692,13 @@
    "conveyor",
    "automation"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "extend-twin-shaft-mixer-liner-paddle-life",
+  "url": "https://www.srewprojects.com/blogs/extend-twin-shaft-mixer-liner-paddle-life",
+  "h1": "How to extend twin-shaft concrete mixer liner and paddle life",
+  "body_words": 664,
+  "total_words": 879,
+  "status": "published"
  },
  {
   "number": 184,
@@ -12655,29 +12712,29 @@
    "plant"
   ],
   "fit": "partial",
-  "primary_keyword": "roots blower",
-  "primary_volume_in": 1600,
-  "primary_sd": 30,
+  "primary_keyword": "jaw crusher bearings",
+  "primary_volume_in": 40,
+  "primary_sd": 16,
   "secondary_keywords": [
+   {
+    "kw": "cone crusher bearing",
+    "volume_in": 10,
+    "sd": 18
+   },
+   {
+    "kw": "vibrating screen bearing",
+    "volume_in": 20,
+    "sd": 13
+   },
    {
     "kw": "roots blower bearing replacement",
     "volume_in": 10,
     "sd": 5
    },
    {
-    "kw": "roots blower compressor",
-    "volume_in": 390,
-    "sd": 22
-   },
-   {
-    "kw": "roots blower manufacturer",
-    "volume_in": 210,
-    "sd": 33
-   },
-   {
-    "kw": "roots blower india",
-    "volume_in": 10,
-    "sd": 29
+    "kw": "impact crusher bearings",
+    "volume_in": 0,
+    "sd": 12
    }
   ],
   "question_keywords": [
@@ -12707,7 +12764,7 @@
     "sd": 5
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -12723,7 +12780,13 @@
    "silo",
    "conveyor"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "reasons-roots-blower-crusher-bearing-overheating-fix",
+  "url": "https://www.srewprojects.com/blogs/reasons-roots-blower-crusher-bearing-overheating-fix",
+  "h1": "Top 7 reasons your roots blower or crusher bearing is overheating, and how to fix it",
+  "body_words": 655,
+  "total_words": 877,
+  "status": "published"
  },
  {
   "number": 185,
@@ -16512,29 +16575,24 @@
    "rmc"
   ],
   "fit": "outside",
-  "primary_keyword": "concrete batching plant",
-  "primary_volume_in": 2900,
-  "primary_sd": 15,
+  "primary_keyword": "planetary concrete mixer",
+  "primary_volume_in": null,
+  "primary_sd": null,
   "secondary_keywords": [
    {
-    "kw": "ready mix concrete batching plant",
-    "volume_in": 18100,
-    "sd": 16
+    "kw": "precast concrete plant",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "rmc concrete batching plant",
-    "volume_in": 590,
-    "sd": 20
+    "kw": "concrete mixer",
+    "volume_in": 5400,
+    "sd": 11
    },
    {
-    "kw": "mobile concrete batching plant",
-    "volume_in": 590,
-    "sd": 13
-   },
-   {
-    "kw": "concrete batching plant india",
-    "volume_in": 30,
-    "sd": 23
+    "kw": "batching plant",
+    "volume_in": 6600,
+    "sd": 18
    }
   ],
   "question_keywords": [
@@ -16564,7 +16622,7 @@
     "sd": 31
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "editorial (no Ubersuggest data for this exact phrase)",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -16579,7 +16637,13 @@
    "conveyor",
    "automation"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "precast-concrete-factories-planetary-mixers-batching",
+  "url": "https://www.srewprojects.com/blogs/precast-concrete-factories-planetary-mixers-batching",
+  "h1": "Why precast concrete factories rely on planetary mixers and automated batching",
+  "body_words": 646,
+  "total_words": 867,
+  "status": "published"
  },
  {
   "number": 244,
@@ -16593,29 +16657,29 @@
    "silica"
   ],
   "fit": "partial",
-  "primary_keyword": "roots blower",
+  "primary_keyword": "cement silo",
   "primary_volume_in": 1600,
-  "primary_sd": 30,
+  "primary_sd": 11,
   "secondary_keywords": [
    {
-    "kw": "roots blower compressor",
-    "volume_in": 390,
+    "kw": "batching plant cement silo",
+    "volume_in": 20,
+    "sd": 12
+   },
+   {
+    "kw": "pressure relief valve for cement silo",
+    "volume_in": 10,
+    "sd": 6
+   },
+   {
+    "kw": "silo screw conveyor",
+    "volume_in": 30,
     "sd": 22
    },
    {
-    "kw": "roots blower manufacturer",
-    "volume_in": 210,
-    "sd": 33
-   },
-   {
-    "kw": "roots blower india",
-    "volume_in": 10,
-    "sd": 29
-   },
-   {
-    "kw": "roots blower supplier",
-    "volume_in": 170,
-    "sd": 32
+    "kw": "roots blower",
+    "volume_in": 1600,
+    "sd": 30
    }
   ],
   "question_keywords": [
@@ -16645,7 +16709,7 @@
     "sd": 5
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -16659,7 +16723,13 @@
    "silo",
    "conveyor"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "roots-blowers-pneumatic-conveying-fly-ash-ggbs-micro-silica",
+  "url": "https://www.srewprojects.com/blogs/roots-blowers-pneumatic-conveying-fly-ash-ggbs-micro-silica",
+  "h1": "Using roots blowers and pneumatic conveying for fly ash, GGBS and micro-silica handling",
+  "body_words": 593,
+  "total_words": 835,
+  "status": "published"
  },
  {
   "number": 245,
@@ -20200,10 +20270,10 @@
    "rmc",
    "mobile"
   ],
-  "fit": "partial",
-  "primary_keyword": "mobile rmc plant",
-  "primary_volume_in": 140,
-  "primary_sd": 36,
+  "fit": "outside",
+  "primary_keyword": "mobile batching plant",
+  "primary_volume_in": 590,
+  "primary_sd": 12,
   "secondary_keywords": [
    {
     "kw": "rmc plant",
@@ -20211,19 +20281,19 @@
     "sd": 30
    },
    {
-    "kw": "best rmc plant",
-    "volume_in": 170,
-    "sd": 16
+    "kw": "mobile batching plant price",
+    "volume_in": 70,
+    "sd": 29
    },
    {
-    "kw": "rmc plant for sale",
-    "volume_in": 1300,
-    "sd": 20
+    "kw": "stationary batching plant",
+    "volume_in": 110,
+    "sd": 17
    },
    {
-    "kw": "rmc plant cost",
-    "volume_in": 1300,
-    "sd": 21
+    "kw": "compact batching plant",
+    "volume_in": 70,
+    "sd": 27
    }
   ],
   "question_keywords": [
@@ -20253,7 +20323,7 @@
     "sd": 23
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -20270,7 +20340,13 @@
    "conveyor",
    "automation"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "stationary-vs-mobile-compact-rmc-plant",
+  "url": "https://www.srewprojects.com/blogs/stationary-vs-mobile-compact-rmc-plant",
+  "h1": "Stationary RMC plant vs mobile or compact RMC plant: which fits your project pipeline?",
+  "body_words": 628,
+  "total_words": 901,
+  "status": "published"
  },
  {
   "number": 299,
@@ -20285,29 +20361,29 @@
    "plant"
   ],
   "fit": "core",
-  "primary_keyword": "cone crusher main shaft",
-  "primary_volume_in": 20,
-  "primary_sd": 8,
+  "primary_keyword": "horizontal shaft impact crusher",
+  "primary_volume_in": 50,
+  "primary_sd": 7,
   "secondary_keywords": [
+   {
+    "kw": "impact crusher",
+    "volume_in": 590,
+    "sd": 34
+   },
    {
     "kw": "cone crusher",
     "volume_in": 1300,
     "sd": 31
    },
    {
-    "kw": "puzzolana cone crusher",
-    "volume_in": 320,
-    "sd": 12
+    "kw": "impact crusher price",
+    "volume_in": 30,
+    "sd": 42
    },
    {
-    "kw": "best cone crusher",
-    "volume_in": 10,
-    "sd": 18
-   },
-   {
-    "kw": "cone crusher machine",
-    "volume_in": 170,
-    "sd": 35
+    "kw": "hsi crusher",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [
@@ -20337,7 +20413,7 @@
     "sd": 33
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "cone-crusher-manufacturer",
    "multi-cylinder-hydraulic-cone-crusher",
@@ -20353,7 +20429,13 @@
    "cone",
    "plant"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "cone-crusher-vs-hsi-secondary-aggregate-crushing",
+  "url": "https://www.srewprojects.com/blogs/cone-crusher-vs-hsi-secondary-aggregate-crushing",
+  "h1": "Cone crusher vs horizontal shaft impactor (HSI) for secondary aggregate crushing",
+  "body_words": 665,
+  "total_words": 918,
+  "status": "published"
  },
  {
   "number": 300,
@@ -24074,29 +24156,29 @@
    "conveyor"
   ],
   "fit": "partial",
-  "primary_keyword": "roots blower",
-  "primary_volume_in": 1600,
-  "primary_sd": 30,
+  "primary_keyword": "sand dryer",
+  "primary_volume_in": null,
+  "primary_sd": null,
   "secondary_keywords": [
    {
-    "kw": "roots blower vs twin screw",
-    "volume_in": 10,
-    "sd": 5
+    "kw": "rotary dryer",
+    "volume_in": 1300,
+    "sd": 24
    },
    {
-    "kw": "roots blower vs screw compressor",
-    "volume_in": 10,
-    "sd": 5
+    "kw": "screw conveyor",
+    "volume_in": 6600,
+    "sd": 32
    },
    {
-    "kw": "roots blower compressor",
-    "volume_in": 390,
-    "sd": 22
+    "kw": "roots blower",
+    "volume_in": 1600,
+    "sd": 30
    },
    {
-    "kw": "roots blower manufacturer",
-    "volume_in": 210,
-    "sd": 33
+    "kw": "silica sand",
+    "volume_in": 8100,
+    "sd": 21
    }
   ],
   "question_keywords": [
@@ -24126,7 +24208,7 @@
     "sd": 5
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "editorial (no Ubersuggest data for this exact phrase)",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -24141,7 +24223,13 @@
    "silo",
    "conveyor"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "sand-dryer-blower-screw-conveyor-manufacturers-ahmedabad-gujarat",
+  "url": "https://www.srewprojects.com/blogs/sand-dryer-blower-screw-conveyor-manufacturers-ahmedabad-gujarat",
+  "h1": "Choosing sand dryer, blower and screw conveyor suppliers for Ahmedabad and Gujarat",
+  "body_words": 639,
+  "total_words": 897,
+  "status": "published"
  },
  {
   "number": 354,
@@ -24162,18 +24250,28 @@
   "primary_sd": 28,
   "secondary_keywords": [
    {
-    "kw": "sludge dewatering screen",
-    "volume_in": 10,
-    "sd": 13
+    "kw": "sand washing plant",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "sand dewatering screen",
-    "volume_in": 10,
-    "sd": 13
+    "kw": "m sand washing plant",
+    "volume_in": 70,
+    "sd": 33
+   },
+   {
+    "kw": "sand washing machine",
+    "volume_in": 480,
+    "sd": 8
+   },
+   {
+    "kw": "fine sand recycling",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "dewatering-screen",
    "sand-washing-machine",
@@ -24190,7 +24288,13 @@
    "screen",
    "msand"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "m-sand-washing-dewatering-plant-suppliers-chennai-coimbatore",
+  "url": "https://www.srewprojects.com/blogs/m-sand-washing-dewatering-plant-suppliers-chennai-coimbatore",
+  "h1": "Choosing M-Sand washing and dewatering plant suppliers in Chennai and Coimbatore",
+  "body_words": 649,
+  "total_words": 919,
+  "status": "published"
  },
  {
   "number": 355,
@@ -28009,29 +28113,29 @@
    "vsi"
   ],
   "fit": "core",
-  "primary_keyword": "m sand vs river sand",
-  "primary_volume_in": 480,
+  "primary_keyword": "m sand plant",
+  "primary_volume_in": 590,
   "primary_sd": 17,
   "secondary_keywords": [
    {
-    "kw": "m sand or river sand which is best",
-    "volume_in": 70,
-    "sd": 26
+    "kw": "m sand plant cost",
+    "volume_in": 210,
+    "sd": 22
    },
    {
-    "kw": "m sand vs river sand which is best",
-    "volume_in": 50,
-    "sd": 5
+    "kw": "m sand manufacturing plant cost",
+    "volume_in": 140,
+    "sd": 22
    },
    {
-    "kw": "m sand and river sand difference",
-    "volume_in": 40,
-    "sd": 26
+    "kw": "vsi crusher",
+    "volume_in": 720,
+    "sd": 28
    },
    {
-    "kw": "m sand vs river sand which is best for concrete",
-    "volume_in": 30,
-    "sd": 5
+    "kw": "how to start m sand business",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [
@@ -28061,7 +28165,7 @@
     "sd": 5
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "vsi-crusher-m-sand",
    "sand-washing-machine",
@@ -28075,7 +28179,13 @@
    "vsi",
    "msand"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "river-sand-trader-to-m-sand-manufacturer-turnkey-plant",
+  "url": "https://www.srewprojects.com/blogs/river-sand-trader-to-m-sand-manufacturer-turnkey-plant",
+  "h1": "From river sand trader to M-Sand manufacturer: how the turnkey plant transition works",
+  "body_words": 638,
+  "total_words": 906,
+  "status": "published"
  },
  {
   "number": 409,
@@ -28088,29 +28198,29 @@
    "rmc"
   ],
   "fit": "outside",
-  "primary_keyword": "nikhil construction rmc plant",
-  "primary_volume_in": 390,
-  "primary_sd": 19,
+  "primary_keyword": "rmc plant",
+  "primary_volume_in": 18100,
+  "primary_sd": 30,
   "secondary_keywords": [
    {
-    "kw": "rmc plant",
-    "volume_in": 18100,
-    "sd": 30
+    "kw": "compact rmc plant",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "omsai construction rmc plant",
-    "volume_in": 170,
-    "sd": 6
+    "kw": "batching plant cement silo",
+    "volume_in": 20,
+    "sd": 12
    },
    {
-    "kw": "best rmc plant",
-    "volume_in": 170,
-    "sd": 16
+    "kw": "mobile batching plant",
+    "volume_in": 590,
+    "sd": 12
    },
    {
-    "kw": "rmc plant for sale",
-    "volume_in": 1300,
-    "sd": 20
+    "kw": "cement silo",
+    "volume_in": 1600,
+    "sd": 11
    }
   ],
   "question_keywords": [
@@ -28140,7 +28250,7 @@
     "sd": 23
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -28155,7 +28265,13 @@
    "conveyor",
    "automation"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "compact-45-cum-rmc-plant-tight-urban-metro-site-worked-example",
+  "url": "https://www.srewprojects.com/blogs/compact-45-cum-rmc-plant-tight-urban-metro-site-worked-example",
+  "h1": "Worked example: how a compact 45 cu.m/hr RMC plant can solve a tight urban metro site",
+  "body_words": 681,
+  "total_words": 924,
+  "status": "published"
  },
  {
   "number": 410,
@@ -31195,29 +31311,29 @@
    "plant"
   ],
   "fit": "partial",
-  "primary_keyword": "batching plant",
-  "primary_volume_in": 6600,
-  "primary_sd": 18,
+  "primary_keyword": "batching plant foundation",
+  "primary_volume_in": null,
+  "primary_sd": null,
   "secondary_keywords": [
    {
-    "kw": "concrete batching plant",
-    "volume_in": 2900,
-    "sd": 15
+    "kw": "rmc plant foundation",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "batching plant ready mix",
-    "volume_in": 18100,
-    "sd": 11
+    "kw": "batching plant",
+    "volume_in": 6600,
+    "sd": 18
    },
    {
-    "kw": "rmc batching plant",
-    "volume_in": 720,
-    "sd": 19
+    "kw": "silo foundation",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "mobile batching plant",
-    "volume_in": 590,
-    "sd": 12
+    "kw": "settling tank",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [
@@ -31247,7 +31363,7 @@
     "sd": 26
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "editorial (no Ubersuggest data for this exact phrase)",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -31264,7 +31380,13 @@
    "conveyor",
    "automation"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "batching-plant-civil-foundation-ramp-settling-tank-guide",
+  "url": "https://www.srewprojects.com/blogs/batching-plant-civil-foundation-ramp-settling-tank-guide",
+  "h1": "Civil foundation, aggregate ramp and settling tank guidelines for batching plants",
+  "body_words": 608,
+  "total_words": 871,
+  "status": "published"
  },
  {
   "number": 454,
@@ -31278,12 +31400,33 @@
    "plant"
   ],
   "fit": "core",
-  "primary_keyword": null,
-  "primary_volume_in": null,
-  "primary_sd": null,
-  "secondary_keywords": [],
+  "primary_keyword": "cement silo foundation drawing",
+  "primary_volume_in": 20,
+  "primary_sd": 5,
+  "secondary_keywords": [
+   {
+    "kw": "cement silo",
+    "volume_in": 1600,
+    "sd": 11
+   },
+   {
+    "kw": "crusher installation",
+    "volume_in": null,
+    "sd": null
+   },
+   {
+    "kw": "crusher foundation",
+    "volume_in": null,
+    "sd": null
+   },
+   {
+    "kw": "silo erection",
+    "volume_in": null,
+    "sd": null
+   }
+  ],
   "question_keywords": [],
-  "keyword_source": "no matching Ubersuggest data",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -31299,7 +31442,13 @@
    "silo",
    "conveyor"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "crane-rigging-erection-laser-leveling-cement-silos-crushers",
+  "url": "https://www.srewprojects.com/blogs/crane-rigging-erection-laser-leveling-cement-silos-crushers",
+  "h1": "Step-by-step guide to crane rigging, erection and laser levelling of cement silos and crushers",
+  "body_words": 607,
+  "total_words": 862,
+  "status": "published"
  },
  {
   "number": 455,
@@ -34355,29 +34504,24 @@
    "plant"
   ],
   "fit": "partial",
-  "primary_keyword": "rmc",
-  "primary_volume_in": 60500,
-  "primary_sd": 49,
+  "primary_keyword": "crusher plant monitoring",
+  "primary_volume_in": null,
+  "primary_sd": null,
   "secondary_keywords": [
    {
-    "kw": "rmc time lab",
-    "volume_in": 480,
-    "sd": 14
+    "kw": "rmc plant software",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "rmc plant",
-    "volume_in": 18100,
-    "sd": 30
+    "kw": "plc control panel",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "rmc plants",
-    "volume_in": 14800,
-    "sd": 30
-   },
-   {
-    "kw": "build rmc",
-    "volume_in": 14800,
-    "sd": 22
+    "kw": "crusher plant automation",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [
@@ -34407,7 +34551,7 @@
     "sd": 21
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "editorial (no Ubersuggest data for this exact phrase)",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -34424,7 +34568,13 @@
    "conveyor",
    "automation"
   ],
-  "day": 3
+  "day": 3,
+  "published_slug": "cloud-dashboards-monitor-rmc-dispatch-crusher-tph",
+  "url": "https://www.srewprojects.com/blogs/cloud-dashboards-monitor-rmc-dispatch-crusher-tph",
+  "h1": "How real-time cloud dashboards let owners monitor RMC dispatch and crusher TPH from anywhere",
+  "body_words": 602,
+  "total_words": 868,
+  "status": "published"
  },
  {
   "number": 499,
@@ -34439,29 +34589,29 @@
    "plant"
   ],
   "fit": "partial",
-  "primary_keyword": "jaw crusher for concrete",
-  "primary_volume_in": 30,
-  "primary_sd": 18,
+  "primary_keyword": "m sand plant",
+  "primary_volume_in": 590,
+  "primary_sd": 17,
   "secondary_keywords": [
    {
-    "kw": "concrete crusher plant",
-    "volume_in": 10,
-    "sd": 19
+    "kw": "green concrete",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "concrete mixer",
-    "volume_in": 5400,
-    "sd": 11
+    "kw": "sustainable quarrying",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "rmc concrete",
-    "volume_in": 2400,
-    "sd": 33
+    "kw": "sand washing plant",
+    "volume_in": null,
+    "sd": null
    },
    {
-    "kw": "machine concrete mixer",
-    "volume_in": 22200,
-    "sd": 48
+    "kw": "cd waste recycling",
+    "volume_in": null,
+    "sd": null
    }
   ],
   "question_keywords": [
@@ -34491,7 +34641,7 @@
     "sd": 35
    }
   ],
-  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), pulled 2026-12-01",
+  "keyword_source": "Ubersuggest match_keywords, India (locId 2356), 2026-12-01",
   "related_products": [
    "silo-storage-systems",
    "belt-conveyor-manufacturer",
@@ -34508,7 +34658,13 @@
    "conveyor",
    "automation"
   ],
-  "day": 4
+  "day": 4,
+  "published_slug": "green-concrete-sustainable-quarrying-energy-efficient-crusher-washer",
+  "url": "https://www.srewprojects.com/blogs/green-concrete-sustainable-quarrying-energy-efficient-crusher-washer",
+  "h1": "Green concrete and sustainable quarrying: energy-efficient crusher and washer innovations",
+  "body_words": 665,
+  "total_words": 884,
+  "status": "published"
  },
  {
   "number": 500,
