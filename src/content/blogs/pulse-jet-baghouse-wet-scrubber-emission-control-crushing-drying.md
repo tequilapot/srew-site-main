@@ -5,8 +5,8 @@
  "h1": "Pulse-jet baghouse dust collectors and wet scrubbers: controlling emissions in crushing and drying",
  "lead": "Dust is the most visible emission from a crushing or drying plant. Two technologies handle most of it, and they suit different jobs. This guide shows how to choose.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
-  "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
+  "src": "/images/blog/diagrams/f-pulse-jet-baghouse.svg",
+  "alt": "Diagram of a pulse-jet baghouse cleaning cycle"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "crusher dust collector",
@@ -95,7 +95,7 @@ For most crushing and drying plants, a baghouse is the first choice, and a scrub
 
 ## Where each fits in a crushing and drying plant
 
-<figure><img src="/images/blog/dryer1-800.webp" alt="Rotary drum sand dryer manufactured by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>A rotary drum sand dryer, where a cyclone and bag filter handle exhaust dust.</figcaption></figure>
+<figure><img src="/images/blog/diagrams/sand-dryer-flow.svg" alt="Where the cyclone and bag filter sit in a sand drying line." width="800" height="450" loading="lazy" decoding="async" /><figcaption>Where the cyclone and bag filter sit in a sand drying line.</figcaption></figure>
 
 - **Crusher and screen transfer points.** Hoods and a baghouse draw dust from the feeder, crusher discharge and conveyor drops. Wet suppression with fine sprays also works at the source.
 - **Silo vents.** A small bag filter on each silo vent handles the displaced air during filling.

@@ -5,8 +5,8 @@
  "h1": "Worked example: acoustic enclosures and dust suppression for an urban RMC plant inspection",
  "lead": "Urban RMC plants sit close to homes, so dust and noise complaints arrive quickly. This worked example shows the measures that usually make the difference at an inspection.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/diagrams/f-urban-rmc-dust-noise.svg",
+  "alt": "Diagram of dust and noise control points at an urban RMC plant"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "rmc plant",
@@ -81,7 +81,6 @@ The team walks the plant with a notebook and sorts sources into three groups.
 | Conveyors and transfer points | Open belts and loose chutes | Covers and sealed transfer chutes |
 | Yard and haul road | Dust from truck movement | Paved surface, scheduled water sprinkling, wheel wash |
 
-<figure><img src="/images/blog/silo2-800.webp" alt="Steel storage silo built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A steel silo of the kind used for cement storage, with a vent that needs a working bag filter.</figcaption></figure>
 
 ## Step 2: Contain the wash water
 

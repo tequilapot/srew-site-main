@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Method to turn higher plant uptime into extra monthly profit">
+<rect width="1280" height="720" fill="#f6f8fb"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="50" y="62" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#0f1b2d">From plant uptime to extra monthly profit</text>
+<rect x="50" y="80" width="110" height="5" fill="#f2b705"/>
+<rect x="50" y="195" width="272" height="130" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="186" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Available hours</text>
+<text x="186" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">shift hours x days</text>
+<rect x="352" y="195" width="272" height="130" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="489" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Hours lost</text>
+<text x="489" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">breakdowns and waits</text>
+<rect x="655" y="195" width="272" height="130" rx="14" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="791" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Uptime %</text>
+<text x="791" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">run hours / planned</text>
+<rect x="958" y="195" width="272" height="130" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="1094" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Extra run hours</text>
+<text x="1094" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">after improvements</text>
+<line x1="322" y1="260" x2="350" y2="260" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="625" y1="260" x2="653" y2="260" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="928" y1="260" x2="956" y2="260" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<rect x="1002" y="455" width="288" height="130" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="1146" y="514" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">x Tonnes per hour</text>
+<text x="1146" y="538" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">x margin per tonne</text>
+<rect x="685" y="455" width="288" height="130" rx="14" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="829" y="514" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Extra monthly profit</text>
+<text x="829" y="538" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">compare with cost of fixes</text>
+<line x1="1002" y1="520" x2="974" y2="520" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1094" y1="325" x2="1146" y2="453" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<text x="50" y="690" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#4a5568">Fill in your own hours, throughput and margin. Illustrative method.</text>
+</svg>

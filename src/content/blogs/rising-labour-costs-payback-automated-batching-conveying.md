@@ -5,8 +5,8 @@
  "h1": "How rising labour costs shorten payback on automated batching and conveying",
  "lead": "When wages rise every year, the same machine that looked expensive last year looks cheaper this year. This guide shows how to test it with your own numbers.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/blog/diagrams/f-automation-payback.svg",
+  "alt": "Diagram of the payback calculation for automating batching and conveying"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "batching plant operator",

@@ -109,7 +109,7 @@ A gasifier heats biomass in limited air to make a combustible gas, which burns i
 - More operator skill and daily cleaning.
 - Quality and moisture of pellets change the result.
 
-<figure><img src="/images/blog/dryer2-800.webp" alt="Rotary drum sand dryer shell under fabrication at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A rotary dryer shell under fabrication at the SREW works.</figcaption></figure>
+<figure><img src="/images/blog/diagrams/sand-dryer-flow.svg" alt="Flow of a sand drying line. The burner and fuel choice sit at the combustion chamber." width="800" height="450" loading="lazy" decoding="async" /><figcaption>Flow of a sand drying line. The burner and fuel choice sit at the combustion chamber.</figcaption></figure>
 
 ## How to compare cost per tonne
 

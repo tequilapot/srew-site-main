@@ -99,7 +99,7 @@ SREW builds [control panels](/control-panel-automation) with emergency stop circ
 
 ## Pass 3: Structural
 
-<figure><img src="/images/blog/conv4-800.webp" alt="Conveyor tower at a stone crusher plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Conveyor tower and structure at a crusher plant. Welds, bolts and walkways are checked in the structural pass.</figcaption></figure>
+<figure><img src="/images/blog/conv1-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Belt conveyors at a crusher plant. Guards, pull cords and walkways are checked in the mechanical pass.</figcaption></figure>
 
 - Welds on frames, tower, hoppers and chutes: look for cracks and rust staining.
 - Bolts: marks, loose or missing nuts on screen frames, crusher mounts and structure joints.

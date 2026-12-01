@@ -5,8 +5,8 @@
  "h1": "Annual structural and mechanical safety inspection checklist for batching and crushing plants",
  "lead": "A monthly walk-round catches loose guards. Once a year, a plant needs a deeper inspection that looks at steel, foundations and fatigue. This checklist shows what to include.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
-  "alt": "Crane erection of a surge hopper at an SREW Projects site"
+  "src": "/images/blog/hopper1-800.webp",
+  "alt": "Surge hopper on a crusher plant tower by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "batching plant",
@@ -85,7 +85,7 @@ Plants shake, heat up, cool down and carry heavy loads for years. Even a well bu
 | Silo and tower bases | Cracks and shifted baseplates |
 | Drainage | Blocked drains that soak foundations |
 
-<figure><img src="/images/blog/erect1-800.webp" alt="Crane erection of a surge hopper at an SREW Projects site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Erection of plant structure at site. Foundations and base connections need regular checks.</figcaption></figure>
+<figure><img src="/images/blog/erect1-800.webp" alt="Crane erection of a surge hopper at an SREW Projects site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A surge hopper being lifted into position at a plant. Hopper welds, supports and platforms are part of the inspection.</figcaption></figure>
 
 ## Section 2: Structural steel
 

@@ -113,7 +113,7 @@ A bulker unloads by pushing cement through a pipe with compressed air. The tanke
 
 - **Fill pipe.** Keep bends gentle and runs short. Every extra bend slows unloading.
 - **Vent filter.** Undersized filters blind quickly and push pressure up in the silo shell.
-- **Aeration.** Cement packs over time. Low pressure aeration pads at the cone bottom keep it flowing; the [silo aeration guide](/blogs/reasons-roots-blower-crusher-bearing-overheating-fix) on blower faults explains why blower health matters here.
+- **Aeration.** Cement packs over time. Low pressure aeration pads at the cone bottom keep it flowing; the [blower fault guide](/blogs/reasons-roots-blower-crusher-bearing-overheating-fix) explains why blower health matters here.
 
 <figure><img src="/images/blog/diagrams/silo-aeration.svg" alt="Silo aeration and discharge, showing how air, filter and screw conveyor work together." width="800" height="450" loading="lazy" decoding="async" /><figcaption>Silo aeration and discharge, showing how air, filter and screw conveyor work together.</figcaption></figure>
 
