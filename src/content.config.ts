@@ -61,6 +61,12 @@ const blogs = defineCollection({
     relatedProducts: z.array(z.string()).optional().default([]),
     relatedProjects: z.array(z.string()).optional().default([]),
     isNew: z.boolean().optional().default(false),
+    takeaways: z.array(z.string()).optional().default([]),
+    secondaryKeywords: z.array(z.string()).optional().default([]),
+    fit: z.enum(['core', 'partial', 'outside']).optional(),
+    scopeNote: z.string().optional(),
+    topicNo: z.number().optional(),
+    family: z.string().optional(),
   }),
 });
 

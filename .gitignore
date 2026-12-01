@@ -6,3 +6,4 @@ dist/
 public/blogs/
 public/css/
 .astro/
+scripts/blog/__pycache__/

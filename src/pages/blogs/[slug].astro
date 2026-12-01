@@ -22,6 +22,8 @@ export async function getStaticPaths() {
 const { entry } = Astro.props as { entry: Blog };
 const d = entry.data;
 const { Content, headings } = await render(entry);
+const wordCount = (entry.body || '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
+const readMins = Math.max(3, Math.round(wordCount / 220));
 const { relProducts, relProjects, relBlogs } = await relatedForBlog(entry);
 const hero = blogHero(entry);
 const toc = headings.filter((h) => h.depth === 2);
@@ -40,7 +42,10 @@ const articleLd = {
   publisher: { '@id': SITE.url + '/#organization' },
   mainEntityOfPage: abs(`/blogs/${entry.id}`),
   about: relProducts.map((p) => ({ '@type': 'Product', name: p.data.name, url: abs(`/${p.id}`) })),
-  keywords: d.keyword,
+  keywords: [d.keyword, ...d.secondaryKeywords].filter(Boolean).join(', '),
+  articleSection: d.category,
+  wordCount: wordCount,
+  isPartOf: { '@type': 'Blog', '@id': abs('/blogs') + '#blog', name: 'SREW Projects Insights' },
   inLanguage: 'en-IN',
 };
 const faqLd = d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [];
@@ -54,6 +59,7 @@ const faqLd = d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map((f) 
       {d.lead && <p class="art-hero__lead">{d.lead}</p>}
       <div class="art-meta">
         <span>By {d.author}</span>
+        <span>{readMins} min read</span>
         {date && <span>Published <time datetime={date}>{fmt(date)}</time></span>}
         {d.updated && d.updated !== date && <span>Updated <time datetime={d.updated}>{fmt(d.updated)}</time></span>}
       </div>
@@ -64,7 +70,25 @@ const faqLd = d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map((f) 
     <div class="layout">
       <article>
         {d.answer && <Answer text={d.answer} label="Short answer" />}
+        {d.takeaways.length > 0 && (
+          <div class="takeaways">
+            <p class="takeaways__label">Key takeaways</p>
+            <ul>{d.takeaways.map((t) => <li>{t}</li>)}</ul>
+          </div>
+        )}
+        {d.scopeNote && <p class="scope-note"><strong>Scope note:</strong> {d.scopeNote}</p>}
         <div class="prose"><Content /></div>
+        <div class="art-cta">
+          <div>
+            <p class="art-cta__h">Talk to the SREW Projects engineering team</p>
+            <p class="art-cta__p">ISO 9001:2015 certified manufacturer in Dullapally, Hyderabad. Share your material, capacity and site details for a configuration and a written quotation.</p>
+          </div>
+          <div class="art-cta__btns">
+            <a class="btn btn--accent" href="/contact">Get a quote</a>
+            <a class="btn btn--ink" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>
+            <a class="btn btn--ghost" href={SITE.phoneHref}>Call {SITE.phoneDisplay}</a>
+          </div>
+        </div>
         {relProducts.length > 0 && (
           <div class="block">
             <h2>Equipment mentioned in this guide</h2>

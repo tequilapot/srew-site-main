@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from './PageHero.astro';
+import BlogCard from './BlogCard.astro';
+import { catSlug } from '../lib/cats';
+import { PER_PAGE, pages } from '../lib/blogs';
+import { SITE } from '../lib/site';
+import type { Blog } from '../lib/graph';
+interface Props { all: Blog[]; items: Blog[]; page: number; base: string; name?: string; cats: { name: string; count: number }[] }
+const { all, items, page, base, name, cats } = Astro.props;
+const total = pages(all.length);
+const href = (n: number) => (n === 1 ? base : `${base}/page/${n}`);
+const title = name
+  ? `${name}${page > 1 ? ` (page ${page})` : ''}: Crushing, Sand & Plant Guides | SREW Projects`
+  : `Crusher, M-Sand & Plant Guides${page > 1 ? ` (page ${page})` : ''} | SREW Projects`;
+const description = name
+  ? `${name} from the SREW Projects engineering team, Hyderabad: ${all.length} practical articles on crushing, screening, sand washing, drying and plant setup in India.`
+  : `${all.length} engineering guides from SREW Projects: crusher plant costs, M-Sand, sand washing and drying, comparisons, maintenance, compliance and regional buying guides for India.`;
+const crumbs = name ? [{ name: 'Insights', href: '/blogs' }, { name, href: base }] : [{ name: 'Insights', href: '/blogs' }];
+if (page > 1) crumbs.push({ name: `Page ${page}` } as any);
+const ld = { '@type': 'CollectionPage', '@id': `${SITE.url}${href(page)}#collection`, name: name || 'SREW Projects insights', isPartOf: { '@id': `${SITE.url}/#website` }, hasPart: items.map((b) => ({ '@type': 'Article', headline: b.data.h1, url: `${SITE.url}/blogs/${b.id}` })) };
+const win = [...new Set([1, page - 2, page - 1, page, page + 1, page + 2, total])].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
+---
+<Base title={title} description={description} crumbs={crumbs} jsonld={[ld]}>
+  <Fragment slot="head">
+    {page > 1 && <link rel="prev" href={href(page - 1)} />}
+    {page < total && <link rel="next" href={href(page + 1)} />}
+  </Fragment>
+  <PageHero title={name || 'Insights for plant owners and engineers'} lead={name ? `${all.length} articles from the SREW Projects engineering team.` : 'Costs, comparisons and how-to guides for crushing, screening, sand washing and drying plants in India, written by the team that builds them in Hyderabad.'} eyebrow="Insights" crumbs={crumbs} />
+  <section class="sec sec--tight">
+    <div class="wrap">
+      <div class="filters" role="list">
+        <a class={!name ? 'is-on' : ''} href="/blogs" role="listitem">All</a>
+        {cats.map((c) => <a class={c.name === name ? 'is-on' : ''} href={`/blogs/category/${catSlug(c.name)}`} role="listitem">{c.name} ({c.count})</a>)}
+      </div>
+      {page === 1 && items[0] && <div class="grid g2" style="margin-bottom:1.5rem"><BlogCard b={items[0]} big />{items[1] && <BlogCard b={items[1]} big />}</div>}
+      <div class="grid g3">{(page === 1 ? items.slice(2) : items).map((b) => <BlogCard b={b} />)}</div>
+      {total > 1 && (
+        <nav class="pager" aria-label="Pages">
+          {page > 1 && <a href={href(page - 1)} rel="prev">Previous</a>}
+          {win.map((n, i) => <>{i > 0 && n - win[i - 1] > 1 && <span>…</span>}{n === page ? <span class="is-on" aria-current="page">{n}</span> : <a href={href(n)}>{n}</a>}</>)}
+          {page < total && <a href={href(page + 1)} rel="next">Next</a>}
+        </nav>
+      )}
+      <p style="margin-top:1.5rem;font-size:.9rem;color:#5b6778">Showing {(page - 1) * PER_PAGE + 1} to {Math.min(page * PER_PAGE, all.length)} of {all.length} articles.</p>
+    </div>
+  </section>
+</Base>

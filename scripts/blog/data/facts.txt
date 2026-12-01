@@ -1,0 +1,190 @@
+## belt-conveyor-manufacturer
+Model | Belt Width | Construction | Price (+ GST, ex-works Hyderabad)
+SREW-BC650 | 650 mm | Complete conveyor: structure, drive, idlers, pulleys | ₹28,000 per metre + GST (₹33,040 per metre incl. 18% GST)
+SREW-BC800 | 800 mm | Complete conveyor: structure, drive, idlers, pulleys | ₹28,000 per metre + GST (₹33,040 per metre incl. 18% GST)
+Screw conveyor | 200–600 mm dia | Screw conveyor for sand, cement and minerals | from ₹75,000 (10 ft) + GST (₹88,500 incl. 18% GST)
+## cd-recycling-plant
+
+## cone-crusher-manufacturer
+Model | Max Feed (mm) | Capacity (TPH) | Motor | Crusher Weight
+SREW-C100 | 110 – 120 | 50 – 110 | 75–90 kW / 100–125 HP | ~6–7.5 t
+SREW-C150 | 150 | 90 – 200 | 90–132 kW / 125–180 HP | ~10 t
+SREW-C200 | 175 | 120 – 250 | 132–200 kW / 180–270 HP | ~12 t
+## cone-crusher-plant
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+100 TPH stone crusher plant with cone crusher | 3-stage plant: jaw crusher + cone crusher + vibrating screen | 100 TPH | ₹1,15,00,000 + GST (₹1,35,70,000 incl. 18% GST)
+## control-panel-automation
+
+## crusher-plant-capacity
+
+## damping-vibrating-screen
+
+## dewatering-screen
+Model | Capacity | Configuration | Price (INR, + GST, ex-works Hyderabad)
+DWS-1230 | 30–50 TPH | 1.2 x 3.0 m PU deck, 2 x 3.7 kW | ₹3,75,000 + GST (₹4,42,500 incl. 18% GST)
+DWS-1536 | 80–150 TPH | 1.5 x 3.6 m, 2 x 5.5 kW | ₹5,50,000 + GST (₹6,49,000 incl. 18% GST)
+DWS-1842 | 150–200 TPH | 1.8 x 4.2 m, 2 x 7.5 kW | ₹7,00,000 + GST (₹8,26,000 incl. 18% GST)
+## european-type-jaw-crusher
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+European type jaw crusher 30x18 | Feed opening 30" x 18"; secondary crushing | 50–100 TPH | ₹13,50,000 + GST (₹15,93,000 incl. 18% GST)
+European type jaw crusher 36x24 | Feed opening 36" x 24"; primary crushing | 100–150 TPH | ₹16,50,000 + GST (₹19,47,000 incl. 18% GST)
+## fine-sand-recycling-machine
+
+## glass-crusher-machine
+Model | Capacity | Configuration | Price (INR, + GST, ex-works Hyderabad)
+SREW Projects glass crusher | 1–3 TPH | Hammer rotor, 7.5–15 HP, 0–10 mm output | ₹1,85,000 + GST (₹2,18,300 incl. 18% GST)
+Glass bottle crusher, 500 kg | 200–500 kg/hr | Hammer type, 7.5 HP, automatic feed, 0–10 mm output; bottles, flat glass, vials | ₹2,10,000 + GST (₹2,47,800 incl. 18% GST)
+## grease-jaw-crusher
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Grease type jaw crusher 24x15 | Single toggle, grease lubricated; 40 HP motor. Confirm jaw opening and feed size in the final drawing. | 20–60 TPH | ₹8,50,000 + GST (₹10,03,000 incl. 18% GST)
+## grizzly-feeder-manufacturer
+Model | Pan Size | Capacity (TPH) | Motor
+SREW-GF-S | To order | On request | 3.7 kW / 5 HP
+SREW-GF-M | To order | On request | 7.5 kW / 10 HP
+SREW-GF-L | 1500 x 4000 mm | 50 – 150 | 15 kW / 20 HP
+Grizzly feeder 150–250 TPH (₹8,50,000 + GST) | 1500 x 4500 mm | 150 – 250 | Exciter drive
+## hammer-crusher-manufacturer
+
+## hsi-crusher-manufacturer
+Model | Max Feed (mm) | Capacity (TPH) | Motor | Weight
+SREW-H700 | 150 | 50 – 75 | 90 kW / 120 HP | ~7 t
+SREW-H1000 | 200 | 75 – 120 | 132 kW / 180 HP | ~13 t
+SREW-H1200 | 250 | 120 – 150 | 160 kW / 215 HP | ~15 t
+SREW-H1400 | 300 | 150 – 230 | 225 kW / 300 HP | ~18 t
+HSI crusher for 150 TPH plant, rotor 1400 x 1400 mm (₹24,00,000 + GST) | On request | 150 – 250 (plant 100 – 150) | On request | On request
+## hydraulic-impact-crusher
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Hydraulic impact crusher | Impact crusher with hydraulic housing opening; rated 60 TPH | 50–75 TPH | ₹10,50,000 + GST (₹12,39,000 incl. 18% GST)
+## jaw-crusher-manufacturer
+Model | Feed Opening | Max Feed (mm) | Capacity (TPH) | Motor
+SREW-J2415 | 24" x 15" | ~340 | 20 – 60 | 30 kW / 40 HP
+SREW-J3624 | 36" x 24" | ~500 | 80 – 150 | 55–60 kW / 75–80 HP
+## loading-hopper-manufacturer
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Surge hopper for crusher plant | Conical, mild steel, 4 mm wall; structure mounted; bottom discharge | 20–100 t storage | ₹2,50,000 + GST (₹2,95,000 incl. 18% GST)
+## mini-stone-crusher-plant
+Model | Capacity | Configuration | Price (INR, + GST, ex-works Hyderabad)
+2 TPH mini mobile plant | 2 TPH | Mini jaw and screen; final specification by quotation | ₹5,20,000 + GST (₹6,13,600 incl. 18% GST)
+5 TPH mini mobile plant | 5 TPH | Jaw and vibrating screen on mobile chassis; final specification by quotation | ₹6,00,000 + GST (₹7,08,000 incl. 18% GST)
+10 TPH mini mobile plant | 10 TPH | Wheel-mounted jaw and screen; feed size, jaw model and grading require confirmation | ₹18,45,000 + GST (₹21,77,100 incl. 18% GST)
+## mobile-stone-crusher-plant
+Model | Capacity | Configuration | Price (INR, + GST, ex-works Hyderabad)
+Mobile cone crusher plant | 50–150 TPH | Cone + screen (secondary) | ₹38,50,000 + GST (₹45,43,000 incl. 18% GST)
+50 TPH mobile crusher plant, wheel mounted | 50 TPH | Jaw crusher (jaw opening 500 x 300 mm) + screen, wheel chassis | ₹56,00,000 + GST (₹66,08,000 incl. 18% GST)
+Tyre mounted mobile crusher plant | 50–100 TPH | Jaw + 2–3 deck screen | ₹60,00,000 + GST (₹70,80,000 incl. 18% GST)
+Mobile jaw crusher plant 100 TPH | 100 TPH | Jaw 30x18 + screen | ₹65,00,000 + GST (₹76,70,000 incl. 18% GST)
+Mobile stone crusher plant 200 TPH | 200 TPH | Jaw + cone + 3-deck screen | ₹1,20,00,000 + GST (₹1,41,60,000 incl. 18% GST)
+Mobile crushing plant 250 TPH | 250 TPH | Jaw + cone + screen on 2 chassis | ₹1,30,00,000 + GST (₹1,53,40,000 incl. 18% GST)
+Modular mobile crushing plant | 150–250 TPH | Jaw + cone/VSI + screens on skids | ₹1,35,00,000 + GST (₹1,59,30,000 incl. 18% GST)
+## modular-mobile-crusher
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Modular mobile crushing plant | Jaw crusher primary; crushing and screening modules | 150–250 TPH | ₹1,35,00,000 + GST (₹1,59,30,000 incl. 18% GST)
+## multi-cylinder-hydraulic-cone-crusher
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Hydraulic cone crusher | Hydraulic cone for secondary and tertiary crushing | 50–150 TPH | ₹48,55,000 + GST (₹57,28,900 incl. 18% GST)
+## pulverizer-machine
+Model | Capacity | Configuration | Price (INR, + GST, ex-works Hyderabad)
+MS pulverizing plant | 1–5 TPH | 100–325 mesh, 30–60 HP mill, cyclone + bag filter | Starting from ₹7,50,000 + GST(₹8,85,000 incl. 18% GST)
+## roller-crusher-manufacturer
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Double roll crusher | Roll diameter 400 mm; for coal and limestone | 20 TPH | ₹13,50,000 + GST (₹15,93,000 incl. 18% GST)
+## sand-dryer-manufacturer
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Rotary drum sand dryer | Single drum | 5–20 TPH | ₹13,00,000 + GST (₹15,34,000 incl. 18% GST)
+## sand-washing-machine
+Model | Capacity | Configuration | Price (INR, + GST, ex-works Hyderabad)
+Spiral sand washing machine | 10 TPH | Single screw, 5 HP | ₹2,50,000 + GST (₹2,95,000 incl. 18% GST)
+Bucket wheel sand washer | 100 TPH | 30 HP, three phase, MS body | ₹17,00,000 + GST (₹20,06,000 incl. 18% GST)
+Dewatering screen DWS-1536 | 80–150 TPH | PU deck, twin vibrating motors | ₹5,50,000 + GST (₹6,49,000 incl. 18% GST)
+Sand washing plant with dewatering screen | 100–250 TPH | Washer + cyclone + dewatering screen + pumps | ₹35,00,000 + GST (₹41,30,000 incl. 18% GST)
+Slurry pump for sand washing plant | Hydrocyclone feed | Vertical, 10 HP, for sand slurry | ₹8,500 + GST (₹10,030 incl. 18% GST)
+## series-sand-washer
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Bucket wheel sand washing machine | Bucket wheel washer; 30 HP, three phase; MS body | 100 TPH | ₹17,00,000 + GST (₹20,06,000 incl. 18% GST)
+## silo-storage-systems
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Industrial storage silo | Mild steel IS 1079, 10 mm sheet; hopper bottom; galvanized finish | 10–100 t storage | ₹8,00,000 + GST (₹9,44,000 incl. 18% GST)
+## single-cylinder-cone-crusher
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Single cylinder hydraulic cone crusher | Hydraulic setting adjustment and cavity clearing; secondary crushing | 50–100 TPH | ₹16,50,000 + GST (₹19,47,000 incl. 18% GST)
+## ss-fabrication
+Item | Specification | Indicative starting price (+ GST, ex-works Hyderabad)
+SS 304 horizontal storage tank, 1200 L | SS 304, 3 mm wall, above ground, non-insulated; chemical storage | From ₹1,35,000 + GST (₹1,59,300 incl. 18% GST)
+SS 304 vertical storage tank, 800 L | SS 304, on legs | Price on request
+MS sewage tank with filter, 5000 L | Mild steel, 10 mm wall, rectangular, above ground | Price on request
+Item | Specification | Indicative starting price (+ GST, ex-works Hyderabad)
+SS commercial idli steamer | 120 idlis, 2 plates, 1.5 mm SS body | From ₹2,15,000 + GST (₹2,53,700 incl. 18% GST)
+Commercial steam cooking plant | 100 meals, 5 bar steam, automatic, SS | From ₹85,000 + GST (₹1,00,300 incl. 18% GST)
+SS service counter | SS 304, 5 ft x 18 in, 34 in high, serving only | From ₹38,000 + GST (₹44,840 incl. 18% GST)
+SS commercial gas range | 3 brass burners, LPG, SS body | From ₹32,000 + GST (₹37,760 incl. 18% GST)
+SS kitchen work table with sink | SS 304, 4 x 1.5 ft, 18 gauge, 1 undershelf, 900 mm high | From ₹32,000 + GST (₹37,760 incl. 18% GST)
+SS dosa plate | 4 x 2 ft plate, 4 burners, gas | From ₹27,000 + GST (₹31,860 incl. 18% GST)
+SS canteen dining table | 6 seater, 1500 x 750 mm, detachable bench | From ₹26,000 + GST (₹30,680 incl. 18% GST)
+SS double sink table | SS 304, 60 x 24 in, 18 x 18 in bowls, 12 in deep | From ₹21,500 + GST (₹25,370 incl. 18% GST)
+SS 304 service trolley | 2 shelves, 1000 x 600 mm, 80 kg load, guard rail | From ₹18,500 + GST (₹21,830 incl. 18% GST)
+SS swing lid dustbin | SS 304, 20 L, with inner bucket | From ₹3,200 + GST (₹3,776 incl. 18% GST)
+Service | Scope | Indicative starting price (+ GST)
+Prefabricated MS shed: fabrication and erection | Mild steel, heavy plate, colour-coated roofing sheet | From ₹195 per sq ft + GST (₹230.10 per sq ft incl. 18% GST)
+Industrial shed with crane provision | Space frame or hybrid structure, galvalume / GI roofing, 50–80 ft clear span, crane-ready; area 10,000 sq ft and above | From ₹380 per sq ft + GST (₹448.40 per sq ft incl. 18% GST)
+Structural steel fabrication: conveyor frames, support structures, hoppers | MS conveyor frames and gantries, support structures, conical hoppers | Price on request (by weight and drawing)
+## stone-crusher-plant
+Model | Capacity | Configuration | Price (INR, + GST, ex-works Hyderabad)
+20 TPH standard plant | 20 TPH | Project-specific configuration; subject to engineering confirmation | Request a confirmed quotation
+30 TPH single-stage plant | 30 TPH | Jaw 24x15 + screen + conveyors | ₹38,00,000 + GST (₹44,84,000 incl. 18% GST)
+50 TPH stone crusher plant | 50 TPH | Jaw 30x18 + HSI + screen | ₹65,00,000 + GST (₹76,70,000 incl. 18% GST)
+100 TPH stone crusher plant | 100 TPH | Jaw 36x24 + cone + screen | ₹1,15,00,000 + GST (₹1,35,70,000 incl. 18% GST)
+150 TPH stone crusher plant | 150 TPH | Jaw + HSI/cone + VSI + screens | ₹2,00,00,000 + GST (₹2,36,00,000 incl. 18% GST)
+200 TPH crushing plant with VSI | 200 TPH | Jaw + cone + VSI + 3-deck screens | ₹3,10,00,000 + GST (₹3,65,80,000 incl. 18% GST)
+250 TPH 3-stage stone crusher plant | 250 TPH | Jaw 42x30 + cone + VSI + 2 screens | ₹3,25,00,000 + GST (₹3,83,50,000 incl. 18% GST)
+## tire-mobile-crusher
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+Tyre mounted mobile crusher plant | Jaw crusher primary; wheel-mounted chassis | 50–100 TPH | ₹60,00,000 + GST (₹70,80,000 incl. 18% GST)
+## triple-shaft-vibrating-screen
+
+## vibrating-screen-3-deck
+Model | Key specifications | Capacity | Price (+ GST, ex-works Hyderabad)
+High frequency vibrating screen, 3 deck | 3 decks; linear motion | 100–200 TPH | ₹7,00,000 + GST (₹8,26,000 incl. 18% GST)
+## vibrating-screen-manufacturer
+Model | Deck Size | Decks | Capacity (TPH) | Motor
+SREW-VS164 | 16 ft x 4 ft | 3 | 60 – 80 | 15 kW / 20 HP
+SREW-VS-HD | Larger decks (to order) | 2 – 3 | 100 – 250 | 15–55 kW / 20–75 HP
+High frequency 3-deck screen (₹7,00,000 + GST) | 8 ft x 4 ft | 3 | 100 – 200 | On request
+## vsi-crusher-m-sand
+Model | Max Feed (mm) | Capacity (TPH) | Motor | Crusher Weight
+SREW-V500 | 30 | 30 – 40 | 55 kW / 75 HP | ~4.2 t
+SREW-V1000 | 30 | 65 – 90 | 75 kW / 100 HP | ~4.6 t
+SREW-V1200 | 43 | 80 – 140 | 90 kW / 125 HP | ~6.4 t
+SREW-V2500 | 45 | 180 – 250 | 187 kW / 250 HP | ~9.7 t
+## keySpecs
+belt-conveyor-manufacturer ₹28,000 per metre + GST
+cd-recycling-plant Price on request
+cone-crusher-manufacturer From ₹16,50,000 + GST
+cone-crusher-plant ₹1,15,00,000 + GST
+control-panel-automation Price on request
+damping-vibrating-screen Price on request
+dewatering-screen From ₹3,75,000 + GST
+european-type-jaw-crusher From ₹13,50,000 + GST
+fine-sand-recycling-machine Price on request
+glass-crusher-machine From ₹1,85,000 + GST
+grease-jaw-crusher ₹8,50,000 + GST
+hammer-crusher-manufacturer Price on request
+hydraulic-impact-crusher ₹10,50,000 + GST
+jaw-crusher-manufacturer From ₹7,56,000 + GST
+loading-hopper-manufacturer ₹2,50,000 + GST
+mini-stone-crusher-plant From ₹5,20,000 + GST
+mobile-stone-crusher-plant From ₹38,50,000 + GST
+modular-mobile-crusher ₹1,35,00,000 + GST
+multi-cylinder-hydraulic-cone-crusher ₹48,55,000 + GST
+pulverizer-machine ₹7,50,000 + GST
+roller-crusher-manufacturer ₹13,50,000 + GST
+sand-dryer-manufacturer ₹13,00,000 + GST
+sand-washing-machine From ₹2,50,000 + GST
+series-sand-washer ₹17,00,000 + GST
+silo-storage-systems ₹8,00,000 + GST
+single-cylinder-cone-crusher ₹16,50,000 + GST
+stone-crusher-plant From ₹38,00,000 + GST
+tire-mobile-crusher ₹60,00,000 + GST
+triple-shaft-vibrating-screen Price on request
+vibrating-screen-3-deck ₹7,00,000 + GST
+vibrating-screen-manufacturer ₹7,00,000 + GST
+vsi-crusher-m-sand From ₹12,00,000 + GST
