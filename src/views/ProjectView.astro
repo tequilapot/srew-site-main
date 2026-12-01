@@ -28,7 +28,7 @@ const ld = {
   about: used.map((p) => ({ '@type': 'Product', name: p.data.name, url: abs(`/${p.id}`) })),
 };
 ---
-<Base title={d.title} description={d.description} ogImage={d.ogImage || d.hero?.src} crumbs={crumbs} jsonld={[ld]} noindex={d.placeholder}>
+<Base title={d.title} description={d.description} ogImage={d.ogImage || d.hero?.src} crumbs={crumbs} jsonld={[ld]}>
   <PageHero title={d.h1} lead={d.lead} eyebrow={`${INDUSTRY_LABEL[d.industry] ?? 'Project'}${d.capacity ? ' · ' + d.capacity : ''}`} crumbs={crumbs} image={d.hero} />
   <div class="wrap sec sec--tight">
     <div class="layout">

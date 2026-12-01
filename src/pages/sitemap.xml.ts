@@ -12,7 +12,7 @@ export const GET: APIRoute = async () => {
     { loc: '', pri: '1.0' },
     ...['/products', '/projects', '/blogs', '/industries', '/contact', '/videos', '/faq'].map((p) => ({ loc: p, pri: '0.8' })),
     ...products.map((p) => ({ loc: `/${p.id}`, pri: '0.9' })),
-    ...projects.filter((p) => !p.data.placeholder).map((p) => ({ loc: `/${p.id}`, pri: '0.7' })),
+    ...projects.map((p) => ({ loc: `/${p.id}`, pri: '0.7' })),
     ...industries.map((p) => ({ loc: `/${p.id}`, pri: '0.7' })),
     ...pages.map((p) => ({ loc: `/${p.id}`, pri: '0.4' })),
     ...blogs.map((b) => ({ loc: `/blogs/${b.id}`, lastmod: b.data.updated || b.data.published, pri: '0.7' })),

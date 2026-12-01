@@ -5,7 +5,7 @@ import PageHero from '../components/PageHero.astro';
 import Faq from '../components/Faq.astro';
 import companyFaqs from '../data/company-faqs.json';
 const products = (await getCollection('products')).sort((a, b) => a.data.name.localeCompare(b.data.name));
-const company = companyFaqs.filter((f) => !/120\+|45\+/.test(f.a));
+const company = companyFaqs;
 const crumbs = [{ name: 'FAQ' }];
 const ld = { '@type': 'FAQPage', mainEntity: company.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---

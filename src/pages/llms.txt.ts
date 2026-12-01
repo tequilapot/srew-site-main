@@ -4,7 +4,7 @@ import { SITE, CATEGORIES, CATEGORY_ORDER } from '../lib/site';
 import { priceOf, capacityOf } from '../lib/graph';
 export const GET: APIRoute = async () => {
   const products = await getCollection('products');
-  const projects = (await getCollection('projects')).filter((p) => !p.data.placeholder);
+  const projects = await getCollection('projects');
   const blogs = await getCollection('blogs');
   const line = (t: string, u: string, d?: string) => `- [${t}](${SITE.url}${u})${d ? ': ' + d : ''}`;
   const out = [
