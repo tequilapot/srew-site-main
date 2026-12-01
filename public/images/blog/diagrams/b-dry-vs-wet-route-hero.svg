@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 548" width="1280" height="548" role="img" aria-label="Dry air classifier vs wet washing for M-Sand">
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<rect width="1280" height="548" fill="#ffffff"/>
+<g transform="translate(212.0,33.2) scale(1.07)">
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Dry air classifier vs wet washing for M-Sand</text>
+<text x="24" y="432" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Simplified; confirm details for your site and specification.</text>
+<rect x="30" y="70" width="360" height="44" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="210.0" y="97.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Wet washing + dewatering</text>
+<rect x="30" y="122" width="360" height="290" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="48" y="156" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Handles dirty, clayey feed</text>
+<text x="48" y="198" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Tight control of silt and 75 micron fines</text>
+<text x="48" y="240" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Needs water, settling and sludge handling</text>
+<text x="48" y="282" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Recovers fine sand with a cyclone</text>
+<text x="48" y="324" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Product drained to stockpile moisture</text>
+<text x="48" y="366" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; SREW makes this route</text>
+<rect x="410" y="70" width="360" height="44" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="590.0" y="97.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Dry air classification</text>
+<rect x="410" y="122" width="360" height="290" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="428" y="156" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Best on clean, dry crusher output</text>
+<text x="428" y="198" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Little or no water</text>
+<text x="428" y="240" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Cannot strip clay coatings</text>
+<text x="428" y="282" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Needs fans and bag filter</text>
+<text x="428" y="324" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Product leaves dry</text>
+<text x="428" y="366" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">&#8226; Bought from specialist makers</text>
+</g>
+</svg>
