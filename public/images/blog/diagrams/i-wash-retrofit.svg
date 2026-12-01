@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Adding wet sand processing to a dry crushing plant">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Adding wet sand processing to a dry crushing plant</text>
+<rect x="24" y="90" width="150" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="99.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Existing VSI /</text>
+<text x="99.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">cone output</text>
+<rect x="210" y="90" width="150" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="285.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Existing screen</text>
+<text x="285.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">(0 to 4.75 mm)</text>
+<rect x="396" y="90" width="160" height="60" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="476.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">NEW sand washer</text>
+<text x="476.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">(bucket / spiral)</text>
+<rect x="600" y="90" width="170" height="60" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="685.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">NEW dewatering</text>
+<text x="685.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">screen</text>
+<rect x="600" y="240" width="170" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="685.0" y="266.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Washed sand</text>
+<text x="685.0" y="283.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">stockpile</text>
+<rect x="396" y="240" width="160" height="60" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="476.0" y="266.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Slurry pump +</text>
+<text x="476.0" y="283.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">fines recovery</text>
+<rect x="210" y="240" width="150" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="285.0" y="266.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Settling pond /</text>
+<text x="285.0" y="283.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">water tank</text>
+<line x1="174" y1="120.0" x2="210" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="360" y1="120.0" x2="396" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="378.0" y="112.0" text-anchor="middle" dx="0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">sand</text>
+<line x1="556" y1="120.0" x2="600" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="685.0" y1="150" x2="685.0" y2="240" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="476.0" y1="150" x2="476.0" y2="240" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="476.0" y="187.0" text-anchor="start" dx="6" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">overflow</text>
+<line x1="396" y1="270.0" x2="360" y2="270.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="360" y1="270.0" x2="396" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="378.0" y="187.0" text-anchor="start" dx="6" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">reuse</text>
+<text x="24" y="432" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Simplified for explanation; final design depends on duty and site.</text>
+</svg>

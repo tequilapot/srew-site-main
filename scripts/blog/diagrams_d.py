@@ -128,6 +128,62 @@ flow('d-ce-marking-path', 'The route to CE marking for machinery', [
  ('Technical file and|manual in the language', 'soft'), ('Declaration of|conformity', 'main'), ('CE mark and|nameplate fitted', 'main')],
  'Diagram: SREW Projects. Simplified; consult a notified body or consultant for your machine.')
 flow('d-predispatch-qc', 'Quality checks before a plant is dispatched', [
- ('Incoming steel:|grade and thickness', 'soft'), ('Weld inspection:|visual and NDT where specified', 'acc'), ('Dimensional check|against drawing', 'soft'),
+ ('Incoming steel:|grade and thickness', 'soft'), ('Weld inspection:|visual, NDT if specified', 'acc'), ('Dimensional check|against drawing', 'soft'),
  ('Balancing and|trial run of rotors', 'acc'), ('Paint thickness|and packing check', 'soft'), ('Signed release|with photos', 'main')],
  'Diagram: SREW Projects. Typical sequence for fabricated equipment, not a statement of any specific test equipment.')
+flow('d-calibration-cycle', 'Calibration routine that protects cement and quality', [
+ ('Weekly: check load cells|with certified weights', 'acc'), ('Weekly: compare moisture|probe with oven-dry test', 'acc'), ('Record error and|correct the offset', 'soft'),
+ ('Check cement scale|first: it costs most', 'main'), ('Monthly review of|batch records', 'soft'), ('Annual third-party|calibration certificate', 'main')],
+ 'Diagram: SREW Projects. SREW does not make batching plants; this is a general quality routine.')
+flow('d-wind-foundation-pour', 'Planning a wind turbine foundation pour with a portable plant', [
+ ('Foundation volume|and pour window', 'soft'), ('Plant output and|truck count for the pour', 'acc'), ('Aggregate, sand and|cement stock on site', 'main'),
+ ('Backup power and|water supply', 'soft'), ('Test mix, cubes and|temperature control', 'soft'), ('Continuous pour with|standby plant parts', 'main')],
+ 'Diagram: SREW Projects. Planning sketch; SREW does not make batching plants.')
+flow('d-ready-stock-vs-custom', 'Ready-stock plant or custom-engineered plant?', [
+ ('Know your peak day|and growth plan', 'soft'), ('Standard 30 or 45|cu.m/hr: short delivery', 'acc'), ('Custom 120 cu.m/hr:|long lead time', 'acc'),
+ ('Check upgrade path|and spares', 'soft'), ('Compare delivered cost|and start date', 'soft'), ('Choose and sign|written specification', 'main')],
+ 'Diagram: SREW Projects. SREW does not make batching plants; the decision logic applies to any maker.')
+flow('d-scale-to-four-plants', 'Worked example: growing from one plant to four', [
+ ('Year 1: one plant,|prove quality and dispatch', 'soft'), ('Fund fleet and|aggregate supply', 'soft'), ('Year 2: second plant|in nearby town', 'acc'),
+ ('Shared lab, spares|and operator training', 'main'), ('Year 3: plants three|and four', 'acc'), ('Monthly cost per cu.m|review per plant', 'main')],
+ 'Diagram: SREW Projects. Illustrative worked example, not a real client.')
+flow('d-kpi-dashboard', 'Daily KPIs for a new RMC or crushing plant', [
+ ('Output per run hour', 'acc'), ('kWh per cu.m|or per tonne', 'acc'), ('Fuel per tonne|(DG, dryer)', 'acc'),
+ ('Downtime hours|and cause', 'soft'), ('Wear part life|in tonnes', 'soft'), ('Weekly review and|target reset', 'main')],
+ 'Diagram: SREW Projects. Set targets from your own first months of data.')
+flow('d-working-capital-cycle', 'Working capital cycle of a commercial RMC plant', [
+ ('Pay for cement and|aggregate (supplier credit)', 'soft'), ('Make and deliver|concrete', 'soft'), ('Invoice builder|on delivery', 'acc'),
+ ('Builder pays after|credit period', 'main'), ('Cash gap = stock days|+ credit days|- supplier days', 'acc'), ('Fund the gap before|opening plant two', 'main')],
+ 'Diagram: SREW Projects. Use your own supplier and customer credit terms.')
+flow('d-earthing-pit', 'How an earthing pit protects load cells and PLCs', [
+ ('Lightning or fault|current arrives', 'acc'), ('Surge arrester and|bonded conductors', 'soft'), ('Copper earth strip|to the pit', 'soft'),
+ ('Pit: copper electrode,|charcoal, salt, water pipe', 'main'), ('Current dissipates|into the ground', 'soft'), ('Test resistance|every year', 'acc')],
+ 'Diagram: SREW Projects. Design values come from your electrical consultant and the applicable standard.')
+flow('d-fleet-tracking', 'How GPS tracking supports multi-customer RMC dispatch', [
+ ('Orders from several|builders', 'soft'), ('Dispatch desk plans|trips by time slot', 'acc'), ('GPS shows truck|position and status', 'main'),
+ ('Reassign nearest|free truck', 'soft'), ('Record trip time,|wait time, wash-out', 'soft'), ('Monthly cost and|delay report', 'main')],
+ 'Diagram: SREW Projects. SREW does not supply vehicles or tracking systems.')
+flow('d-quarry-permissions', 'Checklist for starting a quarry and M-Sand unit', [
+ ('Land title and|mining lease or permit', 'main'), ('Environmental clearance|and consent to operate', 'main'), ('Royalty, seigniorage|and transit pass rules', 'acc'),
+ ('Local body and|electricity approvals', 'soft'), ('Plant layout and|dust and water plan', 'soft'), ('Annual returns and|renewals calendar', 'soft')],
+ 'Diagram: SREW Projects. Rules differ by state and change; confirm with the state mining department.')
+flow('d-export-vs-domestic', 'Export-grade vs domestic specification: what changes', [
+ ('Electrical: voltage,|frequency, IP rating', 'acc'), ('Safety: guards, e-stops,|CE style file', 'acc'), ('Paint and corrosion|protection for sea freight', 'soft'),
+ ('Packing: seaworthy|and marked parts list', 'soft'), ('Documents: manuals,|test and origin papers', 'soft'), ('Spares kit and|remote service plan', 'main')],
+ N)
+flow('d-downtime-cost', 'Counting the cost of a mid-pour plant stoppage', [
+ ('Concrete lost in|trucks and pump', 'acc'), ('Cold joint repair|or rejection', 'acc'), ('Crew and crane|idle time', 'soft'),
+ ('Late completion|penalty', 'soft'), ('Lost sales that day|and customer trust', 'soft'), ('Total x chance per|year = budget for prevention', 'main')],
+ 'Diagram: SREW Projects. Use your own figures; SREW does not make batching plants.')
+flow('d-dryer-discharge', 'Sand dryer discharge: airlock, screw feeder and silo', [
+ ('Dryer drum outlet|hot dry sand', 'main'), ('Rotary airlock valve|keeps air in line', 'acc'), ('Screw feeder|meters the flow', 'acc'),
+ ('Cooling and|screening', 'soft'), ('Dry sand silo|with vent filter', 'main'), ('Bagging or mortar|plant feed', 'soft')],
+ 'Diagram: SREW Projects. Typical arrangement; confirm with the dryer drawing.')
+flow('d-spares-storage', 'Storing belts, hoses and electronics so they last', [
+ ('Belts: roll on end or|hang, cool and dark', 'soft'), ('Hoses: straight,|capped, away from ozone', 'soft'), ('Electronics: dry,|anti-static, shelf-dated', 'acc'),
+ ('Oils and seals:|sealed, off the floor', 'soft'), ('Label with date|and part number', 'main'), ('Rotate stock and|inspect quarterly', 'main')],
+ N)
+flow('d-bearing-compare', 'Sealed-for-life or grease-purged labyrinth bearings?', [
+ ('Dust level and|washdown at the site', 'soft'), ('Sealed for life:|simple, no grease,|fixed life', 'acc'), ('Labyrinth + purge:|grease keeps dust|out, needs schedule', 'acc'),
+ ('Can crews grease|on time every week?', 'soft'), ('Compare cost of|bearing changes', 'soft'), ('Choose and write the|schedule into the manual', 'main')],
+ N)

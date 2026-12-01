@@ -5,8 +5,8 @@
  "h1": "Skip hoist RMC plant vs belt conveyor RMC plant: footprint, cycle time and cost compared",
  "lead": "The way aggregates travel from the weigh hopper to the mixer shapes the whole plant: its footprint, its speed and how much maintenance it needs.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
-  "alt": "Belt conveyors at a crusher plant built by SREW Projects"
+  "src": "/images/blog/hero-skip-vs-belt-feeding.webp",
+  "alt": "Comparison of skip hoist and belt conveyor aggregate feeding in RMC plants: footprint, speed, maintenance and cost"
  },
  "category": "Comparisons",
  "keyword": "rmc plant",

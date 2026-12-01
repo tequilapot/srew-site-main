@@ -5,8 +5,8 @@
  "h1": "Top 7 reasons your roots blower or crusher bearing is overheating, and how to fix it",
  "lead": "A hot bearing is a warning, not a failure yet. Find the cause quickly and the bearing can often be saved.",
  "hero": {
-  "src": "/images/blog/jaw3-800.webp",
-  "alt": "Primary jaw crusher set up at a plant by SREW Projects"
+  "src": "/images/blog/hero-bearing-overheating-causes.webp",
+  "alt": "Causes of bearing overheating on roots blowers and crushers: lubrication, contamination, misalignment, overload and wrong clearance"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "jaw crusher bearings",

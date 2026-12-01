@@ -5,8 +5,8 @@
  "h1": "Using roots blowers and pneumatic conveying for fly ash, GGBS and micro-silica handling",
  "lead": "Supplementary cementitious materials arrive as fine powders in bulk tankers and must reach silos without dust or blockages. Pneumatic conveying does that job.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/hero-pneumatic-conveying-line.webp",
+  "alt": "Pneumatic conveying line for cement, fly ash or GGBS: storage silo, rotary valve, blower line, pipe and receiving silo with filter"
  },
  "category": "Industry Applications",
  "keyword": "cement silo",

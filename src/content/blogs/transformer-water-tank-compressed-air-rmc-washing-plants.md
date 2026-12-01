@@ -5,8 +5,8 @@
  "h1": "Transformer, water tank and compressed air requirements for RMC and sand washing plants",
  "lead": "Utilities are often planned last and fixed expensively. Here is how to estimate power, water and compressed air for concrete and sand washing plants before the equipment arrives.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/blog/hero-plant-utilities.webp",
+  "alt": "Power, water and compressed air requirements for RMC and washing plants"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "sand washing plant",

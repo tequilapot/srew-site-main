@@ -5,8 +5,8 @@
  "h1": "Civil foundation, aggregate ramp and settling tank guidelines for batching plants",
  "lead": "The batching plant supplier sends drawings; your civil contractor builds what holds it up. These guidelines help both sides get it right first time.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
-  "alt": "Crane erection of a surge hopper at an SREW Projects site"
+  "src": "/images/blog/hero-batching-plant-civil-layout.webp",
+  "alt": "Civil works around a batching plant: truck ramp, aggregate bin foundation, silo foundation, mixer plinth, washout pit and settling tank"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "batching plant foundation",

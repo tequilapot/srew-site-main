@@ -5,8 +5,8 @@
  "h1": "Daily, weekly and monthly preventive maintenance checklist for RMC batching plants",
  "lead": "Most batching plant breakdowns start as small things nobody checked: a slipping belt, a leaking seal, a load cell that drifted. This checklist puts the routine on paper.",
  "hero": {
-  "src": "/images/blog/screw3-800.webp",
-  "alt": "Top view of a screw conveyor trough and flight made by SREW Projects"
+  "src": "/images/blog/hero-rmc-maintenance-schedule.webp",
+  "alt": "Daily, weekly and monthly maintenance schedule for an RMC batching plant"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "batching plant maintenance",

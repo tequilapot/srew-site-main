@@ -5,8 +5,8 @@
  "h1": "How to extend twin-shaft concrete mixer liner and paddle life",
  "lead": "Liners and paddles are the biggest recurring cost inside a concrete mixer. Most of their life is decided by how the mixer is run and cleaned, not by the parts themselves.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/hero-mixer-wear-parts.webp",
+  "alt": "Wear parts in a twin-shaft concrete mixer: liners, paddle tips, shaft seals and gearbox, with life-extension tips"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "twin shaft concrete mixer",

@@ -696,3 +696,7 @@ figure.block { margin-left: 0; margin-right: 0; }
 .pfig { margin: 0; background: var(--frame-bg); border: 1px solid var(--frame-line); border-radius: var(--r-lg); overflow: hidden; box-shadow: var(--shadow-lg); }
 .pfig img { display: block; width: 100%; aspect-ratio: 16/10; object-fit: cover; object-position: 50% 55%; }
 .pfig figcaption { padding: .65rem 1rem; background: #fff; border-top: 1px solid var(--frame-line); font-size: .86rem; color: var(--muted); }
+
+/* Diagram heroes (self-made, 1280x548): show whole diagram, never crop */
+.art-img img[src*="/hero-"], .bcard__img img[src*="/hero-"] { object-fit: contain; background: #eef2f7; }
+.bcard:hover .bcard__img img[src*="/hero-"] { transform: none; }

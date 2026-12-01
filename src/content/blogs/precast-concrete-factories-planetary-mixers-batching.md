@@ -5,8 +5,8 @@
  "h1": "Why precast concrete factories rely on planetary mixers and automated batching",
  "lead": "Precast elements are judged on finish, dimensions and early strength. That puts different demands on mixing and batching than ready mix concrete.",
  "hero": {
-  "src": "/images/blog/vsi2-800.webp",
-  "alt": "VSI crusher sand making machine by SREW Projects"
+  "src": "/images/blog/hero-precast-planetary-mixing.webp",
+  "alt": "Why precast factories use planetary mixers: small batches, colour changes, stiff mixes and automated batching"
  },
  "category": "Industry Applications",
  "keyword": "planetary concrete mixer",

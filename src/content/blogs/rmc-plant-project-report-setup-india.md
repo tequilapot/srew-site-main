@@ -5,8 +5,8 @@
  "h1": "Project report: how to set up a commercial RMC plant in India from scratch",
  "lead": "Banks and investors want a project report before they fund an RMC plant. This outline covers each section and the questions it must answer, so your report reflects the real business.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/hero-rmc-project-report-flow.webp",
+  "alt": "Sections of an RMC plant project report: market study, plant and site, capital cost, running cost, revenue, approvals and funding"
  },
  "category": "Costs & ROI",
  "keyword": "rmc plant",

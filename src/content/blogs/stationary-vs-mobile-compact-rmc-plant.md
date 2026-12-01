@@ -5,8 +5,8 @@
  "h1": "Stationary RMC plant vs mobile or compact RMC plant: which fits your project pipeline?",
  "lead": "The right concrete plant depends less on today's project than on where your next five projects will be. This guide helps you decide between a fixed plant and one that moves.",
  "hero": {
-  "src": "/images/blog/mob1-800.webp",
-  "alt": "Mobile crushing unit built by SREW Projects"
+  "src": "/images/blog/hero-stationary-vs-mobile-rmc.webp",
+  "alt": "Comparison of stationary and mobile compact RMC plants: foundations, relocation, output and set-up time"
  },
  "category": "Comparisons",
  "keyword": "mobile batching plant",
