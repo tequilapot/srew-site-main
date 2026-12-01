@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Two ways to drive a screw conveyor or sand washer">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Two ways to drive a screw conveyor or sand washer</text>
+<rect x="24" y="90" width="130" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="89.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Foot-mounted</text>
+<text x="89.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">motor</text>
+<rect x="194" y="90" width="140" height="60" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="264.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">V-belts + pulleys</text>
+<text x="264.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">(guarded)</text>
+<rect x="374" y="90" width="140" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="444.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Helical / worm</text>
+<text x="444.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">gearbox</text>
+<rect x="594" y="90" width="170" height="60" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="679.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Screw shaft</text>
+<text x="679.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">(washer / conveyor)</text>
+<rect x="24" y="250" width="130" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="89.0" y="285.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Flange motor</text>
+<rect x="194" y="250" width="320" height="60" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="354.0" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Direct-coupled gearmotor</text>
+<text x="354.0" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">(motor + gearbox as one unit)</text>
+<rect x="594" y="250" width="170" height="60" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="679.0" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Screw shaft</text>
+<text x="679.0" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">(washer / conveyor)</text>
+<line x1="154" y1="120.0" x2="194" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="334" y1="120.0" x2="374" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="514" y1="120.0" x2="594" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="554.0" y="112.0" text-anchor="middle" dx="0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">coupling</text>
+<line x1="154" y1="280.0" x2="194" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="514" y1="280.0" x2="594" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="554.0" y="272.0" text-anchor="middle" dx="0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">mounted</text>
+<text x="24" y="432" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Simplified for explanation; final design depends on duty and site.</text>
+</svg>
