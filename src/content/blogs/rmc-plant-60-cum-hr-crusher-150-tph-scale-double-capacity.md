@@ -95,6 +95,8 @@ A 60 cu.m/hr plant becomes a 120 cu.m/hr site when a second batching line is add
 
 For batching plant sizing itself, read the [RMC plant size guide](/blogs/rmc-batching-plant-size-guide).
 
+<figure><img src="/images/blog/diagrams/rmc-plant-flow.svg" alt="Typical RMC batching plant flow: the silos, conveyors and bins are the parts to size for phase two." width="800" height="450" loading="lazy" decoding="async" /><figcaption>Typical RMC batching plant flow: the silos, conveyors and bins are the parts to size for phase two.</figcaption></figure>
+
 ## For the 150 TPH crushing plant
 
 A 150 TPH [stone crusher plant](/stone-crusher-plant) can become a 300 TPH site, or two plants side by side. The passive items are different:

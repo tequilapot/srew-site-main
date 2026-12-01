@@ -97,6 +97,8 @@ Every shift, look at the parts that make or lose money:
 
 Refer to our guides on [jaw crusher principles](/blogs/jaw-crusher-working-principle) and [crusher maintenance](/blogs/crusher-maintenance-reduction-methods) for the full wear list.
 
+<figure><img src="/images/blog/diagrams/rmc-plant-flow.svg" alt="The RMC side of the daily routine: silos, screw conveyors, aggregate bins and the mixer are the walk-round points." width="800" height="450" loading="lazy" decoding="async" /><figcaption>The RMC side of the daily routine: silos, screw conveyors, aggregate bins and the mixer are the walk-round points.</figcaption></figure>
+
 ## Habit 4: clean down at the end of every shift
 
 Spillage hides leaks, hides loose parts and builds up on moving machinery. A short clean-down at shutdown pays back:

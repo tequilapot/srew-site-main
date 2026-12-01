@@ -5,8 +5,8 @@
  "h1": "Single-shaft vs twin-shaft paddle mixer in dry-mix mortar and sand drying plants",
  "lead": "Dried sand is only the first ingredient. How the mortar mixer blends cement, additives and sand decides whether the bag is consistent.",
  "hero": {
-  "src": "/images/blog/dryer3-800.webp",
-  "alt": "SREW Projects sand dryer for drying washed sand"
+  "src": "/images/blog/diagrams/mixer-shafts.svg",
+  "alt": "End-view diagram comparing a single-shaft paddle mixer with a twin-shaft paddle mixer"
  },
  "category": "Comparisons",
  "keyword": "twin shaft mixer batching plant",
