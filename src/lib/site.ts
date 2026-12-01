@@ -1,0 +1,111 @@
+// Single source of truth for company facts (NAP). Values copied from the live site as of Dec 2026.
+export const SITE = {
+  url: 'https://www.srewprojects.com',
+  name: 'SREW Projects',
+  alternateName: 'SREW',
+  legalName: 'S.R.Engineering Works',
+  tagline: 'Crushing, screening and sand processing plants, engineered in Hyderabad.',
+  description:
+    'ISO 9001:2015 certified manufacturer of crushing, screening and sand processing equipment in Hyderabad, India.',
+  phone: '+91-8790759460',
+  phoneDisplay: '+91 87907 59460',
+  phoneHref: 'tel:+918790759460',
+  phone2: '+91-6281665454',
+  phone2Display: '+91 62816 65454',
+  phone2Href: 'tel:+916281665454',
+  whatsapp: 'https://wa.me/918790759460',
+  email: 'srenggworks2016@gmail.com',
+  address: {
+    street: 'Sy.No.155/A, Ayyappa Temple Road, Dullapally, Medchal-Malkajgiri',
+    locality: 'Hyderabad',
+    region: 'Telangana',
+    postalCode: '500100',
+    country: 'IN',
+  },
+  addressLine: 'Sy.No.155/A, Ayyappa Temple Road, Dullapally, Medchal-Malkajgiri, Hyderabad, Telangana 500100',
+  geo: { lat: 17.5403008, lng: 78.4641043 },
+  mapUrl: 'https://maps.app.goo.gl/GwgbQJfisK2ouZcz8',
+  hours: 'Mon to Sat, 9:00 to 18:00 IST',
+  logo: '/images/logo.png',
+  defaultOg: '/images/hero/srew-mobile-crushing-unit-1400.webp',
+  areaServed: ['Telangana', 'Andhra Pradesh', 'Maharashtra', 'Karnataka', 'Tamil Nadu', 'Odisha', 'West Bengal'],
+  sameAs: [
+    'https://www.facebook.com/profile.php?id=100070029793724',
+    'https://www.linkedin.com/company/thesrew',
+    'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
+    'https://www.instagram.com/srenggworks/',
+    'https://www.indiamart.com/srengineeringworks-266746886/',
+    'https://share.google/hDqCzUIV3UuE8WGLg',
+  ],
+  social: {
+    linkedin: 'https://www.linkedin.com/company/thesrew',
+    youtube: 'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
+    facebook: 'https://www.facebook.com/profile.php?id=100070029793724',
+    instagram: 'https://www.instagram.com/srenggworks/',
+    indiamart: 'https://www.indiamart.com/srengineeringworks-266746886/',
+  },
+  gaId: 'G-4EPFCS97B8',
+  fbPixel: '953111953422761',
+};
+
+export const CATEGORIES: Record<string, { label: string; short: string; blurb: string; image: string }> = {
+  plants: {
+    label: 'Crushing Plants',
+    short: 'Plants',
+    blurb: 'Turnkey stationary, mobile and modular crushing plants from 2 to 250 TPH.',
+    image: '/images/cards/stone-crusher-plant.webp',
+  },
+  crushers: {
+    label: 'Crushers',
+    short: 'Crushers',
+    blurb: 'Jaw, cone, VSI, impact, hammer and roller crushers for primary to tertiary reduction.',
+    image: '/images/cards/jaw-crusher-manufacturer.webp',
+  },
+  screens: {
+    label: 'Screening',
+    short: 'Screens',
+    blurb: 'Vibrating screens for sizing and grading aggregates and sand.',
+    image: '/images/cards/vibrating-screen-manufacturer.webp',
+  },
+  sand: {
+    label: 'Sand Processing',
+    short: 'Sand',
+    blurb: 'Sand washers, dewatering screens, fine sand recovery and sand dryers.',
+    image: '/images/cards/sand-washing-machine.webp',
+  },
+  'material-handling': {
+    label: 'Material Handling',
+    short: 'Handling',
+    blurb: 'Feeders, hoppers, belt conveyors and silo storage.',
+    image: '/images/cards/belt-conveyor-manufacturer.webp',
+  },
+  recycling: {
+    label: 'Recycling & Pulverizing',
+    short: 'Recycling',
+    blurb: 'C&D waste recycling plants, glass crushers and pulverizers.',
+    image: '/images/cards/cd-recycling-plant.webp',
+  },
+  automation: {
+    label: 'Automation',
+    short: 'Automation',
+    blurb: 'Control panels and PLC automation for crushing and screening plants.',
+    image: '/images/cards/control-panel-automation.webp',
+  },
+  fabrication: {
+    label: 'SS & Structural Fabrication',
+    short: 'Fabrication',
+    blurb: 'Stainless steel tanks, kitchen and process equipment, sheds and structures.',
+    image: '/images/cards/ss-fabrication.webp',
+  },
+};
+export const CATEGORY_ORDER = ['plants', 'crushers', 'screens', 'sand', 'material-handling', 'recycling', 'automation', 'fabrication'];
+
+export const INDUSTRY_LABEL: Record<string, string> = {
+  mining: 'Mining',
+  construction: 'Construction & Aggregates',
+  recycling: 'Recycling',
+  sand: 'Sand & M-Sand',
+  fabrication: 'Fabrication',
+};
+
+export const abs = (p: string) => (p?.startsWith('http') ? p : SITE.url + (p?.startsWith('/') ? p : '/' + (p || '')));

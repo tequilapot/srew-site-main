@@ -1,0 +1,18 @@
+---
+import Icon from './Icon.astro';
+import type { Blog } from '../lib/graph';
+import { blogHero } from '../lib/blogimg';
+interface Props { b: Blog; big?: boolean }
+const { b, big = false } = Astro.props;
+const h = blogHero(b);
+const date = b.data.updated || b.data.published;
+---
+<a class={`bcard ${big ? 'bcard--big' : ''}`} href={`/blogs/${b.id}`}>
+  <div class="bcard__img"><img src={h.src} alt={h.alt} width="800" height="500" loading="lazy" decoding="async" /></div>
+  <div class="bcard__body">
+    <span class="pcard__cat">{b.data.category}{b.data.isNew ? ' · New' : ''}</span>
+    <h3>{b.data.h1}</h3>
+    {big && <p>{b.data.lead || b.data.description}</p>}
+    <span class="bcard__meta">{date && <time datetime={date}>{new Date(date).toLocaleDateString('en-IN', { month: 'short', year: 'numeric' })}</time>} <span class="pcard__more">Read <Icon name="arrow" size={16} /></span></span>
+  </div>
+</a>

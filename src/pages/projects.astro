@@ -1,0 +1,22 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import { INDUSTRY_LABEL, abs } from '../lib/site';
+const projects = (await getCollection('projects')).sort((a, b) => Number(a.data.placeholder) - Number(b.data.placeholder) || a.data.name.localeCompare(b.data.name));
+const inds = [...new Set(projects.map((p) => p.data.industry))];
+const crumbs = [{ name: 'Projects' }];
+const ld = { '@type': 'CollectionPage', name: 'SREW Projects case studies', mainEntity: { '@type': 'ItemList', itemListElement: projects.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.name, url: abs(`/${p.id}`) })) } };
+---
+<Base title="Crusher Plant Projects & Case Studies | SREW Projects" description="Stone crusher, M-Sand, mobile crusher, C&D recycling and pulverizer projects delivered by SREW Projects across India, with the equipment used on each site." crumbs={crumbs} jsonld={[ld]}>
+  <PageHero title="Projects and case studies" lead="Plants designed, fabricated and commissioned by our team, with the equipment used on each site." eyebrow={`${projects.length} projects`} crumbs={crumbs} />
+  <section class="sec sec--tight"><div class="wrap">
+    {inds.map((ind) => (
+      <div class="cat-sec" id={ind}>
+        <div class="cat-sec__head"><h2>{INDUSTRY_LABEL[ind] ?? ind}</h2></div>
+        <div class="grid g3">{projects.filter((p) => p.data.industry === ind).map((p) => <ProjectCard p={p} />)}</div>
+      </div>
+    ))}
+  </div></section>
+</Base>

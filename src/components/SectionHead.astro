@@ -1,0 +1,13 @@
+---
+import Icon from './Icon.astro';
+interface Props { eyebrow?: string; title: string; text?: string; href?: string; cta?: string; light?: boolean }
+const { eyebrow, title, text, href, cta = 'View all', light = false } = Astro.props;
+---
+<div class={`shead ${light ? 'shead--light' : ''}`}>
+  <div>
+    {eyebrow && <p class={`eyebrow ${light ? 'eyebrow--light' : ''}`}>{eyebrow}</p>}
+    <h2>{title}</h2>
+    {text && <p class="shead__text">{text}</p>}
+  </div>
+  {href && <a class="link-arrow" href={href}>{cta} <Icon name="arrow" size={18} /></a>}
+</div>

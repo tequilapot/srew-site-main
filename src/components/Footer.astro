@@ -1,0 +1,82 @@
+---
+import Icon from './Icon.astro';
+import { SITE, CATEGORIES, CATEGORY_ORDER } from '../lib/site';
+const year = new Date().getFullYear();
+---
+<footer class="ftr">
+  <div class="wrap">
+    <div class="ftr__cta">
+      <div>
+        <p class="eyebrow eyebrow--light">Start your project</p>
+        <h2>Tell us your material and target output.<br />We will size the plant.</h2>
+      </div>
+      <div class="ftr__cta-btns">
+        <a class="btn btn--accent" href="/contact">Request a quote</a>
+        <a class="btn btn--line" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>
+      </div>
+    </div>
+    <div class="ftr__grid">
+      <div class="ftr__brand">
+        <img src="/images/logo-white.webp" alt="SREW Projects" width="140" height="55" loading="lazy" />
+        <p>{SITE.legalName}. {SITE.description}</p>
+        <ul class="ftr__contact">
+          <li><Icon name="pin" size={16} /> <a href={SITE.mapUrl} target="_blank" rel="noopener">{SITE.addressLine}</a></li>
+          <li><Icon name="phone" size={16} /> <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a> · <a href={SITE.phone2Href}>{SITE.phone2Display}</a></li>
+          <li><Icon name="mail" size={16} /> <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+          <li><Icon name="clock" size={16} /> {SITE.hours}</li>
+        </ul>
+      </div>
+      <div>
+        <p class="ftr__h">Products</p>
+        <ul>{CATEGORY_ORDER.map((k) => <li><a href={`/products#${k}`}>{CATEGORIES[k].label}</a></li>)}</ul>
+      </div>
+      <div>
+        <p class="ftr__h">Popular</p>
+        <ul>
+          <li><a href="/stone-crusher-plant">Stone crusher plant</a></li>
+          <li><a href="/mobile-stone-crusher-plant">Mobile crusher</a></li>
+          <li><a href="/jaw-crusher-manufacturer">Jaw crusher</a></li>
+          <li><a href="/cone-crusher-manufacturer">Cone crusher</a></li>
+          <li><a href="/vsi-crusher-m-sand">VSI crusher for M-Sand</a></li>
+          <li><a href="/sand-washing-machine">Sand washing machine</a></li>
+          <li><a href="/crusher-plant-capacity">Crusher plant prices</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="ftr__h">Company</p>
+        <ul>
+          <li><a href="/about">About SREW</a></li>
+          <li><a href="/projects">Projects</a></li>
+          <li><a href="/industries">Industries</a></li>
+          <li><a href="/blogs">Insights</a></li>
+          <li><a href="/videos">Videos</a></li>
+          <li><a href="/faq">FAQ</a></li>
+          <li><a href="/spare-parts">Spare parts</a></li>
+          <li><a href="/contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr__bottom">
+      <p>© {year} {SITE.legalName} (SREW Projects). All rights reserved.</p>
+      <ul class="ftr__legal">
+        <li><a href="/privacy-policy">Privacy</a></li>
+        <li><a href="/terms-and-conditions">Terms</a></li>
+        <li><a href="/returns-warranty">Returns & warranty</a></li>
+        <li><a href="/shipping-policy">Shipping</a></li>
+        <li><a href="/cookies">Cookies</a></li>
+      </ul>
+      <ul class="ftr__social">
+        <li><a href={SITE.social.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener"><Icon name="linkedin" size={18} /></a></li>
+        <li><a href={SITE.social.youtube} aria-label="YouTube" target="_blank" rel="noopener"><Icon name="youtube" size={18} /></a></li>
+        <li><a href={SITE.social.facebook} aria-label="Facebook" target="_blank" rel="noopener"><Icon name="facebook" size={18} /></a></li>
+        <li><a href={SITE.social.instagram} aria-label="Instagram" target="_blank" rel="noopener"><Icon name="instagram" size={18} /></a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+<div class="mbar" aria-label="Quick contact">
+  <a href={SITE.phoneHref}><Icon name="phone" size={20} /><span>Call</span></a>
+  <a href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={20} /><span>WhatsApp</span></a>
+  <a href="/contact" class="mbar__primary"><span>Get a quote</span><Icon name="arrow" size={18} /></a>
+</div>
+<a class="wa-float" href={SITE.whatsapp} target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><Icon name="chat" size={26} /></a>

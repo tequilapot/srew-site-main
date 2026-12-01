@@ -1,0 +1,153 @@
+---
+import Base from '../layouts/Base.astro';
+import Breadcrumbs from '../components/Breadcrumbs.astro';
+import Icon from '../components/Icon.astro';
+import Answer from '../components/Answer.astro';
+import Faq from '../components/Faq.astro';
+import Videos from '../components/Videos.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import BlogCard from '../components/BlogCard.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { render } from 'astro:content';
+import { SITE, CATEGORIES, abs } from '../lib/site';
+import { relatedForProduct, priceOf, capacityOf, type Product } from '../lib/graph';
+import { productAnswer, productFaqs } from '../lib/aeo';
+
+interface Props { entry: Product }
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const { relProducts, relProjects, relBlogs } = await relatedForProduct(entry);
+const cat = CATEGORIES[d.category];
+const answer = productAnswer(entry);
+const faqs = productFaqs(entry);
+const price = priceOf(entry);
+const cap = capacityOf(entry);
+const hero = d.hero;
+const crumbs = [{ name: 'Products', href: '/products' }, { name: cat.label, href: `/products#${d.category}` }, { name: d.name }];
+
+const priceNum = price && !/request/i.test(price) ? Number((price.match(/₹\s*([\d,]+)/)?.[1] || '').replace(/,/g, '')) : 0;
+const productLd: any = {
+  '@type': 'Product',
+  '@id': abs(`/${entry.id}`) + '#product',
+  name: d.name,
+  description: d.description || d.lead,
+  image: [abs(hero?.src || d.ogImage || SITE.defaultOg), ...d.gallery.slice(0, 3).map((g) => abs(g.src))],
+  brand: { '@type': 'Brand', name: SITE.name },
+  manufacturer: { '@id': SITE.url + '/#organization' },
+  category: cat.label,
+  url: abs(`/${entry.id}`),
+  additionalProperty: d.keySpecs.filter((k) => !/price/i.test(k.label)).map((k) => ({ '@type': 'PropertyValue', name: k.label, value: k.value })),
+};
+if (priceNum > 0) {
+  productLd.offers = {
+    '@type': 'Offer', priceCurrency: 'INR', price: priceNum, availability: 'https://schema.org/InStock', url: abs(`/${entry.id}`),
+    seller: { '@id': SITE.url + '/#organization' }, itemCondition: 'https://schema.org/NewCondition',
+    priceSpecification: { '@type': 'UnitPriceSpecification', price: priceNum, priceCurrency: 'INR', valueAddedTaxIncluded: false },
+  };
+}
+const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+const webpageLd = { '@type': 'WebPage', url: abs(`/${entry.id}`), name: d.title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } };
+const videoLd = d.videos.map((v) => ({ '@type': 'VideoObject', name: v.title, description: v.desc || v.title, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, uploadDate: '2026-04-05' }));
+const sections = [
+  ['overview', 'Overview'],
+  ['specs', 'Details & specifications'],
+  d.gallery.length ? ['gallery', 'Gallery'] : null,
+  d.videos.length ? ['videos', 'Videos'] : null,
+  relProjects.length ? ['projects', 'Projects'] : null,
+  ['faq', 'FAQ'],
+  relBlogs.length ? ['guides', 'Guides'] : null,
+].filter(Boolean) as string[][];
+---
+<Base title={d.title} description={d.description} ogImage={d.ogImage || hero?.src} crumbs={crumbs.map((c) => ({ name: c.name, href: c.href }))} jsonld={[productLd, faqLd, webpageLd, ...videoLd]} preloadImage={hero ? { src: hero.src, srcset: hero.srcset, sizes: '(max-width: 760px) 100vw, 640px' } : undefined}>
+  <section class="pd-hero">
+    <div class="wrap pd-hero__in">
+      <div>
+        <Breadcrumbs items={crumbs} />
+        <p class="eyebrow">{cat.label}</p>
+        <h1>{d.h1}</h1>
+        {d.lead && <p class="pd-hero__lead">{d.lead}</p>}
+        {d.bullets.length > 0 && <ul class="pd-bullets">{d.bullets.map((b) => <li><Icon name="check" size={16} />{b}</li>)}</ul>}
+        <div class="pd-hero__btns">
+          <a class="btn btn--accent" href={`/contact?product=${encodeURIComponent(d.name)}`}>Get a quote</a>
+          {d.downloads[0] ? <a class="btn btn--ghost" href={d.downloads[0].href} download><Icon name="download" size={18} /> Spec sheet</a> : <a class="btn btn--ghost" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>}
+        </div>
+      </div>
+      {hero && (
+        <div class="pd-hero__media">
+          <img src={hero.src} srcset={hero.srcset || undefined} sizes="(max-width: 760px) 100vw, 640px" alt={hero.alt || d.name} width="1280" height="960" fetchpriority="high" decoding="async" />
+        </div>
+      )}
+    </div>
+  </section>
+  {d.keySpecs.length > 0 && (
+    <section class="kspecs" aria-label="Key specifications">
+      <div class="wrap"><ul>{d.keySpecs.map((k) => <li><span>{k.label}</span><strong>{k.value}</strong></li>)}</ul></div>
+    </section>
+  )}
+  <nav class="subnav" aria-label="On this page"><div class="wrap"><ul>{sections.map(([id, l]) => <li><a href={`#${id}`}>{l}</a></li>)}</ul></div></nav>
+
+  <div class="wrap sec sec--tight">
+    <div class="layout">
+      <div>
+        <div class="block" id="overview">
+          <Answer text={answer} />
+          {(d.bestFor.length > 0 || d.materials.length > 0) && (
+            <div class="facts">
+              {d.bestFor.length > 0 && <div><h3>Best for</h3><ul class="chips">{d.bestFor.map((x) => <li>{x}</li>)}</ul></div>}
+              {d.materials.length > 0 && <div><h3>Materials</h3><ul class="chips">{d.materials.map((x) => <li>{x}</li>)}</ul></div>}
+            </div>
+          )}
+        </div>
+        <div class="block prose" id="specs"><Content /></div>
+        {d.downloads.length > 0 && (
+          <div class="block" id="downloads">
+            <h2>Downloads</h2>
+            <ul class="dls">{d.downloads.map((x) => <li><a href={x.href} download><Icon name="file" size={22} /><span>{x.name}<small>{x.meta}</small></span></a></li>)}</ul>
+          </div>
+        )}
+        {d.gallery.length > 0 && (
+          <div class="block" id="gallery">
+            <h2>Gallery</h2>
+            <div class="gal">{d.gallery.map((g) => <a href={g.src} target="_blank" rel="noopener"><img src={g.src} srcset={g.srcset || undefined} sizes="(max-width: 760px) 50vw, 300px" alt={g.alt} width="400" height="300" loading="lazy" decoding="async" /></a>)}</div>
+          </div>
+        )}
+        {d.videos.length > 0 && <div class="block"><Videos videos={d.videos} /></div>}
+        <div class="block"><Faq faqs={faqs} heading={`${d.name}: frequently asked questions`} /></div>
+      </div>
+      <aside class="aside-sticky">
+        <QuoteForm interest={d.name} heading={`Quote for ${d.name.toLowerCase()}`} compact />
+        {relBlogs.length > 0 && (
+          <div class="relbox"><p>Buying guides</p><ul>{relBlogs.map((b) => <li><a href={`/blogs/${b.id}`}>{b.data.h1}</a></li>)}</ul></div>
+        )}
+      </aside>
+    </div>
+  </div>
+
+  {relProjects.length > 0 && (
+    <section class="sec sec--mist" id="projects">
+      <div class="wrap">
+        <SectionHead eyebrow="Proof on site" title={`Projects using the ${d.name.toLowerCase()}`} href="/projects" cta="All projects" />
+        <div class="grid g3">{relProjects.map((p) => <ProjectCard p={p} />)}</div>
+      </div>
+    </section>
+  )}
+  {relBlogs.length > 0 && (
+    <section class="sec" id="guides">
+      <div class="wrap">
+        <SectionHead eyebrow="Insights" title="Guides that help you choose" href="/blogs" cta="All guides" />
+        <div class="grid g3">{relBlogs.map((b) => <BlogCard b={b} />)}</div>
+      </div>
+    </section>
+  )}
+  {relProducts.length > 0 && (
+    <section class={`sec ${relBlogs.length ? 'sec--mist' : ''}`}>
+      <div class="wrap">
+        <SectionHead eyebrow={cat.label} title="Related equipment" href={`/products#${d.category}`} cta={`More ${cat.short.toLowerCase()}`} />
+        <div class="grid g4 keep2">{relProducts.map((p) => <ProductCard p={p} compact />)}</div>
+      </div>
+    </section>
+  )}
+</Base>

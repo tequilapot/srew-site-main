@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import PageHero from '../../components/PageHero.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import { catSlug } from '../../lib/cats';
+const blogs = (await getCollection('blogs')).sort((a, b) => (b.data.published || '').localeCompare(a.data.published || '') || Number(b.data.isNew) - Number(a.data.isNew));
+const cats = [...new Set(blogs.map((b) => b.data.category))].sort();
+const [first, ...rest] = blogs;
+const ld = { '@type': 'CollectionPage', name: 'SREW Projects insights', hasPart: blogs.map((b) => ({ '@type': 'Article', headline: b.data.h1, url: `https://www.srewprojects.com/blogs/${b.id}` })) };
+---
+<Base title="Crusher Plant Guides, Costs & Comparisons | SREW Projects" description="Engineering guides from SREW Projects: crusher plant costs, M-Sand, jaw vs cone, mobile crushers, C&D recycling, maintenance and buying checklists for Indian sites." crumbs={[{ name: 'Insights' }]} jsonld={[ld]}>
+  <PageHero title="Insights for plant owners and engineers" lead="Costs, comparisons and how-to guides for crushing, screening and sand plants in India, written by the team that builds them." eyebrow="Insights" crumbs={[{ name: 'Insights' }]} />
+  <section class="sec sec--tight">
+    <div class="wrap">
+      <div class="filters" role="list">
+        <a class="is-on" href="/blogs" role="listitem">All ({blogs.length})</a>
+        {cats.map((c) => <a href={`/blogs/category/${catSlug(c)}`} role="listitem">{c} ({blogs.filter((b) => b.data.category === c).length})</a>)}
+      </div>
+      {first && <div class="grid g2" style="margin-bottom:1.5rem"><BlogCard b={first} big />{rest[0] && <BlogCard b={rest[0]} big />}</div>}
+      <div class="grid g3">{rest.slice(1).map((b) => <BlogCard b={b} />)}</div>
+    </div>
+  </section>
+</Base>

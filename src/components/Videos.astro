@@ -1,0 +1,22 @@
+---
+import Icon from './Icon.astro';
+interface Props { videos: { id: string; title: string; desc?: string; duration?: string }[]; heading?: string }
+const { videos, heading = 'Watch it working' } = Astro.props;
+---
+{videos.length > 0 && (
+  <section class="vids" id="videos">
+    <h2>{heading}</h2>
+    <div class="vids__grid">
+      {videos.map((v) => (
+        <figure class="vid">
+          <button class="vid__btn" data-yt={v.id} aria-label={`Play video: ${v.title}`}>
+            <img src={`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`} alt="" width="480" height="360" loading="lazy" decoding="async" />
+            <span class="vid__play"><Icon name="play" size={22} /></span>
+            {v.duration && <span class="vid__dur">{v.duration}</span>}
+          </button>
+          <figcaption><strong>{v.title}</strong>{v.desc && <span>{v.desc}</span>}</figcaption>
+        </figure>
+      ))}
+    </div>
+  </section>
+)}

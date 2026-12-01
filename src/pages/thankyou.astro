@@ -1,0 +1,12 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../lib/site';
+---
+<Base title="Thank you | SREW Projects" description="Thank you for contacting SREW Projects." noindex>
+  <section class="sec"><div class="wrap center" style="max-width:640px">
+    <p class="eyebrow">Enquiry received</p>
+    <h1>Thank you. Our team will contact you shortly.</h1>
+    <p class="lead-p">For anything urgent, call <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a> or message us on <a href={SITE.whatsapp}>WhatsApp</a>.</p>
+    <p class="mt-2"><a class="btn btn--ink" href="/products">Browse products</a></p>
+  </div></section>
+</Base>

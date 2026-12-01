@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+const inds = (await getCollection('industries')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const crumbs = [{ name: 'Industries' }];
+---
+<Base title="Industries We Serve: Mining, Construction, Recycling & Sand | SREW Projects" description="Crushing, screening and sand processing solutions from SREW Projects for mining, construction and aggregates, C&D waste recycling and sand manufacturing." crumbs={crumbs}>
+  <PageHero title="Industries we serve" lead="Each application needs a different crushing flow. Choose your sector to see the equipment, projects and guides that apply." eyebrow="Industries" crumbs={crumbs} />
+  <section class="sec sec--tight"><div class="wrap"><div class="grid g2">
+    {inds.map((i) => (
+      <a class="cat" href={`/${i.id}`} style="min-height:340px">
+        {i.data.hero && <img src={i.data.hero.src} alt="" width="800" height="600" loading="lazy" decoding="async" />}
+        <div class="cat__body"><h3>{i.data.name}</h3><p>{i.data.description}</p></div>
+      </a>
+    ))}
+  </div></div></section>
+</Base>

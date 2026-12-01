@@ -1,0 +1,8 @@
+---
+interface Props { text: string; label?: string }
+const { text, label = 'Quick answer' } = Astro.props;
+---
+<aside class="answer" data-speakable>
+  <p class="answer__label">{label}</p>
+  <p class="answer__text">{text}</p>
+</aside>

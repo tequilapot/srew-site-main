@@ -1,0 +1,24 @@
+---
+import { getCollection } from 'astro:content';
+import ProductView from '../views/ProductView.astro';
+import ProjectView from '../views/ProjectView.astro';
+import IndustryView from '../views/IndustryView.astro';
+import PageView from '../views/PageView.astro';
+
+export async function getStaticPaths() {
+  const [products, projects, industries, pages] = await Promise.all([
+    getCollection('products'), getCollection('projects'), getCollection('industries'), getCollection('pages'),
+  ]);
+  return [
+    ...products.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'product', entry } })),
+    ...projects.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'project', entry } })),
+    ...industries.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'industry', entry } })),
+    ...pages.map((entry) => ({ params: { slug: entry.id }, props: { kind: 'page', entry } })),
+  ];
+}
+const { kind, entry } = Astro.props as any;
+---
+{kind === 'product' && <ProductView entry={entry} />}
+{kind === 'project' && <ProjectView entry={entry} />}
+{kind === 'industry' && <IndustryView entry={entry} />}
+{kind === 'page' && <PageView entry={entry} />}

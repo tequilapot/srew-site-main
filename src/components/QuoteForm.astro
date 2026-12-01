@@ -1,0 +1,31 @@
+---
+import { SITE } from '../lib/site';
+interface Props { interest?: string; heading?: string; compact?: boolean; type?: 'quote' | 'contact' }
+const { interest = '', heading = 'Get a quote', compact = false, type = 'quote' } = Astro.props;
+const uid = Math.random().toString(36).slice(2, 7);
+---
+<form class={`qform ${compact ? 'qform--compact' : ''}`} data-lead={type} novalidate>
+  <p class="qform__h">{heading}</p>
+  <p class="qform__sub">Share your material and capacity. We reply within one working day.</p>
+  <div class="qform__grid">
+    <label><span>Name *</span><input name="name" required autocomplete="name" /></label>
+    <label><span>Phone *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{8,}" /></label>
+    <label class="qform__full"><span>Email *</span><input name="email" type="email" required autocomplete="email" /></label>
+    {!compact && <label><span>Company</span><input name="company" autocomplete="organization" /></label>}
+    {!compact && <label><span>Site location</span><input name="location" placeholder="District, state" /></label>}
+    <label><span>Capacity</span>
+      <select name="capacity">
+        <option value="">Select TPH</option>
+        <option>Below 20 TPH</option><option>20 to 50 TPH</option><option>50 to 100 TPH</option><option>100 to 200 TPH</option><option>Above 200 TPH</option><option>Not sure yet</option>
+      </select>
+    </label>
+    <label><span>Material</span><input name="material" placeholder="Granite, basalt, C&D…" /></label>
+    <label class="qform__full"><span>Requirement</span><textarea name="message" rows={compact ? 2 : 3} placeholder="Product, output sizes, timeline"></textarea></label>
+  </div>
+  <input type="hidden" name="interest" value={interest} />
+  <input type="hidden" name="subject" value={interest ? `Quote: ${interest}` : 'Website enquiry'} />
+  <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+  <button type="submit" class="btn btn--accent btn--block">Send enquiry</button>
+  <p class="qform__status" data-status role="status" aria-live="polite"></p>
+  <p class="qform__alt">Prefer to talk? <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a> · <a href={SITE.whatsapp} target="_blank" rel="noopener">WhatsApp</a></p>
+</form>

@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Icon from '../components/Icon.astro';
+import Faq from '../components/Faq.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import BlogCard from '../components/BlogCard.astro';
+import SectionHead from '../components/SectionHead.astro';
+import { render } from 'astro:content';
+import { SITE, INDUSTRY_LABEL, abs } from '../lib/site';
+import { relatedForProject, type Project } from '../lib/graph';
+interface Props { entry: Project }
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const { used, relBlogs, relProjects } = await relatedForProject(entry);
+const crumbs = [{ name: 'Projects', href: '/projects' }, { name: d.name }];
+const ld = {
+  '@type': 'CreativeWork',
+  '@id': abs(`/${entry.id}`) + '#case-study',
+  name: d.name,
+  headline: d.h1,
+  description: d.description,
+  image: d.hero ? abs(d.hero.src) : undefined,
+  creator: { '@id': SITE.url + '/#organization' },
+  about: used.map((p) => ({ '@type': 'Product', name: p.data.name, url: abs(`/${p.id}`) })),
+};
+---
+<Base title={d.title} description={d.description} ogImage={d.ogImage || d.hero?.src} crumbs={crumbs} jsonld={[ld]} noindex={d.placeholder}>
+  <PageHero title={d.h1} lead={d.lead} eyebrow={`${INDUSTRY_LABEL[d.industry] ?? 'Project'}${d.capacity ? ' · ' + d.capacity : ''}`} crumbs={crumbs} image={d.hero} />
+  <div class="wrap sec sec--tight">
+    <div class="layout">
+      <div>
+        {d.placeholder && <p class="notice">Confirmed details for this reference are shared on request. Contact our team for the equipment scope, capacity and operating status.</p>}
+        {d.hero && <figure class="block"><img src={d.hero.src} srcset={d.hero.srcset || undefined} sizes="(max-width: 1024px) 100vw, 820px" alt={d.hero.alt || d.name} width="1280" height="960" style="border-radius:8px;width:100%;" decoding="async" /><figcaption class="muted" style="font-size:.88rem;margin-top:.5rem">{d.hero.alt}</figcaption></figure>}
+        <div class="block prose"><Content /></div>
+        {used.length > 0 && (
+          <div class="block">
+            <h2>Equipment in this project</h2>
+            <div class="grid g3 keep2">{used.map((p) => <ProductCard p={p} compact />)}</div>
+          </div>
+        )}
+        {d.downloads.length > 0 && (
+          <div class="block"><h2>Downloads</h2><ul class="dls">{d.downloads.map((x) => <li><a href={x.href} download><Icon name="file" size={22} /><span>{x.name}<small>{x.meta}</small></span></a></li>)}</ul></div>
+        )}
+        <div class="block"><Faq faqs={d.faqs} /></div>
+      </div>
+      <aside class="aside-sticky">
+        <QuoteForm interest={`Similar to: ${d.name}`} heading="Planning a similar plant?" compact />
+        {used.length > 0 && <div class="relbox"><p>Equipment used</p><ul>{used.map((p) => <li><a href={`/${p.id}`}>{p.data.name}</a></li>)}</ul></div>}
+      </aside>
+    </div>
+  </div>
+  {relBlogs.length > 0 && (
+    <section class="sec sec--mist">
+      <div class="wrap">
+        <SectionHead eyebrow="Insights" title="Related guides" href="/blogs" cta="All guides" />
+        <div class="grid g3">{relBlogs.map((b) => <BlogCard b={b} />)}</div>
+      </div>
+    </section>
+  )}
+  {relProjects.length > 0 && (
+    <section class="sec">
+      <div class="wrap">
+        <SectionHead eyebrow="More work" title="Related projects" href="/projects" cta="All projects" />
+        <div class="grid g3">{relProjects.map((p) => <ProjectCard p={p} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>
