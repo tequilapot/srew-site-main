@@ -1,0 +1,125 @@
+.project-catalogue {
+  background: #fff;
+  color: var(--v2-ink);
+}
+
+.project-intro {
+  max-width: 60rem;
+  margin-inline: auto;
+  padding-block: clamp(2rem, 5vw, 4rem) 0;
+}
+
+.project-intro nav[aria-label="Breadcrumb"] {
+  display: flex;
+  justify-content: center;
+  gap: .6rem;
+  color: var(--v2-muted);
+  font-size: .875rem;
+}
+
+.project-intro h1 {
+  margin: .75rem 0;
+  font-family: var(--ff-display);
+}
+
+.project-intro .lead {
+  max-width: 46rem;
+  margin: 0 auto 1.5rem;
+}
+
+.project-intro .cat-chips {
+  position: static;
+  display: inline-block;
+  max-width: 100%;
+}
+
+.project-intro .cat-chips ul {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.project-group {
+  padding-top: clamp(2rem, 4vw, 3.5rem);
+}
+
+.project-group, .project-entry {
+  scroll-margin-top: calc(var(--v2-topbar, 40px) + 1rem);
+}
+
+.project-group h2 {
+  margin-bottom: 1.25rem;
+  font-family: var(--ff-display);
+}
+
+.project-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.project-catalogue .project-entry-link {
+  border-radius: 1rem;
+  text-decoration: none;
+}
+
+.project-entry-photo {
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background: var(--v2-bg);
+}
+
+.project-entry-photo picture,
+.project-entry-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.project-entry-body {
+  padding: 1.1rem 1.25rem 1.25rem;
+  gap: .5rem;
+}
+
+.project-entry-body h3 {
+  font-size: 1.15rem;
+  margin: 0;
+}
+
+.project-entry-body p {
+  font-size: .94rem;
+  color: var(--v2-muted);
+  margin: 0 0 .6rem;
+  line-height: 1.5;
+}
+
+.project-entry-link:is(:hover, :focus-visible) .rp-link {
+  color: var(--v2-navy);
+  text-decoration: underline;
+  text-underline-offset: .2em;
+}
+
+.project-catalogue .cta-section {
+  margin-top: clamp(2.5rem, 5vw, 4.5rem);
+}
+
+@media (max-width: 1199.98px) {
+  .project-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (max-width: 991.98px) {
+  .project-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767.98px) {
+  .project-grid { grid-template-columns: 1fr; gap: 1rem; }
+  .project-entry-photo { aspect-ratio: 16 / 10; }
+  .project-intro .cat-chips { display: block; }
+  .project-intro .cat-chips ul {
+    justify-content: flex-start;
+    flex-wrap: nowrap;
+    scroll-padding-inline: .5rem;
+  }
+  .project-intro .cat-chips a { padding: .55rem .8rem; }
+  .project-entry, .project-group { scroll-margin-top: 1rem; }
+}
