@@ -1,34 +1,34 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 548" width="1280" height="548" role="img" aria-label="Payback calculation for automated batching and conveying">
-<rect width="1280" height="548" fill="#f6f8fb"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Payback calculation for automated batching and conveying">
+<rect width="1280" height="720" fill="#f6f8fb"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
-<text x="200" y="56" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#0f1b2d">Payback on automating batching and conveying</text>
-<rect x="200" y="70" width="90" height="5" fill="#f2b705"/>
-<rect x="200" y="128" width="269" height="90" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="335" y="167" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Extra equipment cost</text>
-<text x="335" y="191" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">automation minus manual</text>
-<rect x="505" y="128" width="269" height="90" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
-<text x="640" y="167" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Wages saved</text>
-<text x="640" y="191" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">workers x wage x 12</text>
-<rect x="811" y="128" width="269" height="90" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
-<text x="945" y="167" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Error and waste</text>
-<text x="945" y="191" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">tighter weighing</text>
-<line x1="469" y1="173" x2="503" y2="173" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<line x1="775" y1="173" x2="809" y2="173" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<rect x="811" y="254" width="269" height="90" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="945" y="293" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Extra running cost</text>
-<text x="945" y="317" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">technician, spares, power</text>
-<rect x="505" y="254" width="269" height="90" rx="14" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="640" y="293" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Net yearly savings</text>
-<text x="640" y="317" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">savings minus running cost</text>
-<rect x="200" y="254" width="269" height="90" rx="14" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="335" y="293" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Payback in years</text>
-<text x="335" y="317" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">extra cost / net savings</text>
-<line x1="811" y1="299" x2="777" y2="299" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<line x1="505" y1="299" x2="471" y2="299" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<rect x="200" y="380" width="293" height="90" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="347" y="419" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Stress test</text>
-<text x="347" y="443" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">volume -20%, wages +5/8/12%</text>
-<line x1="945" y1="218" x2="945" y2="252" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<line x1="335" y1="344" x2="347" y2="378" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<text x="200" y="522" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#4a5568">Fill in your own numbers. Rising wages grow the savings while equipment cost stays fixed.</text>
+<text x="50" y="62" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#0f1b2d">Payback on automating batching and conveying</text>
+<rect x="50" y="80" width="110" height="5" fill="#f2b705"/>
+<rect x="50" y="195" width="272" height="130" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="186" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Extra equipment cost</text>
+<text x="186" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">automation minus manual</text>
+<rect x="352" y="195" width="272" height="130" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="489" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Wages saved</text>
+<text x="489" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">workers x wage x 12</text>
+<rect x="655" y="195" width="272" height="130" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="791" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Error and waste</text>
+<text x="791" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">tighter weighing</text>
+<rect x="958" y="195" width="272" height="130" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="1094" y="254" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Extra running cost</text>
+<text x="1094" y="278" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">technician, spares, power</text>
+<line x1="322" y1="260" x2="350" y2="260" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="625" y1="260" x2="653" y2="260" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="928" y1="260" x2="956" y2="260" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<rect x="980" y="455" width="280" height="130" rx="14" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="1120" y="514" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Net yearly savings</text>
+<text x="1120" y="538" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">savings minus running cost</text>
+<rect x="670" y="455" width="280" height="130" rx="14" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="810" y="514" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Payback in years</text>
+<text x="810" y="538" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">extra cost / net savings</text>
+<rect x="360" y="455" width="280" height="130" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="500" y="514" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Stress test</text>
+<text x="500" y="538" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">volume -20%, wages +5/8/12%</text>
+<line x1="980" y1="520" x2="952" y2="520" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="670" y1="520" x2="642" y2="520" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="1094" y1="325" x2="1120" y2="453" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<text x="50" y="690" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#4a5568">Fill in your own numbers. Rising wages grow the savings while equipment cost stays fixed.</text>
 </svg>

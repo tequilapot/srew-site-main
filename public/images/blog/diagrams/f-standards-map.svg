@@ -1,21 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 548" width="1280" height="548" role="img" aria-label="Map of BIS, ISO and pollution control requirements">
-<rect width="1280" height="548" fill="#f6f8fb"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Map of BIS, ISO and pollution control requirements">
+<rect width="1280" height="720" fill="#f6f8fb"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
-<text x="200" y="56" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#0f1b2d">Three kinds of rules for RMC and crushing plants in India</text>
-<rect x="200" y="70" width="90" height="5" fill="#f2b705"/>
-<rect x="200" y="251" width="269" height="96" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
-<text x="335" y="281" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Product: BIS codes</text>
-<text x="335" y="305" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">IS 4926, 456, 383, 10262</text>
-<text x="335" y="329" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">what you make</text>
-<rect x="505" y="251" width="269" height="96" rx="14" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="640" y="281" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Management: ISO</text>
-<text x="640" y="305" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">9001, 14001, 45001</text>
-<text x="640" y="329" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">how you run</text>
-<rect x="811" y="251" width="269" height="96" rx="14" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="945" y="281" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Environment: approvals</text>
-<text x="945" y="305" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">CTE, CTO, Air, Water, Noise</text>
-<text x="945" y="329" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">whether you may run</text>
-<line x1="469" y1="299" x2="503" y2="299" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<line x1="775" y1="299" x2="809" y2="299" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<text x="200" y="522" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#4a5568">Check current editions and your state board rules. SREW Projects is ISO 9001:2015 certified.</text>
+<text x="50" y="62" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#0f1b2d">Three kinds of rules for RMC and crushing plants in India</text>
+<rect x="50" y="80" width="110" height="5" fill="#f2b705"/>
+<rect x="50" y="325" width="280" height="130" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="190" y="372" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Product: BIS codes</text>
+<text x="190" y="396" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">IS 4926, 456, 383, 10262</text>
+<text x="190" y="420" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">what you make</text>
+<rect x="360" y="325" width="280" height="130" rx="14" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="500" y="372" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Management: ISO</text>
+<text x="500" y="396" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">9001, 14001, 45001</text>
+<text x="500" y="420" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">how you run</text>
+<rect x="670" y="325" width="280" height="130" rx="14" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="810" y="372" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ffffff">Environment: approvals</text>
+<text x="810" y="396" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">CTE, CTO, Air, Water, Noise</text>
+<text x="810" y="420" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">whether you may run</text>
+<line x1="330" y1="390" x2="358" y2="390" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="640" y1="390" x2="668" y2="390" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<text x="50" y="690" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#4a5568">Check current editions and your state board rules. SREW Projects is ISO 9001:2015 certified.</text>
 </svg>

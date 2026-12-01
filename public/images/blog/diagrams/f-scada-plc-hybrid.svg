@@ -1,22 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 548" width="1280" height="548" role="img" aria-label="Hybrid PLC and PC architecture for RMC batching control">
-<rect width="1280" height="548" fill="#f6f8fb"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 720" width="1280" height="720" role="img" aria-label="Hybrid PLC and PC architecture for RMC batching control">
+<rect width="1280" height="720" fill="#f6f8fb"/>
 <defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
-<text x="200" y="56" font-family="Arial,Helvetica,sans-serif" font-size="26" font-weight="700" fill="#0f1b2d">Hybrid RMC control: PLC for batching, PC for records</text>
-<rect x="200" y="70" width="90" height="5" fill="#f2b705"/>
-<rect x="200" y="156" width="269" height="96" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="335" y="198" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Field devices</text>
-<text x="335" y="222" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">load cells, gates, drives</text>
-<rect x="505" y="156" width="269" height="96" rx="14" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="640" y="198" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ffffff">PLC + touch panel</text>
-<text x="640" y="222" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">batching and safety</text>
-<rect x="811" y="156" width="269" height="96" rx="14" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.6"/>
-<text x="945" y="198" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">PC / SCADA</text>
-<text x="945" y="222" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">recipes, reports, database</text>
-<line x1="469" y1="204" x2="503" y2="204" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<line x1="775" y1="204" x2="809" y2="204" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<rect x="859" y="346" width="293" height="96" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
-<text x="1005" y="388" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Dispatch and billing</text>
-<text x="1005" y="412" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">remote view, secured</text>
-<line x1="945" y1="252" x2="1005" y2="344" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
-<text x="200" y="522" font-family="Arial,Helvetica,sans-serif" font-size="18" fill="#4a5568">If the PC stops, the PLC finishes the batch and stores data. Illustrative architecture.</text>
+<text x="50" y="62" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" fill="#0f1b2d">Hybrid RMC control: PLC for batching, PC for records</text>
+<rect x="50" y="80" width="110" height="5" fill="#f2b705"/>
+<rect x="50" y="325" width="272" height="130" rx="14" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="186" y="384" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Field devices</text>
+<text x="186" y="408" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">load cells, gates, drives</text>
+<rect x="352" y="325" width="272" height="130" rx="14" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="489" y="384" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#ffffff">PLC + touch panel</text>
+<text x="489" y="408" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#ffffff">batching and safety</text>
+<rect x="655" y="325" width="272" height="130" rx="14" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.6"/>
+<text x="791" y="384" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">PC / SCADA</text>
+<text x="791" y="408" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">recipes, reports, database</text>
+<rect x="958" y="325" width="272" height="130" rx="14" fill="#dbe8f7" stroke="#1f5fae" stroke-width="1.6"/>
+<text x="1094" y="384" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Dispatch and billing</text>
+<text x="1094" y="408" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="20" fill="#0f1b2d">remote view, secured</text>
+<line x1="322" y1="390" x2="350" y2="390" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="625" y1="390" x2="653" y2="390" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<line x1="928" y1="390" x2="956" y2="390" stroke="#1f5fae" stroke-width="3" marker-end="url(#a)"/>
+<text x="50" y="690" font-family="Arial,Helvetica,sans-serif" font-size="21" fill="#4a5568">If the PC stops, the PLC finishes the batch and stores data. Illustrative architecture.</text>
 </svg>

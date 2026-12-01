@@ -33,3 +33,27 @@ g('automation-payback','Payback on automating batching and conveying',
  [[(['Extra equipment cost','automation minus manual'],'l'),(['Wages saved','workers x wage x 12'],'b'),(['Error and waste','tighter weighing'],'b'),(['Extra running cost','technician, spares, power'],'l')],
   [(['Net yearly savings','savings minus running cost'],'a'),(['Payback in years','extra cost / net savings'],'d'),(['Stress test','volume -20%, wages +5/8/12%'],'l')]],
  note='Fill in your own numbers. Rising wages grow the savings while equipment cost stays fixed.',label='Payback calculation for automated batching and conveying')
+g('uptime-profit','From plant uptime to extra monthly profit',
+ [[(['Available hours','shift hours x days'],'l'),(['Hours lost','breakdowns and waits'],'b'),(['Uptime %','run hours / planned'],'a')],
+  [(['Extra run hours','after improvements'],'l'),(['x Tonnes per hour','x margin per tonne'],'b'),(['Extra monthly profit','compare with cost of fixes'],'d')]],
+ note='Fill in your own hours, throughput and margin. Illustrative method.',label='Method to turn higher plant uptime into extra monthly profit')
+g('silo-airflow-faults','Silo aeration troubleshooting: where cement flow stops',
+ [[(['Blower and filter','intake blocked, belts slipping'],'l'),(['Air line','leaks, wet air, closed valve'],'b'),(['Aeration pad','clogged or torn fabric'],'a')],
+  [(['Cement in the cone','packed, damp, bridged'],'d'),(['Outlet and screw','flow slows or stops'],'l'),(['Fix in order','blower, line, pad, cement'],'b')]],
+ note='Check the cheapest items first: filter, valves and leaks, then the pad. Illustrative flow.',label='Fault chain for low air pressure and cement blockages in a silo')
+g('rmc-30-vs-60','30 cu.m/hr vs 60 cu.m/hr RMC plant: what to compare',
+ [[(['Real output','rated x 0.65'],'l'),(['30 cu.m/hr plant','about 20 cu.m/hr real'],'b'),(['60 cu.m/hr plant','about 39 cu.m/hr real'],'b')],
+  [(['Land and power','ask the maker for both'],'l'),(['Fleet and silos','trucks decide output'],'a'),(['Daily profit','cu.m x margin per cu.m'],'d')]],
+ note='Ratings are nameplate values. Use your own margin and fleet size. Independent illustration.',label='Comparison points for 30 and 60 cu.m/hr RMC plants')
+g('tile-adhesive-line','Tile adhesive factory line: dry, grade, store, batch, mix',
+ [[(['Wet sand','covered stockpile'],'l'),(['Rotary dryer','below 0.5% moisture'],'b'),(['Screen','2 or 3 grades'],'a')],
+  [(['Multi-bin tower','one bin per grade'],'d'),(['Weigh and mix','sand, cement, additives'],'l'),(['Pack','bags or bulk'],'b')]],
+ note='Illustrative line for a worked example. SREW supplies dryers, silos, conveyors and structures.',label='Process line of a tile adhesive factory from wet sand to packing')
+g('plant-colour-codes','Safety colours, pipe colour codes and load markings',
+ [[(['Safety signs','IS 9457 colours and shapes'],'a'),(['Pipe colour codes','IS 2379 band and base colour'],'b'),(['Load markings','safe working load, bin fill'],'d')],
+  [(['Walkways and guards','yellow edges, fixed guards'],'l'),(['Flow arrows and labels','content and direction'],'l'),(['Audit monthly','replace faded signs'],'a')]],
+ note='Check the current standards for exact shades and layouts.',label='Overview of safety signage, pipe colour coding and load markings in a plant')
+g('remote-commissioning','Remote video commissioning: how a session runs',
+ [[(['Pre-check','photos, drawings, checklist'],'l'),(['Live video link','site engineer and expert'],'b'),(['Wearable camera','hands free, expert sees'],'a')],
+  [(['Guided tests','dry run, load, alarms'],'l'),(['Record and sign off','video and checklist'],'d'),(['Follow up','spares, training, review'],'b')]],
+ note='Remote support complements, and does not replace, site visits for major work.',label='Steps of a remote video commissioning session')
