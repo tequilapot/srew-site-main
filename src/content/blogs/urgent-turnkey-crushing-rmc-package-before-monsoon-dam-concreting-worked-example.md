@@ -5,8 +5,8 @@
  "h1": "Worked example: delivering an urgent turnkey crushing and RMC package before monsoon dam concreting",
  "lead": "Dam concreting often has a hard weather deadline. This worked example shows how a team might plan a fast supply of crushing plant, M-Sand and concrete plant, and where the schedule usually breaks.",
  "hero": {
-  "src": "/images/blog/erect2-800.webp",
-  "alt": "Crusher plant installation by SREW Projects at Singareni"
+  "src": "/images/blog/plant6-800.webp",
+  "alt": "200 TPH stone crusher plant equipment by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "rmc",

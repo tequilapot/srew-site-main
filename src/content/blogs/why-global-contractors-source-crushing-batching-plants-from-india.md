@@ -84,7 +84,7 @@ A buyer should compare packages on scope rather than on headline price. A typica
 
 For concrete and sand operations the same logic applies. SREW does not make RMC batching plants, but it supplies the [silos](/silo-storage-systems), screw conveyors and [belt conveyors](/belt-conveyor-manufacturer) around them, plus M-Sand plants that produce the fine aggregate.
 
-<figure><img src="/images/blog/delivery1-800.webp" alt="HSI crusher loaded for delivery from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A crusher plant being prepared for dispatch by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/delivery2-800.webp" alt="Vibrating screen dispatched from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A vibrating screen loaded for delivery by SREW Projects.</figcaption></figure>
 
 ## Questions to ask before you sign
 

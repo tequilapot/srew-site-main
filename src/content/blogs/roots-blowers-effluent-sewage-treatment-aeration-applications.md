@@ -5,8 +5,8 @@
  "h1": "Applications of roots blowers in effluent (ETP) and sewage (STP) treatment",
  "lead": "Biological treatment runs on air. Roots blowers supply most of it in small and mid-sized plants. This guide explains where they fit and what decides their size.",
  "hero": {
-  "src": "/images/blog/fab2-800.webp",
-  "alt": "Plate rolling machine at the SREW Projects fabrication works"
+  "src": "/images/blog/diagrams/f-aeration-blower-system.svg",
+  "alt": "Diagram of a roots blower, relief valve, air header and diffusers aerating an effluent or sewage tank"
  },
  "category": "Industry Applications",
  "keyword": "roots blower",

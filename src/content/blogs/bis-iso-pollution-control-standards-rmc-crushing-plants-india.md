@@ -5,8 +5,8 @@
  "h1": "Which BIS, ISO and pollution control standards matter for RMC and crushing plants in India",
  "lead": "Standards and approvals look like a maze until you sort them into three buckets: what the product must meet, how the company is managed and what the environment board expects.",
  "hero": {
-  "src": "/images/blog/plant3-800.webp",
-  "alt": "150 TPH crushing, screening and washing plant by SREW Projects"
+  "src": "/images/blog/diagrams/f-standards-map.svg",
+  "alt": "Diagram of the BIS, ISO and pollution control requirements for RMC and crushing plants"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plants",
@@ -106,7 +106,6 @@ Plants that produce dust, noise or wastewater need approval from the state pollu
 
 Local rules differ by state, and the board may issue its own guidelines for stone crushers, such as distances from habitation. Check the current rules for your site and zone.
 
-<figure><img src="/images/blog/plant3-800.webp" alt="150 TPH crushing, screening and washing plant by SREW Projects" width="800" height="450" loading="lazy" decoding="async" /><figcaption>A crushing plant. Dust control, water recycling and noise management are part of the approval conditions.</figcaption></figure>
 
 ## A practical compliance routine
 
@@ -121,3 +120,7 @@ The [urban plant noise and dust example](/blogs/acoustic-enclosures-dust-suppres
 ## Buying equipment that helps you comply
 
 Choose equipment that makes compliance easier. For [crushing plants](/stone-crusher-plant), that means covered conveyors, dust hoods at transfer points, and provision for water spray. For concrete and sand plants it means sealed [silos](/silo-storage-systems) with bag filters and a plant [control panel](/control-panel-automation) that can log filter and sprinkler operation. Ask suppliers to show these provisions in the quotation rather than adding them later.
+
+## How to use the three buckets
+
+When a new requirement turns up in a tender, a client letter or an inspector's note, place it in one of the buckets before you act. A request for test certificates on sand is a product matter and goes to the quality lab. A request for a safety management audit is a management system matter and goes to the safety lead. A notice about dust or discharge is an environmental matter and goes to whoever holds the consents. Sorting the request first stops the common mistake of asking the wrong person to fix it, and it keeps one owner for each family of documents, which makes renewals and audits much easier to run.

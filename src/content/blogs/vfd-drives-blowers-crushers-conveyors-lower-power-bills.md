@@ -23,10 +23,9 @@
   "Fit a VFD with proper cable, filter and cooling, or the savings disappear into faults."
  ],
  "relatedProducts": [
-  "silo-storage-systems",
-  "belt-conveyor-manufacturer",
   "control-panel-automation",
-  "stone-crusher-plant"
+  "belt-conveyor-manufacturer",
+  "grizzly-feeder-manufacturer"
  ],
  "relatedProjects": [
   "project-100-tph-stone-crusher",

@@ -5,8 +5,8 @@
  "h1": "Batch-to-batch concrete consistency and IS 4926 compliance in RMC plants",
  "lead": "Two truck loads of the same grade can behave very differently on site. Consistency is a discipline of weighing, moisture, calibration and records, and IS 4926 sets the framework.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/diagrams/f-rmc-consistency-loop.svg",
+  "alt": "Diagram of the control loop an RMC plant uses to keep batches consistent"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "rmc plants",
@@ -23,10 +23,9 @@
   "Keep batch printouts and test records together so an audit trail exists for every pour."
  ],
  "relatedProducts": [
+  "control-panel-automation",
   "silo-storage-systems",
-  "belt-conveyor-manufacturer",
-  "vsi-crusher-m-sand",
-  "control-panel-automation"
+  "belt-conveyor-manufacturer"
  ],
  "relatedProjects": [
   "project-hyderabad-recycling"

@@ -82,7 +82,7 @@ Start with the shell. Use insulated panels or a lined container, sealed doors wi
 
 A small fan draws outside air through filters into the cabin. This pushes air out of every small gap and keeps dust from coming in. It also provides fresh air for people, which matters because a sealed cabin with only recirculated air builds up carbon dioxide.
 
-<figure><img src="/images/blog/panel1-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A control panel board, the kind of equipment housed in a sealed, pressurised cabin.</figcaption></figure>
+<figure><img src="/images/blog/panel2-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW control panel board, the kind of equipment a sealed, pressurised cabin protects.</figcaption></figure>
 
 - Draw air from a clean point, away from dust sources and above ground level.
 - Use a coarse filter followed by a finer one.

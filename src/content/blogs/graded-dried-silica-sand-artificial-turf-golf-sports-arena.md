@@ -97,7 +97,7 @@ A processing line has five stages.
 4. **Screening.** A [vibrating screen](/vibrating-screen-manufacturer) splits the sand into fractions and removes oversize.
 5. **Storage and loading.** Dry silos or covered bays, then bagging or bulk loading.
 
-<figure><img src="/images/blog/dryer3-800.webp" alt="SREW Projects sand dryer for drying washed sand" width="800" height="450" loading="lazy" decoding="async" /><figcaption>A sand dryer used to dry washed sand before screening.</figcaption></figure>
+<figure><img src="/images/blog/diagrams/sand-dryer-flow.svg" alt="The processing line behind dry sand: wet feed, drying, dust collection, screening and storage." width="800" height="450" loading="lazy" decoding="async" /><figcaption>The processing line behind dry sand: wet feed, drying, dust collection, screening and storage.</figcaption></figure>
 
 SREW's rotary drum sand dryer for 5 to 20 TPH is published at ₹13,00,000 + GST, ex-works Hyderabad. Plant scope, fuel and dust collection are quoted per project.
 

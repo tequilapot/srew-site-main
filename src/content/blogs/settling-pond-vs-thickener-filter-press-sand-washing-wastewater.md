@@ -5,8 +5,8 @@
  "h1": "Settling pond vs thickener plus filter press for sand washing wastewater",
  "lead": "Every sand washing plant has to decide what happens to the muddy water. The two main answers are a pond and a thickener with a filter press. Each suits a different site.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine by SREW Projects"
+  "src": "/images/blog/diagrams/f-wash-water-options.svg",
+  "alt": "Diagram comparing settling ponds with thickener and filter press for sand washing wastewater"
  },
  "category": "Comparisons",
  "keyword": "hydrocyclone sand washing",

@@ -84,7 +84,7 @@ A tape measure and a phone camera are enough. If the old part is available, a pe
 
 SREW supplies wear and spare parts for crushers, screens, feeders and conveyors. The range includes jaw plates, toggle plates and cheek plates for [jaw crushers](/jaw-crusher-manufacturer), mantles, concaves and bowl liners for cone crushers, blow bars, anvils and rotor tips for [impact crushers](/hsi-crusher-manufacturer), screen meshes and deck panels for [vibrating screens](/vibrating-screen-manufacturer), and conveyor belts, rollers and bearings for [belt conveyors](/belt-conveyor-manufacturer).
 
-<figure><img src="/images/blog/liner1-800.webp" alt="Manganese steel crusher liner plates, SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Manganese steel crusher liner plates from SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/screw1-800.webp" alt="Cement screw conveyor fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A cement screw conveyor fabricated by SREW Projects.</figcaption></figure>
 
 ## Screw conveyor parts
 
