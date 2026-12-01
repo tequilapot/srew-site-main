@@ -5,8 +5,8 @@
  "h1": "Torque limiters, fluid couplings and shear pins: how heavy crusher drives are protected",
  "lead": "A crusher will meet uncrushable steel sooner or later. The drive protection you fit decides whether that costs you a pin or a shaft.",
  "hero": {
-  "src": "/images/blog/jaw3-800.webp",
-  "alt": "Primary jaw crusher set up at a plant by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-crusher-drive-protection.svg",
+  "alt": "Diagram: Protecting a heavy crusher drive from overload"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "crusher plant",

@@ -5,8 +5,8 @@
  "h1": "How to verify a genuine OEM plant manufacturer versus a broker on IndiaMART and Justdial",
  "lead": "Directories list manufacturers, dealers and brokers side by side, often with the same photographs. Ten minutes of checking before you pay an advance can save you months.",
  "hero": {
-  "src": "/images/blog/delivery2-800.webp",
-  "alt": "Vibrating screen dispatched from the SREW Projects works"
+  "src": "/images/blog/diagrams/hero/d-oem-vs-broker.svg",
+  "alt": "Diagram: Checking a manufacturer before you pay an advance"
  },
  "category": "Regional Guides",
  "keyword": "rmc plant manufacturer",

@@ -5,8 +5,8 @@
  "h1": "How to evaluate automated moisture compensation and batching software to cut labour in an RMC plant",
  "lead": "Automation is sold on labour savings, but most of the value is in consistent water-cement ratio. Here is a practical way to judge a system before you pay for it.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-moisture-compensation.svg",
+  "alt": "Diagram: How moisture compensation corrects every batch"
  },
  "category": "Buyer Guides",
  "keyword": "rmc",
@@ -114,7 +114,7 @@ Better stockpiles reduce what the sensor has to correct. A drained, covered sand
 
 ## Hardware matters as much as software
 
-A clever algorithm cannot fix sticky gates, sloppy load cells or an undersized [screw conveyor](/belt-conveyor-manufacturer) feeding cement. Check the load cell class, the mechanical stability of the scale hoppers and how the cement screw is metered. Our guide on [sand and aggregate storage](/blogs/rmc-batching-plant-size-guide) also explains why the aggregate supply often limits output before the mixer.
+A clever algorithm cannot fix sticky gates, sloppy load cells or an undersized [screw conveyor](/belt-conveyor-manufacturer) feeding cement. Check the load cell class, the mechanical stability of the scale hoppers and how the cement screw is metered. Our [RMC plant size guide](/blogs/rmc-batching-plant-size-guide) also explains why the aggregate supply often limits output before the mixer.
 
 ## The decision in one table
 

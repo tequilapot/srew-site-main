@@ -5,8 +5,8 @@
  "h1": "How rural road (PMGSY) contractors can use tractor-towable and skid-mounted RMC plants",
  "lead": "Rural road jobs are spread out, small in volume and far from a city plant. A small mobile batching plant can make sense, but only if the aggregates and the haul are planned first.",
  "hero": {
-  "src": "/images/blog/mob4-800.webp",
-  "alt": "Tyre mounted mobile crusher plant by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-rural-road-concrete.svg",
+  "alt": "Diagram: Concrete for scattered rural road sites"
  },
  "category": "Industry Applications",
  "keyword": "mobile concrete batching plant",

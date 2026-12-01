@@ -5,8 +5,8 @@
  "h1": "Energy audit tips to cut kWh consumption on existing crushing and screening circuits",
  "lead": "Power is often the second biggest cost after wear parts. You can find 5 to 15 percent of it without buying a single machine, if you measure first.",
  "hero": {
-  "src": "/images/blog/scr2-800.webp",
-  "alt": "Vibrating screen at a plant built by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-energy-audit-steps.svg",
+  "alt": "Diagram: Energy audit of a crushing and screening circuit"
  },
  "category": "Costs & ROI",
  "keyword": "vibrating screen for crushing plant",
