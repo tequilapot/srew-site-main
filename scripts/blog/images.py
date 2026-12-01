@@ -82,6 +82,8 @@ POOL = {
  'erect2': ('images/seo/crusher-plant-installation-singareni.png', 'Crusher plant installation by SREW Projects at Singareni'),
  'erect3': ('images/seo/crusher-plant-installation-odisha.jpg', 'Crusher plant installation by SREW Projects in Odisha'),
  'erect4': ('images/seo/crusher-plant-installation-west-bengal.jpg', 'Crusher plant installation by SREW Projects in West Bengal'),
+ 'roller1': ('images/real/roller-crusher-installation-srew-projects-800.webp', 'Roller crusher installation by SREW Projects'),
+ 'roller2': ('images/seo/roller-crusher-machine.webp', 'Double roll crusher made by SREW Projects'),
  'delivery1': ('images/real/hsi-impact-crusher-delivery-srew-projects-800.webp', 'HSI crusher loaded for delivery from the SREW Projects works'),
  'delivery2': ('images/real/vibrating-screen-delivery-srew-projects-800.webp', 'Vibrating screen dispatched from the SREW Projects works'),
 }
