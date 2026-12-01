@@ -110,4 +110,64 @@ make('rmc-concrete-supply', 'Where aggregate, sand and cement meet in a concrete
  'wa': (560, 80, 180, 60, 'Water + admixture|dosing', 'soft'), 't': (560, 340, 180, 56, 'Transit mixer', 'soft')},
  [('ag', 'aw', ''), ('aw', 'm', ''), ('si', 'sc', ''), ('sc', 'cw', ''), ('cw', 'm', ''), ('wa', 'm', ''), ('m', 't', '')],
  'Diagram: SREW Projects. SREW makes silos, screw conveyors and aggregate equipment; it does not manufacture batching plants or mixers.')
+
+make('roots-blower-lobes', 'Twin-lobe and tri-lobe roots blowers compared', {
+ 'a': (24, 80, 340, 60, 'Twin-lobe: 2 lobes per rotor, 4 pulses per turn', 'main'), 'b': (436, 80, 340, 60, 'Tri-lobe: 3 lobes per rotor, 6 pulses per turn', 'main'),
+ 'a1': (24, 190, 340, 56, 'Simpler, lower price, more pulsation and noise', 'soft'), 'b1': (436, 190, 340, 56, 'Smoother flow, quieter, often better efficiency', 'soft'),
+ 'a2': (24, 280, 340, 56, 'General duty, silo aeration, short lines', 'acc'), 'b2': (436, 280, 340, 56, 'Noise-sensitive sites, long lines, steady flow', 'acc'),
+ 'c': (200, 365, 400, 50, 'Both: silencer, filter, relief valve, check the duty point', 'soft')},
+ [('a', 'a1', ''), ('b', 'b1', ''), ('a1', 'a2', ''), ('b1', 'b2', '')], 'Diagram: SREW Projects. SREW does not manufacture roots blowers; they are bought-out items.')
+make('silica-sand-line', 'Silica sand line: wash, dry, screen and prove it', {
+ 'r': (24, 90, 130, 60, 'Raw sand|feed', 'soft'), 'w': (190, 90, 140, 60, 'Washer +|attrition', 'main'), 'h': (366, 90, 140, 60, 'Hydrocyclone|(silt out)', 'soft'),
+ 'd': (542, 90, 140, 60, 'Dewatering|screen', 'soft'), 'dr': (542, 220, 140, 60, 'Rotary dryer', 'main'), 'sc': (366, 220, 140, 60, 'Screen to|grading window', 'soft'),
+ 'si': (190, 220, 140, 60, 'Covered bin|or silo', 'soft'), 'q': (24, 340, 658, 56, 'Sampling plan, calibrated tests, batch records, traceable deliveries', 'acc')},
+ [('r', 'w', ''), ('w', 'h', ''), ('h', 'd', ''), ('d', 'dr', ''), ('dr', 'sc', ''), ('sc', 'si', ''), ('si', 'q', '')], 'Diagram: SREW Projects. Illustrative flow; real limits come from the buyer specification.')
+make('shift-handover', 'The shift handover loop', {
+ 'a': (24, 100, 170, 70, '1. Walk the plant|together', 'main'), 'b': (230, 100, 170, 70, '2. Write status, faults,|stock, safety', 'soft'),
+ 'c': (436, 100, 170, 70, '3. Brief the next|shift', 'soft'), 'd': (642, 100, 134, 70, '4. Both sign', 'acc'),
+ 'e': (230, 260, 376, 60, '5. Supervisor reviews sheets weekly, fixes repeats', 'soft')},
+ [('a', 'b', ''), ('b', 'c', ''), ('c', 'd', ''), ('d', 'e', ''), ('e', 'a', 'next day')], N)
+make('plant-interlock-sequence', 'Interlocked start and stop of a crushing plant', {
+ 'h': (24, 80, 150, 60, 'Start horn and|delay timer', 'acc'), 's': (210, 80, 160, 60, 'Start from discharge|end back to feed', 'main'), 'r': (406, 80, 160, 60, 'Plant running with|safety devices live', 'soft'),
+ 't': (602, 80, 174, 60, 'Trip: pull cord, overload,|zero speed, E-stop', 'soft'),
+ 'u': (406, 220, 160, 60, 'Upstream machines|stop at once', 'main'), 'dn': (602, 220, 174, 60, 'Downstream runs on|to clear', 'soft'),
+ 'l': (210, 220, 160, 60, 'Lock out at the|motor isolator', 'soft'), 'z': (210, 340, 356, 56, 'Test devices on a schedule and record it', 'acc')},
+ [('h', 's', ''), ('s', 'r', ''), ('r', 't', ''), ('t', 'u', ''), ('t', 'dn', ''), ('u', 'l', 'before work'), ('l', 'z', '')], 'Diagram: SREW Projects. General logic; follow Indian safety rules and your own risk assessment.')
+make('buy-lease-loan', 'Three ways to pay for a new plant', {
+ 'a': (24, 90, 220, 60, 'Outright purchase', 'main'), 'b': (290, 90, 220, 60, 'Equipment loan', 'main'), 'c': (556, 90, 220, 60, 'Lease', 'main'),
+ 'a1': (24, 190, 220, 56, 'Most cash out, lowest total cost', 'soft'), 'b1': (290, 190, 220, 56, 'Margin money, interest, collateral', 'soft'), 'c1': (556, 190, 220, 56, 'Low cash out, rent, may not own', 'soft'),
+ 't': (130, 300, 540, 60, 'Test each against a month with 30 percent less volume', 'acc')},
+ [('a', 'a1', ''), ('b', 'b1', ''), ('c', 'c1', ''), ('a1', 't', ''), ('b1', 't', ''), ('c1', 't', '')], 'Diagram: SREW Projects. General information, not financial advice.')
+make('dryer-airflow-modes', 'Concurrent and counter-current flow in a rotary dryer', {
+ 'c': (24, 80, 340, 50, 'Concurrent: gas and sand enter together', 'main'), 'c1': (24, 160, 340, 60, 'Hottest gas meets wettest sand.|Gentler on sand, less dust, higher final moisture', 'soft'),
+ 'k': (436, 80, 340, 50, 'Counter-current: gas enters at the discharge end', 'main'), 'k1': (436, 160, 340, 60, 'Hottest gas meets driest sand.|More efficient, drier, hotter and dustier', 'soft'),
+ 'u': (130, 290, 540, 60, 'Choose by target moisture, fines share and heat limit of the sand', 'acc')},
+ [('c', 'c1', ''), ('k', 'k1', ''), ('c1', 'u', ''), ('k1', 'u', '')], 'Diagram: SREW Projects. SREW makes a single drum rotary sand dryer, 5 to 20 TPH.')
+make('precast-batching-flow', 'Batching flow of a precast pipe and culvert plant', {
+ 'ag': (24, 90, 150, 60, 'Aggregate bins|+ weigh conveyor', 'soft'), 'ci': (24, 210, 150, 60, 'Cement silo|+ screw conveyor', 'main'), 'wa': (24, 330, 150, 56, 'Water + admixture', 'soft'),
+ 'm': (260, 190, 170, 80, 'PLC recipe|+ stiff-mix mixer', 'acc'), 'mo': (500, 90, 160, 60, 'Moulds, spinning|or vibrating', 'soft'), 'cu': (500, 210, 160, 60, 'Curing: steam,|spray, covers', 'soft'), 'y': (500, 330, 160, 56, 'Yard and dispatch', 'soft')},
+ [('ag', 'm', ''), ('ci', 'm', ''), ('wa', 'm', ''), ('m', 'mo', ''), ('mo', 'cu', ''), ('cu', 'y', '')], 'Diagram: SREW Projects. SREW makes the aggregate and silo side; it does not manufacture batching plants or precast machines.')
+make('blower-types-compare', 'Roots and centrifugal blowers: which duty fits', {
+ 'r': (24, 80, 340, 50, 'Roots: nearly constant volume', 'main'), 'r1': (24, 160, 340, 60, 'Pressure rises with line load.|Powder conveying, silo aeration', 'soft'),
+ 'c': (436, 80, 340, 50, 'Centrifugal: smooth, large flow', 'main'), 'c1': (436, 160, 340, 60, 'Flow falls as resistance rises.|Burner air, exhaust draft, dust filters', 'soft'),
+ 'u': (130, 290, 540, 60, 'Give flow, pressure, temperature and dust load; ask for the curve', 'acc')},
+ [('r', 'r1', ''), ('c', 'c1', ''), ('r1', 'u', ''), ('c1', 'u', '')], 'Diagram: SREW Projects. SREW does not manufacture blowers.')
+make('subsidy-checklist', 'Check support schemes and power tariff before you buy', {
+ 'a': (24, 90, 160, 60, '1. MSME|registration', 'soft'), 'b': (214, 90, 170, 60, '2. State industrial and|mining policy', 'soft'), 'c': (414, 90, 170, 60, '3. Capital, interest,|power support', 'main'),
+ 'd': (614, 90, 162, 60, '4. Read the|conditions', 'soft'), 'e': (214, 240, 170, 60, '5. Power tariff:|energy, demand, PF', 'acc'), 'f': (414, 240, 170, 60, '6. Project report,|quotations', 'soft'), 'g': (214, 340, 370, 56, '7. Confirm in writing with the issuing office', 'soft')},
+ [('a', 'b', ''), ('b', 'c', ''), ('c', 'd', ''), ('d', 'f', ''), ('e', 'f', ''), ('f', 'g', '')], 'Diagram: SREW Projects. No amounts quoted; schemes and tariffs change by state.')
+make('shift-scaling', 'What changes when a plant runs 24/7', {
+ 'a': (24, 90, 170, 60, 'Automate sequences|and logging', 'main'), 'b': (230, 90, 170, 60, 'Planned weekly|maintenance windows', 'main'), 'c': (436, 90, 170, 60, 'Stock and spares|buffers', 'main'),
+ 'd': (642, 90, 134, 60, 'Lighting and|safety', 'main'), 'e': (24, 240, 170, 60, 'Structured|shift handover', 'soft'), 'f': (230, 240, 170, 60, 'Fatigue-aware|rosters', 'soft'),
+ 'g': (436, 240, 170, 60, 'Remote monitoring', 'soft'), 'h': (642, 240, 134, 60, 'Cost per tonne|check', 'acc')},
+ [('a', 'e', ''), ('b', 'f', ''), ('c', 'g', ''), ('d', 'h', '')], N)
+make('power-protection-chain', 'Protecting a control cabin from surges and swings', {
+ 's': (24, 100, 130, 60, 'Incoming|supply', 'soft'), 'sp': (190, 100, 140, 60, 'Surge arrestor|(SPD)', 'acc'), 'st': (366, 100, 140, 60, 'Servo|stabilizer', 'main'), 'u': (542, 100, 120, 60, 'UPS', 'soft'), 'p': (690, 100, 86, 60, 'PLC|panel', 'main'),
+ 'e': (190, 250, 316, 60, 'Copper earth grid and earth bus', 'acc'), 'w': (190, 340, 316, 56, 'Shielded signals, separate power and signal cables', 'soft')},
+ [('s', 'sp', ''), ('sp', 'st', ''), ('st', 'u', ''), ('u', 'p', ''), ('e', 'sp', 'ties to'), ('w', 'e', '')], 'Diagram: SREW Projects. General guidance; have an electrical engineer design and test it.')
+make('aggregate-demand-chain', 'From town growth to local aggregate and sand supply', {
+ 'g': (24, 90, 150, 60, 'Town growth:|roads, housing', 'main'), 'c': (210, 90, 150, 60, 'Concrete, plaster,|sub-base', 'soft'), 'd': (396, 90, 150, 60, 'Aggregate and|sand demand', 'main'),
+ 'h': (582, 90, 194, 60, 'Haulage cost favours|nearby plants', 'acc'), 'p': (210, 240, 150, 60, 'Crusher + M-Sand|plant', 'soft'), 'v': (396, 240, 380, 60, 'Check: real projects, rock, consents, competitors', 'soft')},
+ [('g', 'c', ''), ('c', 'd', ''), ('d', 'h', ''), ('h', 'p', ''), ('p', 'v', '')], N)
+
 print('ok')
