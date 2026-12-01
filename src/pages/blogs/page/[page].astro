@@ -1,0 +1,11 @@
+---
+import BlogHub from '../../../components/BlogHub.astro';
+import { sortedBlogs, catList, PER_PAGE, pages } from '../../../lib/blogs';
+export async function getStaticPaths() {
+  const all = await sortedBlogs();
+  return Array.from({ length: pages(all.length) - 1 }, (_, i) => ({ params: { page: String(i + 2) } }));
+}
+const all = await sortedBlogs();
+const page = Number(Astro.params.page);
+---
+<BlogHub all={all} items={all.slice((page - 1) * PER_PAGE, page * PER_PAGE)} page={page} base="/blogs" cats={catList(all)} />

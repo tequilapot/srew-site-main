@@ -44,3 +44,24 @@ test('sitemap lists products and blogs, robots points to sitemap', { skip: !has 
   assert.match(sm, /\/blogs\/jaw-crusher-vs-cone-crusher</);
   assert.match(read('robots.txt'), /Sitemap: https:\/\/www\.srewprojects\.com\/sitemap\.xml/);
 });
+
+test('new program articles: FAQPage, Article, BreadcrumbList, takeaways, CTA, no em or en dashes', { skip: !has }, () => {
+  const ids = fs.readdirSync('src/content/blogs').filter((f) => /"topicNo"/.test(fs.readFileSync(`src/content/blogs/${f}`, 'utf8'))).map((f) => f.replace(/\.md$/, ''));
+  for (const id of ids) {
+    const html = read(`blogs/${id}.html`);
+    const t = types(html);
+    for (const need of ['Article', 'FAQPage', 'BreadcrumbList']) assert.ok(t.includes(need), `${id} missing ${need}`);
+    assert.match(html, /class="takeaways"/, `${id} takeaways`);
+    assert.match(html, /class="art-cta"/, `${id} cta`);
+    const main = html.split('<article>')[1]?.split('class="art-cta"')[0] || '';
+    assert.ok(!/[\u2014\u2013]/.test(main), `${id} has an em or en dash in the article body`);
+    assert.equal((html.match(/<h1[\s>]/g) || []).length, 1, `${id} h1 count`);
+  }
+});
+
+test('blog hub paginates and every article is in the sitemap', { skip: !has }, () => {
+  const n = fs.readdirSync('src/content/blogs').length;
+  const sm = read('sitemap.xml');
+  for (const f of fs.readdirSync('src/content/blogs')) assert.ok(sm.includes(`/blogs/${f.replace(/\.md$/, '')}<`), `${f} not in sitemap`);
+  if (n > 24) assert.ok(fs.existsSync('dist/blogs/page/2.html'), 'page 2 exists');
+});

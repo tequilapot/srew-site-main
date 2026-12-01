@@ -1,0 +1,14 @@
+---
+import BlogHub from '../../../../../components/BlogHub.astro';
+import { sortedBlogs, catList, PER_PAGE, pages } from '../../../../../lib/blogs';
+import { catSlug } from '../../../../../lib/cats';
+export async function getStaticPaths() {
+  const all = await sortedBlogs();
+  return catList(all).flatMap((c) => Array.from({ length: pages(c.count) - 1 }, (_, i) => ({ params: { cat: catSlug(c.name), page: String(i + 2) }, props: { name: c.name } })));
+}
+const { name } = Astro.props as { name: string };
+const all = await sortedBlogs();
+const items = all.filter((b) => b.data.category === name);
+const page = Number(Astro.params.page);
+---
+<BlogHub all={items} items={items.slice((page - 1) * PER_PAGE, page * PER_PAGE)} page={page} base={`/blogs/category/${catSlug(name)}`} name={name} cats={catList(all)} />

@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Typical C&D waste recycling flow">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Typical C&D waste recycling flow</text>
+<rect x="24" y="90" width="140" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="94.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Sorting yard</text>
+<text x="94.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">(remove wood, metal)</text>
+<rect x="200" y="90" width="140" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="270.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Grizzly feeder</text>
+<text x="270.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">(soil out)</text>
+<rect x="376" y="90" width="140" height="60" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="446.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Jaw / HSI</text>
+<text x="446.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">crusher</text>
+<rect x="552" y="90" width="140" height="60" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="622.0" y="116.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Magnet +</text>
+<text x="622.0" y="133.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">hand picking</text>
+<rect x="552" y="230" width="140" height="60" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="622.0" y="265.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Vibrating screen</text>
+<rect x="376" y="230" width="140" height="60" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="446.0" y="256.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Sand washing</text>
+<text x="446.0" y="273.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">(optional)</text>
+<rect x="200" y="350" width="492" height="56" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="446.0" y="366.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Recycled aggregate </text>
+<text x="446.0" y="383.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d"> recycled sand </text>
+<text x="446.0" y="400.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d"> fill material</text>
+<line x1="164" y1="120.0" x2="200" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="340" y1="120.0" x2="376" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="516" y1="120.0" x2="552" y2="120.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="622.0" y1="150" x2="622.0" y2="230" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="552" y1="260.0" x2="516" y2="260.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="538.0" y="254.0" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">fines</text>
+<line x1="552" y1="260.0" x2="692" y2="378.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="446.0" y1="290" x2="446.0" y2="350" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="432" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Simplified; final flow sheets depend on material tests and site layout.</text>
+</svg>
