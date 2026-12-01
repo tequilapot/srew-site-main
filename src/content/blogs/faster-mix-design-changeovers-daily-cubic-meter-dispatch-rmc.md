@@ -5,8 +5,8 @@
  "h1": "How faster mix design changeovers lift daily cubic meter dispatch on RMC plants",
  "lead": "A 60 cu.m/hr plant rarely delivers 60 cu.m in an hour. The lost minutes hide between batches, and mix changeovers are one of the largest leaks.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/diagrams/rmc-plant-flow.svg",
+  "alt": "Diagram of an RMC batching plant showing aggregate bins, cement silos, screw conveyor, mixer and transit mixer"
  },
  "category": "Costs & ROI",
  "keyword": "rmc plants",

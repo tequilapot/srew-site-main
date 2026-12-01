@@ -5,8 +5,8 @@
  "h1": "How high-rate thickeners and recessed filter presses achieve zero liquid discharge",
  "lead": "Zero liquid discharge sounds like a chemical plant idea. In a sand plant it is a water balance, a thickener and a filter press working in order.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
-  "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
+  "src": "/images/blog/diagrams/sand-washing-circuit.svg",
+  "alt": "Diagram of a sand washing circuit with hydrocyclone, dewatering screen and settling pond or thickener for water reuse"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "sand washing machine",

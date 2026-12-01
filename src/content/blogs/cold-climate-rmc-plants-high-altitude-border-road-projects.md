@@ -5,8 +5,8 @@
  "h1": "What a ruggedized cold-climate RMC plant needs on high-altitude road projects",
  "lead": "Road building in the Himalayas is seasonal and the weather is hostile. This is what a batching plant must do to keep producing good concrete below freezing.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/diagrams/rmc-plant-flow.svg",
+  "alt": "Diagram of an RMC batching plant showing aggregate bins, cement silos, screw conveyor, mixer and transit mixer"
  },
  "category": "Industry Applications",
  "keyword": "rmc plants",

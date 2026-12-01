@@ -353,6 +353,7 @@ p { margin: 0 0 1em; }
 .art-meta { display: flex; flex-wrap: wrap; gap: .4rem 1.25rem; font-size: .88rem; color: #b8c6dc; margin-top: 1.25rem; }
 .art-img { max-width: 980px; margin: 0 auto; padding: 0 var(--gut); transform: translateY(-1px); }
 .art-img img { width: 100%; aspect-ratio: 21/9; object-fit: cover; border-radius: 0 0 var(--r-lg) var(--r-lg); }
+.art-img img[src$=".svg"] { aspect-ratio: 16/9; object-fit: contain; background: #fff; border: 1px solid var(--line); border-top: 0; }
 .toc { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 1rem 1.2rem; }
 .toc p { font-weight: 750; color: var(--ink); margin: 0 0 .5rem; font-size: .9rem; text-transform: uppercase; letter-spacing: .08em; }
 .toc ol { margin: 0; padding-left: 1.1rem; display: grid; gap: .35rem; font-size: .92rem; }

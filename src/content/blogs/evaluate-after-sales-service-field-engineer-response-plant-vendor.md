@@ -5,8 +5,8 @@
  "h1": "Evaluating after-sales service and field engineer response times before you finalise a plant vendor",
  "lead": "A price list tells you what you pay once. Service tells you what every breakdown costs for the next ten years.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
-  "alt": "HSI crusher loaded for delivery from the SREW Projects works"
+  "src": "/images/blog/erect2-800.webp",
+  "alt": "Crusher plant installation by SREW Projects at Singareni"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plant",

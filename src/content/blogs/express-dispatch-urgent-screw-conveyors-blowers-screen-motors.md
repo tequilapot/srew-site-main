@@ -5,8 +5,8 @@
  "h1": "Express dispatch for urgent screw conveyors, roots blowers and vibrating screen motors",
  "lead": "When a plant is down, the first hour is spent on information. The supplier that gets the right details fastest dispatches fastest.",
  "hero": {
-  "src": "/images/blog/delivery2-800.webp",
-  "alt": "Vibrating screen dispatched from the SREW Projects works"
+  "src": "/images/blog/screw2-800.webp",
+  "alt": "Screw conveyor being manufactured at the SREW Projects works"
  },
  "category": "Regional Guides",
  "keyword": "roots blower",
