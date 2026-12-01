@@ -57,7 +57,7 @@
   }
  ],
  "published": "2026-12-02",
- "updated": "2026-12-02",
+ "updated": "2026-12-01",
  "isNew": true,
  "fit": "partial",
  "topicNo": 16,
