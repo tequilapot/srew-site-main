@@ -27,7 +27,7 @@ const PER_ID: Record<string, [string, string]> = {
   'conveyor-failures': [R('belt-conveyors-crusher-plant'), 'Belt conveyors at a crusher plant built by SREW Projects'],
   'crusher-maintenance-reduction-methods': [R('cone-crusher-at-site'), 'Cone crusher at a customer site, SREW Projects'],
   'factors-to-compare-before-buying-a-crusher-plant': [P('s250b'), 'Crushing and screening plant built by SREW Projects'],
-  'imported-vs-made-in-india-crushing-plants': [R('european-type-jaw-crusher'), 'European type jaw crusher made by SREW Projects in Hyderabad'],
+  'imported-vs-made-in-india-crushing-plants': [P('chassis'), 'Mobile crusher chassis fabricated by SREW Projects in Hyderabad'],
   'jaw-crusher-vs-cone-crusher': [R('hydraulic-cone-crusher'), 'Hydraulic cone crusher by SREW Projects'],
   'm-sand-plant-price-guide': [R('sand-washing-machine'), 'Sand washing machine by SREW Projects'],
   'mobile-crusher-vs-fixed-crusher': [P('m60a'), '60 TPH mobile crusher built by SREW Projects'],

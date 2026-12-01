@@ -9,6 +9,7 @@ import BlogCard from '../components/BlogCard.astro';
 import Faq from '../components/Faq.astro';
 import Videos from '../components/Videos.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import HomeImg from '../components/HomeImg.astro';
 import { SITE, CATEGORIES, CATEGORY_ORDER, abs } from '../lib/site';
 import companyFaqs from '../data/company-faqs.json';
 import videos from '../data/videos.json';
@@ -18,6 +19,16 @@ const projects = await getCollection('projects');
 const blogs = (await getCollection('blogs')).sort((a, b) => (b.data.published || '').localeCompare(a.data.published || ''));
 const byId = (ids: string[], list: any[]) => ids.map((id) => list.find((x) => x.id === id)).filter(Boolean);
 const featured = byId(['stone-crusher-plant', 'mobile-stone-crusher-plant', 'jaw-crusher-manufacturer', 'cone-crusher-manufacturer', 'vsi-crusher-m-sand', 'vibrating-screen-manufacturer', 'sand-washing-machine', 'pulverizer-machine'], products);
+// Home page uses the designed SREW renders from the previous site design; inner pages keep real photos.
+const FEATURED_RENDER: Record<string, string> = {
+  'stone-crusher-plant': 'stone-crusher-plant-render', 'mobile-stone-crusher-plant': 'mobile-crushing-plant', 'jaw-crusher-manufacturer': 'jaw-crusher',
+  'cone-crusher-manufacturer': 'cone-crusher', 'vsi-crusher-m-sand': 'vsi-crusher', 'vibrating-screen-manufacturer': 'vibrating-screen',
+  'sand-washing-machine': 'bucket-sand-washer', 'pulverizer-machine': 'pulverizer',
+};
+const CAT_RENDER: Record<string, string> = {
+  plants: 'plant-capacity', crushers: 'european-jaw-crusher', screens: 'vibrating-screen', sand: 'sand-washer',
+  'material-handling': 'belt-conveyor', recycling: 'glass-crusher', automation: 'control-panel', fabrication: 'ss-tank',
+};
 const featProjects = byId(['project-singareni', 'project-150-tph-crushing-plant', 'project-100-tph-cd-recycling', 'project-60-tph-mobile-crusher', 'project-mirchi-pulverizer', 'project-200-tph-stone-crusher'], projects);
 const counts = Object.fromEntries(CATEGORY_ORDER.map((k) => [k, products.filter((p) => p.data.category === k).length]));
 const clients = [
@@ -47,12 +58,8 @@ const lb = {
 };
 const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
-<Base title="Crushing & Screening Plant Manufacturer in Hyderabad | SREW Projects" description="SREW Projects designs, manufactures and installs stone crusher plants, mobile crushers, jaw, cone and VSI crushers, vibrating screens and sand washing plants. ISO 9001:2015, Hyderabad." path="" jsonld={[lb, faqLd]} preloadImage={{ src: '/images/hero/srew-mobile-crushing-unit-1400.webp', srcset: '/images/hero/srew-mobile-crushing-unit-480.webp 480w, /images/hero/srew-mobile-crushing-unit-800.webp 800w, /images/hero/srew-mobile-crushing-unit-1400.webp 1400w', sizes: '100vw' }}>
-  <section class="hero">
-    <picture>
-      <source type="image/avif" srcset="/images/hero/srew-mobile-crushing-unit-480.avif 480w, /images/hero/srew-mobile-crushing-unit-768.avif 768w, /images/hero/srew-mobile-crushing-unit-1200.avif 1200w" sizes="100vw" />
-      <img class="hero__bg" src="/images/hero/srew-mobile-crushing-unit-1400.webp" srcset="/images/hero/srew-mobile-crushing-unit-480.webp 480w, /images/hero/srew-mobile-crushing-unit-800.webp 800w, /images/hero/srew-mobile-crushing-unit-1400.webp 1400w" sizes="100vw" alt="SREW mobile crushing unit working on site" width="1400" height="933" fetchpriority="high" decoding="async" />
-    </picture>
+<Base title="Crushing & Screening Plant Manufacturer in Hyderabad | SREW Projects" description="SREW Projects designs, manufactures and installs stone crusher plants, mobile crushers, jaw, cone and VSI crushers, vibrating screens and sand washing plants. ISO 9001:2015, Hyderabad." path="" jsonld={[lb, faqLd]} preloadImage={{ src: '/images/home/hero-tire-mobile-crusher-1100.webp', srcset: '/images/home/hero-tire-mobile-crusher-640.webp 640w, /images/home/hero-tire-mobile-crusher-1100.webp 1100w', sizes: '(max-width: 760px) 92vw, 52vw' }}>
+  <section class="hero hero--render">
     <div class="wrap hero__in">
       <p class="eyebrow eyebrow--light">ISO 9001:2015 certified · Hyderabad, India</p>
       <h1>Crushing, screening and M-Sand plants, built to run.</h1>
@@ -61,6 +68,9 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
         <a class="btn btn--accent" href="/contact">Get a plant quote <Icon name="arrow" size={18} /></a>
         <a class="btn btn--line" href="/products">Explore equipment</a>
         <a class="btn btn--play" href="/videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch plant videos</a>
+      </div>
+      <div class="hero__art">
+        <HomeImg k="hero-tire-mobile-crusher" alt="SREW tyre mounted mobile crushing plant, 3D render" sizes="(max-width: 760px) 92vw, 52vw" eager high />
       </div>
     </div>
     <div class="hero__stats">
@@ -80,8 +90,8 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
       <SectionHead eyebrow="Equipment" title="Everything for a complete plant" text="From the feeder to the final stockpile: crushers, screens, sand washing, conveyors and controls engineered to work together." href="/products" cta="All products" />
       <div class="grid g4 keep2">
         {CATEGORY_ORDER.map((k, i) => (
-          <a class="cat" href={`/products#${k}`}>
-            <img src={CATEGORIES[k].image} alt="" width="600" height="450" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
+          <a class="cat cat--render" href={`/products#${k}`}>
+            <HomeImg k={CAT_RENDER[k]} alt="" cls="cat__art" eager={i < 4} />
             <span class="cat__n">{counts[k]} {counts[k] === 1 ? 'product' : 'products'}</span>
             <div class="cat__body"><h3>{CATEGORIES[k].label}</h3><p>{CATEGORIES[k].blurb}</p></div>
           </a>
@@ -105,7 +115,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
   <section class="sec">
     <div class="wrap">
       <SectionHead eyebrow="Most requested" title="Featured equipment" href="/products" cta="View full range" />
-      <div class="grid g4 keep2">{featured.map((p) => <ProductCard p={p} />)}</div>
+      <div class="grid g4 keep2">{featured.map((p) => <ProductCard p={p} render={FEATURED_RENDER[p.id]} />)}</div>
     </div>
   </section>
 
@@ -137,7 +147,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
         </ul>
         <a class="btn btn--ink" href="/industries">Explore industries</a>
       </div>
-      <div class="split__media"><img src="/images/real/cone-crusher-plant-srew-projects-800.webp" alt="SREW cone crusher plant at a customer site" width="800" height="600" loading="lazy" decoding="async" /></div>
+      <div class="split__media split__media--render"><HomeImg k="stone-crusher-plant-scene" alt="SREW stone crusher plant layout, 3D render" sizes="(max-width: 760px) 92vw, 46vw" /></div>
     </div>
   </section>
 
