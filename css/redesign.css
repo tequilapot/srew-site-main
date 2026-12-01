@@ -213,6 +213,35 @@ a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #ff
 .project-section{margin-bottom:0;padding-top:0}
 .project-section hr.my-5{margin:1.5rem 0}
 .project-card .project-image img,.project-card .project-image svg{width:100%;height:200px;object-fit:cover;display:block;background:#f4f7fb}
+
+/* Pair the full machine with its drive detail in the same card frame. */
+.project-photo-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-rows: minmax(0, 1fr);
+  gap: 2px;
+  background: #edf1f5;
+}
+.project-image.project-photo-pair {
+  height: 240px;
+}
+.project-photo-pair > picture {
+  display: block;
+  min-width: 0;
+  min-height: 0;
+}
+.project-card .project-photo-pair > picture > img,
+.project-entry-link .project-photo-pair > picture > img {
+  display: block;
+  width: 100%;
+  height: 100% !important;
+  object-fit: contain !important;
+  background: transparent;
+}
+.project-card:hover .project-photo-pair > picture > img {
+  transform: none;
+}
+
 .project-image-container img{width:100%;height:auto;max-height:520px;object-fit:contain;background:#f4f7fb}
 @media (max-width:420px){
   .srew-cookie-banner{left:8px;right:8px;bottom:8px;padding:8px 10px;max-width:none}

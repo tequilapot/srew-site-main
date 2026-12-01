@@ -1,0 +1,109 @@
+.workshop-gallery {
+  padding-block: clamp(1.75rem, 4vw, 3.25rem);
+}
+
+.workshop-gallery h2 {
+  font: 700 clamp(1.5rem, 3vw, 2rem) / 1.2 var(--ff-display, sans-serif);
+  color: var(--v2-navy);
+  margin-bottom: 1.25rem;
+}
+
+.workshop-list {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(.75rem, 2vw, 1.5rem);
+  margin: 0;
+  padding: 0;
+}
+
+.workshop-photo {
+  display: block;
+  overflow: hidden;
+  background: white;
+  border: 1px solid var(--v2-line);
+  border-radius: .75rem;
+  color: var(--v2-navy);
+  text-decoration: none;
+}
+
+.workshop-photo:is(:hover, :focus-visible) {
+  border-color: var(--v2-blue);
+  color: var(--v2-blue);
+}
+
+.workshop-frame {
+  position: relative;
+  display: grid;
+  grid-template: minmax(0, 1fr) / minmax(0, 1fr);
+  place-items: center;
+  aspect-ratio: 4 / 5;
+  background: #e8ecef;
+  overflow: hidden;
+  container-type: size;
+}
+
+.workshop-frame picture,
+.workshop-frame img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* This workshop photograph was captured sideways. Keep its full frame visible. */
+.workshop-frame--rotated img {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100cqh;
+  height: 100cqw;
+  max-width: none;
+  transform: translate(-50%, -50%) rotate(-90deg);
+}
+
+.workshop-caption, .viewer-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: .5rem;
+  padding: .8rem 1rem;
+  font-weight: 650;
+}
+
+.workshop-caption span { color: var(--v2-blue); }
+
+#workshop-viewer {
+  width: min(58rem, calc(100% - 1.5rem));
+  max-height: 96dvh;
+  padding: 0;
+  border: 0;
+  border-radius: .75rem;
+  color: var(--v2-navy);
+  background: white;
+}
+
+#workshop-viewer::backdrop { background: rgb(9 22 34 / 82%); }
+
+.viewer-toolbar button {
+  border: 1px solid var(--v2-line);
+  background: white;
+  border-radius: .5rem;
+  min-height: 44px;
+  padding: .5rem 1rem;
+}
+
+.viewer-frame {
+  width: 100%;
+  height: min(75vh, 52rem);
+  height: min(75dvh, 52rem);
+  aspect-ratio: auto;
+}
+
+@media (max-width: 991.98px) {
+  .workshop-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 575.98px) {
+  .workshop-caption { padding: .65rem .55rem; font-size: .875rem; }
+}
