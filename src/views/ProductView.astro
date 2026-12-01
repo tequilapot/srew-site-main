@@ -10,6 +10,8 @@ import ProductCard from '../components/ProductCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import BlogCard from '../components/BlogCard.astro';
 import SectionHead from '../components/SectionHead.astro';
+import HeroVideo from '../components/HeroVideo.astro';
+import hv from '../data/hero-video.json';
 import { render } from 'astro:content';
 import { SITE, CATEGORIES, abs } from '../lib/site';
 import { relatedForProduct, priceOf, capacityOf, type Product } from '../lib/graph';
@@ -51,6 +53,7 @@ if (priceNum > 0) {
 const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const webpageLd = { '@type': 'WebPage', url: abs(`/${entry.id}`), name: d.title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } };
 const videoLd = d.videos.map((v) => ({ '@type': 'VideoObject', name: v.title, description: v.desc || v.title, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, uploadDate: '2026-04-05' }));
+if (d.heroVideo && !d.videos.some((v) => v.id === hv.id)) videoLd.unshift({ '@type': 'VideoObject', name: hv.title, description: hv.desc, thumbnailUrl: [abs(`${hv.poster}-720.jpg`), `https://i.ytimg.com/vi/${hv.id}/oar2.jpg`], embedUrl: `https://www.youtube.com/embed/${hv.id}`, contentUrl: hv.url, uploadDate: '2026-04-05' });
 const sections = [
   ['overview', 'Overview'],
   ['specs', 'Details & specifications'],
@@ -61,7 +64,7 @@ const sections = [
   relBlogs.length ? ['guides', 'Guides'] : null,
 ].filter(Boolean) as string[][];
 ---
-<Base title={d.title} description={d.description} ogImage={d.ogImage || hero?.src} crumbs={crumbs.map((c) => ({ name: c.name, href: c.href }))} jsonld={[productLd, faqLd, webpageLd, ...videoLd]} preloadImage={hero ? { src: hero.src, srcset: hero.srcset, sizes: '(max-width: 760px) 100vw, 640px' } : undefined}>
+<Base title={d.title} description={d.description} ogImage={d.ogImage || hero?.src} crumbs={crumbs.map((c) => ({ name: c.name, href: c.href }))} jsonld={[productLd, faqLd, webpageLd, ...videoLd]} preloadImage={hero && !d.heroVideo ? { src: hero.src, srcset: hero.srcset, sizes: '(max-width: 760px) 100vw, 640px' } : undefined}>
   <section class="pd-hero">
     <div class="wrap pd-hero__in">
       <div>
@@ -73,10 +76,20 @@ const sections = [
         <div class="pd-hero__btns">
           <a class="btn btn--accent" href={`/contact?product=${encodeURIComponent(d.name)}`}>Get a quote</a>
           {d.downloads[0] ? <a class="btn btn--ghost" href={d.downloads[0].href} download><Icon name="download" size={18} /> Spec sheet</a> : <a class="btn btn--ghost" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>}
-          {d.videos.length > 0 && <a class="btn btn--play btn--play-dark" href="#videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</a>}
+          {d.heroVideo ? <button type="button" class="btn btn--play btn--play-dark" data-ytmodal={hv.id} data-title={hv.title}><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</button> : d.videos.length > 0 && <a class="btn btn--play btn--play-dark" href="#videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</a>}
         </div>
       </div>
-      {hero && (
+      {d.heroVideo ? (
+        <div class="pd-hero__media vstage">
+          <div class="vstage__card"><HeroVideo variant="panel" label="Watch on site" eager sizes="(max-width: 760px) 46vw, 260px" /></div>
+          <div class="vstage__txt">
+            <p class="vstage__k">SREW on site</p>
+            <p class="vstage__h">{hv.title}</p>
+            <p class="vstage__p">{hv.desc}</p>
+            <button type="button" class="btn btn--accent btn--sm" data-ytmodal={hv.id} data-title={hv.title}><Icon name="play" size={16} /> Play video</button>
+          </div>
+        </div>
+      ) : hero && (
         <div class="pd-hero__media">
           <img src={hero.src} srcset={hero.srcset || undefined} sizes="(max-width: 760px) 100vw, 640px" alt={hero.alt || d.name} width="1280" height="960" fetchpriority="high" decoding="async" />
         </div>

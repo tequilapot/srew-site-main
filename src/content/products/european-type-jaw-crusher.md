@@ -67,7 +67,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "50–150 TPH"
+   "value": "50-150 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -75,11 +75,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -125,5 +125,5 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>European type jaw crusher 30x18</td><td>Feed opening 30" x 18"; secondary crushing</td><td>50–100 TPH</td><td>₹13,50,000 + GST (₹15,93,000 incl. 18% GST)</td></tr>
-<tr><td>European type jaw crusher 36x24</td><td>Feed opening 36" x 24"; primary crushing</td><td>100–150 TPH</td><td>₹16,50,000 + GST (₹19,47,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>European type jaw crusher 30x18</td><td>Feed opening 30" x 18"; secondary crushing</td><td>50-100 TPH</td><td>₹13,50,000 + GST (₹15,93,000 incl. 18% GST)</td></tr>
+<tr><td>European type jaw crusher 36x24</td><td>Feed opening 36" x 24"; primary crushing</td><td>100-150 TPH</td><td>₹16,50,000 + GST (₹19,47,000 incl. 18% GST)</td></tr></tbody></table>

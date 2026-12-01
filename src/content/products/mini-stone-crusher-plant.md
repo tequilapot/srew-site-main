@@ -1,8 +1,9 @@
 ---
 {
- "title": "Mini Mobile Stone Crusher Plants 2–10 TPH | SREW Projects",
+ "heroVideo": true,
+ "title": "Mini Mobile Stone Crusher Plants 2-10 TPH | SREW Projects",
  "description": "Mini mobile crushing plants: 2, 5 and 10 TPH. Indicative prices ₹5.20 lakh, ₹6 lakh and ₹18.45 lakh + GST, ex-works Hyderabad. Final specifications require confirmation.",
- "h1": "Mini Mobile Stone Crusher Plants: 2–10 TPH",
+ "h1": "Mini Mobile Stone Crusher Plants: 2-10 TPH",
  "lead": "Compact mobile crushing options for smaller material-processing requirements. Choose a 2, 5 or 10 TPH configuration according to your material, feed size, required grading and site access. Capacities and prices are indicative; final equipment selection requires engineering confirmation.",
  "hero": {
   "src": "/images/seo/5-tph-mobile-jaw-crusher.jpg?v=navy-graphite-20261111",
@@ -17,7 +18,7 @@
   },
   {
    "q": "What capacities do you build?",
-   "a": "Mini mobile plants cover 2–10 TPH. Standard plants cover 20–250 TPH ."
+   "a": "Mini mobile plants cover 2-10 TPH. Standard plants cover 20-250 TPH."
   },
   {
    "q": "What is the price of a mobile stone crusher plant in India?",
@@ -42,7 +43,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "2–10 TPH"
+   "value": "2-10 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -50,11 +51,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -87,13 +88,13 @@
 <p>Prices + GST, ex-works Hyderabad.</p>
 
 <p><details><summary>What is the price of a mobile stone crusher plant in India?</summary><p>2 TPH: ₹5,20,000; 5 TPH: ₹6,00,000; 10 TPH: ₹18,45,000. All prices are indicative, + GST, ex-works Hyderabad.</p>
-</details><details><summary>What capacities do you build?</summary><p>Mini mobile plants cover 2–10 TPH. <a href="/stone-crusher-plant">Standard plants cover 20–250 TPH</a>.</p>
+</details><details><summary>What capacities do you build?</summary><p>Mini mobile plants cover 2-10 TPH. <a href="/stone-crusher-plant">Standard plants cover 20-250 TPH</a>.</p>
 </details><details><summary>How do I select a mini plant?</summary><p>Share material type, maximum feed size, required product sizes, power availability and project location. Our team will confirm the configuration and site requirements.</p>
 </details></p>
 <h2>Related equipment</h2>
 <ul>
 <li><a href="/stone-crusher-plant">Stone Crusher Plant</a></li>
-<li><a href="/crusher-plant-capacity">Crusher Plant 2–250 TPH</a></li>
+<li><a href="/crusher-plant-capacity">Crusher Plant 2-250 TPH</a></li>
 <li><a href="/jaw-crusher-manufacturer">Jaw Crusher</a></li>
 <li><a href="/cone-crusher-manufacturer">Cone Crusher</a></li></ul>
 <p><strong>See also:</strong> <a href="/project-2-tph-mobile-crusher">2 TPH mobile crusher</a></p>

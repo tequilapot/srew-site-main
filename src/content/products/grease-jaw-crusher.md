@@ -1,9 +1,9 @@
 ---
 {
  "title": "Grease Jaw Crusher | SREW Projects",
- "description": "Grease-lubricated jaw crushing for primary size reduction. Published range: 20–60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.",
+ "description": "Grease-lubricated jaw crushing for primary size reduction. Published range: 20-60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.",
  "h1": "Grease Jaw Crusher",
- "lead": "Grease-lubricated jaw crushing for primary size reduction. Published range: 20–60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.",
+ "lead": "Grease-lubricated jaw crushing for primary size reduction. Published range: 20-60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.",
  "hero": {
   "src": "/images/real/grease-jaw-crusher-srew-projects.webp",
   "alt": "Grease-lubricated jaw crusher lifted into position at the SREW Projects yard",
@@ -53,7 +53,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "20–60 TPH"
+   "value": "20-60 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -61,11 +61,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -100,7 +100,7 @@
 ---
 
 <h2>Overview</h2>
-<p>Grease-lubricated jaw crushing for primary size reduction. Published range: 20–60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.</p>
+<p>Grease-lubricated jaw crushing for primary size reduction. Published range: 20-60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.</p>
 <ul>
 <li><strong>High Efficiency</strong> Optimized throughput</li>
 <li><strong>Durable</strong> Heavy-duty wear parts</li>
@@ -111,4 +111,4 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>Grease type jaw crusher 24x15</td><td>Single toggle, grease lubricated; 40 HP motor. Confirm jaw opening and feed size in the final drawing.</td><td>20–60 TPH</td><td>₹8,50,000 + GST (₹10,03,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>Grease type jaw crusher 24x15</td><td>Single toggle, grease lubricated; 40 HP motor. Confirm jaw opening and feed size in the final drawing.</td><td>20-60 TPH</td><td>₹8,50,000 + GST (₹10,03,000 incl. 18% GST)</td></tr></tbody></table>

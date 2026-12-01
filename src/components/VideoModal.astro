@@ -1,0 +1,9 @@
+---
+import Icon from './Icon.astro';
+---
+<dialog class="ytm" data-ytm aria-label="Video player">
+  <div class="ytm__box">
+    <button type="button" class="ytm__x" data-ytm-close aria-label="Close video"><Icon name="close" size={22} /></button>
+    <div class="ytm__player" data-ytm-player></div>
+  </div>
+</dialog>

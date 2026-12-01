@@ -49,11 +49,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -101,4 +101,4 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>Surge hopper for crusher plant</td><td>Conical, mild steel, 4 mm wall; structure mounted; bottom discharge</td><td>20–100 t storage</td><td>₹2,50,000 + GST (₹2,95,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>Surge hopper for crusher plant</td><td>Conical, mild steel, 4 mm wall; structure mounted; bottom discharge</td><td>20-100 t storage</td><td>₹2,50,000 + GST (₹2,95,000 incl. 18% GST)</td></tr></tbody></table>

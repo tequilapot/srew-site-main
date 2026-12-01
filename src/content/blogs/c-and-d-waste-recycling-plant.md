@@ -38,7 +38,7 @@
   },
   {
    "q": "What capacity C&D plants has SREW built?",
-   "a": "Our projects include a 100 TPH C&D crushing, screening and processing plant, and a Hyderabad C&D line with a sand dryer at 40–50 TPH."
+   "a": "Our projects include a 100 TPH C&D crushing, screening and processing plant, and a Hyderabad C&D line with a sand dryer at 40-50 TPH."
   }
  ],
  "published": "2026-12-01",

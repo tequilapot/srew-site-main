@@ -29,6 +29,8 @@ export const SITE = {
   hours: 'Mon to Sat, 9:00 to 18:00 IST',
   logo: '/images/logo.png',
   defaultOg: '/images/hero/srew-mobile-crushing-unit-1400.webp',
+  // Countries outside India where SREW has delivered (owner-confirmed list; do not extend without confirmation).
+  exportCountries: ['Madagascar', 'Kenya', 'Uganda'],
   areaServed: ['Telangana', 'Andhra Pradesh', 'Maharashtra', 'Karnataka', 'Tamil Nadu', 'Odisha', 'West Bengal'],
   sameAs: [
     'https://www.facebook.com/profile.php?id=100070029793724',

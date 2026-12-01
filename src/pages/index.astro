@@ -10,6 +10,8 @@ import Faq from '../components/Faq.astro';
 import Videos from '../components/Videos.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import HomeImg from '../components/HomeImg.astro';
+import HeroVideo from '../components/HeroVideo.astro';
+import Exports from '../components/Exports.astro';
 import { SITE, CATEGORIES, CATEGORY_ORDER, abs } from '../lib/site';
 import companyFaqs from '../data/company-faqs.json';
 import videos from '../data/videos.json';
@@ -30,6 +32,13 @@ const CAT_RENDER: Record<string, string> = {
   'material-handling': 'belt-conveyor', recycling: 'glass-crusher', automation: 'control-panel', fabrication: 'ss-tank',
 };
 const featProjects = byId(['project-singareni', 'project-150-tph-crushing-plant', 'project-100-tph-cd-recycling', 'project-60-tph-mobile-crusher', 'project-mirchi-pulverizer', 'project-200-tph-stone-crusher'], projects);
+// 'Plants we have delivered' cards reuse the capacity photos from /crusher-plant-capacity where a capacity matches.
+const DELIVERED_IMG: Record<string, { src: string; alt: string; pos?: string }> = {
+  'project-singareni': { src: '/images/seo/250-tph-stone-crusher-plant-site.jpg', alt: '250 TPH stone crusher plant and aggregate stockpiles at a SREW Projects site' },
+  'project-150-tph-crushing-plant': { src: '/images/seo/150-tph-crusher-plant-hsi-installation.webp', alt: '150 TPH crusher plant with HSI crusher installation by SREW Projects' },
+  'project-100-tph-cd-recycling': { src: '/images/seo/100-tph-stone-crusher-plant-hyderabad.webp', alt: '100 TPH crushing plant by SREW Projects, Hyderabad', pos: '50% 60%' },
+  'project-200-tph-stone-crusher': { src: '/images/seo/200-tph-stone-crusher-plant-site.jpg', alt: '200 TPH stone crusher plant installation by SREW Projects' },
+};
 const counts = Object.fromEntries(CATEGORY_ORDER.map((k) => [k, products.filter((p) => p.data.category === k).length]));
 const clients = [
   ['ncc-urban-infrastructure-logo.png', 'NCC Urban Infrastructure'], ['balaji-crushing-screening-logo.png', 'Balaji Crushing & Screening'],
@@ -52,7 +61,7 @@ const lb = {
   geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
   hasMap: SITE.mapUrl,
   openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '18:00' }],
-  areaServed: SITE.areaServed.map((a) => ({ '@type': 'State', name: a })).concat([{ '@type': 'Country', name: 'India' } as any]),
+  areaServed: SITE.areaServed.map((a) => ({ '@type': 'State', name: a })).concat([{ '@type': 'Country', name: 'India' } as any], SITE.exportCountries.map((c) => ({ '@type': 'Country', name: c }) as any)),
   parentOrganization: { '@id': SITE.url + '/#organization' },
   hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Crushing, screening and sand processing equipment', itemListElement: CATEGORY_ORDER.map((k) => ({ '@type': 'OfferCatalog', name: CATEGORIES[k].label, url: abs(`/products#${k}`) })) },
 };
@@ -71,15 +80,16 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
       </div>
       <div class="hero__art">
         <HomeImg k="hero-tire-mobile-crusher" alt="SREW tyre mounted mobile crushing plant, 3D render" sizes="(max-width: 760px) 92vw, 52vw" eager high />
+        <div class="hero__video"><HeroVideo variant="float" label="Watch on site" eager sizes="(max-width: 760px) 30vw, 200px" /></div>
       </div>
     </div>
     <div class="hero__stats">
       <div class="wrap">
         <ul>
-          <li><strong>20–250 TPH</strong><span>Standard plant capacity</span></li>
-          <li><strong>2–10 TPH</strong><span>Mini mobile plants</span></li>
-          <li><strong>6–30 days</strong><span>Dispatch from order</span></li>
-          <li><strong>6–12 months</strong><span>Warranty, by product</span></li>
+          <li><strong>20-250 TPH</strong><span>Standard plant capacity</span></li>
+          <li><strong>2-10 TPH</strong><span>Mini mobile plants</span></li>
+          <li><strong>6-30 days</strong><span>Dispatch from order</span></li>
+          <li><strong>6-12 months</strong><span>Warranty, by product</span></li>
         </ul>
       </div>
     </div>
@@ -122,9 +132,11 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
   <section class="sec sec--mist">
     <div class="wrap">
       <SectionHead eyebrow="Projects" title="Plants we have delivered" text="Stone crushing, M-Sand, mobile crushing, C&D recycling and pulverizing lines across India." href="/projects" cta="All projects" />
-      <div class="grid g3">{featProjects.map((p) => <ProjectCard p={p} />)}</div>
+      <div class="grid g3">{featProjects.map((p) => <ProjectCard p={p} img={DELIVERED_IMG[p.id]} />)}</div>
     </div>
   </section>
+
+  <Exports />
 
   <section class="sec">
     <div class="wrap">

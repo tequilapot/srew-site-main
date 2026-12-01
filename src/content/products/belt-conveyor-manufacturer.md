@@ -61,11 +61,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -114,5 +114,5 @@
 <tr><th>Model</th><th>Belt Width</th><th>Construction</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>SREW-BC650</td><td>650 mm</td><td>Complete conveyor: structure, drive, idlers, pulleys</td><td>₹28,000 per metre + GST (₹33,040 per metre incl. 18% GST)</td></tr>
 <tr><td>SREW-BC800</td><td>800 mm</td><td>Complete conveyor: structure, drive, idlers, pulleys</td><td>₹28,000 per metre + GST (₹33,040 per metre incl. 18% GST)</td></tr>
-<tr><td>Screw conveyor</td><td>200–600 mm dia</td><td>Screw conveyor for sand, cement and minerals</td><td>from ₹75,000 (10 ft) + GST (₹88,500 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>Screw conveyor</td><td>200-600 mm dia</td><td>Screw conveyor for sand, cement and minerals</td><td>from ₹75,000 (10 ft) + GST (₹88,500 incl. 18% GST)</td></tr></tbody></table>
 <p><strong>Price:</strong> Belt conveyor: ₹28,000 per metre + GST (₹33,040 per metre incl. 18% GST) · Screw conveyor: from ₹75,000 (10 ft) + GST (₹88,500 incl. 18% GST) (ex-works Hyderabad).</p>

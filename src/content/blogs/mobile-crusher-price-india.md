@@ -6,7 +6,7 @@
  "lead": "Mobile crushers let you crush where the rock or debris is. Here are our published prices by type and capacity, and what changes the final figure.",
  "category": "Commercial Guides",
  "keyword": "mobile crusher price in india",
- "answer": "SREW Projects publishes mobile crusher prices from ₹5,20,000 + GST for a 2 TPH mini mobile plant, ₹60,00,000 + GST for a 50–100 TPH tyre-mounted plant, up to ₹1,35,00,000 + GST for a 150–250 TPH modular mobile plant, all ex-works Hyderabad. The final price depends on capacity, crushing stages, screen decks and chassis type.",
+ "answer": "SREW Projects publishes mobile crusher prices from ₹5,20,000 + GST for a 2 TPH mini mobile plant, ₹60,00,000 + GST for a 50-100 TPH tyre-mounted plant, up to ₹1,35,00,000 + GST for a 150-250 TPH modular mobile plant, all ex-works Hyderabad. The final price depends on capacity, crushing stages, screen decks and chassis type.",
  "relatedProducts": [
   "mobile-stone-crusher-plant",
   "mini-stone-crusher-plant",
@@ -54,7 +54,7 @@ A **mobile crusher** mounts the crusher, screen and conveyors on a chassis or sk
 
 All prices are + GST, ex-works Hyderabad.
 
-### Mini mobile plants (2–10 TPH)
+### Mini mobile plants (2-10 TPH)
 
 | Model | Configuration | Price |
 |---|---|---|
@@ -64,17 +64,17 @@ All prices are + GST, ex-works Hyderabad.
 
 See the [mini stone crusher plant](/mini-stone-crusher-plant) page and our [2 TPH mobile crusher project](/project-2-tph-mobile-crusher).
 
-### Mobile crushing plants (50–250 TPH)
+### Mobile crushing plants (50-250 TPH)
 
 | Model | Capacity | Configuration | Price |
 |---|---|---|---|
-| Mobile cone crusher plant | 50–150 TPH | Cone + screen (secondary) | ₹38,50,000 + GST |
+| Mobile cone crusher plant | 50-150 TPH | Cone + screen (secondary) | ₹38,50,000 + GST |
 | Wheel-mounted mobile crusher plant | 50 TPH | Jaw (500 x 300 mm opening) + screen | ₹56,00,000 + GST |
-| [Tyre mobile crusher](/tire-mobile-crusher) | 50–100 TPH | Jaw + 2–3 deck screen | ₹60,00,000 + GST |
+| [Tyre mobile crusher](/tire-mobile-crusher) | 50-100 TPH | Jaw + 2-3 deck screen | ₹60,00,000 + GST |
 | Mobile jaw crusher plant | 100 TPH | Jaw 30x18 + screen | ₹65,00,000 + GST |
 | Mobile stone crusher plant | 200 TPH | Jaw + cone + 3-deck screen | ₹1,20,00,000 + GST |
 | Mobile crushing plant | 250 TPH | Jaw + cone + screen on 2 chassis | ₹1,30,00,000 + GST |
-| [Modular mobile crusher](/modular-mobile-crusher) | 150–250 TPH | Jaw + cone/VSI + screens on skids | ₹1,35,00,000 + GST |
+| [Modular mobile crusher](/modular-mobile-crusher) | 150-250 TPH | Jaw + cone/VSI + screens on skids | ₹1,35,00,000 + GST |
 
 Full details are on the [mobile stone crusher plant](/mobile-stone-crusher-plant) page.
 

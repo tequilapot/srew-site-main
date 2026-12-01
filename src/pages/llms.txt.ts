@@ -10,7 +10,7 @@ export const GET: APIRoute = async () => {
   const out = [
     `# ${SITE.name} (${SITE.legalName})`,
     '',
-    `> ${SITE.description} Designs, manufactures, installs and commissions stone crusher plants, mobile crushers, crushers, vibrating screens, sand washing and material handling equipment. Standard plants 20–250 TPH; mini mobile plants 2–10 TPH.`,
+    `> ${SITE.description} Designs, manufactures, installs and commissions stone crusher plants, mobile crushers, crushers, vibrating screens, sand washing and material handling equipment. Standard plants 20-250 TPH; mini mobile plants 2-10 TPH.`,
     '',
     `Contact: ${SITE.phoneDisplay} · ${SITE.email} (also ${SITE.email2}) · ${SITE.addressLine}. Hours: ${SITE.hours}.`,
     '',

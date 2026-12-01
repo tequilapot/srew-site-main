@@ -78,7 +78,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "20–150 TPH"
+   "value": "20-150 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -86,11 +86,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -137,6 +137,6 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Feed Opening</th><th>Max Feed (mm)</th><th>Capacity (TPH)</th><th>Motor</th></tr></thead><tbody>
-<tr><td>SREW-J2415</td><td>24" x 15"</td><td>~340</td><td>20–60</td><td>30 kW / 40 HP</td></tr>
-<tr><td>SREW-J3624</td><td>36" x 24"</td><td>~500</td><td>80–150</td><td>55–60 kW / 75–80 HP</td></tr></tbody></table>
+<tr><td>SREW-J2415</td><td>24" x 15"</td><td>~340</td><td>20-60</td><td>30 kW / 40 HP</td></tr>
+<tr><td>SREW-J3624</td><td>36" x 24"</td><td>~500</td><td>80-150</td><td>55-60 kW / 75-80 HP</td></tr></tbody></table>
 <p><strong>Price:</strong> Stone jaw crusher 20x10: ₹7,56,000 + GST (₹8,92,080 incl. 18% GST) · Grease type jaw crusher 24x15: ₹8,50,000 + GST (₹10,03,000 incl. 18% GST) · Jaw crusher 30x20: ₹12,50,000 + GST (₹14,75,000 incl. 18% GST) · European type jaw crusher 30x18: ₹13,50,000 + GST (₹15,93,000 incl. 18% GST) · European type jaw crusher 36x24: ₹16,50,000 + GST (₹19,47,000 incl. 18% GST) · Double toggle jaw crusher 36x24 / 42x30: ₹35,00,000 + GST (₹41,30,000 incl. 18% GST) (ex-works Hyderabad).</p>

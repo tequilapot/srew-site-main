@@ -19,6 +19,8 @@ const shared = {
   gallery: z.array(image).optional().default([]),
   legacyLinks: z.array(z.string()).optional().default([]),
   tags: z.array(z.string()).optional().default([]),
+  // Show the SREW YouTube Short (src/data/hero-video.json) as the hero media.
+  heroVideo: z.boolean().optional().default(false),
 };
 
 const products = defineCollection({

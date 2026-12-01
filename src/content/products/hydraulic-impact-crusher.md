@@ -1,9 +1,9 @@
 ---
 {
  "title": "Hydraulic Impact Crusher | SREW Projects",
- "description": "Impact crushing with hydraulic housing opening for maintenance access. Published range: 50–75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.",
+ "description": "Impact crushing with hydraulic housing opening for maintenance access. Published range: 50-75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.",
  "h1": "Hydraulic Impact Crusher",
- "lead": "Impact crushing with hydraulic housing opening for maintenance access. Published range: 50–75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.",
+ "lead": "Impact crushing with hydraulic housing opening for maintenance access. Published range: 50-75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.",
  "hero": {
   "src": "/images/seo/hydraulic-impact-crusher.webp",
   "alt": "Hydraulic impact crusher manufactured by SREW Projects",
@@ -57,7 +57,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "50–75 TPH"
+   "value": "50-75 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -65,11 +65,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -104,7 +104,7 @@
 ---
 
 <h2>Overview</h2>
-<p>Impact crushing with hydraulic housing opening for maintenance access. Published range: 50–75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.</p>
+<p>Impact crushing with hydraulic housing opening for maintenance access. Published range: 50-75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.</p>
 <ul>
 <li><strong>High Efficiency</strong> Optimized throughput</li>
 <li><strong>Durable</strong> Heavy-duty wear parts</li>
@@ -115,4 +115,4 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>Hydraulic impact crusher</td><td>Impact crusher with hydraulic housing opening; rated 60 TPH</td><td>50–75 TPH</td><td>₹10,50,000 + GST (₹12,39,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>Hydraulic impact crusher</td><td>Impact crusher with hydraulic housing opening; rated 60 TPH</td><td>50-75 TPH</td><td>₹10,50,000 + GST (₹12,39,000 incl. 18% GST)</td></tr></tbody></table>

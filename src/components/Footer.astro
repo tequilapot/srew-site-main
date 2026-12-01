@@ -19,6 +19,17 @@ const year = new Date().getFullYear();
       <div class="ftr__brand">
         <img src="/images/logo-white.webp" alt="SREW Projects" width="140" height="55" loading="lazy" />
         <p>{SITE.legalName}. {SITE.description}</p>
+        <div class="ftr__creds">
+          <picture class="ftr__badge">
+            <source type="image/avif" srcset="/images/badges/made-in-india-192.avif 1x, /images/badges/made-in-india-384.avif 2x" />
+            <source type="image/webp" srcset="/images/badges/made-in-india-192.webp 1x, /images/badges/made-in-india-384.webp 2x" />
+            <img src="/images/badges/made-in-india-192.png" alt="Made in India" width="112" height="112" loading="lazy" decoding="async" />
+          </picture>
+          <div class="ftr__iso">
+            <span class="ftr__iso-ic"><Icon name="shield" size={22} /></span>
+            <span><strong>ISO 9001:2015</strong><small>Certified manufacturer</small></span>
+          </div>
+        </div>
         <ul class="ftr__contact">
           <li><Icon name="pin" size={16} /> <a href={SITE.mapUrl} target="_blank" rel="noopener">{SITE.addressLine}</a></li>
           <li><Icon name="phone" size={16} /> <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a> · <a href={SITE.phone2Href}>{SITE.phone2Display}</a></li>

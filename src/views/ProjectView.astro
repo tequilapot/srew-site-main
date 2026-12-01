@@ -34,7 +34,7 @@ const ld = {
     <div class="layout">
       <div>
         {d.placeholder && <p class="notice">Confirmed details for this reference are shared on request. Contact our team for the equipment scope, capacity and operating status.</p>}
-        {d.hero && <figure class="block"><img src={d.hero.src} srcset={d.hero.srcset || undefined} sizes="(max-width: 1024px) 100vw, 820px" alt={d.hero.alt || d.name} width="1280" height="960" style="border-radius:8px;width:100%;" decoding="async" /><figcaption class="muted" style="font-size:.88rem;margin-top:.5rem">{d.hero.alt}</figcaption></figure>}
+        {d.hero && <figure class="block pfig"><img src={d.hero.src} srcset={d.hero.srcset || undefined} sizes="(max-width: 1024px) 100vw, 820px" alt={d.hero.alt || d.name} width="1280" height="800" decoding="async" /><figcaption>{d.hero.alt}</figcaption></figure>}
         <div class="block prose"><Content /></div>
         {used.length > 0 && (
           <div class="block">

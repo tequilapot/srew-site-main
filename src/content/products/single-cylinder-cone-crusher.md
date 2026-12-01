@@ -47,7 +47,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "50–100 TPH"
+   "value": "50-100 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -55,11 +55,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -105,4 +105,4 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>Single cylinder hydraulic cone crusher</td><td>Hydraulic setting adjustment and cavity clearing; secondary crushing</td><td>50–100 TPH</td><td>₹16,50,000 + GST (₹19,47,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>Single cylinder hydraulic cone crusher</td><td>Hydraulic setting adjustment and cavity clearing; secondary crushing</td><td>50-100 TPH</td><td>₹16,50,000 + GST (₹19,47,000 incl. 18% GST)</td></tr></tbody></table>

@@ -87,15 +87,11 @@
 <p>SS tanks and process equipmentSS commercial kitchen equipmentSS dryers, coaters and pharma equipmentSS material handling and storage</p>
 <h2>SS chemical and storage tanks</h2>
 <p>Vertical and horizontal SS tanks from 800 litres to 12,000 litres and above, with manholes, nozzles, legs or saddles to your drawing.</p>
-<figure><img alt="12,000 L SS Chemical Storage Tank fabricated by SREW Projects, Hyderabad" decoding="async" loading="lazy" src="/images/seo/ss-chemical-storage-tank-12000l.webp"/><figcaption>12,000 L SS Chemical Storage Tank fabricated by SREW Projects, Hyderabad</figcaption></figure>
-<h3>12,000 L SS Chemical Storage Tank</h3>
-<p>Horizontal stainless steel tank for bulk chemical, water or process liquid storage.</p>
-<figure><img alt="1,000 L SS Chemical Tank fabricated by SREW Projects, Hyderabad" decoding="async" loading="lazy" src="/images/seo/ss-chemical-storage-tank-1000l.webp"/><figcaption>1,000 L SS Chemical Tank fabricated by SREW Projects, Hyderabad</figcaption></figure>
-<h3>1,000 L SS Chemical Tank</h3>
-<p>Vertical SS tank on legs with conical bottom outlet for easy draining.</p>
-<figure><img alt="800 L SS Chemical Tank fabricated by SREW Projects, Hyderabad" decoding="async" loading="lazy" src="/images/seo/ss-chemical-storage-tank-800l.webp"/><figcaption>800 L SS Chemical Tank fabricated by SREW Projects, Hyderabad</figcaption></figure>
-<h3>800 L SS Chemical Tank</h3>
-<p>Compact SS process tank with side vessel, built to your nozzle layout.</p>
+<div class="item-grid">
+<div class="item-card"><figure><img alt="12,000 L SS Chemical Storage Tank fabricated by SREW Projects, Hyderabad" decoding="async" loading="lazy" src="/images/seo/ss-chemical-storage-tank-12000l.webp"/><figcaption>12,000 L SS Chemical Storage Tank fabricated by SREW Projects, Hyderabad</figcaption></figure><h3>12,000 L SS Chemical Storage Tank</h3><p>Horizontal stainless steel tank for bulk chemical, water or process liquid storage.</p></div>
+<div class="item-card"><figure><img alt="1,000 L SS Chemical Tank fabricated by SREW Projects, Hyderabad" decoding="async" loading="lazy" src="/images/seo/ss-chemical-storage-tank-1000l.webp"/><figcaption>1,000 L SS Chemical Tank fabricated by SREW Projects, Hyderabad</figcaption></figure><h3>1,000 L SS Chemical Tank</h3><p>Vertical SS tank on legs with conical bottom outlet for easy draining.</p></div>
+<div class="item-card"><figure><img alt="800 L SS Chemical Tank fabricated by SREW Projects, Hyderabad" decoding="async" loading="lazy" src="/images/seo/ss-chemical-storage-tank-800l.webp"/><figcaption>800 L SS Chemical Tank fabricated by SREW Projects, Hyderabad</figcaption></figure><h3>800 L SS Chemical Tank</h3><p>Compact SS process tank with side vessel, built to your nozzle layout.</p></div>
+</div>
 <h3>Tank prices</h3>
 <table><thead>
 <tr><th>Item</th><th>Specification</th><th>Indicative starting price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
@@ -105,39 +101,19 @@
 <p>Indicative starting prices + GST (18%), ex-works Hyderabad. The final price depends on grade, thickness, size and quantity and is confirmed in your quotation.</p>
 <h2>SS commercial kitchen equipment</h2>
 <p>Equipment for hotels, canteens, hostels and industrial kitchens, fabricated to your kitchen layout.</p>
-<figure><img alt="SS Burner Range - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-burner-range.webp"/><figcaption>SS Burner Range - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Burner Range</h3>
-<p>Heavy-duty multi-burner cooking range for hotels and canteens.</p>
-<figure><img alt="SS Steam Cooking Range - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-steam-cooking-range.webp"/><figcaption>SS Steam Cooking Range - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Steam Cooking Range</h3>
-<p>Steam generator with rice, sambar and vegetable vessels for bulk cooking.</p>
-<figure><img alt="SS Steam Idli Cooker - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-steam-idli-cooker.webp"/><figcaption>SS Steam Idli Cooker - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Steam Idli Cooker</h3>
-<p>Steam-operated idli cooker for high-volume breakfast production.</p>
-<figure><img alt="SS Dosa Plate - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dosa-plate.webp"/><figcaption>SS Dosa Plate - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Dosa Plate</h3>
-<p>Gas-fired dosa plate with thick griddle and SS body.</p>
-<figure><img alt="SS Service Counter - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-service-counter.webp"/><figcaption>SS Service Counter - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Service Counter</h3>
-<p>Hot food service counter with bain-marie wells and sneeze guard.</p>
-<figure><img alt="SS Service Trolley - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-service-trolley.webp"/><figcaption>SS Service Trolley - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Service Trolley</h3>
-<p>Two-vessel food service trolley on castor wheels.</p>
-<figure><img alt="SS Sink Table - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-sink-table.webp"/><figcaption>SS Sink Table - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Sink Table</h3>
-<p>Double-bowl sink table with drain board and under-shelf.</p>
-<figure><img alt="SS Dirty Dish Landing Table - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dirty-dish-landing-table.webp"/><figcaption>SS Dirty Dish Landing Table - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Dirty Dish Landing Table</h3>
-<p>Dish landing table with scrap hole for the wash area.</p>
-<figure><img alt="SS Dining Table - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dining-table.webp"/><figcaption>SS Dining Table - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Dining Table</h3>
-<p>Canteen dining table with attached stools.</p>
-<figure><img alt="SS Dustbin - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dustbin.webp"/><figcaption>SS Dustbin - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>SS Dustbin</h3>
-<p>Stainless steel swing-lid dustbin for kitchens and public areas.</p>
-<figure><img alt="Commercial Kitchen Installation - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-commercial-kitchen-installation.webp"/><figcaption>Commercial Kitchen Installation - stainless steel fabrication by SREW Projects</figcaption></figure>
-<h3>Commercial Kitchen Installation</h3>
-<p>Complete SS kitchen layout, fabrication and installation.</p>
+<div class="item-grid">
+<div class="item-card"><figure><img alt="SS Burner Range - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-burner-range.webp"/><figcaption>SS Burner Range - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Burner Range</h3><p>Heavy-duty multi-burner cooking range for hotels and canteens.</p></div>
+<div class="item-card"><figure><img alt="SS Steam Cooking Range - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-steam-cooking-range.webp"/><figcaption>SS Steam Cooking Range - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Steam Cooking Range</h3><p>Steam generator with rice, sambar and vegetable vessels for bulk cooking.</p></div>
+<div class="item-card"><figure><img alt="SS Steam Idli Cooker - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-steam-idli-cooker.webp"/><figcaption>SS Steam Idli Cooker - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Steam Idli Cooker</h3><p>Steam-operated idli cooker for high-volume breakfast production.</p></div>
+<div class="item-card"><figure><img alt="SS Dosa Plate - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dosa-plate.webp"/><figcaption>SS Dosa Plate - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Dosa Plate</h3><p>Gas-fired dosa plate with thick griddle and SS body.</p></div>
+<div class="item-card"><figure><img alt="SS Service Counter - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-service-counter.webp"/><figcaption>SS Service Counter - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Service Counter</h3><p>Hot food service counter with bain-marie wells and sneeze guard.</p></div>
+<div class="item-card"><figure><img alt="SS Service Trolley - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-service-trolley.webp"/><figcaption>SS Service Trolley - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Service Trolley</h3><p>Two-vessel food service trolley on castor wheels.</p></div>
+<div class="item-card"><figure><img alt="SS Sink Table - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-sink-table.webp"/><figcaption>SS Sink Table - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Sink Table</h3><p>Double-bowl sink table with drain board and under-shelf.</p></div>
+<div class="item-card"><figure><img alt="SS Dirty Dish Landing Table - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dirty-dish-landing-table.webp"/><figcaption>SS Dirty Dish Landing Table - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Dirty Dish Landing Table</h3><p>Dish landing table with scrap hole for the wash area.</p></div>
+<div class="item-card"><figure><img alt="SS Dining Table - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dining-table.webp"/><figcaption>SS Dining Table - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Dining Table</h3><p>Canteen dining table with attached stools.</p></div>
+<div class="item-card"><figure><img alt="SS Dustbin - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-dustbin.webp"/><figcaption>SS Dustbin - stainless steel fabrication by SREW Projects</figcaption></figure><h3>SS Dustbin</h3><p>Stainless steel swing-lid dustbin for kitchens and public areas.</p></div>
+<div class="item-card"><figure><img alt="Commercial Kitchen Installation - stainless steel fabrication by SREW Projects" decoding="async" loading="lazy" src="/images/ss/ss-commercial-kitchen-installation.webp"/><figcaption>Commercial Kitchen Installation - stainless steel fabrication by SREW Projects</figcaption></figure><h3>Commercial Kitchen Installation</h3><p>Complete SS kitchen layout, fabrication and installation.</p></div>
+</div>
 <h3>Kitchen equipment prices</h3>
 <table><thead>
 <tr><th>Item</th><th>Specification</th><th>Indicative starting price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
@@ -157,7 +133,7 @@
 <table><thead>
 <tr><th>Service</th><th>Scope</th><th>Indicative starting price (+ GST)</th></tr></thead><tbody>
 <tr><td>Prefabricated MS shed: fabrication and erection</td><td>Mild steel, heavy plate, colour-coated roofing sheet</td><td>From ₹195 per sq ft + GST (₹230.10 per sq ft incl. 18% GST)</td></tr>
-<tr><td>Industrial shed with crane provision</td><td>Space frame or hybrid structure, galvalume / GI roofing, 50–80 ft clear span, crane-ready; area 10,000 sq ft and above</td><td>From ₹380 per sq ft + GST (₹448.40 per sq ft incl. 18% GST)</td></tr>
+<tr><td>Industrial shed with crane provision</td><td>Space frame or hybrid structure, galvalume / GI roofing, 50-80 ft clear span, crane-ready; area 10,000 sq ft and above</td><td>From ₹380 per sq ft + GST (₹448.40 per sq ft incl. 18% GST)</td></tr>
 <tr><td>Structural steel fabrication: conveyor frames, support structures, hoppers</td><td>MS conveyor frames and gantries, support structures, conical hoppers</td><td>Price on request (by weight and drawing)</td></tr></tbody></table>
 <p>Indicative starting prices + GST (18%), ex-works Hyderabad. The final price depends on grade, thickness, size and quantity and is confirmed in your quotation.</p>
 <h2>Inside our fabrication works</h2>

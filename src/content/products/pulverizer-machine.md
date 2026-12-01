@@ -13,7 +13,7 @@
  "faqs": [
   {
    "q": "What is the price of a pulverizing plant?",
-   "a": "Starting from ₹7,50,000 + GST, ex-works Hyderabad, for a complete 1–5 TPH MS plant."
+   "a": "Starting from ₹7,50,000 + GST, ex-works Hyderabad, for a complete 1-5 TPH MS plant."
   },
   {
    "q": "Which materials can be pulverised?",
@@ -38,7 +38,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "1–5 TPH"
+   "value": "1-5 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -46,11 +46,11 @@
   },
   {
    "label": "Warranty",
-   "value": "6–12 months, by product"
+   "value": "6-12 months, by product"
   },
   {
    "label": "Dispatch",
-   "value": "6–30 days from order"
+   "value": "6-30 days from order"
   },
   {
    "label": "Quality",
@@ -75,13 +75,13 @@
 <h2>Pulverizer Machine models, specifications and prices</h2>
 <table><thead>
 <tr><th>Model</th><th>Capacity</th><th>Configuration</th><th>Price (INR, + GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td>MS pulverizing plant</td><td>1–5 TPH</td><td>100–325 mesh, 30–60 HP mill, cyclone + bag filter</td><td>Starting from ₹7,50,000 + GST<br/>(₹8,85,000 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>MS pulverizing plant</td><td>1-5 TPH</td><td>100-325 mesh, 30-60 HP mill, cyclone + bag filter</td><td>Starting from ₹7,50,000 + GST<br/>(₹8,85,000 incl. 18% GST)</td></tr></tbody></table>
 <p>Prices + GST, ex-works Hyderabad.</p>
 <h2>Pulverizer Machine gallery</h2>
 <figure><img alt="Pulverizer Machine by SREW Projects Hyderabad, dust collector crusher plant" decoding="async" loading="lazy" src="/images/seo/dust-collector-crusher-plant.webp"/><figcaption>Pulverizer Machine by SREW Projects Hyderabad, dust collector crusher plant</figcaption></figure>
 
 <p><details><summary>Which materials can be pulverised?</summary><p>Limestone, dolomite, calcite, gypsum, quartz, coal and similar non-metallic minerals.</p>
-</details><details><summary>What is the price of a pulverizing plant?</summary><p>Starting from ₹7,50,000 + GST (₹8,85,000 incl. 18% GST), ex-works Hyderabad, for a complete 1–5 TPH MS plant.</p>
+</details><details><summary>What is the price of a pulverizing plant?</summary><p>Starting from ₹7,50,000 + GST (₹8,85,000 incl. 18% GST), ex-works Hyderabad, for a complete 1-5 TPH MS plant.</p>
 </details></p>
 <h2>Related equipment</h2>
 <ul>
