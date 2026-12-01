@@ -5,8 +5,8 @@
  "h1": "Cold-weather concrete and plant care: hot water boilers and line anti-freeze tips",
  "lead": "Cold does two things to a concrete plant. It slows the concrete, and it freezes anything that holds water. A winter routine addresses both.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/diagrams/g-winter-plant.svg",
+  "alt": "Diagram of cold-weather plant care: boiler, buffer tank, blending valve and mixer, with covered aggregate and lagged lines"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "concrete batching plant",

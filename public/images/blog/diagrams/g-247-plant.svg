@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" role="img" aria-label="Round-the-clock plant: duty-rated drives plus a maintenance plan">
+<rect width="1050" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1b2d">Round-the-clock plant: duty-rated drives plus a maintenance plan</text>
+<rect x="24" y="92" width="220" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="134.0" y="126.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Roots blower</text>
+<text x="134.0" y="143.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">plus standby unit</text>
+<rect x="290" y="92" width="220" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="400.0" y="126.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Cement silo</text>
+<text x="400.0" y="143.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">aeration + roof filter</text>
+<rect x="556" y="92" width="220" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="666.0" y="126.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Screw conveyor</text>
+<text x="666.0" y="143.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">S1 motor, spare drive</text>
+<rect x="822" y="92" width="204" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="924.0" y="126.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Mixer</text>
+<text x="924.0" y="143.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">replaceable liners</text>
+<rect x="24" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="174.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Weekly planned stop</text>
+<text x="174.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">filters, grease, fasteners</text>
+<rect x="375" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="525.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Spares on the shelf</text>
+<text x="525.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">belts, idlers, liners, seals</text>
+<rect x="726" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="876.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Night crew sheet</text>
+<text x="876.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">stop steps and call list</text>
+<line x1="244" y1="130.0" x2="290" y2="130.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="510" y1="130.0" x2="556" y2="130.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="776" y1="130.0" x2="822" y2="130.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="174.0" y1="272" x2="400.0" y2="168" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="525.0" y1="272" x2="666.0" y2="168" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="876.0" y1="272" x2="924.0" y2="168" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="434" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. SREW makes the silo and conveyors; blowers and mixers are bought-out items.</text>
+</svg>

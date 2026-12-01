@@ -5,8 +5,8 @@
  "h1": "Expandable modular crushing line vs fixed-capacity plant for growing quarry operators",
  "lead": "A new quarry rarely knows its final output. Buying a plant for year five on day one ties up cash, while buying too small forces a rebuild. Modular design offers a middle path.",
  "hero": {
-  "src": "/images/blog/plant2-800.webp",
-  "alt": "250 TPH crushing and screening plant by SREW Projects"
+  "src": "/images/blog/diagrams/g-modular-stages.svg",
+  "alt": "Diagram of four stages of an expandable crushing line with the items to reserve from day one"
  },
  "category": "Comparisons",
  "keyword": "stone quarry",

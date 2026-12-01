@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" role="img" aria-label="Motor duty types and what a 24/7 plant should check">
+<rect width="1050" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1b2d">Motor duty types and what a 24/7 plant should check</text>
+<rect x="24" y="84" width="314" height="110" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="181.0" y="127.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#ffffff">S1 continuous</text>
+<text x="181.0" y="144.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">rated load for as long as needed</text>
+<text x="181.0" y="161.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">crushers, blowers, conveyors</text>
+<rect x="368" y="84" width="314" height="110" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="525.0" y="127.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">S3 intermittent</text>
+<text x="525.0" y="144.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">repeated load and rest cycles</text>
+<text x="525.0" y="161.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">hoists, some feeders</text>
+<rect x="712" y="84" width="314" height="110" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="869.0" y="127.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">S6 continuous with</text>
+<text x="869.0" y="144.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">intermittent load</text>
+<text x="869.0" y="161.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">cycled drives</text>
+<rect x="24" y="282" width="314" height="84" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="181.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Derate for</text>
+<text x="181.0" y="337.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">hot room, altitude, dust on frame</text>
+<rect x="368" y="282" width="314" height="84" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="525.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Protect with</text>
+<text x="525.0" y="337.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">thermistors, overload, phase-fail relay</text>
+<rect x="712" y="282" width="314" height="84" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="869.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Start smart</text>
+<text x="869.0" y="337.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">soft starter or VFD for heavy loads</text>
+<text x="24" y="434" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Read the duty code on the nameplate, not only the kW.</text>
+</svg>

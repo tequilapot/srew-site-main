@@ -5,8 +5,8 @@
  "h1": "Solving rural 3-phase voltage drops with soft starters and synchronized DG load sharing",
  "lead": "A crusher in a village at the end of a long line can trip every time the jaw crusher starts. This worked example shows how to diagnose and fix the problem in steps.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/blog/diagrams/g-voltage-dip.svg",
+  "alt": "Diagram of the order of fixes for voltage dips at a weak rural supply"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "stone crusher plant",

@@ -5,8 +5,8 @@
  "h1": "Five smart ways infrastructure contractors finance new RMC and crushing plant fleets",
  "lead": "A plant is a big cheque, and the way it is funded decides how much risk you carry in the first two years. Here are five routes contractors actually use, with the questions to ask each lender.",
  "hero": {
-  "src": "/images/blog/plant7-800.webp",
-  "alt": "Full view of a 150 TPH stone crusher plant by SREW Projects"
+  "src": "/images/blog/plant4-800.webp",
+  "alt": "150 TPH crushing plant built by SREW Projects"
  },
  "category": "Costs & ROI",
  "keyword": "rmc plant cost",

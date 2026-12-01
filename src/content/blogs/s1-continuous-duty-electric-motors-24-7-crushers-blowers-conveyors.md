@@ -5,8 +5,8 @@
  "h1": "Understanding S1 continuous duty electric motors for 24/7 crushers, blowers and conveyors",
  "lead": "A motor nameplate carries a duty code that few buyers read. On a plant that runs all night it is one of the most important lines on the plate.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/blog/diagrams/g-motor-duty.svg",
+  "alt": "Diagram comparing S1, S3 and S6 motor duty types with derating, protection and starting advice for 24/7 plants"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "belt conveyor motor",

@@ -5,8 +5,8 @@
  "h1": "Choosing blowers, conveyors and mixers for 24/7 infrastructure project shifts",
  "lead": "A plant that runs 24 hours a day has no quiet window for repairs. Equipment choices are really maintenance choices.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
-  "alt": "Belt conveyors at a crusher plant built by SREW Projects"
+  "src": "/images/blog/diagrams/g-247-plant.svg",
+  "alt": "Diagram of a round-the-clock plant: blower with standby, cement silo, screw conveyor and mixer, with weekly stops, spares and a night crew sheet"
  },
  "category": "Buyer Guides",
  "keyword": "belt conveyor",

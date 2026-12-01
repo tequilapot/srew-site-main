@@ -5,8 +5,8 @@
  "h1": "Emergency breakdown protocol: what to do when an RMC plant stops with concrete inside the mixer",
  "lead": "When power fails or a motor trips with a full mixer, the clock starts. Cement does not wait for the electrician. A written protocol turns panic into a sequence.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/diagrams/g-mixer-emergency.svg",
+  "alt": "Six-step sequence for an RMC plant that stops with concrete in the mixer, from isolation to logging the cause"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "rmc concrete plant",

@@ -5,8 +5,8 @@
  "h1": "Choosing low-noise, enclosed crushing and RMC plants for urban infrastructure zones",
  "lead": "Plants inside or beside a city get complaints first and permits second. Noise and dust are design decisions, and the cheapest time to make them is before the first drawing.",
  "hero": {
-  "src": "/images/blog/plant9-800.webp",
-  "alt": "Crushing plant structure built by SREW Projects"
+  "src": "/images/blog/diagrams/g-urban-noise-dust.svg",
+  "alt": "Diagram of a low-noise, low-dust crushing plant with enclosed crusher, covered screen and belt, chute liners, noise bund and closed silo"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plants",

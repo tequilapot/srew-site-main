@@ -5,8 +5,8 @@
  "h1": "How smart city and urban infrastructure projects enforce dust-free, enclosed RMC and crushing units",
  "lead": "Urban clients no longer accept dust as a normal by-product. Contract clauses, inspections and public complaints push plants to enclose, suppress and monitor.",
  "hero": {
-  "src": "/images/blog/cd2-800.webp",
-  "alt": "Construction and demolition waste recycling plant by SREW Projects"
+  "src": "/images/blog/diagrams/g-dust-plan.svg",
+  "alt": "Diagram of six dust control points on an urban plant tied together by a written dust management plan"
  },
  "category": "Industry Applications",
  "keyword": "rmc plant",

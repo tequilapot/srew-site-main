@@ -5,8 +5,8 @@
  "h1": "How acoustic enclosures and silencers reduce roots blower noise below 75 dB",
  "lead": "A roots blower is one of the loudest items in a cement handling plant. Noise control uses the same four tools every time: silencers, enclosures, isolation and distance.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/diagrams/g-blower-noise.svg",
+  "alt": "Diagram of a roots blower air path with inlet and outlet silencers, acoustic hood, flexible joint and anti-vibration mounts"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "roots blower",

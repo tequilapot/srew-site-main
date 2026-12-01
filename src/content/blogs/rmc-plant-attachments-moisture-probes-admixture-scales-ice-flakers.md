@@ -5,8 +5,8 @@
  "h1": "RMC plant add-ons that raise output: moisture probes, admixture scales and ice flakers",
  "lead": "Most RMC plants are bought with a base specification and upgraded later. These three attachments decide how consistent your concrete is and how often a truck waits.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/diagrams/g-rmc-attachments.svg",
+  "alt": "Diagram of an RMC plant showing moisture probe, admixture scale, ice flaker and cement supply feeding the mixer"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plant",

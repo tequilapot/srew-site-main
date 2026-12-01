@@ -5,8 +5,8 @@
  "h1": "Three-phase grid transformer power vs dedicated diesel generator for remote crushers",
  "lead": "Power is the second biggest running cost of a crusher after wear parts. Where it comes from decides both the start-up bill and the cost of every ton.",
  "hero": {
-  "src": "/images/blog/plant4-800.webp",
-  "alt": "150 TPH crushing plant built by SREW Projects"
+  "src": "/images/blog/diagrams/g-power-options.svg",
+  "alt": "Diagram of a remote crusher power supply with a grid transformer and a diesel generator feeding one control panel"
  },
  "category": "Comparisons",
  "keyword": "stone crusher plant",

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" role="img" aria-label="Fixing voltage dips at a weak rural supply, in order">
+<rect width="1050" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1b2d">Fixing voltage dips at a weak rural supply, in order</text>
+<rect x="24" y="142" width="181" height="110" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="114.5" y="185.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Measure</text>
+<text x="114.5" y="202.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">voltage at transformer</text>
+<text x="114.5" y="219.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">and panel during starts</text>
+<rect x="229" y="142" width="181" height="110" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="319.5" y="185.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Soft starters</text>
+<text x="319.5" y="202.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">on the largest</text>
+<text x="319.5" y="219.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">motors</text>
+<rect x="434" y="142" width="181" height="110" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="524.5" y="185.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Stagger starts</text>
+<text x="524.5" y="202.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">conveyors, screens,</text>
+<text x="524.5" y="219.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">crushers, then feeder</text>
+<rect x="639" y="142" width="181" height="110" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="729.5" y="185.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Power factor</text>
+<text x="729.5" y="202.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">capacitor bank</text>
+<text x="729.5" y="219.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">with auto control</text>
+<rect x="844" y="142" width="181" height="110" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="934.5" y="185.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Generator</text>
+<text x="934.5" y="202.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">sized for the</text>
+<text x="934.5" y="219.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">starting load</text>
+<line x1="205" y1="197.0" x2="229" y2="197.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="410" y1="197.0" x2="434" y2="197.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="615" y1="197.0" x2="639" y2="197.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="820" y1="197.0" x2="844" y2="197.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="434" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Illustrative order of work; have a qualified electrical engineer design the changes.</text>
+</svg>

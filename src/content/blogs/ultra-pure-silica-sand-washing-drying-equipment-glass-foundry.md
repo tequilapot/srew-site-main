@@ -84,6 +84,8 @@ Raw sand has clay films on the grains. A [bucket wheel](/series-sand-washer) or 
 
 If the clay is tight, add an attrition scrubber or rotary drum scrubber ahead of the washer. The sand needs enough residence time in water, not only a rinse.
 
+<figure><img src="/images/blog/wash2-800.webp" alt="Spiral sand washer manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A spiral sand washer built by SREW Projects: scrubbing and washing remove clay films before drying</figcaption></figure>
+
 ## Step 3: classify and dewater
 
 Cutting the grain range matters for foundry sands in particular. A hydrocyclone and a [dewatering screen](/dewatering-screen) take out fine silt and remove most free water. SREW's published dewatering screens run from ₹3,75,000 + GST (DWS-1230, 30 to 50 TPH) with larger models for higher output.

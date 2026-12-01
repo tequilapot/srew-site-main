@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1050 450" width="1050" height="450" role="img" aria-label="Low-noise, low-dust crushing plant: where each measure goes">
+<rect width="1050" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="21" font-weight="700" fill="#0f1b2d">Low-noise, low-dust crushing plant: where each measure goes</text>
+<rect x="24" y="102" width="176" height="84" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="112.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Gate</text>
+<text x="112.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">paved road + wheel wash</text>
+<rect x="230" y="102" width="176" height="84" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="318.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Enclosed crusher</text>
+<text x="318.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">with dust extraction</text>
+<rect x="436" y="102" width="176" height="84" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="524.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#ffffff">Covered screen</text>
+<text x="524.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#ffffff">rubber or PU decks</text>
+<rect x="642" y="102" width="176" height="84" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="730.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Covered belt</text>
+<text x="730.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">hoods + skirts</text>
+<rect x="848" y="102" width="176" height="84" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="936.0" y="140.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Stockpile</text>
+<text x="936.0" y="157.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">mist sprays + wind barrier</text>
+<rect x="60" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="210.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Noise barrier</text>
+<text x="210.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">earth bund on the home side</text>
+<rect x="420" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="570.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Chute liners</text>
+<text x="570.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">cut impact noise</text>
+<rect x="780" y="272" width="300" height="70" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="930.0" y="303.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="700" fill="#0f1b2d">Closed silo</text>
+<text x="930.0" y="320.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" font-weight="400" fill="#0f1b2d">roof filter + safety valve</text>
+<line x1="200" y1="144.0" x2="230" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="406" y1="144.0" x2="436" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="612" y1="144.0" x2="642" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="818" y1="144.0" x2="848" y2="144.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="210.0" y1="272" x2="318.0" y2="186" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="570.0" y1="272" x2="524.0" y2="186" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="930.0" y1="272" x2="936.0" y2="186" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="434" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Check your consent conditions and contract for the actual limits.</text>
+</svg>

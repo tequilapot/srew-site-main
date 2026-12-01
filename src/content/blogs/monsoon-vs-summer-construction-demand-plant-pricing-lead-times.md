@@ -5,8 +5,8 @@
  "h1": "How monsoon and peak summer demand affect plant pricing and delivery lead times",
  "lead": "Crushing and sand plants are not bought on a steady calendar. Orders bunch up before the dry season, and that changes how fast you can get a plant and how firm the price stays.",
  "hero": {
-  "src": "/images/blog/delivery2-800.webp",
-  "alt": "Vibrating screen dispatched from the SREW Projects works"
+  "src": "/images/blog/plant7-800.webp",
+  "alt": "Full view of a 150 TPH stone crusher plant by SREW Projects"
  },
  "category": "Costs & ROI",
  "keyword": "crusher plant",

@@ -5,8 +5,8 @@
  "h1": "Fixing false gate-open alarms and proximity sensor misfires on skip hoists and mixers",
  "lead": "A sensor that cries wolf costs more than one that fails outright. Operators learn to ignore alarms, and then the real one is missed.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/blog/diagrams/g-sensor-faultfind.svg",
+  "alt": "Six-step diagram for finding the cause of a proximity sensor false alarm, from lockout to swapping the sensor"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "batching plant",

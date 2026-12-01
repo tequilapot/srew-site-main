@@ -5,8 +5,8 @@
  "h1": "How to prevent water and dust contamination in crusher and mixer gearboxes",
  "lead": "Most gearboxes do not wear out. They are contaminated to death. A few cheap parts and a habit of sampling oil make the difference.",
  "hero": {
-  "src": "/images/blog/shaft-800.webp",
-  "alt": "Crusher eccentric shaft machined for SREW Projects"
+  "src": "/images/blog/diagrams/g-gearbox-contamination.svg",
+  "alt": "Diagram pairing each way water and dust enter a gearbox with its fix: breather, shaft seal, washdown and top-up"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "transit mixer gearbox",

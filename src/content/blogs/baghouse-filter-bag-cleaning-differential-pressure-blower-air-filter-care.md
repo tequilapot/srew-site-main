@@ -5,8 +5,8 @@
  "h1": "Baghouse filter bag cleaning, differential pressure checks and blower air filter care",
  "lead": "Dust collectors and blower filters are the lungs of a cement and crushing plant. When they clog, power use rises, dust escapes and machines run hot.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/diagrams/g-baghouse.svg",
+  "alt": "Diagram of a baghouse showing dusty air in, filter bags, clean air out, pulse cleaning, hopper and differential pressure gauge"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "roots blower",

@@ -5,8 +5,8 @@
  "h1": "PLC batch controller vs PC-based SCADA software: architecture and data logging differences",
  "lead": "The PLC runs the plant. The PC shows and records it. Most disputes between the two come from asking one of them to do the other's job.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/diagrams/g-plc-scada.svg",
+  "alt": "Diagram showing sensors, PLC batch controller and outputs, with a SCADA PC, edge buffer and database above it"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "batching plant",
