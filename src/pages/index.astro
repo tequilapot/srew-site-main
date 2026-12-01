@@ -60,6 +60,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
       <div class="hero__btns">
         <a class="btn btn--accent" href="/contact">Get a plant quote <Icon name="arrow" size={18} /></a>
         <a class="btn btn--line" href="/products">Explore equipment</a>
+        <a class="btn btn--play" href="/videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch plant videos</a>
       </div>
     </div>
     <div class="hero__stats">
@@ -141,7 +142,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
   </section>
 
   <section class="sec">
-    <div class="wrap"><Videos videos={videos.slice(0, 3)} heading="See our plants working" /><p class="mt-2"><a class="link-arrow" href="/videos">All videos <Icon name="arrow" size={16} /></a></p></div>
+    <div class="wrap"><Videos videos={videos.slice(0, 3)} heading="See our plants working" /><p class="mt-2 center"><a class="btn btn--ink" href="/videos"><Icon name="play" size={18} /> Watch all {videos.length} videos</a></p></div>
   </section>
 
   <section class="sec sec--mist">

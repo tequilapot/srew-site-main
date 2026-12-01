@@ -15,6 +15,7 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
     <span class="topbar__links">
       <a href={SITE.phoneHref}><Icon name="phone" size={14} /> {SITE.phoneDisplay}</a>
       <a href={`mailto:${SITE.email}`}><Icon name="mail" size={14} /> {SITE.email}</a>
+      <a href="/videos" class="topbar__video"><Icon name="youtube" size={15} /> Videos</a>
     </span>
   </div>
 </div>
@@ -64,6 +65,7 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
           </div>
         </li>
         <li class="nav__item"><a class={`nav__link ${active('/projects')}`} href="/projects">Projects</a></li>
+        <li class="nav__item"><a class={`nav__link nav__link--video ${active('/videos')}`} href="/videos"><Icon name="play" size={15} /> Videos</a></li>
         <li class="nav__item"><a class={`nav__link ${active('/blogs')}`} href="/blogs">Insights</a></li>
         <li class="nav__item"><a class={`nav__link ${active('/spare-parts')}`} href="/spare-parts">Spare Parts</a></li>
         <li class="nav__item"><a class={`nav__link ${active('/about')}`} href="/about">About</a></li>
@@ -72,6 +74,7 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
     <div class="hdr__cta">
       <a class="hdr__phone" href={SITE.phoneHref} aria-label={`Call ${SITE.phoneDisplay}`}><Icon name="phone" size={18} /><span>{SITE.phoneDisplay}</span></a>
       <a class="btn btn--accent btn--sm" href="/contact">Get a quote</a>
+      <a class="hdr__video" href="/videos" aria-label="Watch plant videos"><Icon name="play" size={16} /><span>Videos</span></a>
       <button class="hdr__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav" data-burger><Icon name="menu" size={24} /></button>
     </div>
   </div>
@@ -97,10 +100,10 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
       <ul>{industries.map((i) => <li><a href={`/${i.id}`}>{i.data.name}</a></li>)}<li><a href="/industries">All industries</a></li></ul>
     </details>
     <a class="mnav__link" href="/projects">Projects</a>
+    <a class="mnav__link mnav__link--video" href="/videos"><Icon name="play" size={18} /> Watch plant videos</a>
     <a class="mnav__link" href="/blogs">Insights & guides</a>
     <a class="mnav__link" href="/spare-parts">Spare parts</a>
-    <a class="mnav__link" href="/videos">Videos</a>
-    <a class="mnav__link" href="/faq">FAQ</a>
+        <a class="mnav__link" href="/faq">FAQ</a>
     <a class="mnav__link" href="/about">About SREW</a>
     <a class="mnav__link" href="/contact">Contact</a>
   </nav>

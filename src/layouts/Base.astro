@@ -32,7 +32,7 @@ const org = {
   email: SITE.email,
   telephone: SITE.phone,
   address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.locality, addressRegion: SITE.address.region, postalCode: SITE.address.postalCode, addressCountry: SITE.address.country },
-  contactPoint: [{ '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales', areaServed: 'IN', availableLanguage: ['English', 'Hindi', 'Telugu'] }],
+  contactPoint: [{ '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales', email: SITE.email, areaServed: 'IN', availableLanguage: ['English', 'Hindi', 'Telugu'] }],
   sameAs: SITE.sameAs,
 };
 const website = { '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url, name: SITE.name, publisher: { '@id': SITE.url + '/#organization' }, inLanguage: 'en-IN' };

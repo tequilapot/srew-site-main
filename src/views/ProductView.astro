@@ -73,6 +73,7 @@ const sections = [
         <div class="pd-hero__btns">
           <a class="btn btn--accent" href={`/contact?product=${encodeURIComponent(d.name)}`}>Get a quote</a>
           {d.downloads[0] ? <a class="btn btn--ghost" href={d.downloads[0].href} download><Icon name="download" size={18} /> Spec sheet</a> : <a class="btn btn--ghost" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>}
+          {d.videos.length > 0 && <a class="btn btn--play btn--play-dark" href="#videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</a>}
         </div>
       </div>
       {hero && (

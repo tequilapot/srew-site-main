@@ -14,7 +14,8 @@ export const SITE = {
   phone2Display: '+91 62816 65454',
   phone2Href: 'tel:+916281665454',
   whatsapp: 'https://wa.me/918790759460',
-  email: 'srenggworks2016@gmail.com',
+  email: 'contact@srewprojects.com',
+  email2: 'srenggworks2016@gmail.com',
   address: {
     street: 'Sy.No.155/A, Ayyappa Temple Road, Dullapally, Medchal-Malkajgiri',
     locality: 'Hyderabad',

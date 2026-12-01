@@ -22,7 +22,7 @@ const year = new Date().getFullYear();
         <ul class="ftr__contact">
           <li><Icon name="pin" size={16} /> <a href={SITE.mapUrl} target="_blank" rel="noopener">{SITE.addressLine}</a></li>
           <li><Icon name="phone" size={16} /> <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a> · <a href={SITE.phone2Href}>{SITE.phone2Display}</a></li>
-          <li><Icon name="mail" size={16} /> <a href={`mailto:${SITE.email}`}>{SITE.email}</a></li>
+          <li><Icon name="mail" size={16} /> <span><a href={`mailto:${SITE.email}`}>{SITE.email}</a><br /><a href={`mailto:${SITE.email2}`}>{SITE.email2}</a></span></li>
           <li><Icon name="clock" size={16} /> {SITE.hours}</li>
         </ul>
       </div>
