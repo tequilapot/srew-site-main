@@ -1,0 +1,14 @@
+---
+// Designed product renders used on the home page only (inner pages keep real photos).
+import meta from '../data/home-images.json';
+interface Props { k: string; alt: string; sizes?: string; cls?: string; eager?: boolean; high?: boolean }
+const { k, alt, sizes = '(max-width: 760px) 50vw, 25vw', cls, eager = false, high = false } = Astro.props;
+const list = (meta as Record<string, number[][]>)[k];
+if (!list) throw new Error(`HomeImg: unknown key ${k}`);
+const big = list[list.length - 1];
+const set = (ext: string) => list.map(([w, rw]) => `/images/home/${k}-${w}.${ext} ${rw}w`).join(', ');
+---
+<picture class={cls}>
+  <source type="image/avif" srcset={set('avif')} sizes={sizes} />
+  <img src={`/images/home/${k}-${big[0]}.webp`} srcset={set('webp')} sizes={sizes} alt={alt} width={big[1]} height={big[2]} loading={eager ? 'eager' : 'lazy'} fetchpriority={high ? 'high' : undefined} decoding="async" />
+</picture>

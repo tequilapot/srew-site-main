@@ -111,7 +111,7 @@
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Max Feed (mm)</th><th>Capacity (TPH)</th><th>Motor</th><th>Crusher Weight</th></tr></thead><tbody>
-<tr><td>SREW-C100</td><td>110 – 120</td><td>50 – 110</td><td>75–90 kW / 100–125 HP</td><td>~6–7.5 t</td></tr>
-<tr><td>SREW-C150</td><td>150</td><td>90 – 200</td><td>90–132 kW / 125–180 HP</td><td>~10 t</td></tr>
-<tr><td>SREW-C200</td><td>175</td><td>120 – 250</td><td>132–200 kW / 180–270 HP</td><td>~12 t</td></tr></tbody></table>
+<tr><td>SREW-C100</td><td>110–120</td><td>50–110</td><td>75–90 kW / 100–125 HP</td><td>~6–7.5 t</td></tr>
+<tr><td>SREW-C150</td><td>150</td><td>90–200</td><td>90–132 kW / 125–180 HP</td><td>~10 t</td></tr>
+<tr><td>SREW-C200</td><td>175</td><td>120–250</td><td>132–200 kW / 180–270 HP</td><td>~12 t</td></tr></tbody></table>
 <p><strong>Price:</strong> Single cylinder hydraulic cone crusher 50–100 TPH: ₹16,50,000 + GST (₹19,47,000 incl. 18% GST) · Hydraulic cone crusher 50–150 TPH: ₹48,55,000 + GST (₹57,28,900 incl. 18% GST) · Mobile cone crusher plant 50–150 TPH: ₹38,50,000 + GST (₹45,43,000 incl. 18% GST) (ex-works Hyderabad).</p>

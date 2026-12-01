@@ -20,6 +20,11 @@
  ],
  "gallery": [
   {
+   "src": "/images/real/roller-crusher-installation-srew-projects-800.webp",
+   "alt": "SREW roller crusher being installed on site",
+   "srcset": "/images/real/roller-crusher-installation-srew-projects-800.webp 800w, /images/real/roller-crusher-installation-srew-projects.webp 1280w"
+  },
+  {
    "src": "/images/Products/srew-roller-crusher.webp",
    "alt": "Roller Crusher image 1",
    "srcset": ""
