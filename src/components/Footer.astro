@@ -11,8 +11,8 @@ const year = new Date().getFullYear();
         <h2>Tell us your material and target output.<br />We will size the plant.</h2>
       </div>
       <div class="ftr__cta-btns">
-        <a class="btn btn--accent" href="/contact">Request a quote</a>
-        <a class="btn btn--line" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>
+        <a class="btn btn--accent ftr__quote-btn" href="/contact">Request a quote</a>
+        <a class="btn btn--line ftr__wa-btn" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>
       </div>
     </div>
     <div class="ftr__grid">
@@ -86,8 +86,26 @@ const year = new Date().getFullYear();
   </div>
 </footer>
 <div class="mbar" aria-label="Quick contact">
-  <a href={SITE.phoneHref}><Icon name="phone" size={20} /><span>Call</span></a>
+  <a href={SITE.phoneHref} class="mbar__call"><Icon name="phone" size={20} /><span>Call</span></a>
   <a href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={20} /><span>WhatsApp</span></a>
   <a href="/contact" class="mbar__primary"><span>Get a quote</span><Icon name="arrow" size={18} /></a>
 </div>
 <a class="wa-float" href={SITE.whatsapp} target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><Icon name="chat" size={26} /></a>
+
+<style>
+  .ftr__quote-btn {
+    color: #000000;
+  }
+  .ftr__wa-btn {
+    background-color: #14532d;
+    border-color: #166534;
+    color: #ffffff;
+  }
+  .ftr__wa-btn:hover {
+    background-color: #166534;
+  }
+  .mbar__call {
+    background-color: #374151;
+    color: #ffffff;
+  }
+</style>
