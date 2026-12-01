@@ -1,0 +1,23 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../../../layouts/Base.astro';
+import PageHero from '../../../components/PageHero.astro';
+import BlogCard from '../../../components/BlogCard.astro';
+import { catSlug } from '../../../lib/cats';
+export async function getStaticPaths() {
+  const blogs = await getCollection('blogs');
+  const cats = [...new Set(blogs.map((b) => b.data.category))];
+  return cats.map((c) => ({ params: { cat: catSlug(c) }, props: { name: c, items: blogs.filter((b) => b.data.category === c) } }));
+}
+const { name, items } = Astro.props as any;
+const all = await getCollection('blogs');
+const cats = [...new Set(all.map((b) => b.data.category))].sort();
+const crumbs = [{ name: 'Insights', href: '/blogs' }, { name }];
+---
+<Base title={`${name}: Crusher & Plant Guides | SREW Projects`} description={`${name} from SREW Projects: practical articles on crushing, screening and sand plants for Indian sites.`} crumbs={crumbs}>
+  <PageHero title={name} lead={`${items.length} article${items.length === 1 ? '' : 's'} from the SREW Projects engineering team.`} eyebrow="Insights" crumbs={crumbs} />
+  <section class="sec sec--tight"><div class="wrap">
+    <div class="filters"><a href="/blogs">All</a>{cats.map((c) => <a class={c === name ? 'is-on' : ''} href={`/blogs/category/${catSlug(c)}`}>{c}</a>)}</div>
+    <div class="grid g3">{items.map((b: any) => <BlogCard b={b} />)}</div>
+  </div></section>
+</Base>

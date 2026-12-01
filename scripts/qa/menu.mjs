@@ -1,0 +1,17 @@
+import { chromium } from 'playwright';
+const [base = 'http://localhost:4321', out = '/tmp'] = process.argv.slice(2);
+const b = await chromium.launch({ executablePath: '/usr/bin/google-chrome' });
+const p = await (await b.newContext({ viewport: { width: 390, height: 844 } })).newPage();
+await p.goto(base + '/');
+await p.click('.hdr__burger');
+await p.waitForTimeout(400);
+await p.screenshot({ path: `${out}/menu-1.png` });
+await p.click('.mnav summary >> nth=0');
+await p.waitForTimeout(300);
+await p.screenshot({ path: `${out}/menu-2.png` });
+const d = await (await b.newContext({ viewport: { width: 1440, height: 900 } })).newPage();
+await d.goto(base + '/');
+await d.hover('.has-mega >> nth=0');
+await d.waitForTimeout(400);
+await d.screenshot({ path: `${out}/mega.png` });
+await b.close();

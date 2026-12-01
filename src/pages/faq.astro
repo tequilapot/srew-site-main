@@ -1,0 +1,18 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import companyFaqs from '../data/company-faqs.json';
+const products = (await getCollection('products')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const company = companyFaqs;
+const crumbs = [{ name: 'FAQ' }];
+const ld = { '@type': 'FAQPage', mainEntity: company.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base title="FAQ: Crusher Plants, Prices & Service | SREW Projects" description="Answers about SREW Projects: what we manufacture, turnkey plant scope, industries served, location, warranty and how to get a quote." crumbs={crumbs} jsonld={[ld]}>
+  <PageHero title="Frequently asked questions" lead="Company questions below. Every product page also has its own FAQ with capacity, price and material answers." eyebrow="FAQ" crumbs={crumbs} />
+  <section class="sec sec--tight"><div class="wrap layout">
+    <div><Faq faqs={company} heading="About SREW Projects" /></div>
+    <aside class="relbox"><p>Product FAQs</p><ul>{products.map((p) => <li><a href={`/${p.id}#faq`}>{p.data.name}</a></li>)}</ul></aside>
+  </div></section>
+</Base>

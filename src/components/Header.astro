@@ -1,0 +1,117 @@
+---
+import { getCollection } from 'astro:content';
+import Icon from './Icon.astro';
+import { SITE, CATEGORIES, CATEGORY_ORDER } from '../lib/site';
+const products = (await getCollection('products')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const groups = CATEGORY_ORDER.map((k) => ({ key: k, ...CATEGORIES[k], items: products.filter((p) => p.data.category === k) })).filter((g) => g.items.length);
+const industries = (await getCollection('industries')).sort((a, b) => a.data.name.localeCompare(b.data.name));
+const path = Astro.url.pathname;
+const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-active' : '');
+---
+<a class="skip" href="#main">Skip to content</a>
+<div class="topbar">
+  <div class="wrap topbar__in">
+    <span class="topbar__meta"><Icon name="shield" size={14} /> ISO 9001:2015 certified manufacturer · Hyderabad, India</span>
+    <span class="topbar__links">
+      <a href={SITE.phoneHref}><Icon name="phone" size={14} /> {SITE.phoneDisplay}</a>
+      <a href={`mailto:${SITE.email}`}><Icon name="mail" size={14} /> {SITE.email}</a>
+      <a href="/videos" class="topbar__video"><Icon name="youtube" size={15} /> Videos</a>
+    </span>
+  </div>
+</div>
+<header class="hdr" data-header>
+  <div class="wrap hdr__in">
+    <a href="/" class="hdr__logo" aria-label="SREW Projects home">
+      <img src="/images/logo.webp" alt="SREW Projects" width="128" height="50" />
+    </a>
+    <nav class="nav" aria-label="Primary">
+      <ul class="nav__list">
+        <li class="nav__item has-mega" data-mega>
+          <button class={`nav__link ${active('/products')}`} aria-expanded="false" aria-controls="mega-products" data-mega-btn>Products <Icon name="chevron" size={16} /></button>
+          <div class="mega" id="mega-products">
+            <div class="wrap mega__in">
+              <div class="mega__grid">
+                {groups.map((g) => (
+                  <div class="mega__col">
+                    <a class="mega__head" href={`/products#${g.key}`}>{g.label}</a>
+                    <ul>
+                      {g.items.map((p) => <li><a href={`/${p.id}`}>{p.data.name}</a></li>)}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+              <aside class="mega__feature">
+                <img src="/images/projects/s250a/800.webp" alt="250 TPH crushing and screening plant built by SREW Projects" width="400" height="300" loading="lazy" />
+                <p class="eyebrow">Featured project</p>
+                <a href="/project-singareni" class="mega__feature-link">250 TPH aggregate plant, Singareni <Icon name="arrow" size={16} /></a>
+                <a href="/products" class="btn btn--ghost btn--sm">All products</a>
+              </aside>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item has-mega" data-mega>
+          <button class={`nav__link ${active('/industries')}`} aria-expanded="false" aria-controls="mega-ind" data-mega-btn>Industries <Icon name="chevron" size={16} /></button>
+          <div class="mega mega--small" id="mega-ind">
+            <div class="wrap mega__in">
+              <div class="mega__grid mega__grid--4">
+                {industries.map((i) => (
+                  <a class="mega__tile" href={`/${i.id}`}>
+                    {i.data.hero && <img src={i.data.hero.src} alt="" width="300" height="200" loading="lazy" />}
+                    <span>{i.data.name}</span>
+                  </a>
+                ))}
+              </div>
+            </div>
+          </div>
+        </li>
+        <li class="nav__item"><a class={`nav__link ${active('/projects')}`} href="/projects">Projects</a></li>
+        <li class="nav__item"><a class={`nav__link nav__link--video ${active('/videos')}`} href="/videos"><Icon name="play" size={15} /> Videos</a></li>
+        <li class="nav__item"><a class={`nav__link ${active('/blogs')}`} href="/blogs">Insights</a></li>
+        <li class="nav__item"><a class={`nav__link ${active('/spare-parts')}`} href="/spare-parts">Spare Parts</a></li>
+        <li class="nav__item"><a class={`nav__link ${active('/about')}`} href="/about">About</a></li>
+      </ul>
+    </nav>
+    <div class="hdr__cta">
+      <a class="hdr__phone" href={SITE.phoneHref} aria-label={`Call ${SITE.phoneDisplay}`}><Icon name="phone" size={18} /><span>{SITE.phoneDisplay}</span></a>
+      <a class="btn btn--accent btn--sm" href="/contact">Get a quote</a>
+      <a class="hdr__video" href="/videos" aria-label="Watch plant videos"><Icon name="play" size={16} /><span>Videos</span></a>
+      <button class="hdr__burger" aria-label="Open menu" aria-expanded="false" aria-controls="mnav" data-burger><Icon name="menu" size={24} /></button>
+    </div>
+  </div>
+</header>
+<div class="mnav" id="mnav" hidden data-mnav>
+  <div class="mnav__head">
+    <img src="/images/logo.webp" alt="SREW Projects" width="110" height="43" />
+    <button class="mnav__close" aria-label="Close menu" data-mnav-close><Icon name="close" size={26} /></button>
+  </div>
+  <nav class="mnav__body" aria-label="Mobile">
+    <details class="mnav__acc">
+      <summary>Products <Icon name="chevron" size={18} /></summary>
+      {groups.map((g) => (
+        <details class="mnav__sub">
+          <summary>{g.label} <span class="mnav__count">{g.items.length}</span></summary>
+          <ul>{g.items.map((p) => <li><a href={`/${p.id}`}>{p.data.name}</a></li>)}</ul>
+        </details>
+      ))}
+      <a class="mnav__all" href="/products">View all products <Icon name="arrow" size={16} /></a>
+    </details>
+    <details class="mnav__acc">
+      <summary>Industries <Icon name="chevron" size={18} /></summary>
+      <ul>{industries.map((i) => <li><a href={`/${i.id}`}>{i.data.name}</a></li>)}<li><a href="/industries">All industries</a></li></ul>
+    </details>
+    <a class="mnav__link" href="/projects">Projects</a>
+    <a class="mnav__link mnav__link--video" href="/videos"><Icon name="play" size={18} /> Watch plant videos</a>
+    <a class="mnav__link" href="/blogs">Insights & guides</a>
+    <a class="mnav__link" href="/spare-parts">Spare parts</a>
+        <a class="mnav__link" href="/faq">FAQ</a>
+    <a class="mnav__link" href="/about">About SREW</a>
+    <a class="mnav__link" href="/contact">Contact</a>
+  </nav>
+  <div class="mnav__foot">
+    <a class="btn btn--accent btn--block" href="/contact">Get a quote</a>
+    <div class="mnav__row">
+      <a class="btn btn--ghost" href={SITE.phoneHref}><Icon name="phone" size={18} /> Call</a>
+      <a class="btn btn--ghost" href={SITE.whatsapp} rel="noopener" target="_blank"><Icon name="chat" size={18} /> WhatsApp</a>
+    </div>
+  </div>
+</div>

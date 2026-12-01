@@ -1,0 +1,99 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+import Breadcrumbs from '../../components/Breadcrumbs.astro';
+import Answer from '../../components/Answer.astro';
+import Faq from '../../components/Faq.astro';
+import QuoteForm from '../../components/QuoteForm.astro';
+import ProductCard from '../../components/ProductCard.astro';
+import ProjectCard from '../../components/ProjectCard.astro';
+import BlogCard from '../../components/BlogCard.astro';
+import SectionHead from '../../components/SectionHead.astro';
+import Icon from '../../components/Icon.astro';
+import { SITE, abs } from '../../lib/site';
+import { relatedForBlog, priceOf, type Blog } from '../../lib/graph';
+import { blogHero } from '../../lib/blogimg';
+import { catSlug } from '../../lib/cats';
+
+export async function getStaticPaths() {
+  const blogs = await getCollection('blogs');
+  return blogs.map((entry) => ({ params: { slug: entry.id }, props: { entry } }));
+}
+const { entry } = Astro.props as { entry: Blog };
+const d = entry.data;
+const { Content, headings } = await render(entry);
+const { relProducts, relProjects, relBlogs } = await relatedForBlog(entry);
+const hero = blogHero(entry);
+const toc = headings.filter((h) => h.depth === 2);
+const crumbs = [{ name: 'Insights', href: '/blogs' }, { name: d.category, href: `/blogs/category/${catSlug(d.category)}` }, { name: d.h1 }];
+const date = d.published;
+const fmt = (s?: string) => (s ? new Date(s).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
+const articleLd = {
+  '@type': 'Article',
+  '@id': abs(`/blogs/${entry.id}`) + '#article',
+  headline: d.h1,
+  description: d.description,
+  image: abs(hero.src),
+  datePublished: d.published,
+  dateModified: d.updated || d.published,
+  author: { '@type': 'Organization', name: d.author, url: SITE.url + '/about' },
+  publisher: { '@id': SITE.url + '/#organization' },
+  mainEntityOfPage: abs(`/blogs/${entry.id}`),
+  about: relProducts.map((p) => ({ '@type': 'Product', name: p.data.name, url: abs(`/${p.id}`) })),
+  keywords: d.keyword,
+  inLanguage: 'en-IN',
+};
+const faqLd = d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [];
+---
+<Base title={d.title} description={d.description} ogImage={d.ogImage && !d.ogImage.includes('hero-background') ? d.ogImage : hero.src} ogType="article" crumbs={crumbs} jsonld={[articleLd, ...faqLd]}>
+  <section class="art-hero">
+    <div class="wrap art-hero__in">
+      <Breadcrumbs items={crumbs} light />
+      <p class="eyebrow eyebrow--light">{d.category}</p>
+      <h1>{d.h1}</h1>
+      {d.lead && <p class="art-hero__lead">{d.lead}</p>}
+      <div class="art-meta">
+        <span>By {d.author}</span>
+        {date && <span>Published <time datetime={date}>{fmt(date)}</time></span>}
+        {d.updated && d.updated !== date && <span>Updated <time datetime={d.updated}>{fmt(d.updated)}</time></span>}
+      </div>
+    </div>
+  </section>
+  <div class="art-img"><img src={hero.src} srcset={hero.srcset || undefined} alt={hero.alt} width="1280" height="548" fetchpriority="high" decoding="async" /></div>
+  <div class="wrap sec sec--tight">
+    <div class="layout">
+      <article>
+        {d.answer && <Answer text={d.answer} label="Short answer" />}
+        <div class="prose"><Content /></div>
+        {relProducts.length > 0 && (
+          <div class="block">
+            <h2>Equipment mentioned in this guide</h2>
+            <div class="grid g2 keep2">{relProducts.map((p) => <ProductCard p={p} />)}</div>
+          </div>
+        )}
+        <div class="block"><Faq faqs={d.faqs} /></div>
+      </article>
+      <aside class="aside-sticky">
+        {toc.length > 2 && <nav class="toc" aria-label="In this article"><p>In this article</p><ol>{toc.map((h) => <li><a href={`#${h.slug}`}>{h.text}</a></li>)}</ol></nav>}
+        {relProducts.length > 0 && <div class="relbox"><p>Products</p><ul>{relProducts.map((p) => <li><a href={`/${p.id}`}>{p.data.name}{priceOf(p) && !/request/i.test(priceOf(p)!) && <small>{priceOf(p)!.replace('From ', '')}</small>}</a></li>)}</ul></div>}
+        <QuoteForm interest={d.h1} heading="Get a configuration and price" compact />
+      </aside>
+    </div>
+  </div>
+  {relProjects.length > 0 && (
+    <section class="sec sec--mist">
+      <div class="wrap">
+        <SectionHead eyebrow="From the field" title="Related SREW projects" href="/projects" cta="All projects" />
+        <div class="grid g3">{relProjects.map((p) => <ProjectCard p={p} />)}</div>
+      </div>
+    </section>
+  )}
+  {relBlogs.length > 0 && (
+    <section class="sec">
+      <div class="wrap">
+        <SectionHead eyebrow="Keep reading" title="More guides" href="/blogs" cta="All guides" />
+        <div class="grid g3">{relBlogs.map((b) => <BlogCard b={b} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>

@@ -1,0 +1,104 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import { SITE, abs } from '../lib/site';
+
+export interface Crumb { name: string; href?: string }
+interface Props {
+  title: string;
+  description: string;
+  path?: string;
+  ogImage?: string;
+  ogType?: string;
+  jsonld?: any[];
+  crumbs?: Crumb[];
+  noindex?: boolean;
+  preloadImage?: { src: string; srcset?: string; sizes?: string };
+}
+const { title, description, ogImage, ogType = 'website', jsonld = [], crumbs = [], noindex = false, preloadImage } = Astro.props;
+const path = Astro.props.path ?? Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') ?? '/';
+const canonical = SITE.url + (path === '' ? '/' : path);
+const og = abs(ogImage || SITE.defaultOg);
+
+const org = {
+  '@type': 'Organization',
+  '@id': SITE.url + '/#organization',
+  name: SITE.name,
+  alternateName: SITE.alternateName,
+  legalName: SITE.legalName,
+  url: SITE.url,
+  logo: abs(SITE.logo),
+  email: SITE.email,
+  telephone: SITE.phone,
+  address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.locality, addressRegion: SITE.address.region, postalCode: SITE.address.postalCode, addressCountry: SITE.address.country },
+  contactPoint: [{ '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales', email: SITE.email, areaServed: 'IN', availableLanguage: ['English', 'Hindi', 'Telugu'] }],
+  sameAs: SITE.sameAs,
+};
+const website = { '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url, name: SITE.name, publisher: { '@id': SITE.url + '/#organization' }, inLanguage: 'en-IN' };
+const breadcrumb = crumbs.length
+  ? {
+      '@type': 'BreadcrumbList',
+      itemListElement: [{ name: 'Home', href: '/' }, ...crumbs].map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: c.name, ...(c.href ? { item: abs(c.href) } : { item: canonical }) })),
+    }
+  : null;
+const graph = { '@context': 'https://schema.org', '@graph': [org, website, ...(breadcrumb ? [breadcrumb] : []), ...jsonld] };
+const fullTitle = title.includes('SREW') ? title : `${title} | SREW Projects`;
+---
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{fullTitle}</title>
+  <meta name="description" content={description} />
+  <link rel="canonical" href={canonical} />
+  {noindex && <meta name="robots" content="noindex, follow" />}
+  <meta name="theme-color" content="#0B1F3A" />
+  <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png" />
+  <link rel="icon" href="/images/favicon-16x16.png" sizes="16x16" type="image/png" />
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
+  <link rel="preload" href="/fonts/srew-0.woff2" as="font" type="font/woff2" crossorigin />
+  {preloadImage && <link rel="preload" as="image" href={preloadImage.src} imagesrcset={preloadImage.srcset || undefined} imagesizes={preloadImage.sizes || undefined} fetchpriority="high" />}
+  <meta property="og:type" content={ogType} />
+  <meta property="og:site_name" content="SREW Projects" />
+  <meta property="og:locale" content="en_IN" />
+  <meta property="og:url" content={canonical} />
+  <meta property="og:title" content={fullTitle} />
+  <meta property="og:description" content={description} />
+  <meta property="og:image" content={og} />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content={fullTitle} />
+  <meta name="twitter:description" content={description} />
+  <meta name="twitter:image" content={og} />
+  <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt" />
+  <script type="application/ld+json" set:html={JSON.stringify(graph)} />
+  <slot name="head" />
+</head>
+<body>
+  <Header />
+  <main id="main">
+    <slot />
+  </main>
+  <Footer />
+  <script>
+    import '../scripts/site.ts';
+  </script>
+  <script is:inline define:vars={{ ga: SITE.gaId, px: SITE.fbPixel }}>
+    // Analytics load after first interaction or 4s idle, so they never block rendering.
+    (function () {
+      var done = false;
+      function load() {
+        if (done) return; done = true;
+        var s = document.createElement('script'); s.async = true; s.src = 'https://www.googletagmanager.com/gtag/js?id=' + ga; document.head.appendChild(s);
+        window.dataLayer = window.dataLayer || []; window.gtag = function () { dataLayer.push(arguments); };
+        gtag('js', new Date()); gtag('config', ga);
+        !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+        fbq('init', px); fbq('track', 'PageView');
+      }
+      ['scroll', 'pointerdown', 'keydown', 'touchstart'].forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
+      setTimeout(load, 4000);
+    })();
+  </script>
+</body>
+</html>

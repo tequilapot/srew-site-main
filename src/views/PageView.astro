@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Faq from '../components/Faq.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { render, type CollectionEntry } from 'astro:content';
+interface Props { entry: CollectionEntry<'pages'> }
+const { entry } = Astro.props;
+const d = entry.data;
+const { Content } = await render(entry);
+const legal = ['cookies', 'privacy-policy', 'returns-warranty', 'shipping-policy', 'terms-and-conditions'].includes(entry.id);
+const crumbs = [{ name: d.h1 }];
+---
+<Base title={d.title} description={d.description} ogImage={d.ogImage || d.hero?.src} crumbs={crumbs}>
+  <PageHero title={d.h1} lead={d.lead} crumbs={crumbs} image={legal ? undefined : d.hero} />
+  <div class="wrap sec sec--tight">
+    <div class={legal ? '' : 'layout'}>
+      <div>
+        <div class="block prose"><Content /></div>
+        <div class="block"><Faq faqs={d.faqs} /></div>
+      </div>
+      {!legal && <aside class="aside-sticky"><QuoteForm compact type="contact" heading="Talk to our engineers" /></aside>}
+    </div>
+  </div>
+</Base>

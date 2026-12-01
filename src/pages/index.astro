@@ -1,0 +1,161 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import Icon from '../components/Icon.astro';
+import SectionHead from '../components/SectionHead.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import BlogCard from '../components/BlogCard.astro';
+import Faq from '../components/Faq.astro';
+import Videos from '../components/Videos.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import { SITE, CATEGORIES, CATEGORY_ORDER, abs } from '../lib/site';
+import companyFaqs from '../data/company-faqs.json';
+import videos from '../data/videos.json';
+
+const products = await getCollection('products');
+const projects = await getCollection('projects');
+const blogs = (await getCollection('blogs')).sort((a, b) => (b.data.published || '').localeCompare(a.data.published || ''));
+const byId = (ids: string[], list: any[]) => ids.map((id) => list.find((x) => x.id === id)).filter(Boolean);
+const featured = byId(['stone-crusher-plant', 'mobile-stone-crusher-plant', 'jaw-crusher-manufacturer', 'cone-crusher-manufacturer', 'vsi-crusher-m-sand', 'vibrating-screen-manufacturer', 'sand-washing-machine', 'pulverizer-machine'], products);
+const featProjects = byId(['project-singareni', 'project-150-tph-crushing-plant', 'project-100-tph-cd-recycling', 'project-60-tph-mobile-crusher', 'project-mirchi-pulverizer', 'project-200-tph-stone-crusher'], projects);
+const counts = Object.fromEntries(CATEGORY_ORDER.map((k) => [k, products.filter((p) => p.data.category === k).length]));
+const clients = [
+  ['ncc-urban-infrastructure-logo.png', 'NCC Urban Infrastructure'], ['balaji-crushing-screening-logo.png', 'Balaji Crushing & Screening'],
+  ['aparna-enterprises-logo.png', 'Aparna Enterprises'], ['toshani-projects-logo.png', 'Toshani Projects'], ['Patel-logo.png', 'Patel Infrastructure'],
+  ['SSREC-logo.png', 'SSREC'], ['glindco-logo.png', 'Glindco'], ['magnatech-logo.png', 'Magnatech'], ['markolines-registered-logo.png', 'Markolines'], ['versan-logo.png', 'Versan'],
+];
+const faqs = companyFaqs;
+const lb = {
+  '@type': ['LocalBusiness', 'Manufacturer'],
+  '@id': SITE.url + '/#localbusiness',
+  name: SITE.name,
+  legalName: SITE.legalName,
+  image: abs(SITE.defaultOg),
+  logo: abs(SITE.logo),
+  url: SITE.url,
+  telephone: SITE.phone,
+  email: SITE.email,
+  priceRange: '₹₹₹',
+  address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.locality, addressRegion: SITE.address.region, postalCode: SITE.address.postalCode, addressCountry: SITE.address.country },
+  geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
+  hasMap: SITE.mapUrl,
+  openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '18:00' }],
+  areaServed: SITE.areaServed.map((a) => ({ '@type': 'State', name: a })).concat([{ '@type': 'Country', name: 'India' } as any]),
+  parentOrganization: { '@id': SITE.url + '/#organization' },
+  hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Crushing, screening and sand processing equipment', itemListElement: CATEGORY_ORDER.map((k) => ({ '@type': 'OfferCatalog', name: CATEGORIES[k].label, url: abs(`/products#${k}`) })) },
+};
+const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
+---
+<Base title="Crushing & Screening Plant Manufacturer in Hyderabad | SREW Projects" description="SREW Projects designs, manufactures and installs stone crusher plants, mobile crushers, jaw, cone and VSI crushers, vibrating screens and sand washing plants. ISO 9001:2015, Hyderabad." path="" jsonld={[lb, faqLd]} preloadImage={{ src: '/images/hero/srew-mobile-crushing-unit-1400.webp', srcset: '/images/hero/srew-mobile-crushing-unit-480.webp 480w, /images/hero/srew-mobile-crushing-unit-800.webp 800w, /images/hero/srew-mobile-crushing-unit-1400.webp 1400w', sizes: '100vw' }}>
+  <section class="hero">
+    <picture>
+      <source type="image/avif" srcset="/images/hero/srew-mobile-crushing-unit-480.avif 480w, /images/hero/srew-mobile-crushing-unit-768.avif 768w, /images/hero/srew-mobile-crushing-unit-1200.avif 1200w" sizes="100vw" />
+      <img class="hero__bg" src="/images/hero/srew-mobile-crushing-unit-1400.webp" srcset="/images/hero/srew-mobile-crushing-unit-480.webp 480w, /images/hero/srew-mobile-crushing-unit-800.webp 800w, /images/hero/srew-mobile-crushing-unit-1400.webp 1400w" sizes="100vw" alt="SREW mobile crushing unit working on site" width="1400" height="933" fetchpriority="high" decoding="async" />
+    </picture>
+    <div class="wrap hero__in">
+      <p class="eyebrow eyebrow--light">ISO 9001:2015 certified · Hyderabad, India</p>
+      <h1>Crushing, screening and M-Sand plants, built to run.</h1>
+      <p class="hero__lead">We design, manufacture, install and commission stone crusher plants, mobile crushers and sand processing lines, configured around your material, output and site.</p>
+      <div class="hero__btns">
+        <a class="btn btn--accent" href="/contact">Get a plant quote <Icon name="arrow" size={18} /></a>
+        <a class="btn btn--line" href="/products">Explore equipment</a>
+        <a class="btn btn--play" href="/videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch plant videos</a>
+      </div>
+    </div>
+    <div class="hero__stats">
+      <div class="wrap">
+        <ul>
+          <li><strong>20–250 TPH</strong><span>Standard plant capacity</span></li>
+          <li><strong>2–10 TPH</strong><span>Mini mobile plants</span></li>
+          <li><strong>6–30 days</strong><span>Dispatch from order</span></li>
+          <li><strong>6–12 months</strong><span>Warranty, by product</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <SectionHead eyebrow="Equipment" title="Everything for a complete plant" text="From the feeder to the final stockpile: crushers, screens, sand washing, conveyors and controls engineered to work together." href="/products" cta="All products" />
+      <div class="grid g4 keep2">
+        {CATEGORY_ORDER.map((k, i) => (
+          <a class="cat" href={`/products#${k}`}>
+            <img src={CATEGORIES[k].image} alt="" width="600" height="450" loading={i < 4 ? 'eager' : 'lazy'} decoding="async" />
+            <span class="cat__n">{counts[k]} {counts[k] === 1 ? 'product' : 'products'}</span>
+            <div class="cat__body"><h3>{CATEGORIES[k].label}</h3><p>{CATEGORIES[k].blurb}</p></div>
+          </a>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--ink">
+    <div class="wrap">
+      <SectionHead eyebrow="Why SREW" title="One engineering team from layout to commissioning" light />
+      <div class="vals">
+        <div class="val"><Icon name="gauge" size={28} /><h3>Material-led selection</h3><p>Crusher stages, screens and washing are chosen for your rock, feed size and required grading.</p></div>
+        <div class="val"><Icon name="factory" size={28} /><h3>Made in Hyderabad</h3><p>Fabrication, machining and control panels built at our Dullapally works under ISO 9001:2015.</p></div>
+        <div class="val"><Icon name="truck" size={28} /><h3>Install and commission</h3><p>Site layout, erection, trial runs and operator handover handled by our own team.</p></div>
+        <div class="val"><Icon name="wrench" size={28} /><h3>Spares and service</h3><p>Liners, jaw plates, pulleys, idlers and service support after your plant is running.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <SectionHead eyebrow="Most requested" title="Featured equipment" href="/products" cta="View full range" />
+      <div class="grid g4 keep2">{featured.map((p) => <ProductCard p={p} />)}</div>
+    </div>
+  </section>
+
+  <section class="sec sec--mist">
+    <div class="wrap">
+      <SectionHead eyebrow="Projects" title="Plants we have delivered" text="Stone crushing, M-Sand, mobile crushing, C&D recycling and pulverizing lines across India." href="/projects" cta="All projects" />
+      <div class="grid g3">{featProjects.map((p) => <ProjectCard p={p} />)}</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <SectionHead eyebrow="Clients" title="Trusted by infrastructure and aggregate businesses" />
+      <div class="logos">{clients.map(([f, n]) => <div><img src={`/images/clients/${f}`} alt={n} width="160" height="48" loading="lazy" decoding="async" /></div>)}</div>
+    </div>
+  </section>
+
+  <section class="sec sec--mist">
+    <div class="wrap split">
+      <div>
+        <p class="eyebrow">Industries</p>
+        <h2>Built for mining, construction, recycling and sand</h2>
+        <p class="lead-p">Each sector needs a different crushing flow. We configure the plant around your application.</p>
+        <ul class="ticks">
+          <li><Icon name="check" size={18} /><a href="/industry-mining">Mining: primary and secondary crushing of hard rock and ore</a></li>
+          <li><Icon name="check" size={18} /><a href="/industry-construction">Construction: aggregates and M-Sand for concrete and roads</a></li>
+          <li><Icon name="check" size={18} /><a href="/industry-recycling">Recycling: C&D waste, glass and fine material recovery</a></li>
+          <li><Icon name="check" size={18} /><a href="/industry-sand">Sand: washing, dewatering, drying and storage</a></li>
+        </ul>
+        <a class="btn btn--ink" href="/industries">Explore industries</a>
+      </div>
+      <div class="split__media"><img src="/images/real/cone-crusher-plant-srew-projects-800.webp" alt="SREW cone crusher plant at a customer site" width="800" height="600" loading="lazy" decoding="async" /></div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap"><Videos videos={videos.slice(0, 3)} heading="See our plants working" /><p class="mt-2 center"><a class="btn btn--ink" href="/videos"><Icon name="play" size={18} /> Watch all {videos.length} videos</a></p></div>
+  </section>
+
+  <section class="sec sec--mist">
+    <div class="wrap">
+      <SectionHead eyebrow="Insights" title="Guides for plant buyers" href="/blogs" cta="All guides" />
+      <div class="grid g3">{blogs.slice(0, 6).map((b) => <BlogCard b={b} />)}</div>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap split">
+      <div><Faq faqs={faqs} heading="Questions buyers ask us" /></div>
+      <div><QuoteForm heading="Tell us about your plant" /></div>
+    </div>
+  </section>
+</Base>

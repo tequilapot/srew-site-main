@@ -1,0 +1,20 @@
+---
+import Icon from './Icon.astro';
+import { INDUSTRY_LABEL } from '../lib/site';
+import type { Project } from '../lib/graph';
+interface Props { p: Project }
+const { p } = Astro.props;
+const h = p.data.hero;
+---
+<a class="prcard" href={`/${p.id}`}>
+  <div class="prcard__img">
+    {h && <img src={h.src} srcset={h.srcset || undefined} sizes="(max-width: 720px) 100vw, 400px" alt={h.alt || p.data.name} width="800" height="600" loading="lazy" decoding="async" />}
+    {p.data.capacity && <span class="prcard__chip">{p.data.capacity}</span>}
+  </div>
+  <div class="prcard__body">
+    <span class="pcard__cat">{INDUSTRY_LABEL[p.data.industry] ?? 'Project'}</span>
+    <h3>{p.data.name}</h3>
+    <p>{p.data.lead}</p>
+    <span class="pcard__more">View project <Icon name="arrow" size={16} /></span>
+  </div>
+</a>

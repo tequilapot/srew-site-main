@@ -1,0 +1,106 @@
+---
+{
+ "title": "Stone Crusher Plant Setup Cost in India (2026 Guide) | SREW Projects",
+ "description": "What a stone crusher plant costs in India: machinery prices by capacity from 30 to 250 TPH, plus land, civil, power, approvals and working capital. Published SREW prices.",
+ "h1": "Stone crusher plant setup cost in India: a complete 2026 breakdown",
+ "lead": "Machinery is only one part of the bill. This guide breaks a crusher plant budget into its real components, using our published ex-works prices for the equipment.",
+ "category": "Commercial Guides",
+ "keyword": "stone crusher plant setup cost",
+ "answer": "At SREW Projects, complete stone crusher plant machinery starts at ₹38,00,000 + GST for a 30 TPH single-stage plant and runs to ₹3,25,00,000 + GST for a 250 TPH three-stage plant (ex-works Hyderabad). Total project cost is higher: add land, civil foundations, power connection or DG set, approvals, transport, erection and working capital.",
+ "relatedProducts": [
+  "stone-crusher-plant",
+  "crusher-plant-capacity",
+  "jaw-crusher-manufacturer",
+  "cone-crusher-manufacturer",
+  "vibrating-screen-manufacturer",
+  "belt-conveyor-manufacturer"
+ ],
+ "relatedProjects": [
+  "project-singareni",
+  "project-100-tph-stone-crusher",
+  "project-200-tph-stone-crusher"
+ ],
+ "tags": [
+  "cost",
+  "plant",
+  "jaw",
+  "cone",
+  "screen"
+ ],
+ "faqs": [
+  {
+   "q": "What is the cheapest complete stone crusher plant SREW offers?",
+   "a": "Our 30 TPH single-stage plant (jaw 24x15, screen and conveyors) is published at ₹38,00,000 + GST, ex-works Hyderabad. For very small outputs, mini mobile plants start at ₹5,20,000 + GST for 2 TPH."
+  },
+  {
+   "q": "Is GST charged on crusher plant machinery?",
+   "a": "Yes. Our published prices are shown + GST, and the incl. GST figure on each product page is calculated at 18%. Confirm the applicable rate on your tax invoice with your accountant."
+  },
+  {
+   "q": "Does the machinery price include installation?",
+   "a": "Published prices are ex-works Hyderabad for the equipment. Transport, foundations, erection, commissioning and electrical cabling are quoted separately for your site."
+  },
+  {
+   "q": "How much land does a crusher plant need?",
+   "a": "It depends on capacity, number of crushing stages and stockpile space. Share your site sketch and target output and we will propose a layout that fits."
+  }
+ ],
+ "published": "2026-12-01",
+ "updated": "2026-12-01",
+ "isNew": true
+}
+---
+
+A stone crusher plant budget has two halves: the **machinery**, which is easy to price, and the **project costs around it**, which are what usually surprise first-time investors. This guide covers both. Every equipment price below is SREW Projects' own published ex-works Hyderabad price; everything else is a cost head you must get quoted for your own site.
+
+## Machinery cost by plant capacity
+
+These are complete plant configurations from our [stone crusher plant](/stone-crusher-plant) range. Prices are + GST, ex-works Hyderabad.
+
+| Capacity | Typical configuration | Published price |
+|---|---|---|
+| 30 TPH | Jaw 24x15 + screen + conveyors (single stage) | ₹38,00,000 + GST |
+| 50 TPH | Jaw 30x18 + HSI + screen | ₹65,00,000 + GST |
+| 100 TPH | Jaw 36x24 + cone + screen | ₹1,15,00,000 + GST |
+| 150 TPH | Jaw + HSI/cone + VSI + screens | ₹2,00,00,000 + GST |
+| 200 TPH | Jaw + cone + VSI + 3-deck screens | ₹3,10,00,000 + GST |
+| 250 TPH | Jaw 42x30 + cone + VSI + 2 screens | ₹3,25,00,000 + GST |
+
+Smaller and mobile options are priced separately: [mini stone crusher plants](/mini-stone-crusher-plant) from ₹5,20,000 + GST (2 TPH) and [mobile stone crusher plants](/mobile-stone-crusher-plant) from ₹38,50,000 + GST. For help choosing the size, see [crusher plant capacity and prices](/crusher-plant-capacity).
+
+## What drives the machinery price
+
+- **Number of crushing stages.** A single jaw stage makes rough aggregate. Adding a [cone crusher](/cone-crusher-manufacturer) or [HSI](/hsi-crusher-manufacturer) improves shape and size control; adding a [VSI](/vsi-crusher-m-sand) lets you make M-Sand.
+- **Rock hardness and abrasiveness.** Hard granite and basalt need heavier crushers and wear parts than softer limestone.
+- **Number of finished sizes.** More products mean more screen decks, more conveyors and more stockpiles.
+- **Automation.** A [PLC control panel](/control-panel-automation) adds cost but reduces manpower and protects the crushers from overload.
+
+## Individual machine prices
+
+If you are upgrading an existing plant rather than building new, these are the published starting prices for key machines:
+
+- [Jaw crusher](/jaw-crusher-manufacturer): from ₹7,56,000 + GST
+- [Cone crusher](/cone-crusher-manufacturer): from ₹16,50,000 + GST
+- [VSI crusher for M-Sand](/vsi-crusher-m-sand): from ₹12,00,000 + GST
+- [Vibrating screen](/vibrating-screen-manufacturer): ₹7,00,000 + GST
+- [Belt conveyor](/belt-conveyor-manufacturer): ₹28,000 per metre + GST
+- [Sand washing machine](/sand-washing-machine): from ₹2,50,000 + GST
+
+## Project costs beyond the machinery
+
+Budget separately for each of these. They vary too much by location to publish a single number, so get written quotes:
+
+1. **Land or lease** close to the quarry or market. Distance to customers decides your freight cost for the life of the plant.
+2. **Civil works**: crusher foundations, feeder ramp or retaining wall, screen structure footings, drainage and an office or control room.
+3. **Power**: an HT connection and transformer sized to the plant's connected load, or a DG set. Ask us for the connected load of your configuration before applying.
+4. **Approvals**: consent from the State Pollution Control Board and any local permissions. If you also quarry the stone, the mining lease and environmental clearance are separate processes. Rules differ by state, so confirm with your state authorities.
+5. **Transport, erection and commissioning** from Hyderabad to your site.
+6. **Dust control**: water sprinklers, enclosures and covered conveyors are normally a condition of consent.
+7. **Mobile equipment**: an excavator and loader to feed the plant and load trucks.
+8. **Working capital**: wear parts (jaw plates, liners, screen meshes), diesel, wages and a stock of spares for the first months.
+
+## How to get an accurate quote
+
+Send us four things: the **rock type**, the **feed size**, the **output in TPH** and the **finished sizes** you want to sell. With those, our engineers can fix the flow sheet and give you a firm machinery quote plus the connected load for your power application. Our [100 TPH](/blogs/100-tph-crusher-plant-cost), [120 TPH](/blogs/120-tph-crusher-plant-cost) and [200 TPH](/blogs/200-tph-crusher-plant-cost) guides go deeper into specific sizes, and the [investment guide](/blogs/stone-crusher-plant-investment-guide) covers payback.
+
+To see completed plants, look at our [250 TPH Singareni project](/project-singareni) and the [100 TPH](/project-100-tph-stone-crusher) and [200 TPH](/project-200-tph-stone-crusher) stone crusher projects.

@@ -1,0 +1,38 @@
+---
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import Icon from '../components/Icon.astro';
+import { SITE } from '../lib/site';
+const crumbs = [{ name: 'Contact' }];
+const ld = { '@type': 'ContactPage', name: 'Contact SREW Projects', about: { '@id': SITE.url + '/#organization' } };
+---
+<Base title="Contact SREW Projects | Crusher Plant Quote, Hyderabad" description={`Call ${SITE.phoneDisplay} or send your material, capacity and site details for a crushing, screening or sand plant quote from SREW Projects, Dullapally, Hyderabad.`} crumbs={crumbs} jsonld={[ld]}>
+  <PageHero title="Get a quote or talk to an engineer" lead="Share your material, target output and site location. Our team replies with a recommended configuration and price." eyebrow="Contact" crumbs={crumbs} />
+  <section class="sec sec--tight">
+    <div class="wrap layout">
+      <div><QuoteForm heading="Request a quote" /></div>
+      <aside class="stack">
+        <div class="contact-card">
+          <h3>SREW Projects</h3>
+          <ul>
+            <li><Icon name="phone" size={18} /><span><a href={SITE.phoneHref}>{SITE.phoneDisplay}</a><br /><a href={SITE.phone2Href}>{SITE.phone2Display}</a></span></li>
+            <li><Icon name="chat" size={18} /><a href={SITE.whatsapp} target="_blank" rel="noopener">WhatsApp us</a></li>
+            <li><Icon name="mail" size={18} /><span><a href={`mailto:${SITE.email}`}>{SITE.email}</a><br /><a href={`mailto:${SITE.email2}`}>{SITE.email2}</a></span></li>
+            <li><Icon name="pin" size={18} /><span>{SITE.legalName}<br />{SITE.addressLine}<br /><a href={SITE.mapUrl} target="_blank" rel="noopener">Open in Google Maps</a></span></li>
+            <li><Icon name="clock" size={18} /><span>{SITE.hours}</span></li>
+          </ul>
+        </div>
+        <div class="relbox"><p>Helpful before you call</p><ul>
+          <li><a href="/crusher-plant-capacity">Choose plant capacity</a></li>
+          <li><a href="/blogs/stone-crusher-plant-setup-cost">Stone crusher plant cost</a></li>
+          <li><a href="/spare-parts">Spare parts</a></li>
+          <li><a href="/faq">FAQs</a></li>
+        </ul></div>
+      </aside>
+    </div>
+  </section>
+  <script is:inline>
+    (function(){var p=new URLSearchParams(location.search).get('product');if(!p)return;var f=document.querySelector('form[data-lead]');if(!f)return;var i=f.querySelector('[name=interest]'),s=f.querySelector('[name=subject]'),m=f.querySelector('[name=message]');if(i)i.value=p;if(s)s.value='Quote: '+p;if(m&&!m.value)m.value='I need a quote for: '+p;})();
+  </script>
+</Base>
