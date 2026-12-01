@@ -6,7 +6,7 @@ from PIL import Image
 sys.path.insert(0, os.path.dirname(__file__))
 from images import POOL
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), '..', '..'))
-TOPICS = json.load(open('/workspace/srew-blog-topics/topics.json'))
+TF = os.environ.get('TOPICS_FILE', '/workspace/srew-blog-topics/topics.json'); TOPICS = json.load(open(TF))
 BYN = {t['number']: t for t in TOPICS}
 KW = json.load(open('/workspace/srew-blog-topics/kw/ubersuggest_in.json'))
 FACTS = open('/workspace/srew-blog-topics/facts.txt').read()
@@ -88,7 +88,10 @@ def build(path, all_slugs, date):
         if p not in PRODUCTS: errs.append(f'bad product {p}')
     for p in projs:
         if p not in PROJECTS: errs.append(f'bad project {p}')
-    url, alt = img_url(meta['img'])
+    if meta['img'].startswith('hero:'):
+        url, alt = f"/images/blog/hero-{meta['img'][5:]}.webp", meta['alt']
+        if not os.path.exists(f'{ROOT}/public{url}'): errs.append('missing hero ' + url)
+    else: url, alt = img_url(meta['img'])
     kw = meta.get('kw', t['primary_keyword'] or '')
     kw2 = [k.strip() for k in meta.get('kw2', '').split(';') if k.strip()]
     fm = {
@@ -136,7 +139,7 @@ def main():
         t['secondary_keywords'] = [{'kw': k, 'volume_in': (KW.get(k.lower()) or {}).get('volume'), 'sd': (KW.get(k.lower()) or {}).get('sd')} for k in kw2]
         t['related_products'] = fm['relatedProducts']; t['related_projects'] = fm['relatedProjects']; t['status'] = 'published'
         report.append((fm['topicNo'], slug, bw, fw))
-    json.dump(TOPICS, open('/workspace/srew-blog-topics/topics.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump(TOPICS, open(TF, 'w'), indent=1, ensure_ascii=False)
     for r in report: print('OK', *r)
     print(f'{len(report)} ok, {bad} failed')
     sys.exit(1 if bad else 0)
