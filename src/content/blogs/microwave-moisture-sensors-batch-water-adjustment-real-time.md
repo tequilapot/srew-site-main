@@ -5,8 +5,8 @@
  "h1": "How microwave moisture sensors adjust batch water automatically in real time",
  "lead": "The sensor does not adjust anything on its own. It supplies one number that the batching controller turns into a water correction. Understanding that chain helps you place and trust it.",
  "hero": {
-  "src": "/images/blog/dryer3-800.webp",
-  "alt": "SREW Projects sand dryer for drying washed sand"
+  "src": "/images/blog/diagrams/hero/d-moisture-sensor-chain.svg",
+  "alt": "Diagram: From microwave sensor reading to water correction"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "batching plant",

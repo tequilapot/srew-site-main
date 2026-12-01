@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 548" width="1280" height="548" role="img" aria-label="The route to CE marking for machinery"><rect width="1280" height="548" fill="#ffffff"/><svg x="201" y="27" width="877" height="493" viewBox="0 0 800 450">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">The route to CE marking for machinery</text>
+<rect x="24" y="110" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="129" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Identify the applicable</text>
+<text x="129" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">directives (Machinery)</text>
+<rect x="295" y="110" width="210" height="76" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="400" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Risk assessment of</text>
+<text x="400" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">the machine</text>
+<rect x="566" y="110" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="671" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Design to harmonised</text>
+<text x="671" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">standards, guards, e-stops</text>
+<rect x="566" y="242" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="671" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Technical file and</text>
+<text x="671" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">manual in the language</text>
+<rect x="295" y="242" width="210" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="400" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Declaration of</text>
+<text x="400" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">conformity</text>
+<rect x="24" y="242" width="210" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="129" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">CE mark and</text>
+<text x="129" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">nameplate fitted</text>
+<line x1="234" y1="148.0" x2="295" y2="148.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="505" y1="148.0" x2="566" y2="148.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="671" y1="186" x2="671" y2="242" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="566" y1="280.0" x2="505" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="295" y1="280.0" x2="234" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="432" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. Simplified; consult a notified body or consultant for your machine.</text>
+</svg></svg>

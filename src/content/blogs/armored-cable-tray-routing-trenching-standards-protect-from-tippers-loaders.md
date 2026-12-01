@@ -5,8 +5,8 @@
  "h1": "Armored cable, tray routing and trenching standards to prevent tipper and loader damage",
  "lead": "Most cable failures at a plant are mechanical, caused by a wheel, a bucket or a dropped load. Routing and protection decide whether a cable lasts ten years or one monsoon.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-cable-trench.svg",
+  "alt": "Diagram: Trench cross-section for plant power cable"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "crusher plant",

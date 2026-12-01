@@ -5,8 +5,8 @@
  "h1": "Baghouse dust collector vs wet venturi scrubber on rotary sand dryers",
  "lead": "Every sand dryer pulls a lot of air through hot, dusty sand. What you do with that air decides your emissions, your running cost and how often the plant stops.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
-  "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
+  "src": "/images/blog/diagrams/hero/d-dryer-dust-collection.svg",
+  "alt": "Diagram: Dust control on a rotary sand dryer: baghouse or wet scrubber"
  },
  "category": "Comparisons",
  "keyword": "rotary dryer",

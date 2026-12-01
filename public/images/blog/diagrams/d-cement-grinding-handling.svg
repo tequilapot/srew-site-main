@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Powder and lump handling in a cement grinding unit">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Powder and lump handling in a cement grinding unit</text>
+<rect x="24" y="110" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="129" y="136.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Clinker, gypsum</text>
+<text x="129" y="153.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">belt conveyor +</text>
+<text x="129" y="170.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">bucket elevator</text>
+<rect x="295" y="110" width="210" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="400" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Storage silos</text>
+<text x="400" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">and weigh feeders</text>
+<rect x="566" y="110" width="210" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="671" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Grinding mill</text>
+<text x="671" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">and separator</text>
+<rect x="566" y="242" width="210" height="76" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="671" y="268.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Fine cement</text>
+<text x="671" y="285.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">air slide or</text>
+<text x="671" y="302.0" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">screw conveyor</text>
+<rect x="295" y="242" width="210" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="400" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Cement silo</text>
+<text x="400" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">with aeration pads</text>
+<rect x="24" y="242" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="129" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Dispatch</text>
+<text x="129" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">bulk loader / packer</text>
+<line x1="234" y1="148.0" x2="295" y2="148.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="505" y1="148.0" x2="566" y2="148.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="671" y1="186" x2="671" y2="242" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="566" y1="280.0" x2="505" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="295" y1="280.0" x2="234" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="432" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. SREW makes silos, screw and belt conveyors; mills and blowers are from other makers.</text>
+</svg>

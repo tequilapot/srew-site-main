@@ -5,8 +5,8 @@
  "h1": "How to compare warranty terms across RMC plant, crusher and sand dryer manufacturers",
  "lead": "Two quotations can both say \"12 months warranty\" and mean very different things. This is how to read the small print before you place an order.",
  "hero": {
-  "src": "/images/blog/jaw4-800.webp",
-  "alt": "Jaw crusher machine manufactured by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-warranty-compare.svg",
+  "alt": "Diagram: Five points to compare in any machinery warranty"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plant",

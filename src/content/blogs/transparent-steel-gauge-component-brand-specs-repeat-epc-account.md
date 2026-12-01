@@ -5,8 +5,8 @@
  "h1": "Why transparent steel gauge and component brand specifications win repeat EPC accounts",
  "lead": "EPC buyers compare many quotations that look similar and differ in steel and bought-out parts. Putting those details in writing is how a fabricator earns a second order.",
  "hero": {
-  "src": "/images/blog/screw3-800.webp",
-  "alt": "Top view of a screw conveyor trough and flight made by SREW Projects"
+  "src": "/images/blog/screw4-800.webp",
+  "alt": "Screw conveyor fabrication at the SREW Projects works in Hyderabad"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "crusher plant",

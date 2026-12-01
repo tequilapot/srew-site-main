@@ -5,8 +5,8 @@
  "h1": "Using hydrocyclones to recover ultra-fine mineral fillers from crusher dust",
  "lead": "Crusher dust and washing silt are a disposal cost. With the right cyclones, screens and settling, the finest fraction can become a saleable filler.",
  "hero": {
-  "src": "/images/blog/pump1-800.webp",
-  "alt": "Slurry pump used in an SREW Projects sand washing plant"
+  "src": "/images/blog/diagrams/hero/d-fines-recovery-line.svg",
+  "alt": "Diagram: From washing slurry to saleable fines"
  },
  "category": "Industry Applications",
  "keyword": "hydrocyclone",

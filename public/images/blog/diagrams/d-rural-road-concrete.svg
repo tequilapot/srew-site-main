@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 450" width="800" height="450" role="img" aria-label="Concrete for scattered rural road sites">
+<rect width="800" height="450" fill="#ffffff"/>
+<defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1f5fae"/></marker></defs>
+<text x="24" y="38" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="700" fill="#0f1b2d">Concrete for scattered rural road sites</text>
+<rect x="24" y="110" width="210" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="129" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">Quarry or mobile</text>
+<text x="129" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">crusher: aggregate</text>
+<rect x="295" y="110" width="210" height="76" rx="10" fill="#0f1b2d" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="400" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">M-Sand plant:</text>
+<text x="400" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#ffffff">washed sand</text>
+<rect x="566" y="110" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="671" y="144.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Covered bays,</text>
+<text x="671" y="161.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">separate sizes</text>
+<rect x="566" y="242" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="671" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Cement silo or</text>
+<text x="671" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">bagged cement store</text>
+<rect x="295" y="242" width="210" height="76" rx="10" fill="#f2b705" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="400" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Towable or skid</text>
+<text x="400" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">batching plant</text>
+<rect x="24" y="242" width="210" height="76" rx="10" fill="#eef2f7" stroke="#0f1b2d" stroke-width="1.2"/>
+<text x="129" y="276.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">Trolley or small mixer</text>
+<text x="129" y="293.5" text-anchor="middle" font-family="Arial,Helvetica,sans-serif" font-size="14" fill="#0f1b2d">to culvert or CC road</text>
+<line x1="234" y1="148.0" x2="295" y2="148.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="505" y1="148.0" x2="566" y2="148.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="671" y1="186" x2="671" y2="242" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="566" y1="280.0" x2="505" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<line x1="295" y1="280.0" x2="234" y2="280.0" stroke="#1f5fae" stroke-width="2.2" marker-end="url(#a)"/>
+<text x="24" y="432" font-family="Arial,Helvetica,sans-serif" font-size="12" fill="#5b6778">Diagram: SREW Projects. SREW supplies the crusher, M-Sand and silo links; not the batching plant.</text>
+</svg>

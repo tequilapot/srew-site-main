@@ -5,8 +5,8 @@
  "h1": "Operator troubleshooting guide: what to fix on site and when to call OEM engineers",
  "lead": "Good operators fix small faults before they become big ones. The skill is knowing where the line sits, and having the right information ready when you call.",
  "hero": {
-  "src": "/images/blog/scr1-800.webp",
-  "alt": "Vibrating screen installation by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-troubleshoot-decision.svg",
+  "alt": "Diagram: Fix on site or call the engineer?"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "crusher plant",

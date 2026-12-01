@@ -5,8 +5,8 @@
  "h1": "How modular design lets an RMC owner grow from 45 to 75 cu.m/hr: a worked example",
  "lead": "Plants that grow cheaply were designed to grow. This worked example shows what to leave room for when you buy a 45 cu.m/hr plant and expect to need 75 in two years.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/diagrams/hero/d-rmc-growth-plan.svg",
+  "alt": "Diagram: Growing an RMC plant from 45 to 75 cu.m/hr"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "rmc",
