@@ -5,8 +5,8 @@
  "h1": "How a twin-shaft concrete mixer works: the mixing action, step by step",
  "lead": "The twin-shaft mixer is the heart of most commercial RMC plants. Here is what happens inside it during a 30 to 60 second mixing cycle, and why material quality matters as much as the machine.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/hero-twin-shaft-mixing-action.webp",
+  "alt": "Mixing action of a twin-shaft concrete mixer: two counter-rotating paddled shafts create an intense mixing zone before discharge"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "twin shaft concrete mixer",

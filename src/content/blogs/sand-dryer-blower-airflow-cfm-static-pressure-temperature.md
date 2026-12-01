@@ -5,8 +5,8 @@
  "h1": "Airflow, static pressure and temperature in sand dryer blowers: how to read the numbers",
  "lead": "A rotary sand dryer is a heat exchanger with a fan. If the airflow and pressure are wrong, the best burner and drum cannot make it work.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
-  "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
+  "src": "/images/blog/hero-dryer-airflow-pressure.webp",
+  "alt": "Sand dryer airflow path with burner, drum, cyclone, bag filter, fan and stack, showing where airflow, static pressure and temperature matter"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "rotary dryer",

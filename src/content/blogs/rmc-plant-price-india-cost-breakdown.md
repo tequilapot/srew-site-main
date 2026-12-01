@@ -5,8 +5,8 @@
  "h1": "RMC plant price in India (2026): what drives the cost from 30 to 120 cu.m/hr",
  "lead": "The batching plant quotation is only one line in the budget. This breakdown lists every cost head so you can compare quotations on equal terms.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
-  "alt": "Cement screw conveyor fabricated by SREW Projects"
+  "src": "/images/blog/hero-rmc-cost-heads.webp",
+  "alt": "Cost heads of an RMC plant project: plant and mixer, civil work, power, transit mixers, lab and working capital"
  },
  "category": "Costs & ROI",
  "keyword": "rmc plant cost",

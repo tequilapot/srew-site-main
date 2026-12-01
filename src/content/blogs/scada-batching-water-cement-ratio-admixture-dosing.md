@@ -5,8 +5,8 @@
  "h1": "How SCADA batching systems control water-cement ratio and admixture dosing",
  "lead": "The water-cement ratio decides concrete strength more than any other single number. Automated batching exists mainly to hold it steady.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/blog/hero-scada-control-chain.webp",
+  "alt": "Control chain of SCADA batching: recipe, load cell weighing, moisture correction, water metering, admixture dosing, mixing and batch log"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "cement batching plant",

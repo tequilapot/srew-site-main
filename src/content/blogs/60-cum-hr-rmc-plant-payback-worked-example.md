@@ -5,8 +5,8 @@
  "h1": "Payback on a 60 cu.m/hr RMC plant: a worked example with round numbers",
  "lead": "Payback claims in brochures are usually unrealistic. This worked example shows how to build your own, with transparent assumptions.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
-  "alt": "Belt conveyors at a crusher plant built by SREW Projects"
+  "src": "/images/blog/hero-rmc-payback-cases.webp",
+  "alt": "Three payback cases for a 60 cu.m/hr RMC plant: low, base and high, driven by utilisation, margin and collections"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "rmc plant",

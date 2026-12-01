@@ -5,8 +5,8 @@
  "h1": "Troubleshooting low output and slow batch cycles in a 60 cu.m/hr RMC plant",
  "lead": "When output falls short, the plant is rarely slow everywhere. One stage is holding up the rest. The trick is to find which.",
  "hero": {
-  "src": "/images/blog/conv4-800.webp",
-  "alt": "Conveyor tower at a stone crusher plant by SREW Projects"
+  "src": "/images/blog/hero-rmc-cycle-stages.webp",
+  "alt": "Stages of an RMC batch cycle to time when troubleshooting low output: weighing, conveying, cement and water, mixing, discharge and gate close"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "rmc plants",

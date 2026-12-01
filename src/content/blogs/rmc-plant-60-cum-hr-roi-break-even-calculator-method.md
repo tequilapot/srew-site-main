@@ -5,8 +5,8 @@
  "h1": "How to calculate ROI and break-even for a 60 cu.m/hr RMC plant",
  "lead": "ROI is a simple ratio. The hard part is the honest inputs. This is the method, step by step, without invented numbers.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/hero-rmc-break-even-formulas.webp",
+  "alt": "Break-even and ROI formulas for an RMC plant: contribution, break-even volume, profit and payback"
  },
  "category": "Costs & ROI",
  "keyword": "rmc plant",

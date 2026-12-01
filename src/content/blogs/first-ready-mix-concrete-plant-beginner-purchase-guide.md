@@ -5,8 +5,8 @@
  "h1": "Buying your first ready mix concrete plant: a beginner's guide in eight steps",
  "lead": "Most first-time RMC buyers get the plant right and the business around it wrong. This guide walks through the order in which to make decisions, so the expensive ones are made last.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/hero-first-rmc-plant-steps.webp",
+  "alt": "Eight steps for buying a first ready mix concrete plant: market, capacity, site, mixer, material handling, aggregate, budget and quotations"
  },
  "category": "Buyer Guides",
  "keyword": "ready mix concrete batching plant",

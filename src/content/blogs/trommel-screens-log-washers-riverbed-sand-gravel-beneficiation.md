@@ -5,8 +5,8 @@
  "h1": "Trommel screens and log washers in riverbed sand and gravel beneficiation",
  "lead": "Riverbed material arrives mixed with clay, roots and boulders. Two machines do most of the cleaning before it becomes sand and gravel products.",
  "hero": {
-  "src": "/images/blog/wash6-800.webp",
-  "alt": "Rotary drum scrubber for sand washing fabricated by SREW Projects"
+  "src": "/images/blog/hero-riverbed-processing-line.webp",
+  "alt": "Riverbed sand and gravel processing line: grizzly, trommel, log washer or scrubber, vibrating screen, sand washer and dewatering screen"
  },
  "category": "Industry Applications",
  "keyword": "log washer",

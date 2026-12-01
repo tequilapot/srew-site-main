@@ -5,8 +5,8 @@
  "h1": "How real-time cloud dashboards let owners monitor RMC dispatch and crusher TPH from anywhere",
  "lead": "Owners of crushers and RMC plants often run more than one site. A dashboard on the phone replaces the evening phone call asking how the day went.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/blog/hero-plant-data-dashboard.webp",
+  "alt": "Data path from plant sensors through a PLC and cloud gateway to a dashboard with alerts for RMC dispatch and crusher TPH monitoring"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "crusher plant monitoring",

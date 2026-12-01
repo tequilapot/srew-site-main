@@ -5,8 +5,8 @@
  "h1": "From manual batching to SCADA at an RMC plant: how cement savings are worked out",
  "lead": "Automation vendors promise big cement savings. Here is how to work out what you would actually save at your own plant.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/hero-scada-saving-method.webp",
+  "alt": "Four steps for estimating cement savings after moving from manual to SCADA batching: baseline, install, re-measure, calculate"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "rmc",

@@ -5,8 +5,8 @@
  "h1": "Twin-shaft vs planetary concrete mixer specs: a procurement manager's checklist",
  "lead": "A quotation for a concrete mixer lists dozens of numbers. This checklist shows which ones to question and what answers to expect.",
  "hero": {
-  "src": "/images/blog/conv3-800.webp",
-  "alt": "Conveyor drum pulley made by SREW Projects"
+  "src": "/images/blog/hero-mixer-spec-checklist.webp",
+  "alt": "Twin-shaft and planetary concrete mixer specification checklist: output definition, liners, drive train, uniformity and warranty"
  },
  "category": "Buyer Guides",
  "keyword": "concrete mixer",

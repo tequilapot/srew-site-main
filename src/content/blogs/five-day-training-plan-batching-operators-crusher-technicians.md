@@ -5,8 +5,8 @@
  "h1": "A five-day training plan for new batching operators and crusher technicians",
  "lead": "A new operator learns fastest from a plan, not from watching. Five structured days can turn a new hire into a safe assistant.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/hero-training-five-days.webp",
+  "alt": "Five-day training plan for new batching operators and crusher technicians: safety, process, controls, faults and supervised shift"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "batching plant",

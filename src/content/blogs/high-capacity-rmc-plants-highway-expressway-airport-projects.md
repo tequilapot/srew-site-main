@@ -5,8 +5,8 @@
  "h1": "How high-capacity RMC plants speed up expressway, highway and airport projects",
  "lead": "On a large infrastructure package, concrete supply sets the speed of everything else. Here is how contractors plan high-output batching and the material supply behind it.",
  "hero": {
-  "src": "/images/blog/plant1-800.webp",
-  "alt": "250 TPH aggregate plant built by SREW Projects for Singareni Collieries"
+  "src": "/images/blog/hero-high-capacity-rmc-needs.webp",
+  "alt": "What high-capacity RMC plants need for highway, expressway and airport projects: continuous output, standby plant, cement storage and testing"
  },
  "category": "Industry Applications",
  "keyword": "rmc plant",

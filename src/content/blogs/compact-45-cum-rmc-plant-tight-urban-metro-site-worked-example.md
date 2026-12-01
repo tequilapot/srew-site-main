@@ -5,8 +5,8 @@
  "h1": "Worked example: how a compact 45 cu.m/hr RMC plant can solve a tight urban metro site",
  "lead": "Metro and flyover projects in Indian cities often have room for a batching plant only in a narrow strip of land. This worked example shows how a compact plant can fit.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/hero-compact-rmc-site-layout.webp",
+  "alt": "Compact RMC plant site layout for a tight urban metro site: one-way truck flow, bins, mixer, silo, washout bay and exit"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "rmc plant",

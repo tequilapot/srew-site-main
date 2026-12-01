@@ -5,8 +5,8 @@
  "h1": "A lubrication guide for crushers and conveyors: oils, greases and intervals",
  "lead": "Lubrication is the cheapest maintenance there is, and the one most often done badly. This guide covers what goes where and how often.",
  "hero": {
-  "src": "/images/blog/shaft-800.webp",
-  "alt": "Crusher eccentric shaft machined for SREW Projects"
+  "src": "/images/blog/hero-lubrication-points.webp",
+  "alt": "Lubrication points on crushers, screens, gearboxes, conveyors and motors, with oil or grease type for each"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "belt conveyor",

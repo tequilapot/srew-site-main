@@ -5,8 +5,8 @@
  "h1": "Why Indian contractors are moving from manual site mixing to RMC and M-Sand plants",
  "lead": "Hand-mixed concrete and river sand built much of India. Today clients, regulators and schedules are pushing contractors toward measured, repeatable materials.",
  "hero": {
-  "src": "/images/blog/plant7-800.webp",
-  "alt": "Full view of a 150 TPH stone crusher plant by SREW Projects"
+  "src": "/images/blog/hero-manual-vs-batched-concrete.webp",
+  "alt": "Comparison of manual site mixing and batched concrete with manufactured sand: measuring, water control, strength variation, speed and records"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plants",

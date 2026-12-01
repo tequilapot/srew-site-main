@@ -5,8 +5,8 @@
  "h1": "Twin-shaft vs planetary vs pan mixer for RMC plants: which should you buy?",
  "lead": "All three mixers make good concrete when they are used for the right job. The difference is batch size, speed, the type of concrete and how much wear you can live with.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/blog/hero-mixer-types-compared.webp",
+  "alt": "Comparison of twin-shaft, planetary and pan concrete mixers"
  },
  "category": "Comparisons",
  "keyword": "concrete mixer",

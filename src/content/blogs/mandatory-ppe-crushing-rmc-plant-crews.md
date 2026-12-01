@@ -5,8 +5,8 @@
  "h1": "Mandatory PPE for crushing and RMC crews: helmets, respirators, hearing protection and harnesses",
  "lead": "PPE is the last line of defence, not the first. But on a crusher or batching plant, it is a line that must hold every shift.",
  "hero": {
-  "src": "/images/blog/jaw3-800.webp",
-  "alt": "Primary jaw crusher set up at a plant by SREW Projects"
+  "src": "/images/blog/hero-ppe-by-hazard.webp",
+  "alt": "Personal protective equipment by hazard for crushing and RMC plant crews: head, eyes and ears, lungs, hands and feet, work at height"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "concrete batching plant safety procedures",

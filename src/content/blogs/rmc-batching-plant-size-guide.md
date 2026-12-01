@@ -5,8 +5,8 @@
  "h1": "How to choose the right RMC batching plant size: 30, 45, 60, 90 or 120 cu.m/hr",
  "lead": "Rated capacity on a brochure is not what a plant delivers on a busy day. This guide shows how to work backwards from your order book to a plant size you will actually use.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/hero-rmc-size-guide.webp",
+  "alt": "RMC batching plant size guide from 30 to 120 cu.m/hr with the typical use of each size"
  },
  "category": "Buyer Guides",
  "keyword": "rmc batching plant",
