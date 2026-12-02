@@ -5,7 +5,6 @@ import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
-import BlogCard from '../components/BlogCard.astro';
 import Faq from '../components/Faq.astro';
 import Videos from '../components/Videos.astro';
 import QuoteForm from '../components/QuoteForm.astro';
@@ -17,7 +16,6 @@ import videos from '../data/videos.json';
 
 const products = await getCollection('products');
 const projects = await getCollection('projects');
-const blogs = (await getCollection('blogs')).sort((a, b) => (b.data.published || '').localeCompare(a.data.published || ''));
 const byId = (ids: string[], list: any[]) => ids.map((id) => list.find((x) => x.id === id)).filter(Boolean);
 const featured = byId(['stone-crusher-plant', 'mobile-stone-crusher-plant', 'jaw-crusher-manufacturer', 'cone-crusher-manufacturer', 'vsi-crusher-m-sand', 'vibrating-screen-manufacturer', 'sand-washing-machine', 'pulverizer-machine'], products);
 // Home page uses the designed SREW renders from the previous site design; inner pages keep real photos.
@@ -165,13 +163,6 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
 
   <section class="sec">
     <div class="wrap"><Videos videos={videos.slice(0, 3)} heading="See our plants working" /><p class="mt-2 center"><a class="btn btn--ink" href="/videos"><Icon name="play" size={18} /> Watch all {videos.length} videos</a></p></div>
-  </section>
-
-  <section class="sec sec--mist">
-    <div class="wrap">
-      <SectionHead eyebrow="Insights" title="Guides for plant buyers" href="/blogs" cta="All guides" />
-      <div class="grid g3">{blogs.slice(0, 6).map((b) => <BlogCard b={b} />)}</div>
-    </div>
   </section>
 
   <section class="sec">
