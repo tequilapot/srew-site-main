@@ -16,9 +16,9 @@
   margin-bottom: .3em;
 }
 .hero h1 span { display: block; color: #ffc329; white-space: nowrap; }
-.hero__lead { color: #edf3fb; max-width: 45ch; font-size: clamp(1rem, 1.26vw, 1.16rem); margin-bottom: 1.7rem; }
+.hero__lead { color: var(--muted); max-width: 45ch; font-size: clamp(1rem, 1.26vw, 1.16rem); margin-bottom: 1.7rem; }
 .hero__btns { display: flex; gap: .8rem; flex-wrap: wrap; }
-.hero__btns .btn--line { background: #081b325c; border: 1px solid #c4d1df; }
+.hero__btns .btn--line { background: var(--ink); border-color: var(--ink); color: #fff; }
 .hero__btns .btn:hover { background: #ffcc45; color: var(--ink); border-color: #ffcc45; }
 .hero__art { display: block; position: relative; margin-top: 12%; }
 .hero__art::before {
@@ -104,6 +104,8 @@
 .hero--render h1 { grid-area: h1; color: var(--ink); max-width: 14ch; margin-bottom: 1.25rem; }
 .hero--render .hero__lead { grid-area: lead; }
 .hero--render .hero__btns { grid-area: btns; align-self: start; }
+.hero--render .btn--play { color: var(--ink); }
+.hero--render .btn--play:hover { background: transparent; color: var(--ink); }
 .hero__art { grid-area: art; align-self: center; position: relative; margin-top: 0; }
 .hero__art::before { content: ''; position: absolute; left: 8%; right: 8%; bottom: 4%; height: 14%; background: radial-gradient(closest-side, rgba(0,0,0,.45), transparent); filter: blur(6px); }
 .hero__art img { position: relative; width: 100%; height: auto; filter: drop-shadow(0 24px 40px rgba(0,0,0,.35)); }
