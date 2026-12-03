@@ -1,6 +1,7 @@
 ---
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
+import '../styles/home.css';
 import Icon from '../components/Icon.astro';
 import SectionHead from '../components/SectionHead.astro';
 import ProductCard from '../components/ProductCard.astro';
@@ -93,29 +94,37 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
     </div>
   </section>
 
-  <section class="sec">
+  <section class="sec" id="equipment">
     <div class="wrap">
-      <SectionHead eyebrow="Equipment" title="Everything for a complete plant" text="From the feeder to the final stockpile: crushers, screens, sand washing, conveyors and controls engineered to work together." href="/products" cta="All products" />
+      <SectionHead eyebrow="Equipment" title="Explore equipment by category" href="/products" cta="All products" />
       <div class="grid g4 keep2">
-        {CATEGORY_ORDER.map((k, i) => (
-          <a class="cat cat--render" href={`/products#${k}`}>
-            <HomeImg k={CAT_RENDER[k]} alt="" cls="cat__art" eager={i < 4} />
-            <span class="cat__n">{counts[k]} {counts[k] === 1 ? 'product' : 'products'}</span>
-            <div class="cat__body"><h3>{CATEGORIES[k].label}</h3><p>{CATEGORIES[k].blurb}</p></div>
+        {CATEGORY_ORDER.map((k) => (
+          <a class="equipment-card" href={`/products#${k}`}>
+            <HomeImg k={CAT_RENDER[k]} alt="" cls="equipment-card__image" sizes="(max-width: 1100px) 46vw, 290px" />
+            <div class="equipment-card__body">
+              <h3>{CATEGORIES[k].label}</h3>
+              <p>{CATEGORIES[k].blurb}</p>
+              <span>{counts[k]} {counts[k] === 1 ? 'product' : 'products'} <Icon name="arrow" size={19} /></span>
+            </div>
           </a>
         ))}
       </div>
     </div>
   </section>
 
-  <section class="sec sec--ink">
-    <div class="wrap">
-      <SectionHead eyebrow="Why SREW" title="One engineering team from layout to commissioning" light />
-      <div class="vals">
-        <div class="val"><Icon name="gauge" size={28} /><h3>Material-led selection</h3><p>Crusher stages, screens and washing are chosen for your rock, feed size and required grading.</p></div>
-        <div class="val"><Icon name="factory" size={28} /><h3>Made in Hyderabad</h3><p>Fabrication, machining and control panels built at our Dullapally works under ISO 9001:2015.</p></div>
-        <div class="val"><Icon name="truck" size={28} /><h3>Install and commission</h3><p>Site layout, erection, trial runs and operator handover handled by our own team.</p></div>
-        <div class="val"><Icon name="wrench" size={28} /><h3>Spares and service</h3><p>Liners, jaw plates, pulleys, idlers and service support after your plant is running.</p></div>
+  <section class="sec sec--ink engineering">
+    <div class="wrap split">
+      <img class="engineering__photo" src="/images/seo/150-tph-stone-crusher-plant-hyderabad.webp" loading="lazy" decoding="async" width="960" height="800" alt="SREW team working on a stone crushing and screening plant in Hyderabad" />
+      <div>
+        <p class="eyebrow eyebrow--light">Why SREW</p>
+        <h2>One team from plant design to commissioning</h2>
+        <ul class="engineering__steps">
+          <li><Icon name="gauge" /><div><h3>Equipment selection</h3><p>We match crushers, screens and washers to your feed size, rock type and required output.</p></div></li>
+          <li><Icon name="factory" /><div><h3>Manufacturing in Hyderabad</h3><p>Our Dullapally team fabricates and machines components and builds the control panels.</p></div></li>
+          <li><Icon name="truck" /><div><h3>Installation and commissioning</h3><p>We install the line, run trials and train your operators on site.</p></div></li>
+          <li><Icon name="wrench" /><div><h3>Parts and service</h3><p>Our team supplies replacement liners, jaw plates, pulleys and idlers.</p></div></li>
+        </ul>
+        <a class="link-arrow" href="/about">About SREW <Icon name="arrow" size={18} /></a>
       </div>
     </div>
   </section>
@@ -138,7 +147,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
 
   <section class="sec">
     <div class="wrap">
-      <SectionHead eyebrow="Clients" title="Trusted by infrastructure and aggregate businesses" />
+      <SectionHead eyebrow="Clients" title="Our clients in construction and aggregates" />
       <div class="logos">{clients.map(([f, n]) => <div><img src={`/images/clients/${f}`} alt={n} width="160" height="48" loading="lazy" decoding="async" /></div>)}</div>
     </div>
   </section>
@@ -147,8 +156,8 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
     <div class="wrap split">
       <div>
         <p class="eyebrow">Industries</p>
-        <h2>Built for mining, construction, recycling and sand</h2>
-        <p class="lead-p">Each sector needs a different crushing flow. We configure the plant around your application.</p>
+        <h2>Equipment for your industry</h2>
+        <p class="lead-p">Compare plant layouts and equipment for the material you process.</p>
         <ul class="ticks">
           <li><Icon name="check" size={18} /><a href="/industry-mining">Mining: primary and secondary crushing of hard rock and ore</a></li>
           <li><Icon name="check" size={18} /><a href="/industry-construction">Construction: aggregates and M-Sand for concrete and roads</a></li>
@@ -165,7 +174,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
     <div class="wrap"><Videos videos={videos.slice(0, 3)} heading="See our plants working" /><p class="mt-2 center"><a class="btn btn--ink" href="/videos"><Icon name="play" size={18} /> Watch all {videos.length} videos</a></p></div>
   </section>
 
-  <section class="sec">
+  <section class="sec sec--mist">
     <div class="wrap split">
       <div><Faq faqs={faqs} heading="Questions buyers ask us" /></div>
       <div><QuoteForm heading="Tell us about your plant" /></div>

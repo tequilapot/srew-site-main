@@ -4,35 +4,83 @@ const onScroll = () => header?.classList.toggle('is-stuck', window.scrollY > 8);
 addEventListener('scroll', onScroll, { passive: true });
 onScroll();
 
-const megas = Array.from(document.querySelectorAll<HTMLElement>('[data-mega]'));
-const closeAll = (except?: HTMLElement) =>
-  megas.forEach((m) => {
-    if (m === except) return;
-    m.classList.remove('is-open');
-    m.querySelector('[data-mega-btn]')?.setAttribute('aria-expanded', 'false');
-  });
-megas.forEach((m) => {
-  const btn = m.querySelector<HTMLButtonElement>('[data-mega-btn]');
-  btn?.addEventListener('click', (e) => {
-    e.stopPropagation();
-    const open = !m.classList.contains('is-open');
-    closeAll(m);
-    m.classList.toggle('is-open', open);
-    btn.setAttribute('aria-expanded', String(open));
-  });
-  let t: number | undefined;
-  m.addEventListener('mouseenter', () => { if (matchMedia('(hover:hover)').matches) { clearTimeout(t); closeAll(m); m.classList.add('is-open'); btn?.setAttribute('aria-expanded', 'true'); } });
-  m.addEventListener('mouseleave', () => { if (matchMedia('(hover:hover)').matches) { t = window.setTimeout(() => { m.classList.remove('is-open'); btn?.setAttribute('aria-expanded', 'false'); }, 120); } });
-});
-document.addEventListener('click', (e) => { if (!(e.target as HTMLElement).closest('[data-mega]')) closeAll(); });
-document.addEventListener('keydown', (e) => { if (e.key === 'Escape') { closeAll(); closeNav(); } });
+const megas = document.querySelectorAll<HTMLElement>('[data-mega]');
+let openMenu: HTMLElement | null = null;
+let hoverOnly = false;
+let menuTimer: number | undefined;
 
-const nav = document.querySelector<HTMLElement>('[data-mnav]');
+function showMenu(menu: HTMLElement | null, preview = false) {
+  clearTimeout(menuTimer);
+  openMenu = menu;
+  hoverOnly = preview;
+  megas.forEach((item) => {
+    item.classList.toggle('is-open', item === menu);
+    item.querySelector('[data-mega-btn]')?.setAttribute('aria-expanded', String(item === menu));
+  });
+}
+
+megas.forEach((item) => {
+  const button = item.querySelector<HTMLButtonElement>('[data-mega-btn]');
+  button?.addEventListener('click', () => {
+    // The first click confirms a hover preview. A second click closes it.
+    showMenu(openMenu === item && !hoverOnly ? null : item);
+  });
+  item.addEventListener('click', (event) => {
+    if (event.target instanceof Element && event.target.closest('a')) showMenu(null);
+  });
+  item.addEventListener('pointerenter', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    clearTimeout(menuTimer);
+    if (openMenu === item) return;
+    // Allow diagonal movement across a neighbouring trigger on the way into a panel.
+    if (openMenu) menuTimer = window.setTimeout(() => showMenu(item, true), 200);
+    else showMenu(item, true);
+  });
+  item.addEventListener('pointerleave', (event) => {
+    if (event.pointerType !== 'mouse') return;
+    clearTimeout(menuTimer);
+    menuTimer = window.setTimeout(() => {
+      if (!openMenu?.querySelector(':focus-visible')) showMenu(null);
+    }, 300);
+  });
+});
+function dismissOutside(event: Event) {
+  if (openMenu && event.target instanceof Node && !openMenu.contains(event.target)) showMenu(null);
+}
+document.addEventListener('click', dismissOutside);
+document.addEventListener('focusin', dismissOutside);
+document.addEventListener('keydown', (event) => {
+  if (event.key !== 'Escape' || !openMenu) return;
+  openMenu.querySelector<HTMLButtonElement>('[data-mega-btn]')?.focus();
+  showMenu(null);
+});
+
+const nav = document.querySelector<HTMLDialogElement>('[data-mnav]');
 const burger = document.querySelector<HTMLButtonElement>('[data-burger]');
-function openNav() { if (!nav) return; nav.hidden = false; requestAnimationFrame(() => nav.classList.add('is-open')); document.documentElement.classList.add('no-scroll'); burger?.setAttribute('aria-expanded', 'true'); nav.querySelector<HTMLElement>('[data-mnav-close]')?.focus(); }
-function closeNav() { if (!nav || nav.hidden) return; nav.classList.remove('is-open'); document.documentElement.classList.remove('no-scroll'); burger?.setAttribute('aria-expanded', 'false'); setTimeout(() => (nav.hidden = true), 250); }
-burger?.addEventListener('click', openNav);
-nav?.querySelector('[data-mnav-close]')?.addEventListener('click', closeNav);
+burger?.addEventListener('click', () => {
+  if (!nav) return;
+  nav.showModal();
+  document.documentElement.classList.add('no-scroll');
+  burger.setAttribute('aria-expanded', 'true');
+});
+nav?.querySelector('[data-mnav-close]')?.addEventListener('click', () => nav.close());
+nav?.addEventListener('close', () => {
+  document.documentElement.classList.remove('no-scroll');
+  burger?.setAttribute('aria-expanded', 'false');
+});
+matchMedia('(max-width: 1024px)').addEventListener('change', () => {
+  showMenu(null);
+  nav?.close();
+});
+
+// The footer provides the same actions once its contact area scrolls into view.
+const footer = document.querySelector('.ftr');
+const footerActions = footer?.querySelector('.ftr__cta-btns');
+if (footer && footerActions) {
+  new IntersectionObserver(([entry]) => {
+    footer.classList.toggle('has-visible-actions', entry.isIntersecting);
+  }, { rootMargin: '-72px 0px -68px' }).observe(footerActions);
+}
 
 // Lite YouTube: load the iframe only on click.
 document.querySelectorAll<HTMLButtonElement>('[data-yt]').forEach((b) =>

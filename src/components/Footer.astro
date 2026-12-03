@@ -8,41 +8,21 @@ const year = new Date().getFullYear();
     <div class="ftr__cta">
       <div>
         <p class="eyebrow eyebrow--light">Start your project</p>
-        <h2>Tell us your material and target output.<br />We will size the plant.</h2>
+        <h2>What do you need to process?</h2>
+        <p>Share your material and target output. Our engineers will size the plant for your site.</p>
       </div>
       <div class="ftr__cta-btns">
-        <a class="btn btn--accent ftr__quote-btn" href="/contact">Request a quote</a>
-        <a class="btn btn--line ftr__wa-btn" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>
+        <a class="btn btn--accent" href="/contact">Request a quote <Icon name="arrow" size={18} /></a>
+        <a class="btn contact-wa" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>
       </div>
     </div>
     <div class="ftr__grid">
-      <div class="ftr__brand">
-        <img src="/images/logo-white.webp" alt="SREW Projects" width="140" height="55" loading="lazy" />
-        <p>{SITE.legalName}. {SITE.description}</p>
-        <div class="ftr__creds">
-          <picture class="ftr__badge">
-            <source type="image/avif" srcset="/images/badges/made-in-india-192.avif 1x, /images/badges/made-in-india-384.avif 2x" />
-            <source type="image/webp" srcset="/images/badges/made-in-india-192.webp 1x, /images/badges/made-in-india-384.webp 2x" />
-            <img src="/images/badges/made-in-india-192.png" alt="Made in India" width="112" height="112" loading="lazy" decoding="async" />
-          </picture>
-          <div class="ftr__iso">
-            <span class="ftr__iso-ic"><Icon name="shield" size={22} /></span>
-            <span><strong>ISO 9001:2015</strong><small>Certified manufacturer</small></span>
-          </div>
-        </div>
-        <ul class="ftr__contact">
-          <li><Icon name="pin" size={16} /> <a href={SITE.mapUrl} target="_blank" rel="noopener">{SITE.addressLine}</a></li>
-          <li><Icon name="phone" size={16} /> <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a> · <a href={SITE.phone2Href}>{SITE.phone2Display}</a></li>
-          <li><Icon name="mail" size={16} /> <span><a href={`mailto:${SITE.email}`}>{SITE.email}</a><br /><a href={`mailto:${SITE.email2}`}>{SITE.email2}</a></span></li>
-          <li><Icon name="clock" size={16} /> {SITE.hours}</li>
-        </ul>
-      </div>
       <div>
-        <p class="ftr__h">Products</p>
+        <h3 class="ftr__h"><a href="/products">Products</a></h3>
         <ul>{CATEGORY_ORDER.map((k) => <li><a href={`/products#${k}`}>{CATEGORIES[k].label}</a></li>)}</ul>
       </div>
       <div>
-        <p class="ftr__h">Popular</p>
+        <h3 class="ftr__h">Popular equipment</h3>
         <ul>
           <li><a href="/stone-crusher-plant">Stone crusher plant</a></li>
           <li><a href="/mobile-stone-crusher-plant">Mobile crusher</a></li>
@@ -53,8 +33,8 @@ const year = new Date().getFullYear();
           <li><a href="/crusher-plant-capacity">Crusher plant prices</a></li>
         </ul>
       </div>
-      <div>
-        <p class="ftr__h">Company</p>
+      <div class="ftr__company">
+        <h3 class="ftr__h">Company</h3>
         <ul>
           <li><a href="/about">About SREW</a></li>
           <li><a href="/projects">Projects</a></li>
@@ -63,9 +43,40 @@ const year = new Date().getFullYear();
           <li><a href="/videos">Videos</a></li>
           <li><a href="/faq">FAQ</a></li>
           <li><a href="/spare-parts">Spare parts</a></li>
-          <li><a href="/contact">Contact</a></li>
         </ul>
       </div>
+      <div class="ftr__office">
+        <h3 class="ftr__h">Hyderabad works</h3>
+        <ul class="ftr__contact">
+          <li><Icon name="pin" size={16} /> <a href={SITE.mapUrl} target="_blank" rel="noopener">{SITE.addressLine}</a></li>
+          <li><Icon name="phone" size={16} /> <span><a href={SITE.phoneHref}>{SITE.phoneDisplay}</a><a href={SITE.phone2Href}>{SITE.phone2Display}</a></span></li>
+          <li><Icon name="mail" size={16} /> <span><a href={`mailto:${SITE.email}`}>{SITE.email}</a><a href={`mailto:${SITE.email2}`}>{SITE.email2}</a></span></li>
+          <li><Icon name="clock" size={16} /> {SITE.hours}</li>
+        </ul>
+      </div>
+    </div>
+    <div class="ftr__brand">
+      <div>
+        <a href="/" aria-label="SREW Projects home"><img src="/images/logo-white.webp" alt="SREW Projects" width="140" height="55" loading="lazy" /></a>
+        <p>{SITE.tagline}</p>
+      </div>
+      <div class="ftr__creds">
+        <picture class="ftr__badge">
+          <source type="image/avif" srcset="/images/badges/made-in-india-192.avif 1x, /images/badges/made-in-india-384.avif 2x" />
+          <source type="image/webp" srcset="/images/badges/made-in-india-192.webp 1x, /images/badges/made-in-india-384.webp 2x" />
+          <img src="/images/badges/made-in-india-192.png" alt="Made in India" width="112" height="112" loading="lazy" decoding="async" />
+        </picture>
+        <div class="ftr__iso">
+          <span class="ftr__iso-ic"><Icon name="shield" size={22} /></span>
+          <span><strong>ISO 9001:2015</strong><small>Certified manufacturer</small></span>
+        </div>
+      </div>
+      <ul class="ftr__social">
+        <li><a href={SITE.social.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener"><Icon name="linkedin" size={18} /></a></li>
+        <li><a href={SITE.social.youtube} aria-label="YouTube" target="_blank" rel="noopener"><Icon name="youtube" size={18} /></a></li>
+        <li><a href={SITE.social.facebook} aria-label="Facebook" target="_blank" rel="noopener"><Icon name="facebook" size={18} /></a></li>
+        <li><a href={SITE.social.instagram} aria-label="Instagram" target="_blank" rel="noopener"><Icon name="instagram" size={18} /></a></li>
+      </ul>
     </div>
     <div class="ftr__bottom">
       <p>© {year} {SITE.legalName} (SREW Projects). All rights reserved.</p>
@@ -76,40 +87,12 @@ const year = new Date().getFullYear();
         <li><a href="/shipping-policy">Shipping</a></li>
         <li><a href="/cookies">Cookies</a></li>
       </ul>
-      <ul class="ftr__social">
-        <li><a href={SITE.social.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener"><Icon name="linkedin" size={18} /></a></li>
-        <li><a href={SITE.social.youtube} aria-label="YouTube" target="_blank" rel="noopener"><Icon name="youtube" size={18} /></a></li>
-        <li><a href={SITE.social.facebook} aria-label="Facebook" target="_blank" rel="noopener"><Icon name="facebook" size={18} /></a></li>
-        <li><a href={SITE.social.instagram} aria-label="Instagram" target="_blank" rel="noopener"><Icon name="instagram" size={18} /></a></li>
-      </ul>
     </div>
   </div>
 </footer>
-<div class="mbar" aria-label="Quick contact">
+<nav class="mbar" aria-label="Quick contact">
   <a href={SITE.phoneHref} class="mbar__call"><Icon name="phone" size={20} /><span>Call</span></a>
   <a href={SITE.whatsapp} class="mbar__wa" target="_blank" rel="noopener"><Icon name="chat" size={20} /><span>WhatsApp</span></a>
   <a href="/contact" class="mbar__primary"><span>Get a quote</span><Icon name="arrow" size={18} /></a>
-</div>
+</nav>
 <a class="wa-float" href={SITE.whatsapp} target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><Icon name="chat" size={26} /></a>
-
-<style>
-  .ftr__quote-btn {
-    color: #000000 !important;
-  }
-  .ftr__wa-btn {
-    background-color: #14532d !important;
-    border-color: #166534 !important;
-    color: #ffffff !important;
-  }
-  .ftr__wa-btn:hover {
-    background-color: #166534 !important;
-  }
-  .mbar__call {
-    background-color: #374151 !important;
-    color: #ffffff !important;
-  }
-  .mbar__wa {
-    background-color: #14532d !important;
-    color: #ffffff !important;
-  }
-</style>
