@@ -97,7 +97,7 @@
 /* Keep the existing SREW hero background and image treatment. */
 .hero { position: relative; color: #fff; background: var(--ink); overflow: hidden; }
 .hero::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(11,31,58,.92) 0%, rgba(11,31,58,.7) 45%, rgba(11,31,58,.15) 100%); }
-.hero--render { background: radial-gradient(120% 90% at 78% 40%, #1d4f8f 0%, #0f2d55 42%, var(--ink) 75%); }
+.hero--render { background-color: var(--ink); background-image: linear-gradient(90deg, rgba(11,31,58,.96) 0%, rgba(11,31,58,.82) 42%, rgba(11,31,58,.58) 100%), url('/images/about-company.webp'); background-position: center, center; background-size: cover, cover; background-repeat: no-repeat; }
 .hero--render::after { background: linear-gradient(rgba(255,255,255,.035) 1px, transparent 1px) 0 0/48px 48px, linear-gradient(90deg, rgba(255,255,255,.035) 1px, transparent 1px) 0 0/48px 48px; pointer-events: none; }
 .hero--render .hero__in { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.05fr); grid-template-areas: "eb art" "h1 art" "lead art" "btns art"; column-gap: 2rem; align-content: center; }
 .hero--render .hero__in > .eyebrow { grid-area: eb; }
