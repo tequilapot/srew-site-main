@@ -8,7 +8,8 @@ let ip = 0;
 afterEach(() => { globalThis.fetch = originalFetch; console.error = originalError; process.env = { ...savedEnv }; });
 function setup() {
   process.env.WEB3FORMS_ACCESS_KEY = 'test-key-never-used-live';
-  process.env.GOOGLE_SHEETS_GENERAL_URL = 'https://sheet.invalid/test';
+  process.env.GOOGLE_SHEETS_GENERAL_URL = 'https://sheet.invalid/general';
+  process.env.GOOGLE_SHEETS_CONTACT_URL = 'https://sheet.invalid/brochure';
   const logs = []; console.error = (...args) => logs.push(args);
   return logs;
 }
@@ -22,7 +23,7 @@ test('both channels succeed and preserve established sheet field contract',async
  setup();let sheetData;
  globalThis.fetch=async(url,opts)=>{if(String(url).includes('sheet.invalid')){sheetData=opts.body;return sheetOK();}return new Response('{"success":true}');};
  const res=await submit();assert.equal(res.code,200);assert.deepEqual(res.body.delivery,{sheetSaved:true,emailSent:true});
- assert.equal(sheetData.get('email'),'9876543210');assert.equal(sheetData.get('phone'),'test@example.invalid');
+ assert.equal(sheetData.get('email'),"'9876543210");assert.equal(sheetData.get('phone'),'test@example.invalid');
 });
 test('provider rejection keeps saved lead and logs only sanitized diagnostics',async()=>{
  const logs=setup();globalThis.fetch=async url=>String(url).includes('sheet.invalid')?sheetOK():new Response('{"success":false,"message":"test@example.invalid test-key-never-used-live"}',{status:400});
@@ -47,4 +48,35 @@ test('wrong-origin requests never invoke delivery providers',async()=>{
  const req={method:'POST',headers:{host:'site.invalid',origin:'https://other.invalid'},body:{}};
  const res={setHeader(){},status(code){this.code=code;return this;},json(body){this.body=body;return this;}};
  await handler(req,res);assert.equal(res.code,403);assert.equal(called,false);
+});
+
+test('phone values are literal for both Sheets mappings; email keeps the original', async () => {
+  setup();
+  const sheet = [], mail = [];
+  globalThis.fetch = async (url, opts) => {
+    if (String(url).includes('sheet.invalid')) {
+      sheet.push({ url, values: opts.body });
+      return sheetOK();
+    }
+    mail.push(JSON.parse(opts.body));
+    return new Response('{"success":true}');
+  };
+  assert.equal((await submit({
+    formType: 'quote', phone: '+91 00000 00000',
+    interest: 'Glass Crusher Machine', requirement: 'Complete line with screening',
+    pageContext: { currentPage: '/glass-crusher-machine' }
+  })).code, 200);
+  assert.equal((await submit({ formType: 'brochure', email: '', phone: '001234567890' })).code, 200);
+  assert.equal((await submit({ phone: '' })).code, 200);
+  assert.equal(sheet[0].url, 'https://sheet.invalid/general');
+  assert.equal(sheet[0].values.get('email'), "'+91 00000 00000");
+  assert.equal(sheet[0].values.get('phone'), 'test@example.invalid');
+  assert.match(sheet[0].values.get('requirement'), /Glass Crusher Machine.*Complete line with screening/);
+  assert.match(sheet[0].values.get('message'), /Current page: \/glass-crusher-machine/);
+  assert.equal(sheet[1].url, 'https://sheet.invalid/brochure');
+  assert.equal(sheet[1].values.get('phone'), "'001234567890");
+  assert.equal(sheet[1].values.get('email'), '');
+  assert.equal(sheet[2].values.get('email'), '');
+  assert.equal(mail[0].phone, '+91 00000 00000');
+  assert.equal(mail[1].phone, '001234567890');
 });

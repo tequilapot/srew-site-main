@@ -100,6 +100,12 @@ async function verifyGoogleIdentity(idToken) {
   };
 }
 
+// The downstream Sheets writers interpret user-entered values. Quote phone
+// strings at that boundary only, preserving leading +/0 and the email payload.
+function sheetPhoneText(phone) {
+  return phone ? "'" + phone : "";
+}
+
 async function postToSheet(endpoint, fields) {
   if (!endpoint) throw new Error("Lead sheet endpoint is not configured");
   const response = await fetch(endpoint, {
@@ -244,7 +250,7 @@ export default async function handler(req, res) {
     ? {
         name: lead.name,
         email: "",
-        phone: lead.phone,
+        phone: sheetPhoneText(lead.phone),
         subject,
         message,
         requirement,
@@ -252,7 +258,7 @@ export default async function handler(req, res) {
       }
     : {
         name: lead.name,
-        email: lead.phone,
+        email: sheetPhoneText(lead.phone),
         phone: lead.email,
         subject,
         message,

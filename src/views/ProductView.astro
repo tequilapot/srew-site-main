@@ -28,6 +28,8 @@ const faqs = productFaqs(entry);
 const price = priceOf(entry);
 const cap = capacityOf(entry);
 const hero = d.hero;
+const quoteVariant = entry.id === 'cd-recycling-plant' ? 'cd' : entry.id === 'glass-crusher-machine' ? 'glass' : undefined;
+const quoteLabel = quoteVariant === 'cd' ? 'Get a C&D plant quote' : quoteVariant === 'glass' ? 'Get a glass crusher quote' : 'Get a quote';
 const crumbs = [{ name: 'Products', href: '/products' }, { name: cat.label, href: `/products#${d.category}` }, { name: d.name }];
 
 const priceNum = price && !/request/i.test(price) ? Number((price.match(/₹\s*([\d,]+)/)?.[1] || '').replace(/,/g, '')) : 0;
@@ -74,7 +76,7 @@ const sections = [
         {d.lead && <p class="pd-hero__lead">{d.lead}</p>}
         {d.bullets.length > 0 && <ul class="pd-bullets">{d.bullets.map((b) => <li><Icon name="check" size={16} />{b}</li>)}</ul>}
         <div class="pd-hero__btns">
-          <a class="btn btn--accent" href={`/contact?product=${encodeURIComponent(d.name)}`}>Get a quote</a>
+          <a class="btn btn--accent" href={quoteVariant ? '#quote' : `/contact?product=${encodeURIComponent(d.name)}`}>{quoteLabel}</a>
           {d.downloads[0] ? <a class="btn btn--ghost" href={d.downloads[0].href} download><Icon name="download" size={18} /> Spec sheet</a> : <a class="btn btn--ghost" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>}
           {d.heroVideo ? <button type="button" class="btn btn--play btn--play-dark" data-ytmodal={hv.id} data-title={hv.title}><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</button> : d.videos.length > 0 && <a class="btn btn--play btn--play-dark" href="#videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</a>}
         </div>
@@ -131,8 +133,8 @@ const sections = [
         {d.videos.length > 0 && <div class="block"><Videos videos={d.videos} /></div>}
         <div class="block"><Faq faqs={faqs} heading={`${d.name}: frequently asked questions`} /></div>
       </div>
-      <aside class="aside-sticky">
-        <QuoteForm interest={d.name} heading={`Quote for ${d.name.toLowerCase()}`} compact />
+      <aside class="aside-sticky" id={quoteVariant ? 'quote' : undefined}>
+        <QuoteForm interest={d.name} variant={quoteVariant} heading={`Quote for ${d.name.toLowerCase()}`} compact />
         {relBlogs.length > 0 && (
           <div class="relbox"><p>Buying guides</p><ul>{relBlogs.map((b) => <li><a href={`/blogs/${b.id}`}>{b.data.h1}</a></li>)}</ul></div>
         )}

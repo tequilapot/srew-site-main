@@ -65,3 +65,24 @@ test('blog hub paginates and every article is in the sitemap', { skip: !has }, (
   for (const f of fs.readdirSync('src/content/blogs')) assert.ok(sm.includes(`/blogs/${f.replace(/\.md$/, '')}<`), `${f} not in sitemap`);
   if (n > 24) assert.ok(fs.existsSync('dist/blogs/page/2.html'), 'page 2 exists');
 });
+
+test('C&D and glass buyer pages have project proof and product-specific quote entry points', { skip: !has }, () => {
+  const cd = read('cd-recycling-plant.html');
+  const glass = read('glass-crusher-machine.html');
+  const other = read('stone-crusher-plant.html');
+  for (const html of [cd, glass]) {
+    assert.match(html, /href="#quote"/);
+    assert.match(html, /id="quote"/);
+    assert.match(html, /<select name="requirement"/);
+    assert.match(html, /data-lead="quote"/);
+    assert.match(html, /name="location"/);
+  }
+  assert.match(cd, /href="\/project-hyderabad-recycling"/);
+  assert.match(cd, /href="\/project-100-tph-cd-recycling"/);
+  assert.match(cd, /Dry crushing and screening/);
+  assert.match(glass, /href="\/project-glass-pulverizer"/);
+  assert.match(glass, /200–500 kg\/hr/);
+  assert.match(glass, /Complete line with screening and washing/);
+  assert.doesNotMatch(other, /<select name="requirement"/);
+  assert.match(other, /href="\/contact\?product=Stone%20Crusher%20Plant"/);
+});

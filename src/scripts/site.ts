@@ -104,7 +104,7 @@ document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => 
     const data: Record<string, any> = Object.fromEntries(new FormData(form).entries());
     data.formType = form.dataset.lead || 'quote';
     data.formStartedAt = started;
-    data.pageContext = { page: location.pathname, title: document.title, referrer: document.referrer };
+    data.pageContext = { currentPage: location.pathname, referrer: document.referrer };
     if (btn) { btn.disabled = true; btn.dataset.label = btn.textContent || ''; btn.textContent = 'Sending…'; }
     try {
       const r = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
