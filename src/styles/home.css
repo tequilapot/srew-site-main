@@ -174,8 +174,12 @@
 }
 
 
-/* Desktop homepage: keep the introduction and its actions together. */
-@media (min-width: 1025px) {
+/* Justify only the homepage introduction; leave each final line naturally aligned. */
+.hero h1, .hero__lead { text-align: justify; text-align-last: start; }
+.hero h1 { text-wrap: wrap; }
+
+/* Tablet and desktop: keep the introduction and its actions together. */
+@media (min-width: 761px) {
   .hero__in {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "art" "label" "title" "lead" "actions";
