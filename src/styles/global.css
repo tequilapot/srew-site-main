@@ -739,10 +739,11 @@ figure.block { margin-left: 0; margin-right: 0; }
 
 /* Desktop homepage: one cinematic field for video, navigation and statistics. */
 @media (min-width: 1025px) {
-  body:has(.hero > .hero__film:not([hidden])) > .topbar { display: none; }
+  body:has(.hero > .hero__film:not([hidden])) > .topbar { position: fixed; inset: 0 0 auto; }
+  body:has(.hero > .hero__film:not([hidden])) > .topbar::after { content: none; }
   body:has(.hero > .hero__film:not([hidden])) > .hdr {
     position: absolute;
-    inset: 0 0 auto;
+    inset: var(--utility-bar-height) 0 auto;
     opacity: 1;
     pointer-events: auto;
     background: transparent;
@@ -750,8 +751,7 @@ figure.block { margin-left: 0; margin-right: 0; }
     box-shadow: none;
   }
   body:has(.hero > .hero__film:not([hidden])) .hdr__in { height: calc(var(--hdr) + 18px); }
-  body:has(.hero > .hero__film:not([hidden])) .hdr__logo { background: transparent; padding: 0; }
-  body:has(.hero > .hero__film:not([hidden])) .hdr__logo img { filter: brightness(0) invert(1); }
+  body:has(.hero > .hero__film:not([hidden])) .hdr__logo { background: rgb(255 255 255 / .94); padding: 4px 8px; }
   body:has(.hero > .hero__film:not([hidden])) .hdr__cta .btn:not(:hover):not(:focus-visible) {
     background: rgb(9 23 35 / .28);
     border-color: rgb(255 255 255 / .62);
