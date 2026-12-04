@@ -673,3 +673,4 @@ figure.block { margin-left: 0; margin-right: 0; }
 /* Diagram heroes (self-made, 1280x548): show whole diagram, never crop */
 .art-img img[src*="/hero-"], .bcard__img img[src*="/hero-"] { object-fit: contain; background: #eef2f7; }
 .bcard:hover .bcard__img img[src*="/hero-"] { transform: none; }
+.art-img img[src^="/images/insights/"] { display: block; max-width: 760px; margin-inline: auto; height: auto; aspect-ratio: auto; }

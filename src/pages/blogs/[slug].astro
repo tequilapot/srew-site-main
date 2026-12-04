@@ -50,7 +50,7 @@ const articleLd = {
 };
 const faqLd = d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [];
 ---
-<Base title={d.title} description={d.description} ogImage={d.ogImage && !d.ogImage.includes('hero-background') ? d.ogImage : hero.src} ogType="article" crumbs={crumbs} jsonld={[articleLd, ...faqLd]}>
+<Base title={d.title} description={d.description} ogImage={hero.src} ogType="article" crumbs={crumbs} jsonld={[articleLd, ...faqLd]}>
   <section class="art-hero">
     <div class="wrap art-hero__in">
       <Breadcrumbs items={crumbs} light />

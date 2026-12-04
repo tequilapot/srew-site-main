@@ -1,52 +1,109 @@
 import type { Blog } from './graph';
-// Topic photo for articles without their own hero image (all real SREW photographs).
-const BY_TAG: Record<string, { src: string; alt: string }> = {
-  msand: { src: '/images/real/sand-washing-machine-srew-projects-800.webp', alt: 'Sand washing machine at an M-Sand plant built by SREW Projects' },
-  vsi: { src: '/images/real/sand-washing-machine-srew-projects-800.webp', alt: 'Sand processing equipment by SREW Projects' },
-  cd: { src: '/images/projects/cd100/800.webp', alt: '100 TPH C&D recycling plant built by SREW Projects' },
-  mobile: { src: '/images/real/mobile-stone-crusher-plant-srew-projects-800.webp', alt: 'Mobile stone crusher plant by SREW Projects' },
-  conveyor: { src: '/images/real/belt-conveyors-crusher-plant-srew-projects-800.webp', alt: 'Belt conveyors at a crusher plant built by SREW Projects' },
-  screen: { src: '/images/projects/p150b/800.webp', alt: 'Vibrating screen at a 150 TPH crushing plant by SREW Projects' },
-  pulverizer: { src: '/images/projects/mirchi/800.webp', alt: 'Mirchi pulverizer built by SREW Projects' },
-  glass: { src: '/images/projects/glass-3q/800.webp', alt: 'Glass crusher built by SREW Projects' },
-  jaw: { src: '/images/real/jaw-crusher-installation-srew-projects-800.webp', alt: 'Jaw crusher installation by SREW Projects' },
-  cone: { src: '/images/real/cone-crusher-at-site-srew-projects-800.webp', alt: 'Cone crusher at site, SREW Projects' },
-  hsi: { src: '/images/real/hsi-impact-crusher-srew-projects-800.webp', alt: 'HSI impact crusher by SREW Projects' },
-  spares: { src: '/images/real/cone-crusher-plant-srew-projects-800.webp', alt: 'Crusher plant maintained by SREW Projects' },
-  cost: { src: '/images/projects/s250a/800.webp', alt: '250 TPH crushing and screening plant built by SREW Projects' },
-  plant: { src: '/images/projects/s250a/800.webp', alt: '250 TPH crushing and screening plant built by SREW Projects' },
+
+const subjects: Record<string, string> = {
+  "remote": "Illustration of a technician inspecting a motor with smart glasses",
+  "exports": "Illustration of a crane loading equipment at a port",
+  "bearing": "Illustration of a technician checking bearing vibration",
+  "mixing": "Illustration of a batching tower feeding a mixer truck",
+  "training": "Illustration of operators using a plant control screen",
+  "roads": "Illustration of a highway interchange under construction",
+  "weighbridge": "Illustration of a tipper on a weighbridge",
+  "power": "Illustration of an industrial motor at a quarry",
+  "recycled-aggregate": "Illustration of graded concrete, brick fragments and finished paving blocks",
+  "drawings": "Illustration of an engineer reviewing equipment drawings",
+  "modular": "Illustration of a compact concrete batching plant",
+  "binder": "Illustration of cementitious materials beside a mixer truck",
+  "water": "Illustration of a circular clarifier at a sand plant",
+  "wear": "Illustration of a close view of bolted wear plates",
+  "dispatch": "Illustration of concrete mixers approaching a road junction",
+  "jaw": "Jaw crusher",
+  "cone": "Cone crusher",
+  "vsi": "Vertical shaft impact rotor",
+  "screen": "Vibrating aggregate screen",
+  "mobile": "Mobile crushing plant",
+  "conveyor": "Aggregate belt conveyor",
+  "feeder": "Feed hopper and grizzly feeder",
+  "plant": "Quarry crushing line",
+  "parts": "Crusher wear parts",
+  "dryer": "Rotary sand dryer",
+  "blower": "Roots blower",
+  "hydrocyclone": "Hydrocyclone assembly",
+  "washing": "Bucket wheel sand washer",
+  "screw": "Spiral sand classifier",
+  "dewater": "Dewatering screen",
+  "logwasher": "Log washer",
+  "silica": "Silica sand",
+  "mortar": "Dry mortar plant",
+  "rmc": "Concrete batching plant",
+  "mixer": "Twin shaft concrete mixer",
+  "silo": "Cement storage silos",
+  "transit": "Concrete transit mixer",
+  "testing": "Concrete quality testing",
+  "costs": "Plant cost planning",
+  "maintenance": "Equipment maintenance",
+  "automation": "Electrical control cabinet",
+  "grading": "Aggregate grading sieves",
+  "fabrication": "Stainless steel fabrication",
+  "pulverizer": "Spice pulverizer",
+  "glass": "Crushed glass",
+  "impact": "Horizontal impact rotor",
+  "dust": "Dust suppression",
+  "pump": "Concrete pump",
+  "auger": "Cement screw conveyor",
+  "weighing": "Batch weighing equipment",
+  "mobile-batching": "Mobile concrete batching plant"
 };
-const R = (n: string) => `/images/real/${n}-srew-projects-800.webp`;
-const P = (n: string) => `/images/projects/${n}/800.webp`;
-// Per-article photo so cards do not repeat. All are real SREW photographs.
-const PER_ID: Record<string, [string, string]> = {
-  '100-tph-crusher-plant-cost': [P('s100'), '100 TPH stone crusher plant equipment built by SREW Projects'],
-  '120-tph-crusher-plant-cost': [P('p150a'), 'Crushing and screening plant built by SREW Projects'],
-  '200-tph-crusher-plant-cost': [P('s200'), '200 TPH stone crusher plant equipment built by SREW Projects'],
-  '50-tph-crusher-plant-cost': [R('jaw-crusher-installation'), 'Jaw crusher installation by SREW Projects'],
-  'conveyor-failures': [R('belt-conveyors-crusher-plant'), 'Belt conveyors at a crusher plant built by SREW Projects'],
-  'crusher-maintenance-reduction-methods': [R('cone-crusher-at-site'), 'Cone crusher at a customer site, SREW Projects'],
-  'factors-to-compare-before-buying-a-crusher-plant': [P('s250b'), 'Crushing and screening plant built by SREW Projects'],
-  'imported-vs-made-in-india-crushing-plants': [P('chassis'), 'Mobile crusher chassis fabricated by SREW Projects in Hyderabad'],
-  'jaw-crusher-vs-cone-crusher': [R('hydraulic-cone-crusher'), 'Hydraulic cone crusher by SREW Projects'],
-  'm-sand-plant-price-guide': [R('sand-washing-machine'), 'Sand washing machine by SREW Projects'],
-  'mobile-crusher-vs-fixed-crusher': [P('m60a'), '60 TPH mobile crusher built by SREW Projects'],
-  'reasons-crusher-output-drops': [P('p150c'), 'Crushing plant built by SREW Projects'],
-  'stone-crusher-plant-investment-guide': [P('s250a'), '250 TPH crushing and screening plant built by SREW Projects'],
-  'vibrating-screen-issues': [R('vibrating-screen-installation'), 'Vibrating screen installation by SREW Projects'],
-  'vsi-vs-hsi-crusher': [R('hsi-impact-crusher'), 'HSI impact crusher by SREW Projects'],
-  'stone-crusher-plant-setup-cost': [R('cone-crusher-plant'), 'Cone crusher plant built by SREW Projects'],
-  'what-is-m-sand-vs-river-sand': [R('spiral-sand-washer'), 'Spiral sand washer by SREW Projects'],
-  'pulverizer-machine-guide': [P('gpulv'), 'Pulverizer built by SREW Projects'],
-  'jaw-crusher-working-principle': [R('grease-jaw-crusher'), 'Jaw crusher made by SREW Projects'],
-  'mobile-crusher-price-india': [R('modular-mobile-crusher'), 'Modular mobile crusher by SREW Projects'],
-  'how-to-start-stone-crusher-business-india': [P('p150d'), 'Crushing plant built by SREW Projects'],
-  'c-and-d-waste-recycling-plant': [P('cd100'), '100 TPH C&D recycling plant built by SREW Projects'],
-};
+
+// Match specific equipment before broad plant subjects.
+const topics: [RegExp, string][] = [
+  [/pulveriz|pulveris/, 'pulverizer'],
+  [/screw conveyor|cement screw/, 'auger'],
+  [/transit mixer|truck mixer/, 'transit'],
+  [/concrete pump|pumping/, 'pump'],
+  [/slump|cube test|concrete strength|concrete testing/, 'testing'],
+  [/load cell|weigh hopper|weigh batching/, 'weighing'],
+  [/mobile.*batch|mobile rmc/, 'mobile-batching'],
+  [/mixer|mixing blade/, 'mixer'],
+  [/cement silo/, 'silo'],
+  [/plc|control panel|automation/, 'automation'],
+  [/dust suppression|dust control/, 'dust'],
+  [/mobile crusher|mobile crushing/, 'mobile'],
+  [/jaw crusher/, 'jaw'],
+  [/cone crusher/, 'cone'],
+  [/hsi|horizontal shaft/, 'impact'],
+  [/vsi/, 'vsi'],
+  [/vibrating screen/, 'screen'],
+  [/conveyor/, 'conveyor'],
+  [/sieve|gradation|m sand vs river/, 'grading'],
+  [/wear parts|jaw plates/, 'parts'],
+  [/maintenance|breakdown|servicing/, 'maintenance'],
+  [/dispatch|fleet scheduling/, 'dispatch'],
+  [/wear liner/, 'wear'],
+  [/water recycling|wastewater|wash water/, 'water'],
+  [/fly ash|ggbs|cement replacement/, 'binder'],
+  [/modular/, 'modular'],
+  [/layout|foundation design/, 'drawings'],
+  [/recycled aggregate/, 'recycled-aggregate'],
+  [/electricity|power consumption|transformer|diesel generator/, 'power'],
+  [/weighbridge/, 'weighbridge'],
+  [/road construction|highway/, 'roads'],
+  [/operator training|safety training/, 'training'],
+  [/mix design|mix ratio/, 'mixing'],
+  [/bearing/, 'bearing'],
+  [/export/, 'exports'],
+  [/remote monitoring|iot/, 'remote'],
+  [/cost|price|investment|budget|profit/, 'costs'],
+];
+
 export function blogHero(b: Blog) {
-  if (b.data.hero) return { src: b.data.hero.src, alt: b.data.hero.alt || b.data.h1, srcset: b.data.hero.srcset };
-  const m = PER_ID[b.id];
-  if (m) return { src: m[0], alt: m[1], srcset: '' };
-  for (const t of b.data.tags) if (BY_TAG[t]) return { ...BY_TAG[t], srcset: '' };
-  return { ...BY_TAG.plant, srcset: '' };
+  const { hero, family } = b.data;
+  if (hero && !hero.src.startsWith('/images/blog/')) return { ...hero, alt: hero.alt || b.data.h1 };
+  if (family === 'cd' || b.id === 'c-and-d-waste-recycling-plant')
+    return { src: '/images/insights/cd-plant-setup.webp', alt: 'Construction and demolition waste recycling plant', srcset: '' };
+  const topic = b.id.replace(/-/g, ' ');
+  let key = family || 'plant';
+  if (key === 'plant' || key === 'rmc')
+    key = topics.find(([pattern]) => pattern.test(topic))?.[1] || key;
+  if (!subjects[key]) key = 'plant';
+  return { src: '/images/insights/' + key + '.webp', alt: subjects[key], srcset: '' };
 }
