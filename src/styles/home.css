@@ -3,7 +3,7 @@
 .hero__in {
   display: grid;
   grid-template-columns: minmax(0, 1fr);
-  grid-template-areas: "art" "label" "title" "lead" "actions";
+  grid-template-areas: "label" "title" "lead" "actions";
   text-align: center;
   justify-items: center;
   align-content: center;
@@ -28,7 +28,7 @@
 }
 .hero__btns { grid-area: actions; display: flex; flex-wrap: wrap; gap: .75rem; }
 .hero__btns .btn { padding-inline: .625rem; font-size: .94rem; }
-.hero__art { grid-area: art; align-self: center; }
+.hero__art-wrap { padding-block: clamp(1rem, 2.5vw, 2rem) clamp(.8rem, 1.8vw, 1.4rem); }
 .hero__art img { width: 100%; height: auto; filter: drop-shadow(0 14px 14px #0b1f3a21); }
 .hero__stats { color: #fff; background: var(--ink); text-align: center; }
 .hero__stats ul {
@@ -91,8 +91,8 @@
   aspect-ratio: 16 / 9;
   margin-inline: auto;
 }
-.hero__film:not([hidden]) ~ .hero__in .hero__art { display: none; }
-.hero__art { max-width: 600px; margin-bottom: 1.5rem; }
+.hero__film:not([hidden]) ~ .hero__art-wrap { display: none; }
+.hero__art { max-width: 600px; margin-inline: auto; }
 .hero__btns { width: min(100%, 760px); justify-content: center; }
 .hero__btns .btn { flex: 1 1 180px; min-height: 48px; white-space: normal; }
 @media (max-width: 679px) {
@@ -104,7 +104,7 @@
   .hero .eyebrow { letter-spacing: .09em; }
   .hero h1 { font-size: clamp(2rem, 8.6vw, 3.1rem); }
   .hero__lead { line-height: 1.5; margin-bottom: 1.15rem; }
-  .hero__art { width: min(100%, 460px); margin: 0 auto 1.5rem; }
+  .hero__art { width: min(100%, 460px); }
   .hero__btns .btn { flex-basis: 140px; }
   .hero__stats ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .equipment-card__image img { aspect-ratio: 1.35; padding: .75rem; }
@@ -125,8 +125,7 @@
   .hero { display: flex; flex-direction: column; }
   .hero__film:not([hidden]) { width: 100%; }
   .hero__stats ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .hero__in { order: 1; justify-items: start; text-align: start; }
-  .hero__art { justify-self: center; }
+  .hero__in { justify-items: start; text-align: start; }
   .hero h1 { font-size: clamp(2rem, 3.5vw, 3.25rem); margin-bottom: .85rem; }
   .hero__lead { margin-bottom: 0; }
 
@@ -136,10 +135,6 @@
   .hero__stats li:hover strong, .hero__btns .btn:hover { transform: translateY(-3px); }
 }
 
-@media (max-width: 679px) {
-  .hero { display: flex; flex-direction: column; }
-  .hero__stats { order: 1; }
-}
 .hero .hero__btns .btn {
   background: white;
   color: #0b1f3a;
@@ -168,7 +163,7 @@
 @media (min-width: 680px) {
   .hero__in {
     grid-template-columns: minmax(0, 1fr);
-    grid-template-areas: "art" "label" "title" "lead" "actions";
+    grid-template-areas: "label" "title" "lead" "actions";
     padding-block: clamp(2.15rem, 3vw, 3.25rem) clamp(2rem, 3vw, 3rem);
   }
   .hero h1 {
