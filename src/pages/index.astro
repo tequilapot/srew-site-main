@@ -74,24 +74,42 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
       const film = document.querySelector('.hero__film');
       if (film) {
         const wide = matchMedia('(min-width: 680px)');
+        const desktop = matchMedia('(min-width: 1025px)');
         const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+        const colourWebm = '/videos/home-plant-color.webm';
+        const colourMp4 = '/videos/home-plant-color.mp4';
+        const tabletMp4 = '/videos/home-plant.mp4';
+        let useMp4 = false;
         const update = () => {
-          film.hidden = true;
-          if (wide.matches) {
-            film.muted = true;
-            film.autoplay = !reduced.matches;
-            film.src = '/videos/home-plant.mp4';
-            film.hidden = false;
-            if (!reduced.matches) film.play().catch(() => {});
-          } else if (film.hasAttribute('src')) {
-            film.pause();
-            film.removeAttribute('src');
-            film.load();
+          if (!wide.matches) {
+            film.hidden = true;
+            if (film.hasAttribute('src')) {
+              film.pause();
+              film.removeAttribute('src');
+              film.load();
+            }
+            return;
           }
+          const source = !desktop.matches ? tabletMp4
+            : useMp4 || !film.canPlayType('video/webm; codecs="vp9"') ? colourMp4 : colourWebm;
+          film.muted = true;
+          film.autoplay = !reduced.matches;
+          if (film.getAttribute('src') !== source) film.src = source;
+          film.hidden = false;
+          if (reduced.matches) film.pause();
+          else film.play().catch(() => {});
         };
-        film.addEventListener('error', () => { film.hidden = true; });
+        film.addEventListener('error', () => {
+          if (desktop.matches && !useMp4 && film.getAttribute('src') === colourWebm) {
+            useMp4 = true;
+            update();
+          } else {
+            film.hidden = true;
+          }
+        });
         wide.addEventListener('change', update);
-        reduced.addEventListener('change', () => { if (reduced.matches) film.pause(); });
+        desktop.addEventListener('change', () => { useMp4 = false; update(); });
+        reduced.addEventListener('change', update);
         update();
       }
     </script>
