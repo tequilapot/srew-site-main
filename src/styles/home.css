@@ -172,3 +172,43 @@
     object-fit: fill;
   }
 }
+
+
+/* Desktop homepage: keep the introduction and its actions together. */
+@media (min-width: 1025px) {
+  .hero__in {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-areas: "art" "label" "title" "lead" "actions";
+    padding-block: clamp(2.15rem, 3vw, 3.25rem) clamp(2rem, 3vw, 3rem);
+  }
+  .hero h1 {
+    max-width: 27ch;
+    margin-bottom: .8rem;
+  }
+  .hero__lead { max-width: 66ch; }
+  .hero__btns {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    width: auto;
+    margin-top: 1.25rem;
+    gap: .65rem;
+  }
+  .hero__btns .btn {
+    flex: 0 1 auto;
+    width: auto;
+    min-height: 48px;
+    padding-inline: 1rem;
+    border-width: 1px;
+  }
+  .hero .hero__btns .btn--accent { background: var(--ink); color: #fff; }
+  .hero .hero__btns .btn--accent:is(:hover, :focus-visible) {
+    background: var(--ink-2);
+    border-color: var(--ink-2);
+  }
+  .hero ~ .home-featured {
+    border-top: 1px solid var(--line);
+    padding-block-start: clamp(1.75rem, 2.6vw, 2.5rem);
+  }
+  .hero ~ .home-featured .shead { margin-bottom: clamp(1.1rem, 1.9vw, 1.75rem); }
+}

@@ -60,7 +60,8 @@ const fullTitle = title.includes('SREW') ? title : `${title} | SREW Projects`;
   <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png" />
   <link rel="icon" href="/images/favicon-16x16.png" sizes="16x16" type="image/png" />
   <link rel="apple-touch-icon" href="/images/apple-touch-icon.png" />
-  <link rel="preload" href="/fonts/srew-0.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin />
+  <link rel="preload" href="https://cdn.fontshare.com/wf/NWBQYJIM7GCZ5XWD7D26ARB3VDY55ZRT/K63EV2KZIGKLE7RANQ2U42S6SVHU5RJ7/X6XYTKIVDUW7GZTZPZNN4EUM5KH54KHF.woff2" as="font" type="font/woff2" crossorigin />
   {preloadImage && <link rel="preload" as="image" type={preloadImage.type} href={preloadImage.src} imagesrcset={preloadImage.srcset || undefined} imagesizes={preloadImage.sizes || undefined} fetchpriority="high" />}
   <meta property="og:type" content={ogType} />
   <meta property="og:site_name" content="SREW Projects" />
