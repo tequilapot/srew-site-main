@@ -713,8 +713,8 @@ figure.block { margin-left: 0; margin-right: 0; }
   .hdr .hdr__cta .btn:is(:hover, :focus-visible) { background: #edf4f8; color: #000; }
 }
 
-/* Desktop homepage: one cinematic field for video, navigation and statistics. */
-@media (min-width: 1025px) {
+/* Tablet and desktop homepage: keep both header rows over the film until it clears them. */
+@media (min-width: 768px) {
   body:has(.hero > .hero__film:not([hidden])) > .topbar {
     position: fixed;
     inset: 0 0 auto;
@@ -739,12 +739,11 @@ figure.block { margin-left: 0; margin-right: 0; }
     background: #174c73;
     border-color: #90b5cf;
   }
-  body:has(.hero > .hero__film:not([hidden])) .hdr__in { height: calc(var(--hdr) + 18px); }
   body:has(.hero > .hero__film:not([hidden])) .hdr__logo { background: transparent; padding: 0; }
   body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) .hdr__logo img {
     filter: brightness(0) invert(1);
   }
-  body:has(.hero > .hero__film:not([hidden])) .hdr__cta .btn:not(:hover):not(:focus-visible) {
+  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) .hdr__cta .btn:not(:hover):not(:focus-visible) {
     background: rgb(9 23 35 / .28);
     border-color: rgb(255 255 255 / .62);
   }
@@ -764,12 +763,21 @@ figure.block { margin-left: 0; margin-right: 0; }
     background: #fff;
     box-shadow: 0 8px 24px rgb(12 30 48 / .12);
   }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck :is(.nav__link, .hdr__phone, .hdr__cta .btn) { color: #000; }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck .hdr__cta .btn {
-    background: #fff;
-    border-color: #000;
+
+}
+
+/* Keep the compact tablet controls readable over moving footage. */
+@media (min-width: 768px) and (max-width: 1024px) {
+  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) :is(.hdr__mcall, .hdr__video, .hdr__burger) {
+    background: rgb(9 23 35 / .28);
+    border: 1px solid rgb(255 255 255 / .62);
+    color: #fff;
   }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck .hdr__cta .btn:is(:hover, :focus-visible) { background: #edf4f8; }
+  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) :is(.hdr__mcall, .hdr__video, .hdr__burger):is(:hover, :focus-visible) {
+    background: #174c73;
+    border-color: #90b5cf;
+  }
+  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) .hdr__video .icon { color: #ff6962; }
 }
 
 /* Tablet and desktop use the same statistics overlay whenever the film is visible. */
@@ -795,7 +803,7 @@ figure.block { margin-left: 0; margin-right: 0; }
     position: relative;
     z-index: 1;
     pointer-events: none;
-    background: linear-gradient(180deg, transparent 40%, rgb(8 16 25 / .13) 57%, rgb(8 16 25 / .8) 100%);
+    background: linear-gradient(180deg, rgb(8 16 25 / .81) 0, rgb(8 16 25 / .58) 100px, transparent 49%, rgb(8 16 25 / .13) 57%, rgb(8 16 25 / .8) 100%);
   }
   .hero:has(> .hero__film:not([hidden])) > .hero__stats {
     grid-area: 1 / 1;
@@ -829,6 +837,13 @@ figure.block { margin-left: 0; margin-right: 0; }
 
 
 @media (min-width: 1025px) {
+  body:has(.hero > .hero__film:not([hidden])) .hdr__in { height: calc(var(--hdr) + 18px); }
+  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck :is(.nav__link, .hdr__phone, .hdr__cta .btn) { color: #000; }
+  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck .hdr__cta .btn {
+    background: #fff;
+    border-color: #000;
+  }
+  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck .hdr__cta .btn:is(:hover, :focus-visible) { background: #edf4f8; }
   .hero > .hero__film:not([hidden]) { height: 100svh; aspect-ratio: auto; object-fit: fill; }
   .hero:has(> .hero__film:not([hidden]))::before {
     background: linear-gradient(180deg, rgb(8 16 25 / .75) 0%, rgb(8 16 25 / .20) 28%, rgb(8 16 25 / .16) 55%, rgb(8 16 25 / .78) 100%);

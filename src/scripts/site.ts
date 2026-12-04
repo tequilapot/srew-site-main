@@ -1,11 +1,12 @@
 // Header behaviour: sticky shadow, desktop mega menus, mobile drawer, lite YouTube, lead forms.
 const header = document.querySelector<HTMLElement>('[data-header]');
 const desktopHomepage = matchMedia('(min-width: 1025px)');
+const filmHeader = matchMedia('(min-width: 768px)');
 const homeFilm = document.querySelector<HTMLVideoElement>('main > .hero > .hero__film');
 const onScroll = () => {
   if (!header) return;
   let pastHero = window.scrollY > 8;
-  if (desktopHomepage.matches && homeFilm && !homeFilm.hidden) {
+  if (filmHeader.matches && homeFilm && !homeFilm.hidden) {
     // Keep the video visible behind the navigation until it clears the fixed header.
     pastHero = homeFilm.getBoundingClientRect().bottom <= header.getBoundingClientRect().bottom;
   }
