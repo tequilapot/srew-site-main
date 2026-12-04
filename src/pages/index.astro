@@ -75,8 +75,8 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
       if (film) {
         const videoScreen = matchMedia('(min-width: 768px) and (min-height: 480px), (min-width: 768px) and (hover: hover) and (pointer: fine)');
         const reduced = matchMedia('(prefers-reduced-motion: reduce)');
-        const colourWebm = '/videos/home-plant-color.webm';
-        const colourMp4 = '/videos/home-plant-color.mp4';
+        const colourWebm = '/videos/home-plant-wide.webm';
+        const colourMp4 = '/videos/home-plant-wide.mp4';
         let useMp4 = false;
         const update = () => {
           if (!videoScreen.matches) {
