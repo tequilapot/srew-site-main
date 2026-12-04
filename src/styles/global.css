@@ -674,3 +674,14 @@ figure.block { margin-left: 0; margin-right: 0; }
 .art-img img[src*="/hero-"], .bcard__img img[src*="/hero-"] { object-fit: contain; background: #eef2f7; }
 .bcard:hover .bcard__img img[src*="/hero-"] { transform: none; }
 .art-img img[src^="/images/insights/"] { display: block; max-width: 760px; margin-inline: auto; height: auto; aspect-ratio: auto; }
+
+/* Desktop: keep the utility strip and main navigation pinned together. */
+@media (min-width: 1025px) {
+  :root { --utility-bar-height: 37px; }
+  .topbar { position: sticky; top: 0; z-index: 51; }
+  .topbar__in { min-height: calc(var(--utility-bar-height) - 1px); }
+  .hdr { top: var(--utility-bar-height); }
+  html { scroll-padding-top: calc(var(--hdr) + var(--utility-bar-height) + 16px); }
+  .subnav { top: calc(var(--hdr) + var(--utility-bar-height)); }
+  .aside-sticky { top: calc(var(--hdr) + var(--utility-bar-height) + 72px); }
+}
