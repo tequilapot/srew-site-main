@@ -68,19 +68,33 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
 ---
 <Base title="Crushing & Screening Plant Manufacturer in Hyderabad | SREW Projects" description="SREW Projects designs, manufactures and installs stone crusher plants, mobile crushers, jaw, cone and VSI crushers, vibrating screens and sand washing plants. ISO 9001:2015, Hyderabad." path="" jsonld={[lb, faqLd]} preloadImage={{ src: '/images/home/hero-tire-mobile-crusher-1100.webp', srcset: '/images/home/hero-tire-mobile-crusher-640.webp 640w, /images/home/hero-tire-mobile-crusher-1100.webp 1100w', sizes: '(max-width: 760px) 92vw, 52vw' }}>
   <section class="hero">
-    <div class="wrap hero__in">
-      <p class="eyebrow">ISO 9001:2015 certified · Hyderabad, India</p>
-      <h1>Crushing, screening and M&#8209;Sand plants</h1>
-      <p class="hero__lead">We design and build stationary and mobile crusher plants in Hyderabad. Our team selects equipment for your material and target output, then installs and commissions the plant on site.</p>
-      <div class="hero__btns">
-        <a class="btn btn--accent" href="/contact">Get a quote <Icon name="arrow" size={18} /></a>
-        <a class="btn btn--ink" href="/products">Explore equipment</a>
-        <a class="btn btn--ghost" href="/videos"><span class="hero__play"><Icon name="play" size={14} /></span> Watch plant videos</a>
-      </div>
-      <div class="hero__art">
-        <HomeImg k="hero-tire-mobile-crusher" alt="SREW tyre mounted mobile crushing plant, 3D render" sizes="(max-width: 760px) 92vw, 52vw" eager high />
-      </div>
-    </div>
+    <video class="hero__film" width="1280" height="720" muted loop playsinline disablepictureinpicture disableremoteplayback
+      aria-label="SREW crushing plant showcase" hidden></video>
+    <script is:inline>
+      const film = document.querySelector('.hero__film');
+      if (film) {
+        const wide = matchMedia('(min-width: 680px)');
+        const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+        const update = () => {
+          film.hidden = true;
+          if (wide.matches) {
+            film.muted = true;
+            film.autoplay = !reduced.matches;
+            film.src = '/videos/home-plant.mp4';
+            film.hidden = false;
+            if (!reduced.matches) film.play().catch(() => {});
+          } else if (film.hasAttribute('src')) {
+            film.pause();
+            film.removeAttribute('src');
+            film.load();
+          }
+        };
+        film.addEventListener('error', () => { film.hidden = true; });
+        wide.addEventListener('change', update);
+        reduced.addEventListener('change', () => { if (reduced.matches) film.pause(); });
+        update();
+      }
+    </script>
     <div class="hero__stats">
       <div class="wrap">
         <ul>
@@ -89,6 +103,18 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
           <li><strong>6-30 days</strong><span>Dispatch from order</span></li>
           <li><strong>6-12 months</strong><span>Warranty, by product</span></li>
         </ul>
+      </div>
+    </div>
+    <div class="wrap hero__in">
+      <p class="eyebrow">ISO 9001:2015 certified · Hyderabad, India</p>
+      <h1>Crushing, screening and M&#8209;Sand plants</h1>
+      <p class="hero__lead">We design and build stationary and mobile crusher plants in Hyderabad. Our team selects equipment for your material and target output, then installs and commissions the plant on site.</p>
+      <div class="hero__btns">
+        <a class="btn btn--accent" href="/contact">Get a quote <Icon name="arrow" size={18} /></a>
+        <a class="btn btn--ink" href="/products">Explore equipment <Icon name="arrow" size={18} /></a>
+      </div>
+      <div class="hero__art">
+        <HomeImg k="hero-tire-mobile-crusher" alt="SREW tyre mounted mobile crushing plant, 3D render" sizes="(max-width: 760px) 92vw, 52vw" eager high />
       </div>
     </div>
   </section>
