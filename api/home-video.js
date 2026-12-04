@@ -30,7 +30,7 @@ export default function handler(req, res) {
       : Buffer.from(secret, 'base64').toString('utf8');
     const exp = Math.floor(Date.now() / 1000) + 5 * 60;
     const unsigned = encode({ alg: 'RS256', typ: 'JWT', kid: KEY_ID }) + '.' +
-      encode({ sub: PLAYBACK_ID, aud: 'v', exp });
+      encode({ sub: PLAYBACK_ID, aud: 'v', exp, kid: KEY_ID });
     const token = unsigned + '.' +
       sign('RSA-SHA256', Buffer.from(unsigned), key).toString('base64url');
     return res.status(200).json({
