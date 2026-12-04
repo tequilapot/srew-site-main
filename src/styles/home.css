@@ -163,3 +163,13 @@
   background: #0b1f3a;
   color: white;
 }
+
+/* Keep the full desktop reel in view without filling the screen. */
+@media (min-width: 1024px) {
+  .hero__film:not([hidden]) {
+    width: min(calc(100% - 4rem), 1080px, 100svh);
+    height: auto;
+    object-fit: contain;
+    border-radius: var(--r-lg);
+  }
+}
