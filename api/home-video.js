@@ -28,8 +28,8 @@ export default function handler(req, res) {
     const key = secret.startsWith('-----BEGIN')
       ? secret.replaceAll('\\n', '\n')
       : Buffer.from(secret, 'base64').toString('utf8');
-    const exp = Math.floor(Date.now() / 1000) + 5 * 60;
-    const unsigned = encode({ alg: 'RS256', typ: 'JWT', kid: KEY_ID }) + '.' +
+    const exp = Math.floor(Date.now() / 1000) + 15 * 60;
+    const unsigned = encode({ alg: 'RS256', typ: 'JWT' }) + '.' +
       encode({ sub: PLAYBACK_ID, aud: 'v', exp, kid: KEY_ID });
     const token = unsigned + '.' +
       sign('RSA-SHA256', Buffer.from(unsigned), key).toString('base64url');
