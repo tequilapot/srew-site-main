@@ -73,15 +73,13 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
     <script is:inline>
       const film = document.querySelector('.hero__film');
       if (film) {
-        const wide = matchMedia('(min-width: 680px)');
-        const desktop = matchMedia('(min-width: 1025px)');
+        const videoScreen = matchMedia('(min-width: 768px) and (min-height: 480px), (min-width: 768px) and (hover: hover) and (pointer: fine)');
         const reduced = matchMedia('(prefers-reduced-motion: reduce)');
         const colourWebm = '/videos/home-plant-color.webm';
         const colourMp4 = '/videos/home-plant-color.mp4';
-        const tabletMp4 = '/videos/home-plant.mp4';
         let useMp4 = false;
         const update = () => {
-          if (!wide.matches) {
+          if (!videoScreen.matches) {
             film.hidden = true;
             if (film.hasAttribute('src')) {
               film.pause();
@@ -90,8 +88,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
             }
             return;
           }
-          const source = !desktop.matches ? tabletMp4
-            : useMp4 || !film.canPlayType('video/webm; codecs="vp9"') ? colourMp4 : colourWebm;
+          const source = useMp4 || !film.canPlayType('video/webm; codecs="vp9"') ? colourMp4 : colourWebm;
           film.muted = true;
           film.autoplay = !reduced.matches;
           if (film.getAttribute('src') !== source) film.src = source;
@@ -100,15 +97,14 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
           else film.play().catch(() => {});
         };
         film.addEventListener('error', () => {
-          if (desktop.matches && !useMp4 && film.getAttribute('src') === colourWebm) {
+          if (videoScreen.matches && !useMp4 && film.getAttribute('src') === colourWebm) {
             useMp4 = true;
             update();
           } else {
             film.hidden = true;
           }
         });
-        wide.addEventListener('change', update);
-        desktop.addEventListener('change', () => { useMp4 = false; update(); });
+        videoScreen.addEventListener('change', update);
         reduced.addEventListener('change', update);
         update();
       }
