@@ -1,8 +1,38 @@
 // Header behaviour: sticky shadow, desktop mega menus, mobile drawer, lite YouTube, lead forms.
 const header = document.querySelector<HTMLElement>('[data-header]');
-const onScroll = () => header?.classList.toggle('is-stuck', window.scrollY > 8);
+const desktopHomepage = matchMedia('(min-width: 1025px)');
+const homeFilm = document.querySelector<HTMLVideoElement>('main > .hero > .hero__film');
+const onScroll = () => {
+  if (!header) return;
+  let pastHero = window.scrollY > 8;
+  if (desktopHomepage.matches && homeFilm && !homeFilm.hidden) {
+    // Keep the video visible behind the navigation until it clears the fixed header.
+    pastHero = homeFilm.getBoundingClientRect().bottom <= header.getBoundingClientRect().bottom;
+  }
+  header.classList.toggle('is-stuck', pastHero);
+};
 addEventListener('scroll', onScroll, { passive: true });
+if (homeFilm) {
+  addEventListener('resize', onScroll, { passive: true });
+  new MutationObserver(onScroll).observe(homeFilm, { attributes: true, attributeFilter: ['hidden'] });
+}
 onScroll();
+
+// Swap the two desktop equipment sections in the DOM, preserving keyboard and reading order.
+const categorySection = document.querySelector('main > section#equipment');
+const featuredSection = document.querySelector('main > section > .wrap > .grid.featured')?.closest('section');
+if (homeFilm && categorySection && featuredSection && categorySection.parentElement === featuredSection.parentElement) {
+  const syncEquipmentOrder = () => {
+    const categoryFirst = Boolean(categorySection.compareDocumentPosition(featuredSection) & Node.DOCUMENT_POSITION_FOLLOWING);
+    if (categoryFirst !== desktopHomepage.matches) return;
+    const slot = document.createComment('equipment section position');
+    categorySection.replaceWith(slot);
+    featuredSection.replaceWith(categorySection);
+    slot.replaceWith(featuredSection);
+  };
+  desktopHomepage.addEventListener('change', syncEquipmentOrder);
+  syncEquipmentOrder();
+}
 
 const megas = document.querySelectorAll<HTMLElement>('[data-mega]');
 let openMenu: HTMLElement | null = null;
