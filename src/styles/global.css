@@ -739,7 +739,13 @@ figure.block { margin-left: 0; margin-right: 0; }
 
 /* Desktop homepage: one cinematic field for video, navigation and statistics. */
 @media (min-width: 1025px) {
-  body:has(.hero > .hero__film:not([hidden])) > .topbar { position: fixed; inset: 0 0 auto; }
+  body:has(.hero > .hero__film:not([hidden])) > .topbar {
+    position: absolute;
+    inset: 0 0 auto;
+    background: transparent;
+    border-color: transparent;
+    text-shadow: 0 1px 5px rgb(0 0 0 / .62);
+  }
   body:has(.hero > .hero__film:not([hidden])) > .topbar::after { content: none; }
   body:has(.hero > .hero__film:not([hidden])) > .hdr {
     position: absolute;
