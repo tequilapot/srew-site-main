@@ -39,7 +39,6 @@ const DELIVERED_IMG: Record<string, { src: string; alt: string; pos?: string; le
   // No finished 60 TPH photo exists (the 60 TPH capacity/project shots are manufacture-stage). Closest finished mobile plant on the capacity page is the 30 TPH unit.
   'project-60-tph-mobile-crusher': { src: '/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp', alt: 'Finished SREW mobile crushing plant (30 TPH unit, Hyderabad), the closest finished mobile plant photo on the crusher capacity page', pos: '50% 45%', lead: '60 TPH mobile crusher built by S.R.Engineering Works.' },
 };
-const counts = Object.fromEntries(CATEGORY_ORDER.map((k) => [k, products.filter((p) => p.data.category === k).length]));
 const clients = [
   ['ncc-urban-infrastructure-logo.png', 'NCC Urban Infrastructure'], ['balaji-crushing-screening-logo.png', 'Balaji Crushing & Screening'],
   ['aparna-enterprises-logo.png', 'Aparna Enterprises'], ['toshani-projects-logo.png', 'Toshani Projects'], ['Patel-logo.png', 'Patel Infrastructure'],
@@ -68,15 +67,15 @@ const lb = {
 const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
 <Base title="Crushing & Screening Plant Manufacturer in Hyderabad | SREW Projects" description="SREW Projects designs, manufactures and installs stone crusher plants, mobile crushers, jaw, cone and VSI crushers, vibrating screens and sand washing plants. ISO 9001:2015, Hyderabad." path="" jsonld={[lb, faqLd]} preloadImage={{ src: '/images/home/hero-tire-mobile-crusher-1100.webp', srcset: '/images/home/hero-tire-mobile-crusher-640.webp 640w, /images/home/hero-tire-mobile-crusher-1100.webp 1100w', sizes: '(max-width: 760px) 92vw, 52vw' }}>
-  <section class="hero hero--render">
+  <section class="hero">
     <div class="wrap hero__in">
-      <p class="eyebrow eyebrow--light">ISO 9001:2015 certified · Hyderabad, India</p>
-      <h1>Crushing, screening and M-Sand plants, built to run.</h1>
-      <p class="hero__lead">We design, manufacture, install and commission stone crusher plants, mobile crushers and sand processing lines, configured around your material, output and site.</p>
+      <p class="eyebrow">ISO 9001:2015 certified · Hyderabad, India</p>
+      <h1>Crushing, screening and M&#8209;Sand plants</h1>
+      <p class="hero__lead">We design and build stationary and mobile crusher plants in Hyderabad. Our team selects equipment for your material and target output, then installs and commissions the plant on site.</p>
       <div class="hero__btns">
-        <a class="btn btn--accent" href="/contact">Get a plant quote <Icon name="arrow" size={18} /></a>
-        <a class="btn btn--line" href="/products">Explore equipment</a>
-        <a class="btn btn--play" href="/videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch plant videos</a>
+        <a class="btn btn--accent" href="/contact">Get a quote <Icon name="arrow" size={18} /></a>
+        <a class="btn btn--ink" href="/products">Explore equipment</a>
+        <a class="btn btn--ghost" href="/videos"><span class="hero__play"><Icon name="play" size={14} /></span> Watch plant videos</a>
       </div>
       <div class="hero__art">
         <HomeImg k="hero-tire-mobile-crusher" alt="SREW tyre mounted mobile crushing plant, 3D render" sizes="(max-width: 760px) 92vw, 52vw" eager high />
@@ -96,15 +95,14 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
 
   <section class="sec" id="equipment">
     <div class="wrap">
-      <SectionHead eyebrow="Equipment" title="Explore equipment by category" href="/products" cta="All products" />
+      <SectionHead title="Equipment by category" href="/products" cta="All products" />
       <div class="grid g4 keep2">
         {CATEGORY_ORDER.map((k) => (
           <a class="equipment-card" href={`/products#${k}`}>
             <HomeImg k={CAT_RENDER[k]} alt="" cls="equipment-card__image" sizes="(max-width: 1100px) 46vw, 290px" />
             <div class="equipment-card__body">
-              <h3>{CATEGORIES[k].label}</h3>
+              <h3>{CATEGORIES[k].label} <Icon name="arrow" size={18} /></h3>
               <p>{CATEGORIES[k].blurb}</p>
-              <span>{counts[k]} {counts[k] === 1 ? 'product' : 'products'} <Icon name="arrow" size={19} /></span>
             </div>
           </a>
         ))}
@@ -112,11 +110,11 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
     </div>
   </section>
 
-  <section class="sec sec--ink engineering">
+  <section class="sec engineering">
     <div class="wrap split">
       <img class="engineering__photo" src="/images/seo/150-tph-stone-crusher-plant-hyderabad.webp" loading="lazy" decoding="async" width="960" height="800" alt="SREW team working on a stone crushing and screening plant in Hyderabad" />
       <div>
-        <p class="eyebrow eyebrow--light">Why SREW</p>
+        <p class="eyebrow">Why SREW</p>
         <h2>One team from plant design to commissioning</h2>
         <ul class="engineering__steps">
           <li><Icon name="gauge" /><div><h3>Equipment selection</h3><p>We match crushers, screens and washers to your feed size, rock type and required output.</p></div></li>
@@ -124,15 +122,15 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
           <li><Icon name="truck" /><div><h3>Installation and commissioning</h3><p>We install the line, run trials and train your operators on site.</p></div></li>
           <li><Icon name="wrench" /><div><h3>Parts and service</h3><p>Our team supplies replacement liners, jaw plates, pulleys and idlers.</p></div></li>
         </ul>
-        <a class="btn btn--ghost" href="/about">About SREW <Icon name="arrow" size={18} /></a>
+        <a class="btn btn--ink" href="/about">About SREW <Icon name="arrow" size={18} /></a>
       </div>
     </div>
   </section>
 
   <section class="sec">
     <div class="wrap">
-      <SectionHead eyebrow="Most requested" title="Featured equipment" href="/products" cta="View full range" />
-      <div class="grid g4 keep2">{featured.map((p) => <ProductCard p={p} render={FEATURED_RENDER[p.id]} />)}</div>
+      <SectionHead title="Featured equipment" href="/products" cta="View full range" />
+      <div class="grid g4 keep2 featured">{featured.map((p) => <ProductCard p={p} render={FEATURED_RENDER[p.id]} />)}</div>
     </div>
   </section>
 
@@ -143,11 +141,11 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
     </div>
   </section>
 
-  <Exports />
+  <Exports tone="light" />
 
   <section class="sec">
     <div class="wrap">
-      <SectionHead eyebrow="Clients" title="Our clients in construction and aggregates" />
+      <SectionHead title="Our clients in construction and aggregates" />
       <div class="logos">{clients.map(([f, n]) => <div><img src={`/images/clients/${f}`} alt={n} width="160" height="48" loading="lazy" decoding="async" /></div>)}</div>
     </div>
   </section>
@@ -174,7 +172,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
     <div class="wrap"><Videos videos={videos.slice(0, 3)} heading="See our plants working" /><p class="mt-2 center"><a class="btn btn--ink" href="/videos"><Icon name="play" size={18} /> Watch all {videos.length} videos</a></p></div>
   </section>
 
-  <section class="sec sec--mist">
+  <section class="sec enquiries">
     <div class="wrap split">
       <div><Faq faqs={faqs} heading="Questions buyers ask us" /></div>
       <div><QuoteForm heading="Tell us about your plant" /></div>

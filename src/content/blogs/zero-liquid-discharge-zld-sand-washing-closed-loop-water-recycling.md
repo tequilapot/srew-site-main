@@ -5,8 +5,8 @@
  "h1": "Zero-Liquid-Discharge (ZLD) Sand Washing: How Closed-Loop Water Recycling Solves Water Scarcity",
  "lead": "Open-pond sand washing wastes thousands of litres of water every hour and attracts pollution board notices. Closed-loop ZLD recycling turns wash water into a reusable circuit.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
-  "alt": "150 TPH crushing, screening and closed-loop sand washing plant built by SREW Projects"
+  "src": "/images/insights/water.webp",
+  "alt": "Illustration of a circular clarifier at a sand plant"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "",

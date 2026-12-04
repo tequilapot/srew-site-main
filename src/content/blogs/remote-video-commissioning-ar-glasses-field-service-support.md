@@ -5,8 +5,8 @@
  "h1": "How remote video commissioning and AR glasses speed up field service support",
  "lead": "Sending an engineer across the country takes days. A good video session can solve many problems in an hour. Here is how remote commissioning works, and where it stops.",
  "hero": {
-  "src": "/images/blog/diagrams/f-remote-commissioning.svg",
-  "alt": "Diagram of the steps of a remote video commissioning session"
+  "src": "/images/insights/remote.webp",
+  "alt": "Illustration of a technician inspecting a motor with smart glasses"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "crusher plant",

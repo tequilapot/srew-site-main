@@ -5,8 +5,8 @@
  "h1": "How Transparent Plant Datasheets, GA Drawings, and Video Demos Win High-Ticket Turnkey Orders",
  "lead": "High-ticket turnkey buyers do not sign multi-crore orders on verbal assurances. Clear datasheets, site-ready GA drawings and real video demos de-risk the purchase early.",
  "hero": {
-  "src": "/images/blog/plant7-800.webp",
-  "alt": "Full view of a 150 TPH stone crusher plant engineered and built by SREW Projects"
+  "src": "/images/insights/drawings.webp",
+  "alt": "Illustration of an engineer reviewing equipment drawings"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plant",

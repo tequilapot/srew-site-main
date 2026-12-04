@@ -5,7 +5,7 @@
  "h1": "West Bengal project reference",
  "lead": "Project documentation",
  "hero": {
-  "src": "/images/Projects/project1.webp",
+  "src": "/images/projects/archive/project1.webp",
   "alt": "West Bengal project reference photograph",
   "srcset": ""
  },

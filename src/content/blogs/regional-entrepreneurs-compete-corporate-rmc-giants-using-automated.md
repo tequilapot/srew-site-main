@@ -5,8 +5,8 @@
  "h1": "How Regional Entrepreneurs Compete with Corporate RMC Giants Using Automated Plants and GPS Fleets",
  "lead": "National ready-mix brands win contracts on consistency and delivery tracking, not magic. Regional producers can match both with disciplined automation and reliable aggregate supply.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial steel storage silos fabricated by SREW Projects for bulk cement and fly ash handling"
+  "src": "/images/insights/regional.webp",
+  "alt": "Illustration of a local concrete producer beside a mixer truck"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plants",

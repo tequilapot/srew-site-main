@@ -5,8 +5,8 @@
  "h1": "Integrating GPS Transit Mixer Tracking with RMC Batching Software to Prevent Cold Joints",
  "lead": "A delayed transit mixer turns a routine slab pour into a cold joint and a rejected load. Linking live GPS fleet data with batching dispatch keeps pours continuous.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
-  "alt": "Material handling belt conveyors feeding aggregate processing operations built by SREW Projects"
+  "src": "/images/insights/dispatch.webp",
+  "alt": "Illustration of concrete mixers approaching a road junction"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "transit mixer",

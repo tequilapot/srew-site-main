@@ -5,8 +5,8 @@
  "h1": "Why modular bolt-on wear liners and standardised spares are the future of heavy equipment",
  "lead": "A wear liner that you can change in an hour beats one that takes a day. Modular and standardised parts turn big, slow repairs into small, fast ones.",
  "hero": {
-  "src": "/images/blog/liner3-800.webp",
-  "alt": "Worn crusher liner plate showing the wear pattern"
+  "src": "/images/insights/liners.webp",
+  "alt": "Illustration of a chute with replaceable liners"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "crusher spare parts",

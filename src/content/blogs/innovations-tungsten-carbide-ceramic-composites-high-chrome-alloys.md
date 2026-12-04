@@ -5,8 +5,8 @@
  "h1": "Innovations in Tungsten Carbide, Ceramic Composites, and High-Chrome Alloys for Extreme Wear Life",
  "lead": "Standard manganese steel works hard under compression, yet high-silica granite and high-speed VSI rotors chew through conventional castings in days. Newer composite metallurgy changes the wear curve.",
  "hero": {
-  "src": "/images/blog/liner2-800.webp",
-  "alt": "Wear-resistant composite liner plate for chutes, hoppers and crushing equipment by SREW Projects"
+  "src": "/images/insights/wear.webp",
+  "alt": "Illustration of a close view of bolted wear plates"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "vsi crusher wear parts",

@@ -5,8 +5,8 @@
  "h1": "Upskilling operators on touchscreen SCADA and VFD diagnostics at crushing plants",
  "lead": "A screen full of alarms is only useful to someone who knows which one matters. Training turns a display into a tool.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
-  "alt": "Crusher plant control panel board built by SREW Projects"
+  "src": "/images/insights/training.webp",
+  "alt": "Illustration of operators using a plant control screen"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "control panel",

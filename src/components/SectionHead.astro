@@ -9,5 +9,5 @@ const { eyebrow, title, text, href, cta = 'View all', light = false } = Astro.pr
     <h2>{title}</h2>
     {text && <p class="shead__text">{text}</p>}
   </div>
-  {href && <a class="link-arrow" href={href}>{cta} <Icon name="arrow" size={18} /></a>}
+  {href && <a class={`btn btn--sm ${light ? 'btn--line' : 'btn--ghost'}`} href={href}>{cta} <Icon name="arrow" size={18} /></a>}
 </div>

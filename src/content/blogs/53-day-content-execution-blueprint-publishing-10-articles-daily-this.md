@@ -5,8 +5,8 @@
  "h1": "Your 53-Day Content Execution Blueprint: Publishing 10+ Articles Daily from This 530-Topic Bank",
  "lead": "Publishing 530 industrial articles in 53 days fails if it reads like filler. When every article is anchored to real machine specs, verified factory prices and field commissioning lessons, a 10-article-a-day cadence becomes a permanent buyer reference.",
  "hero": {
-  "src": "/images/blog/plant1-800.webp",
-  "alt": "250 TPH aggregate plant built by SREW Projects for Singareni Collieries"
+  "src": "/images/insights/calendar.webp",
+  "alt": "Illustration of a publishing calendar and quarry photographs"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "top 10 crusher manufacturers in india",

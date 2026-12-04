@@ -5,8 +5,8 @@
  "h1": "AI gradation cameras and smart sensors for consistent M-Sand quality",
  "lead": "M-Sand buyers do not complain about the average. They complain about the batch that was different. Sensors aim to remove those batches.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
-  "alt": "VSI crusher tower at an M-Sand plant built by SREW Projects"
+  "src": "/images/insights/camera.webp",
+  "alt": "Illustration of a camera monitoring aggregate on a belt"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "m sand",

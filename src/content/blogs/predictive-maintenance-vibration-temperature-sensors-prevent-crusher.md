@@ -5,8 +5,8 @@
  "h1": "Predictive Maintenance: How Vibration and Temperature Sensors Prevent Crusher Bearing Seizures",
  "lead": "A seized spherical roller bearing on a jaw or cone crusher rarely fails without warning. Weeks before the shaft locks up, vibration harmonics shift and housing temperatures climb - if someone is measuring them.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
-  "alt": "Electrical control panel for a processing plant by SREW Projects"
+  "src": "/images/insights/bearing.webp",
+  "alt": "Illustration of a technician checking bearing vibration"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "cone crusher level sensor",

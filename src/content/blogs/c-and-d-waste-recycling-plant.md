@@ -77,4 +77,6 @@ A stationary plant suits a city facility with steady debris supply. A [mobile cr
 
 ## Planning a plant
 
+Use the [India setup guide](/blogs/cd-waste-recycling-plant-setup-permits-subsidy-india) to check land, permissions and funding. Then calculate your [processing cost per tonne](/blogs/cd-recycling-plant-cost-per-tonne).
+
 Share the expected debris volume, its composition, the products you want to sell and the available site. See the [C&D recycling plant](/cd-recycling-plant) page, then [contact us](/contact) for a configuration.

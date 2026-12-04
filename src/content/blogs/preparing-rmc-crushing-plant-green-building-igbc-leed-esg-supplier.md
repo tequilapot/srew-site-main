@@ -5,8 +5,8 @@
  "h1": "Preparing Your RMC and Crushing Plant for Green Building (IGBC/LEED) and ESG Supplier Audits",
  "lead": "Major real-estate developers and EPC contractors increasingly audit their aggregate and concrete suppliers for green building compliance and ESG metrics. Preparation starts at the plant layout.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large integrated stone crusher and aggregate processing plant project built by SREW Projects"
+  "src": "/images/insights/green-building.webp",
+  "alt": "Illustration of a concrete building under construction beside trees"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plant",

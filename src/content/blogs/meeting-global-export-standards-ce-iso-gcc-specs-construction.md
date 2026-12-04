@@ -5,8 +5,8 @@
  "h1": "Meeting Global Export Standards: CE, ISO, and GCC Specs for Indian Construction Equipment",
  "lead": "Export orders and multinational EPC tenders check compliance dossiers before they check price. Understanding CE, ISO and GCC rules saves months of customs and site delays.",
  "hero": {
-  "src": "/images/blog/plant6-800.webp",
-  "alt": "200 TPH stone crusher plant equipment fabricated by SREW Projects"
+  "src": "/images/insights/exports.webp",
+  "alt": "Illustration of a crane loading equipment at a port"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "m sand for construction",

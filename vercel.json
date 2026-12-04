@@ -7,6 +7,41 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/images/Industries/C&D.jpg",
+      "destination": "/images/Industries/C&D.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Industries/construction.jpg",
+      "destination": "/images/Industries/construction.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Industries/mining.jpg",
+      "destination": "/images/Industries/mining.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Industries/sand.jpg",
+      "destination": "/images/Industries/sand.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/:name(project[1345]).jpg",
+      "destination": "/images/projects/archive/:name.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/:name(project[1345]).webp",
+      "destination": "/images/projects/archive/:name.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/project2.jpg",
+      "destination": "/images/projects/archive/project2.jpg",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug",
       "destination": "/blogs/:slug",
       "permanent": true

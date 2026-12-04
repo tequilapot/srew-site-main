@@ -5,8 +5,8 @@
  "h1": "The rise of compact, skid-mounted modular RMC plants for urban redevelopment",
  "lead": "When the site is a few hundred square metres between two buildings, the plant has to be small, quick and quiet. That is the niche modular plants fill.",
  "hero": {
-  "src": "/images/blog/hero-modular-skid-plant.webp",
-  "alt": "Layout of a compact skid-mounted modular RMC plant with aggregate module, cement silo, mixer module, control cabin and transit mixer bay"
+  "src": "/images/insights/modular.webp",
+  "alt": "Illustration of a compact concrete batching plant"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plants",

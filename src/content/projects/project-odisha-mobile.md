@@ -5,7 +5,7 @@
  "h1": "Odisha project reference",
  "lead": "Project documentation",
  "hero": {
-  "src": "/images/Projects/project3.webp",
+  "src": "/images/projects/archive/project3.webp",
   "alt": "Odisha project reference photograph",
   "srcset": ""
  },

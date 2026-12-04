@@ -5,7 +5,7 @@
  "h1": "Keesara project reference",
  "lead": "Project documentation",
  "hero": {
-  "src": "/images/Projects/project4.webp",
+  "src": "/images/projects/archive/project4.webp",
   "alt": "Keesara project reference photograph",
   "srcset": ""
  },

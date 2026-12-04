@@ -5,7 +5,7 @@
  "h1": "C&D Waste Recycling + Sand Dryer Plant",
  "lead": "Hyderabad, Telangana | Smart City Sustainable Development",
  "hero": {
-  "src": "/images/Projects/project5.webp",
+  "src": "/images/projects/archive/project5.webp",
   "alt": "C&amp;D Waste Recycling + Sand Dryer Plant",
   "srcset": ""
  },

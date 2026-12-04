@@ -5,8 +5,8 @@
  "h1": "Why Lower kWh-Per-Ton Energy Efficiency Is Now the #1 Buying Criterion in Crushing and Drying",
  "lead": "Purchase price is paid once, while electricity and fuel bills arrive every month. Serious buyers now compare crushing and drying lines on kWh per tonne produced.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
-  "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
+  "src": "/images/insights/power.webp",
+  "alt": "Illustration of an industrial motor at a quarry"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "drying flowers with silica sand",

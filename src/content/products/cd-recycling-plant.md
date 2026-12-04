@@ -94,6 +94,5 @@
 <h2>Technical Specifications</h2>
 <p>Specifications are prepared for your application.</p>
 <p>Send us your material, feed size, required output size and capacity, and we will share the model, motor and dimensions that fit your plant.</p>
-<h2>Specifications</h2>
-<p>Specifications are prepared for your application.</p>
-<p>Send us your material, feed size, required output size and capacity, and we will share the model, motor and dimensions that fit your plant.</p>
+<h2>Planning a recycling facility</h2>
+<p>Check <a href="/blogs/cd-waste-recycling-plant-setup-permits-subsidy-india">site approvals and subsidy eligibility</a>, estimate your <a href="/blogs/cd-recycling-plant-cost-per-tonne">cost per tonne</a> and agree on <a href="/blogs/recycled-concrete-aggregate-uses-testing">aggregate tests</a> with buyers. The <a href="/blogs/construction-waste-management-rules-india">C&amp;D waste rules guide</a> covers registration and reporting.</p>
