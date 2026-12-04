@@ -68,11 +68,14 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
 ---
 <Base title="Crushing & Screening Plant Manufacturer in Hyderabad | SREW Projects" description="SREW Projects designs, manufactures and installs stone crusher plants, mobile crushers, jaw, cone and VSI crushers, vibrating screens and sand washing plants. ISO 9001:2015, Hyderabad." path="" jsonld={[lb, faqLd]} preloadImage={{ src: '/images/home/hero-tire-mobile-crusher-1100.webp', srcset: '/images/home/hero-tire-mobile-crusher-640.webp 640w, /images/home/hero-tire-mobile-crusher-1100.webp 1100w', sizes: '(max-width: 760px) 92vw, 52vw' }}>
   <section class="hero">
-    <video class="hero__film" width="1280" height="720" muted loop playsinline disablepictureinpicture disableremoteplayback
+    <video class="hero__film" width="1280" height="720" muted loop playsinline disablepictureinpicture disableremoteplayback controlslist="nodownload" draggable="false"
       aria-label="SREW crushing plant showcase" hidden></video>
     <script is:inline>
       const film = document.querySelector('.hero__film');
       if (film) {
+        const preventVideoSave = (event) => event.preventDefault();
+        film.addEventListener('contextmenu', preventVideoSave);
+        film.addEventListener('dragstart', preventVideoSave);
         const videoScreen = matchMedia('(min-width: 768px) and (min-height: 480px), (min-width: 768px) and (hover: hover) and (pointer: fine)');
         const reduced = matchMedia('(prefers-reduced-motion: reduce)');
         const colourWebm = '/videos/home-plant-color.webm';
