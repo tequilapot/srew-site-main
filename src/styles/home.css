@@ -164,12 +164,11 @@
   color: white;
 }
 
-/* Keep the full desktop reel in view without filling the screen. */
+/* Desktop: edge to edge, with the entire frame visible in a shorter banner. */
 @media (min-width: 1024px) {
   .hero__film:not([hidden]) {
-    width: min(calc(100% - 4rem), 1080px, 100svh);
-    height: auto;
-    object-fit: contain;
-    border-radius: var(--r-lg);
+    width: 100%;
+    height: min(56.25vw, 72svh);
+    object-fit: fill;
   }
 }
