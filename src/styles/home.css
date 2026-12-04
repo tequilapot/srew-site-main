@@ -125,19 +125,10 @@
   .hero { display: flex; flex-direction: column; }
   .hero__film:not([hidden]) { width: 100%; }
   .hero__stats ul { grid-template-columns: repeat(4, minmax(0, 1fr)); }
-  .hero__in {
-    order: 1;
-    grid-template-columns: minmax(0, 1fr) clamp(190px, 22vw, 268px);
-    grid-template-areas: "art art" "label actions" "title actions" "lead actions";
-    column-gap: clamp(2rem, 5vw, 5rem);
-    justify-items: start;
-    text-align: left;
-  }
+  .hero__in { order: 1; justify-items: start; text-align: start; }
   .hero__art { justify-self: center; }
   .hero h1 { font-size: clamp(2rem, 3.5vw, 3.25rem); margin-bottom: .85rem; }
-  .hero__lead { margin-bottom: 0; max-width: 68ch; }
-  .hero__btns { display: grid; align-self: center; gap: .75rem; }
-  .hero__btns .btn { width: 100%; min-height: 52px; justify-content: center; border-radius: 6px; }
+  .hero__lead { margin-bottom: 0; }
 
 }
 @media (min-width: 680px) and (hover: hover) and (prefers-reduced-motion: no-preference) {
@@ -170,12 +161,11 @@
 }
 
 
-/* Justify only the homepage introduction; leave each final line naturally aligned. */
-.hero h1, .hero__lead { text-align: justify; text-align-last: start; }
-.hero h1 { text-wrap: wrap; }
+/* Preserve natural word spacing in the headline; justify the intro paragraph only. */
+.hero__lead { text-align: justify; text-align-last: start; }
 
-/* Tablet and desktop: keep the introduction and its actions together. */
-@media (min-width: 761px) {
+/* Keep the introduction and its actions together, including narrow desktop windows. */
+@media (min-width: 680px) {
   .hero__in {
     grid-template-columns: minmax(0, 1fr);
     grid-template-areas: "art" "label" "title" "lead" "actions";
