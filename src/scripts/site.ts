@@ -104,46 +104,21 @@ matchMedia('(max-width: 1024px)').addEventListener('change', () => {
   nav?.close();
 });
 
-// Mobile browser toolbars can move the visible bottom independently of the fixed layout.
-const contactBar = document.querySelector<HTMLElement>('.mbar');
-const visibleViewport = window.visualViewport;
-if (contactBar && visibleViewport) {
-  const mobileBar = matchMedia('(max-width: 760px)');
-  let frame = 0;
-  let offset = 0;
-  const alignContactBar = () => {
-    if (frame) return;
-    frame = requestAnimationFrame(() => {
-      frame = 0;
-      // Don't move the bar over an open keyboard or interfere with pinch zoom.
-      const editing = document.activeElement?.matches('input, textarea, select, [contenteditable="true"]');
-      let next = 0;
-      if (mobileBar.matches && visibleViewport.scale === 1 && !editing) {
-        const fixedBottom = contactBar.getBoundingClientRect().bottom + offset;
-        const visibleBottom = visibleViewport.offsetTop + visibleViewport.height;
-        next = Math.round(fixedBottom - visibleBottom);
-      }
-      if (next === offset) return;
-      offset = next;
-      contactBar.style.setProperty('--mbar-viewport-offset', `${offset}px`);
-    });
-  };
-  visibleViewport.addEventListener('resize', alignContactBar);
-  visibleViewport.addEventListener('scroll', alignContactBar);
-  window.addEventListener('scroll', alignContactBar, { passive: true });
-  mobileBar.addEventListener('change', alignContactBar);
-  document.addEventListener('focusin', alignContactBar);
-  document.addEventListener('focusout', alignContactBar);
-  alignContactBar();
-}
-
-// The footer provides the same actions once its contact area scrolls into view.
+// Keep the mobile contact bar CSS-pinned. Only hide the desktop WhatsApp
+// shortcut when the footer already displays the same action.
 const footer = document.querySelector('.ftr');
 const footerActions = footer?.querySelector('.ftr__cta-btns');
 if (footer && footerActions) {
+  const desktopContact = matchMedia('(min-width: 761px)');
+  let footerActionsVisible = false;
+  const syncDesktopContact = () => {
+    footer.classList.toggle('has-visible-actions', desktopContact.matches && footerActionsVisible);
+  };
   new IntersectionObserver(([entry]) => {
-    footer.classList.toggle('has-visible-actions', entry.isIntersecting);
+    footerActionsVisible = entry.isIntersecting;
+    syncDesktopContact();
   }, { rootMargin: '-72px 0px -68px' }).observe(footerActions);
+  desktopContact.addEventListener('change', syncDesktopContact);
 }
 
 // Lite YouTube: load the iframe only on click.
