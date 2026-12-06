@@ -86,7 +86,7 @@
 <li><strong>Standalone crusher:</strong> choose this if you already handle feeding, grading and cullet collection. Share the glass type, maximum feed size, target output and throughput.</li>
 <li><strong>Complete line:</strong> ask for an itemised quote for feeding, crushing, conveying and screening. Include washing and separate output grades if required.</li>
 </ul>
-<p>See the <a href="/project-glass-crusher">glass crusher project</a> and <a href="/project-glass-pulverizer">dual-line glass pulverizer project</a>, or <a href="#quote">get a glass crusher or line quote</a>.</p>
+<p>See the <a href="/project-glass-crusher">glass crusher project</a> and <a href="/project-glass-pulverizer">dual-line glass pulverizer project</a>, or <a href="/contact?product=Glass%20Crusher%20Machine">get a glass crusher or line quote</a>.</p>
 <h2>Related equipment</h2>
 <ul>
 <li><a href="/pulverizer-machine">Pulverizer Machine</a></li>

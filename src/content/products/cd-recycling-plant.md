@@ -106,6 +106,6 @@
 </ul>
 <h2>What to send for a plant quote</h2>
 <p>Share the debris type, largest feed, required tonnes per hour, target output grades and site location. Tell us whether you need dry processing, washing or sand drying. Input photos help us assess sorting and contamination before sizing the circuit.</p>
-<p><a href="#quote">Request a C&amp;D plant quote</a></p>
+<p><a href="/contact?product=C%26D%20Recycling%20Plant">Request a C&amp;D plant quote</a></p>
 <h2>Planning a recycling facility</h2>
 <p>Check <a href="/blogs/cd-waste-recycling-plant-setup-permits-subsidy-india">site approvals and subsidy eligibility</a>, estimate your <a href="/blogs/cd-recycling-plant-cost-per-tonne">cost per tonne</a> and agree on <a href="/blogs/recycled-concrete-aggregate-uses-testing">aggregate tests</a> with buyers. The <a href="/blogs/construction-waste-management-rules-india">C&amp;D waste rules guide</a> covers registration and reporting.</p>
