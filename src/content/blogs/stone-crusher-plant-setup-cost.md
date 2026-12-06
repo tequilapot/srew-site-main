@@ -46,7 +46,7 @@
   }
  ],
  "published": "2026-12-01",
- "updated": "2026-12-01",
+ "updated": "2026-12-07",
  "isNew": true
 }
 ---
@@ -98,6 +98,20 @@ Budget separately for each of these. They vary too much by location to publish a
 6. **Dust control**: water sprinklers, enclosures and covered conveyors are normally a condition of consent.
 7. **Mobile equipment**: an excavator and loader to feed the plant and load trucks.
 8. **Working capital**: wear parts (jaw plates, liners, screen meshes), diesel, wages and a stock of spares for the first months.
+
+## How do I compare a 30, 50, 150, 200 or 250 TPH crusher quote?
+
+Compare quotes at the same **fresh-feed rate and required finished grades**, then separate the ex-works machine price from the delivered and installed price. A lower quote can omit a screen deck, return conveyor, control panel or commissioning. Ask each supplier to list those items, power and trial conditions in writing.
+
+| Ask each supplier to confirm | Why it affects the comparison |
+| --- | --- |
+| Rock type, maximum feed and feed gradation | Stops you comparing a machine rated on one feed with a quote for another. |
+| Fresh feed TPH, finished TPH by grade and test duration | Internal recirculation is not extra sellable output. |
+| Crusher stages, screens, conveyors, panel and spares | Shows what is included and what you must buy separately. |
+| Civil and electrical scope, freight, erection, trial and tax | Separates factory price from total project cost. |
+| Wear exclusions, operator training and acceptance checks | Shows which costs and obligations remain after handover. |
+
+For model-by-model comparisons, use the [capacity and price table](/crusher-plant-capacity) and its [sizing worksheet](/crusher-plant-capacity#sizing-worksheet). For a plant that must move between sites, see the [mobile vs fixed crusher comparison](/blogs/mobile-crusher-vs-fixed-crusher).
 
 ## How to get an accurate quote
 

@@ -1,18 +1,18 @@
 ---
 {
  "title": "Vibrating Screen Troubleshooting Guide | SREW Projects",
- "description": "Troubleshooting guide to vibrating-screen issues including blinding, pegging, reduced stroke and bearing problems. Review feed conditions, screen media and machine setup before adjustments.",
+ "description": "Tell screen pegging from blinding. Use a symptom checklist to check feed, screen media and machine condition before changing a deck.",
  "h1": "Vibrating Screen Troubleshooting: Blinding, Pegging & Wear",
- "lead": "Professional troubleshooting guide for vibrating screens in crushing plants. Detail analysis of blinding, pegging, stroke amplitude drops, and bear failures.",
+ "lead": "A near-size stone wedged in an opening is pegging. A layer of damp fines covering openings is blinding. Identifying which one you have helps avoid the wrong screen media change.",
  "ogImage": "/images/hero-background.jpg",
  "faqs": [
   {
-   "q": "How often should I lubricate vibrating screen bearings?",
-   "a": "Vibrating screen bearings operate under heavy loads and must be lubricated with high-temperature extreme pressure (EP-2) grease every 40 operating hours. Over-greasing should be avoided as it leads to overheating."
+   "q": "What causes screen pegging?",
+   "a": "Near-size particles can wedge in a screen aperture. Check the fraction close to the aperture size, where the blockage occurs and whether it is concentrated on one deck. Review any media change against the required product cut, not open area alone."
   },
   {
-   "q": "What are the advantages of Polyurethane Screen Mesh?",
-   "a": "Polyurethane mesh lasts 5 to 8 times longer than standard high-carbon wire meshes. Its high flexibility enables self-cleaning properties that significantly reduce blinding and pegging in damp aggregate environments."
+   "q": "How often should vibrating screen bearings be lubricated?",
+   "a": "Follow the machine manufacturer's lubrication schedule for the exact model, bearing and operating conditions. Neither a fixed weekly interval nor one grease specification applies to every screen."
   }
  ],
  "legacyLinks": [
@@ -20,25 +20,26 @@
  ],
  "category": "Problem-Solving",
  "published": "2026-03-29",
- "updated": "2026-05-24",
+ "updated": "2026-12-07",
  "tags": [
   "screen"
  ]
 }
 ---
 
-<p>The vibrating screen plays a critical role in aggregate manufacturing, determining the final size and quality of your aggregates. If screening efficiency drops, oversize aggregates pollute your product piles, leading to NHAI project rejections. Vibrating screens operate under severe centrifugal forces, making them highly susceptible to blinding, pegging, and structural wear. SREW Projects' comprehensive vibrating screen guide helps you resolve these issues.</p>
-<h3>1. Screen Blinding vs. Screen Pegging</h3>
-<p>Operators frequently confuse these two distinct screening issues, which require different solutions:</p>
-<ul>
-<li><strong>Screen Blinding (Moisture Clinging):</strong> Wet, clay-like fines stick to the screen wire surface, gradually bridging mesh openings until the screen acts as a solid plate. This is highly common during the monsoon season.</li>
-<li><strong>Screen Pegging (Near-size Wedging):</strong> Rocks that are almost identical in size to the mesh openings get wedged directly inside the mesh. This prevents other aggregates from passing through and drops screening capacity.</li></ul>
-<h3>2. Vibrating Screen troubleshooting Table</h3>
-<p>This table details common vibrating screen issues, their root causes, and SREW Projects' recommended technical solutions.</p>
-<table><thead>
-<tr><th>Screening Problem</th> <th>Potential Root Cause</th> <th>Recommended Action &amp; Solution</th></tr></thead><tbody>
-<tr><td> <strong>Micro-fine aggregate blinding</strong> </td> <td>Wet quarry feed dust clinging to mesh</td> <td> Install SREW Projects high-pressure spray water bars or self-cleaning mesh </td></tr>
-<tr><td><strong>Near-size rock pegging</strong></td> <td> Aggregate particles wedged inside mesh slots </td> <td> Switch to polyurethane mesh or slotted wire screens </td></tr>
-<tr><td> <strong>Screen frame vibrates unevenly</strong> </td> <td>Broken or weakened coil springs</td> <td> Inspect coil springs and replace in matched sets </td></tr>
-<tr><td><strong>Centrifugal amplitude drop</strong></td> <td> Eccentric shaft speed drops / loose belt drive </td> <td> Check and adjust drive belt tension and motor speed </td></tr>
-<tr><td> <strong>High bearing temperature / noise</strong> </td> <td>Lack of lubrication or grease contamination</td> <td> Use EP-2 grease weekly and replace worn labyrinth seals </td></tr></tbody></table>
+## What causes screen pegging and blinding?
+
+**Pegging** happens when individual pieces close to the aperture size wedge in openings. **Blinding** happens when damp fines, clay or other sticky material coat the media and bridge openings. The same deck can have both. Record where the blockage starts and what the feed looked like before deciding what to change.
+
+| What you see | What to record | What to discuss with the supplier |
+| --- | --- | --- |
+| Individual stones wedged in otherwise clean openings | Near-size fraction, aperture and which deck is affected | Aperture geometry or a media trial, without changing the intended grade |
+| A mat or coating across several openings | Moisture, clay, recent weather and feed-rate changes | Feed preparation or suitable media; wet screening only if the water circuit and product specification allow it |
+| One side blocked or overloaded | Where material lands and how it spreads across the deck | Feed distribution before replacing an entire deck |
+| New noise, uneven motion or hot bearings | The observation and the exact machine model | Shut down as required by site procedures and have qualified maintenance staff check the machine under the manufacturer's instructions |
+
+## What should a maintenance team send when asking for help?
+
+Share the machine and deck model, feed rate, material, aperture size and current media, plus a photograph taken only from a safe position. Note whether the problem started after a change in feed, rain, media or throughput. After a supplier-approved change, compare retained and passing samples against the required grade under similar feed conditions. Use site isolation procedures before any hands-on inspection.
+
+See the [SREW vibrating screen range](/vibrating-screen-manufacturer). For the general distinction between pegging and blinding, see [Metso's screen-media guide](https://www.metso.com/insights/blog/aggregates/how-to-reduce-pegging-and-blinding/).
