@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mobile Stone Crusher Plants 20-250 TPH | SREW Projects",
- "description": "Wheel-mounted and modular crushing and screening plants. Standard range 20-250 TPH; mini mobile plants 2-10 TPH have a separate page. Configuration depends on the project.",
+ "description": "Compare mobile crusher models and published prices. Check wheel-mounted versus modular setups, site access, relocation and finished output.",
  "h1": "Mobile Stone Crusher Plants: Standard Range 20-250 TPH",
  "lead": "SREW Projects supplies wheel-mounted and modular crushing and screening configurations for quarry and project sites. The standard plant category covers 20-250 TPH; the models listed below start at 50 TPH. Plant selection, foundations, transport and commissioning requirements are confirmed for each site.",
  "hero": {
@@ -91,7 +91,16 @@
 <tr><td>Mobile stone crusher plant 200 TPH</td><td>200 TPH</td><td>Jaw + cone + 3-deck screen</td><td>₹1,20,00,000 + GST (₹1,41,60,000 incl. 18% GST)</td></tr>
 <tr><td>Mobile crushing plant 250 TPH</td><td>250 TPH</td><td>Jaw + cone + screen on 2 chassis</td><td>₹1,30,00,000 + GST (₹1,53,40,000 incl. 18% GST)</td></tr>
 <tr><td>Modular mobile crushing plant</td><td>150-250 TPH</td><td>Jaw + cone/VSI + screens on skids</td><td>₹1,35,00,000 + GST (₹1,59,30,000 incl. 18% GST)</td></tr></tbody></table>
-<p>Prices + GST, ex-works Hyderabad.</p>
+<p>Prices + GST, ex-works Hyderabad. The ₹38,50,000 starting price is for the mobile cone and screen configuration for secondary crushing, not a primary jaw plant or a complete multi-stage circuit. Compare like-for-like scope before choosing a model.</p>
+<h2 id="mobile-plant-site-checklist">Planning a mobile crusher for a road, metro or quarry site</h2>
+<p>Choose a wheel-mounted or modular plant by how often the site will move, what the route can handle, and how quickly production must restart. A wheel-mounted unit and a skid-mounted module have different transport and setup needs. Neither removes the need to check access, ground conditions, utilities and stockpile space.</p>
+<ul>
+<li><strong>Before quoting:</strong> share rock type, largest feed size, required grades and the tonnes per hour you need as finished product. Specify towing or lifting constraints, access width, and the planned relocation frequency.</li>
+<li><strong>Before moving:</strong> agree who handles transport and lifting, prepare the receiving pad, and calculate how much finished aggregate the job needs while production is stopped.</li>
+<li><strong>Before releasing output:</strong> agree the commissioning checks and who will accept the first trial stock. If feed or grading changes, recheck the output assumptions for the new site.</li>
+</ul>
+<p><a href="/crusher-plant-capacity#sizing-worksheet">Use the crusher plant sizing worksheet</a> to compare fresh feed and finished tonnes. See a <a href="/project-30-tph-mobile-crusher">30 TPH wheel-mounted project</a> or a <a href="/project-60-tph-mobile-crusher">60 TPH unit photographed during manufacture</a> for examples; project photos do not establish what a quoted model includes.</p>
+<p><a href="/contact?product=Mobile%20Stone%20Crusher%20Plant">Request a mobile plant quote for your site</a></p>
 <h2>Mobile Stone Crusher Plant gallery</h2>
 <div class="fig-grid"><figure><img alt="Mobile Stone Crusher Plant by SREW Projects Hyderabad, 60 tph mobile crushing plant hyderabad" decoding="async" loading="lazy" src="/images/seo/60-tph-mobile-crushing-plant-hyderabad.webp"/><figcaption>Mobile Stone Crusher Plant by SREW Projects Hyderabad, 60 tph mobile crushing plant hyderabad</figcaption></figure>
 <figure><img alt="Mobile crusher plant frame under fabrication at SREW Projects" decoding="async" loading="lazy" sizes="(max-width: 768px) 100vw, 640px" src="/images/real/modular-mobile-crusher-srew-projects.webp" srcset="/images/real/modular-mobile-crusher-srew-projects-800.webp 800w, /images/real/modular-mobile-crusher-srew-projects.webp 1280w"/><figcaption>Mobile crusher plant frame under fabrication at SREW Projects</figcaption></figure>

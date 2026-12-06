@@ -64,7 +64,22 @@
 ---
 
 <p>SREW Projects designs and manufactures stone crusher plants from a 2 TPH mini mobile plant up to 250 TPH three-stage plants. Choose your capacity below.</p>
-<p>Jump to: <a href="#2-tph">2 TPH</a> · <a href="#5-tph">5 TPH</a> · <a href="#10-tph">10 TPH</a> · <a href="#20-tph">20 TPH</a> · <a href="#30-tph">30 TPH</a> · <a href="#50-tph">50 TPH</a> · <a href="#75-tph">75 TPH</a> · <a href="#100-tph">100 TPH</a> · <a href="#150-tph">150 TPH</a> · <a href="#200-tph">200 TPH</a> · <a href="#250-tph">250 TPH</a></p>
+<p>Jump to: <a href="#sizing-worksheet">Sizing worksheet</a> · <a href="#2-tph">2 TPH</a> · <a href="#5-tph">5 TPH</a> · <a href="#10-tph">10 TPH</a> · <a href="#20-tph">20 TPH</a> · <a href="#30-tph">30 TPH</a> · <a href="#50-tph">50 TPH</a> · <a href="#75-tph">75 TPH</a> · <a href="#100-tph">100 TPH</a> · <a href="#150-tph">150 TPH</a> · <a href="#200-tph">200 TPH</a> · <a href="#250-tph">250 TPH</a></p>
+<h2 id="sizing-worksheet">Crusher plant sizing worksheet: feed versus saleable output</h2>
+<p>Start with the finished tonnes you need in each grade, not the crusher's advertised TPH. Divide the tonnes required in the busiest week by the productive crushing hours available that week. If only part of your fresh feed becomes the grade that matters most, divide the required finished TPH for that grade by its expected yield.</p>
+<p><strong>Worked example:</strong> A site needs 500 tonnes per day of an approved grade over 8 productive hours. That is 62.5 TPH of finished product. If a representative trial shows that 70% of fresh feed becomes that grade, plan for about 89 TPH of fresh feed before adding any agreed margin. Oversize returning through the circuit is an internal load, not extra finished material. This example is not a machine rating or a production guarantee.</p>
+<table>
+<caption>Information to collect before comparing crusher plant quotes</caption>
+<thead><tr><th scope="col">Input</th><th scope="col">What to share</th></tr></thead>
+<tbody>
+<tr><th scope="row">Feed</th><td>Source rock or demolition material, largest lump, moisture, contaminants, and representative photos or test data.</td></tr>
+<tr><th scope="row">Products</th><td>Required tonnes per day by output size, grading limits, and whether fines are usable or a reject stream.</td></tr>
+<tr><th scope="row">Operating time</th><td>Productive hours after allowing for maintenance, shift changes and planned moves.</td></tr>
+<tr><th scope="row">Site</th><td>Location, yard footprint, power, water if washing is needed, loader access, and expected relocation frequency.</td></tr>
+<tr><th scope="row">Scope to quote</th><td>Ask bidders to separate machinery, freight, civil and electrical works, installation, commissioning and spares.</td></tr>
+</tbody></table>
+<p>Ask each supplier to state fresh feed TPH, finished TPH by grade, and the rock, moisture and grading assumptions behind those figures. Compare quotes on the same basis. If your plant will need to move, see the <a href="/mobile-stone-crusher-plant#mobile-plant-site-checklist">mobile plant site and relocation checklist</a>.</p>
+<p><a href="/contact?product=Crusher%20Plant%20Sizing">Send your feed and output requirements for a sizing review</a></p>
 <h2>2 TPH Stone Crusher Plant</h2>
 <p>A 2 TPH crusher plant from SREW Projects (mini mobile unit). Typical configuration: Mini jaw 10x6 + single-deck screen (mobile). Price: <strong>₹5,20,000 + GST (₹6,13,600 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
 <p><a href="/contact?product=2%20TPH%20Crusher%20Plant">Request a 2 TPH plant quotation</a></p>
@@ -85,7 +100,7 @@
 <p><a href="/contact?product=20%20TPH%20Crusher%20Plant">Request a 20 TPH plant quotation</a></p>
 <p>Indicative guide price only. The standard 20 TPH configuration and price require engineering confirmation. This is separate from any AF slag-processing configuration.</p>
 <h2>30 TPH Stone Crusher Plant</h2>
-<figure><img alt="30 TPH mobile stone crusher plant by SREW Projects" decoding="async" width="1600" height="900" loading="lazy" src="/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp"/><figcaption>30 TPH mobile stone crusher plant by SREW Projects</figcaption></figure>
+<figure><img alt="30 TPH mobile stone crusher plant by SREW Projects" decoding="async" width="1600" height="900" loading="lazy" src="/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp"/><figcaption>30 TPH mobile reference project. The guide price below is for the listed single-stage configuration, not this mobile unit.</figcaption></figure>
 <p>A 30 TPH crusher plant from SREW Projects (small quarry plant). Typical configuration: Jaw 24x15 + 3-deck screen + conveyors. Price: <strong>₹38,00,000 + GST (₹44,84,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
 <p><a href="/contact?product=30%20TPH%20Crusher%20Plant">Request a 30 TPH plant quotation</a></p>
 <h2>50 TPH Stone Crusher Plant</h2>
