@@ -57,7 +57,7 @@
   }
  ],
  "published": "2026-12-01",
- "updated": "2026-12-01",
+ "updated": "2026-12-07",
  "isNew": true,
  "fit": "core",
  "topicNo": 3,
@@ -121,6 +121,16 @@ Pollution control boards look closely at wash water. A closed circuit with no di
 - Conveyors to stockpiles with enough height to stack.
 - Pond locations downhill where possible, to use gravity.
 - Access for cleaning ponds and maintaining pumps.
+
+## How much space does a sand wash plant need?
+
+There is no standard plot size based on TPH alone. Ask for a layout that shows the washer and dewatering equipment, access around pumps and decks, feed and product conveyors, stockpiles, vehicle routes and the water or sludge circuit. A machine footprint on its own is not a site requirement.
+
+### What size dewatering screen do I need for 150 TPH of sand?
+
+First confirm whether 150 TPH means raw feed, dry washed solids entering the screen, or wet product. SREW's published DWS-1536 and DWS-1842 ranges meet at 150 TPH. Neither is a final selection without feed grading, solids and water loading, target product moisture and the operating margin. Share these with your supplier rather than selecting from deck dimensions alone.
+
+Read the [dewatering screen specifications](/dewatering-screen) and the [datasheet guide](/blogs/read-technical-datasheet-dewatering-screen-hydrocyclone-like-engineer) before finalising the plant layout.
 
 ## 8. Ask about control and safety
 
