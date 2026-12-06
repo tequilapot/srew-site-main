@@ -1,9 +1,9 @@
 ---
 {
- "title": "Glass Crusher Machine | SREW Projects",
- "description": "SREW glass crusher for bottle and cullet size reduction. Share feed size, target output and required throughput for a suitable configuration and quotation.",
- "h1": "Glass Crusher Machine for Bottles and Cullet",
- "lead": "The SREW Projects glass crusher machine reduces waste glass bottles and sheet glass to uniform cullet for recycling, glass sand and furnace feed. A hammer-type rotor with manganese hammers and an adjustable grate controls output size.",
+ "title": "Glass Crusher Machines & Recycling Lines | SREW Projects",
+ "description": "Compare standalone glass crushers for bottles and cullet, built in Hyderabad. Request a quote for crushing, screening and optional washing.",
+ "h1": "Glass Crusher Machines and Bottle Recycling Lines",
+ "lead": "Reduce glass bottles or sheet glass to cullet. Choose a standalone hammer crusher or request a configured line with feeding, conveying, screening and optional washing. The listed prices cover standalone machines; configured lines are quoted separately.",
  "hero": {
   "src": "/images/real/glass-crusher-hammer-crusher-srew-projects.webp",
   "alt": "Hammer crusher / glass crusher machine manufactured by SREW Projects",
@@ -12,12 +12,16 @@
  "ogImage": "/images/real/glass-crusher-hammer-crusher-srew-projects.webp",
  "faqs": [
   {
-   "q": "What output size?",
-   "a": "Adjustable, typically 0-10 mm cullet."
+   "q": "What output size do the standalone glass crushers produce?",
+   "a": "The published machines are specified for 0–10 mm output. Share your required grading so SREW can confirm suitable screens and the circuit for your glass."
   },
   {
    "q": "What is the price of a glass crusher machine?",
-   "a": "₹1,85,000 + GST, ex-works Hyderabad."
+   "a": "The published machine-only starting price is ₹1,85,000 + GST, ex-works Hyderabad. Complete processing lines are quoted separately based on scope."
+  },
+  {
+   "q": "Can SREW quote a complete bottle processing line?",
+   "a": "Yes. Confirm the glass type, feed size, hourly throughput, required output grades and whether washing is needed. Feeding, conveying, screening and washing can then be itemised in the quote."
   }
  ],
  "downloads": [
@@ -76,15 +80,15 @@
 <tr><th>Model</th><th>Capacity</th><th>Configuration</th><th>Price (INR, + GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>SREW Projects glass crusher</td><td>1-3 TPH</td><td>Hammer rotor, 7.5-15 HP, 0-10 mm output</td><td>₹1,85,000 + GST (₹2,18,300 incl. 18% GST)</td></tr>
 <tr><td>Glass bottle crusher, 500 kg</td><td>200-500 kg/hr</td><td>Hammer type, 7.5 HP, automatic feed, 0-10 mm output; bottles, flat glass, vials</td><td>₹2,10,000 + GST (₹2,47,800 incl. 18% GST)</td></tr></tbody></table>
-<p>Prices + GST, ex-works Hyderabad.</p>
-<h2>Glass Crusher Machine gallery</h2>
-
-<p><details><summary>What is the price of a glass crusher machine?</summary><p>₹1,85,000 + GST (₹2,18,300 incl. 18% GST), ex-works Hyderabad.</p>
-</details><details><summary>What output size?</summary><p>Adjustable, typically 0-10 mm cullet.</p>
-</details></p>
+<p>These prices are for the machines listed above, ex-works Hyderabad, plus GST. They do not price a complete processing line.</p>
+<h2>Standalone crusher or complete glass processing line?</h2>
+<ul>
+<li><strong>Standalone crusher:</strong> choose this if you already handle feeding, grading and cullet collection. Share the glass type, maximum feed size, target output and throughput.</li>
+<li><strong>Complete line:</strong> ask for an itemised quote for feeding, crushing, conveying and screening. Include washing and separate output grades if required.</li>
+</ul>
+<p>See the <a href="/project-glass-crusher">glass crusher project</a> and <a href="/project-glass-pulverizer">dual-line glass pulverizer project</a>, or <a href="/contact?product=Glass%20Crusher%20Machine">get a glass crusher or line quote</a>.</p>
 <h2>Related equipment</h2>
 <ul>
 <li><a href="/pulverizer-machine">Pulverizer Machine</a></li>
 <li><a href="/hammer-crusher-manufacturer">Hammer Crusher</a></li>
 <li><a href="/spare-parts">Crusher Spare Parts</a></li></ul>
-<p><strong>See also:</strong> <a href="/project-glass-crusher">Glass crusher photographs</a></p>
