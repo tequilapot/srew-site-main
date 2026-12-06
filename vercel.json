@@ -137,6 +137,16 @@
       "permanent": true
     },
     {
+      "source": "/m-sand-plant-manufacturer",
+      "destination": "/industry-sand",
+      "permanent": true
+    },
+    {
+      "source": "/m-sand-plant-manufacturer.html",
+      "destination": "/industry-sand",
+      "permanent": true
+    },
+    {
       "source": "/m-sand-plant-price-guide",
       "destination": "/blogs/m-sand-plant-price-guide",
       "permanent": true

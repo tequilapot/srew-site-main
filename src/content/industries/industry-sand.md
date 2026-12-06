@@ -1,17 +1,20 @@
 ---
 {
- "title": "Sand Processing & M-Sand Plants | SREW Projects",
- "description": "Thermal sand dryers, sand washing plants, spiral dewaterers, VSI sand makers, and silo storage systems.",
- "h1": "Sand Processing & Manufacturing",
- "lead": "Cubical M-Sand Dryers, Washing Plants & Silo Storage Systems",
+ "title": "M-Sand Plant Manufacturer in Hyderabad | SREW Projects",
+ "description": "SREW Projects designs M-sand plants in Hyderabad. Compare VSI crushing, screening, sand washing and dewatering, then request a quote for your site.",
+ "h1": "M-Sand Plant Manufacturer in Hyderabad",
+ "lead": "SREW Projects designs and builds manufactured sand plants around your rock, feed size, target sand grade and finished output.",
  "hero": {
   "src": "/images/Industries/sand.webp",
-  "alt": "Sand Processing &amp; Manufacturing",
+  "alt": "Sand processing equipment at a SREW Projects site",
   "srcset": ""
  },
  "ogImage": "/images/hero-background.jpg",
  "legacyLinks": [
   "industries",
+  "vsi-crusher-m-sand",
+  "sand-washing-machine",
+  "dewatering-screen",
   "sand-dryer-manufacturer",
   "silo-storage-systems"
  ],
@@ -23,27 +26,34 @@
   "dryer",
   "vsi",
   "silo"
+ ],
+ "faqs": [
+  {
+   "q": "Does every M-sand plant need washing?",
+   "a": "No. Choose dry or washed processing against the feed and the finished sand specification. Test the feed and confirm water and fines handling before deciding."
+  },
+  {
+   "q": "Can you add an M-sand section to an existing crusher plant?",
+   "a": "Yes, subject to engineering review. Share the available feed gradation, tonnes per hour, existing screen and conveyor layout, and required sand grade to check the interface."
+  }
  ]
 }
 ---
 
-<h2>Sector Demands &amp; SREW Projects Approach</h2>
-<p>Due to strict bans on river sand dredging across major Indian states, Manufactured Sand (M-Sand) and plaster sand have become the absolute standard. SREW Projects delivers comprehensive sand processing turnkey plants, featuring heavy-duty VSI rock-on-rock crushers for sand shaping, spiral dewatering sand washers for fine clay removal, and high-efficiency thermal LPG/gas-fired Sand Dryers to achieve moisture levels below 1% for dry-mix packaging. SREW Projects structural silo systems ensure clean sand storage.</p>
-<h4>Custom-Sized Circuit Sizing Flowchart Map</h4>
-<ol>
-<li><strong>VSI Sand Maker</strong>: Rock-on-rock high velocity impact shapes raw grit to sand.</li>
-<li><strong>Sand Washing</strong>: Fine spiral sand washers eliminate clay and mud residues.</li>
-<li><strong>Thermal Sand Dryer</strong>: LPG-fired dryer dries sand for dry-mix plaster packaging.</li>
-<li><strong>Storage Silos</strong>: Enclosed steel silos preserve dried sand from atmospheric moisture.</li></ol>
-<h3>Featured Machinery for this Sector</h3>
-<h4>Sand Dryer Manufacturer</h4>
-<p>Thermal gas and diesel-fired rotary sand dryers with burner systems.</p>
-<h4>Silo Storage Systems</h4>
-<p>Heavy structural steel silos designed for dry sand preservation.</p>
-
-<h4>SREW Projects Edge</h4>
+<h2>Choose the right M-sand circuit</h2>
+<p>For a new plant, start with the raw rock and the aggregate and sand grades you intend to sell. To add M-sand production to an existing plant, start with the size and quantity of feed already available from the crushing circuit. A VSI can shape properly sized feed; screening separates the target grade from oversize. Select washing, dewatering and drying only where the material and product specification call for them.</p>
 <ul>
-<li>In-house industrial fabrication and engineering expertise.</li>
-<li>High-Manganese wear-resistant parts optimized for mineral hardness.</li>
-<li>Integrated centralized automation via automated PLC panels.</li>
-<li>Zero-discharge water recovery and smart sound dampening.</li></ul>
+<li><strong>Dry circuit:</strong> Check whether the feed and screening arrangement can meet the required grading and fines limits without washing.</li>
+<li><strong>Washed M-sand:</strong> Where a wet circuit is needed, scope the washer, dewatering screen and how the site will handle water and fines.</li>
+<li><strong>Sand for dry-mix products:</strong> Confirm the specified residual moisture before choosing a rotary dryer or enclosed storage. Set a target for the project, not a universal guarantee.</li>
+</ul>
+<h2>Equipment and design references</h2>
+<ul>
+<li><a href="/vsi-crusher-m-sand">VSI crushers for M-sand</a> for shaping sized feed.</li>
+<li><a href="/sand-washing-machine">Sand washing machines</a> and <a href="/dewatering-screen">dewatering screens</a> for wet processing.</li>
+<li><a href="/sand-dryer-manufacturer">Rotary sand dryers</a> and <a href="/silo-storage-systems">silos</a> where the application calls for drying and storage.</li>
+<li><a href="/crusher-plant-capacity#sizing-worksheet">Crusher plant sizing worksheet</a> to distinguish fresh feed from finished sand output.</li>
+</ul>
+<h2>What to share for an M-sand plant quote</h2>
+<p>Send the rock type, largest feed size, feed grading, required tonnes per hour of finished sand, target sand grading, existing equipment if any, and available power and water. Include site location and whether you need washing, drying or installation. We can then review the circuit and quote the agreed scope.</p>
+<p><a href="/contact?product=M-Sand%20Plant">Request an M-sand plant quote</a></p>
