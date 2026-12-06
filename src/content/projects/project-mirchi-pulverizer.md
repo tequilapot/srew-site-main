@@ -24,7 +24,7 @@
   "pulverizer-machine"
  ],
  "name": "Mirchi Pulverizer",
- "industry": "recycling",
+ "industry": "food-spice",
  "tags": [
   "pulverizer",
   "hammer"
