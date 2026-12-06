@@ -14,6 +14,7 @@ import { relatedForProject, type Project } from '../lib/graph';
 interface Props { entry: Project }
 const { entry } = Astro.props;
 const d = entry.data;
+const projectDetails = [d.location, d.deliveryYear ? `Delivered ${d.deliveryYear}` : null].filter(Boolean).join(" · ");
 const { Content } = await render(entry);
 const { used, relBlogs, relProjects } = await relatedForProject(entry);
 const crumbs = [{ name: 'Projects', href: '/projects' }, { name: d.name }];
@@ -33,6 +34,7 @@ const ld = {
   <div class="wrap sec sec--tight">
     <div class="layout">
       <div>
+        {projectDetails && <p class="block">{projectDetails}</p>}
         {d.placeholder && <p class="notice">Confirmed details for this reference are shared on request. Contact our team for the equipment scope, capacity and operating status.</p>}
         {d.hero && <figure class="block pfig"><img src={d.hero.src} srcset={d.hero.srcset || undefined} sizes="(max-width: 1024px) 100vw, 820px" alt={d.hero.alt || d.name} width="1280" height="800" decoding="async" /><figcaption>{d.hero.alt}</figcaption></figure>}
         <div class="block prose"><Content /></div>

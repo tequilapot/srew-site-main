@@ -3,7 +3,9 @@
  "title": "250 TPH Aggregate Plant, Singareni Case Study | SREW Projects",
  "description": "Case study of SREW Projects 250 TPH high-capacity aggregate production plant at Singareni, Telangana.",
  "h1": "250 TPH Aggregate Plant",
- "lead": "Singareni Collieries, Telangana | Year of Delivery: 2020",
+ "lead": "250 TPH aggregate production plant for Singareni Collieries.",
+ "location": "Singareni, Telangana",
+ "deliveryYear": 2020,
  "hero": {
   "src": "/images/projects/s250a/800.webp",
   "alt": "250 TPH stone crusher plant with feed bin, ladder and conveyor",

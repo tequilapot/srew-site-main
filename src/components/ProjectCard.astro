@@ -4,6 +4,7 @@ import { INDUSTRY_LABEL } from '../lib/site';
 import type { Project } from '../lib/graph';
 interface Props { p: Project; img?: { src: string; alt?: string; pos?: string; lead?: string } }
 const { p, img } = Astro.props;
+const projectDetails = [p.data.location, p.data.deliveryYear ? `Delivered ${p.data.deliveryYear}` : null].filter(Boolean).join(" · ");
 const h = img ? { src: img.src, srcset: '', alt: img.alt || p.data.hero?.alt } : p.data.hero;
 ---
 <a class="prcard" href={`/${p.id}`}>
@@ -15,6 +16,7 @@ const h = img ? { src: img.src, srcset: '', alt: img.alt || p.data.hero?.alt } :
     <span class="pcard__cat">{INDUSTRY_LABEL[p.data.industry] ?? 'Project'}</span>
     <h3>{p.data.name}</h3>
     <p>{img?.lead || p.data.lead}</p>
+    {projectDetails && <p><small>{projectDetails}</small></p>}
     <span class="pcard__more">View project <Icon name="arrow" size={16} /></span>
   </div>
 </a>

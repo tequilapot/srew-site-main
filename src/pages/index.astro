@@ -30,14 +30,12 @@ const CAT_RENDER: Record<string, string> = {
   'material-handling': 'belt-conveyor', recycling: 'glass-crusher', automation: 'control-panel', fabrication: 'ss-tank',
 };
 const featProjects = byId(['project-singareni', 'project-150-tph-crushing-plant', 'project-100-tph-cd-recycling', 'project-60-tph-mobile-crusher', 'project-mirchi-pulverizer', 'project-200-tph-stone-crusher'], projects);
-// 'Plants we have delivered' cards reuse the capacity photos from /crusher-plant-capacity where a capacity matches.
+// Featured project image overrides; otherwise use the case study's own photo.
 const DELIVERED_IMG: Record<string, { src: string; alt: string; pos?: string; lead?: string }> = {
   'project-singareni': { src: '/images/seo/250-tph-stone-crusher-plant-site.jpg', alt: '250 TPH stone crusher plant and aggregate stockpiles at a SREW Projects site' },
   'project-150-tph-crushing-plant': { src: '/images/seo/150-tph-crusher-plant-hsi-installation.webp', alt: '150 TPH crusher plant with HSI crusher installation by SREW Projects' },
   'project-100-tph-cd-recycling': { src: '/images/seo/100-tph-stone-crusher-plant-hyderabad.webp', alt: '100 TPH crushing plant by SREW Projects, Hyderabad', pos: '50% 60%' },
   'project-200-tph-stone-crusher': { src: '/images/seo/200-tph-stone-crusher-plant-site.jpg', alt: '200 TPH stone crusher plant installation by SREW Projects' },
-  // No finished 60 TPH photo exists (the 60 TPH capacity/project shots are manufacture-stage). Closest finished mobile plant on the capacity page is the 30 TPH unit.
-  'project-60-tph-mobile-crusher': { src: '/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp', alt: 'Finished SREW mobile crushing plant (30 TPH unit, Hyderabad), the closest finished mobile plant photo on the crusher capacity page', pos: '50% 45%', lead: '60 TPH mobile crusher built by S.R.Engineering Works.' },
 };
 const clients = [
   ['ncc-urban-infrastructure-logo.png', 'NCC Urban Infrastructure'], ['balaji-crushing-screening-logo.png', 'Balaji Crushing & Screening'],
@@ -181,7 +179,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
 
   <section class="sec sec--mist">
     <div class="wrap">
-      <SectionHead eyebrow="Projects" title="Plants we have delivered" text="Stone crushing, M-Sand, mobile crushing, C&D recycling and pulverizing lines across India." href="/projects" cta="All projects" />
+      <SectionHead eyebrow="Projects" title="Selected projects" text="Stone crushing, M-Sand, mobile crushing, C&D recycling and spice processing projects across India." href="/projects" cta="All projects" />
       <div class="grid g3">{featProjects.map((p) => <ProjectCard p={p} img={DELIVERED_IMG[p.id]} />)}</div>
     </div>
   </section>

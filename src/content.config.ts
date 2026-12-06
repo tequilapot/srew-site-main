@@ -46,6 +46,7 @@ const projects = defineCollection({
     industry: z.string(),
     capacity: z.string().optional(),
     location: z.string().optional(),
+    deliveryYear: z.number().int().min(1900).max(2100).optional(),
     placeholder: z.boolean().optional().default(false),
   }),
 });

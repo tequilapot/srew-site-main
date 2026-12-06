@@ -109,6 +109,7 @@ export const INDUSTRY_LABEL: Record<string, string> = {
   recycling: 'Recycling',
   sand: 'Sand & M-Sand',
   fabrication: 'Fabrication',
+  'food-spice': 'Food & Spice Processing',
 };
 
 export const abs = (p: string) => (p?.startsWith('http') ? p : SITE.url + (p?.startsWith('/') ? p : '/' + (p || '')));
