@@ -5,7 +5,7 @@
  "h1": "Single-Pass vs. Three-Pass Rotary Sand Dryer: Thermal Efficiency and CapEx Compared",
  "lead": "Both single-pass and three-pass rotary dryers dry washed M-Sand and silica to under 1 percent moisture, yet they trade fuel economy, footprint and maintenance very differently.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
+  "src": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
   "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
  },
  "category": "Comparisons",
@@ -98,7 +98,7 @@ For plants burning expensive LPG or diesel across two daily shifts, the thermal 
 
 For Indian quarries drying abrasive crushed granite or basalt M-Sand, maintenance access often outweighs theoretical fuel savings. Sharp quartz grains erode lifting flights over time. In a single-drum [sand dryer](/sand-dryer-manufacturer) (SREW builds 5 to 20 TPH single-drum units published at ₹13,00,000 + GST, ex-works Hyderabad), maintenance crews can enter the drum during scheduled shutdowns to inspect, weld or replace worn flights in hours. Inside a nested three-pass cylinder, repairing an inner flight can require cutting access windows or pulling the rotor assembly apart.
 
-<figure><img src="/images/blog/dryer3-800.webp" alt="SREW Projects sand dryer for drying washed sand" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Finished rotary sand dryer unit built by SREW Projects for commercial sand drying lines</figcaption></figure>
+<figure><img src="/images/blog/rotary-sand-dryer-drum-dispatch-800.webp" alt="Rotary sand dryer drum by SREW Projects, loaded for dispatch" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Finished rotary sand dryer unit built by SREW Projects for commercial sand drying lines</figcaption></figure>
 
 ## Feed preparation matters more than drum geometry
 

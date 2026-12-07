@@ -5,7 +5,7 @@
  "h1": "Applications of shaftless screw conveyors in dewatered sludge and sticky fines handling",
  "lead": "Sticky filter-press silt and wet clay cake wrap around centre shafts, jam hanger bearings and smear return rollers on belt conveyors. Removing the centre shaft solves all three failures at once.",
  "hero": {
-  "src": "/images/blog/screw3-800.webp",
+  "src": "/images/blog/screw-conveyor-trough-top-view-800.webp",
   "alt": "Top view of a heavy-duty screw conveyor trough and spiral flight made by SREW Projects"
  },
  "category": "Industry Applications",

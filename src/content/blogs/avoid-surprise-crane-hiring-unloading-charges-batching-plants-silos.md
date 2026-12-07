@@ -5,7 +5,7 @@
  "h1": "How to avoid surprise crane hiring and unloading charges on heavy batching plants and silos",
  "lead": "The machine price is quoted, the freight is quoted, and then a crane invoice arrives that nobody planned for. This guide shows how to settle every handling cost before the truck leaves.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
+  "src": "/images/blog/surge-hopper-crane-erection-800.webp",
   "alt": "Crane erection of a surge hopper at an SREW Projects site"
  },
  "category": "Costs & ROI",

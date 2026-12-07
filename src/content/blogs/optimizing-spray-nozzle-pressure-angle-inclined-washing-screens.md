@@ -5,7 +5,7 @@
  "h1": "Optimizing spray nozzle pressure and angle on inclined washing screens",
  "lead": "Turning up water pressure on a washing screen rarely cleans dirty stone; it usually blasts water straight through the mesh and wears out nozzles while mud rides right over the discharge lip.",
  "hero": {
-  "src": "/images/blog/scr1-800.webp",
+  "src": "/images/blog/vibrating-screen-installation-site-800.webp",
   "alt": "Inclined vibrating screen installation by SREW Projects for aggregate and sand washing"
  },
  "category": "Maintenance & Wear Parts",

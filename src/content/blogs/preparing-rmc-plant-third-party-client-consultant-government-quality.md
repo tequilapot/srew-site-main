@@ -5,8 +5,8 @@
  "h1": "Preparing Your RMC Plant for Third-Party Client, Consultant, and Government Quality Audits",
  "lead": "Highway, metro, and institutional buyers do not take concrete quality on trust. When a third-party consultant walks into your yard, missing calibration stickers or contaminated sand bins can pause approvals for weeks.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo fabricated by SREW Projects"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "rmc plant",

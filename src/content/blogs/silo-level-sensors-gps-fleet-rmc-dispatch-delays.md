@@ -5,8 +5,8 @@
  "h1": "How real-time silo level sensors and GPS fleet sync prevent costly RMC dispatch delays",
  "lead": "Most RMC delays start with one of two surprises: an empty silo or a truck nobody can find. Sensors remove both surprises.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Costs & ROI",
  "keyword": "silo level sensor",

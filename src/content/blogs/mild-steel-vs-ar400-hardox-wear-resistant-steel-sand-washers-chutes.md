@@ -5,8 +5,8 @@
  "h1": "Mild steel or AR400 and Hardox wear plate for sand washers and chutes: what to pick",
  "lead": "Wet sand is brutally abrasive. Choosing where to spend on hard steel and where plain mild steel is enough decides how long a washer and its chutes last.",
  "hero": {
-  "src": "/images/blog/wash4-800.webp",
-  "alt": "Series bucket wheel sand washer made by SREW Projects"
+  "src": "/images/blog/srew-spiral-sand-washer-render-800.webp",
+  "alt": "Render of an SREW spiral sand washer on its frame"
  },
  "category": "Buyer Guides",
  "keyword": "sand washing machine",

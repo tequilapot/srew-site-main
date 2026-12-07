@@ -5,7 +5,7 @@
  "h1": "How Ergonomic Control Cabins with AC and Panoramic Visibility Boost Operator Accuracy",
  "lead": "An operator squinting through dust in a 42 degree C cabin misses warning signs. Good visibility, cool air and logical panel placement turn reactive shifts into steady output.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects inside an operator control room"
  },
  "category": "Engineering Deep-Dives",
@@ -97,7 +97,7 @@ In a [stone crusher plant](/stone-crusher-plant), placing the cabin slightly ele
 
 The same principle applies around an RMC batching unit. Even though SREW Projects builds crushing, screening and material handling systems rather than RMC batching plants, the operator interface lessons are identical: clear sightlines to aggregate bin gates, clean air around weighing indicators and an uncluttered console where batch weight alarms stand out immediately.
 
-<figure><img src="/images/blog/panel2-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical control panel board fabricated by SREW Projects for aggregate processing plants.</figcaption></figure>
+<figure><img src="/images/blog/electrical-control-panel-front-view-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical control panel board fabricated by SREW Projects for aggregate processing plants.</figcaption></figure>
 
 ## Protecting the control panel inside the cabin
 

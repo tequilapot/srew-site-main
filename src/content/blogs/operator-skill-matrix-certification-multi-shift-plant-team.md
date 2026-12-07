@@ -100,7 +100,7 @@ The supervisor watches each operator doing each task and scores it. Do not guess
 
 Colour the cells. Any task where a shift has no one at level 3 or 4 is a risk. Any person who is the only one at level 3 for a task is a single point of failure.
 
-<figure><img src="/images/blog/panel1-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW control panel. Operators are certified on panel and alarm handling too.</figcaption></figure>
+<figure><img src="/images/blog/crusher-plant-control-panel-board-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW control panel. Operators are certified on panel and alarm handling too.</figcaption></figure>
 
 ## Certification: turning scores into trust
 

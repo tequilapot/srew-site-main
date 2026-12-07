@@ -5,7 +5,7 @@
  "h1": "How to select refractory and drum steel for a rotary sand dryer",
  "lead": "A rotary dryer drum lives with flame at one end and abrasive sand along its whole length. The materials chosen for each zone decide how many seasons it lasts.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
+  "src": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
   "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
  },
  "category": "Buyer Guides",

@@ -5,7 +5,7 @@
  "h1": "Buying a turnkey crushing, washing and RMC plant versus outsourcing aggregates",
  "lead": "Aggregates are the largest material by weight in concrete. Who controls that supply decides your margin, your quality and your bad days.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Comparisons",

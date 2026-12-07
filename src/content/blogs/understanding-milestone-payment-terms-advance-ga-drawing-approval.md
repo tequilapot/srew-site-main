@@ -104,7 +104,7 @@ Many delays attributed to manufacturers actually happen at this stage. If a buye
 
 The largest payment tranche normally falls due when machines and structures are ready for loading. Never treat a readiness email as a blind billing trigger. Schedule a pre-dispatch inspection at the manufacturer's works, or send a third-party inspection engineer.
 
-<figure><img src="/images/blog/delivery1-800.webp" alt="HSI crusher loaded for delivery from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>HSI impact crusher loaded for dispatch from the SREW Projects works after pre-dispatch checks.</figcaption></figure>
+<figure><img src="/images/blog/impact-crusher-loading-for-dispatch-800.webp" alt="HSI crusher loaded for delivery from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>HSI impact crusher loaded for dispatch from the SREW Projects works after pre-dispatch checks.</figcaption></figure>
 
 During pre-dispatch inspection, check items against the contract bill of materials:
 

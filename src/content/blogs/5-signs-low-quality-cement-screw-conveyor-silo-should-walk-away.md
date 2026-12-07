@@ -5,7 +5,7 @@
  "h1": "5 Signs of a Low-Quality Cement Screw Conveyor or Silo You Should Walk Away From",
  "lead": "A cheap cement silo or screw conveyor rarely fails on the shop floor. It fails three months into monsoon operation when cement bridges, bearings seize or welds crack under load.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor manufactured by SREW Projects in Hyderabad"
  },
  "category": "Buyer Guides",
@@ -83,7 +83,7 @@ Look closely at three zones:
 
 Ask for a plate thickness schedule and steel grade in writing. For reference, SREW Projects specifies mild steel IS 1079 with 10 mm sheet, hopper bottom and galvanized finish on its published 10 to 100 t industrial storage silo (₹8,00,000 + GST, ex-works Hyderabad).
 
-<figure><img src="/images/blog/silo1-800.webp" alt="Industrial storage silo fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Industrial steel storage silo fabricated by SREW Projects. Plate thickness, leg bracing and cone geometry decide safe service life.</figcaption></figure>
+<figure><img src="/images/blog/cement-storage-silos-crane-erection-800.webp" alt="Cement storage silos during crane erection at a plant site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Industrial steel storage silo fabricated by SREW Projects. Plate thickness, leg bracing and cone geometry decide safe service life.</figcaption></figure>
 
 ## 2. Thin screw flights with stitch welding and light pipe shafts
 
@@ -117,7 +117,7 @@ A screw conveyor running at a 45-degree incline under a full silo head draws far
 
 SREW supplies 200 to 600 mm diameter [screw conveyors](/belt-conveyor-manufacturer) for sand, cement and minerals starting from ₹75,000 (10 ft) + GST, matched to actual incline, capacity and bulk density.
 
-<figure><img src="/images/blog/screw3-800.webp" alt="Top view of a screw conveyor trough and flight made by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Screw conveyor trough and continuous flight assembly at SREW Projects. Uniform pitch and clean welds prevent material surging.</figcaption></figure>
+<figure><img src="/images/blog/screw-conveyor-trough-top-view-800.webp" alt="Top view of a screw conveyor trough and flight made by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Screw conveyor trough and continuous flight assembly at SREW Projects. Uniform pitch and clean welds prevent material surging.</figcaption></figure>
 
 ## 5. Missing silo safety valves, dust filters and aeration hardware
 

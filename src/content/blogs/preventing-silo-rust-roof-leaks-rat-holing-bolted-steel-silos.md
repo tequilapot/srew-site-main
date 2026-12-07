@@ -5,8 +5,8 @@
  "h1": "Preventing silo rust, roof leaks and cement rat-holing in bolted steel silos",
  "lead": "Most silo problems start as small leaks. Find them early and cement stays dry, flows well and the steel lasts for decades.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "cement silo",

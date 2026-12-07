@@ -5,8 +5,8 @@
  "h1": "How to match silos, screw conveyors and blowers to your main RMC plant",
  "lead": "The mixer gets the attention, but the silos, screw conveyors and blowers around it decide whether the plant runs a full shift. Here is how to size the supporting equipment to the plant you are buying.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plant",
@@ -94,7 +94,7 @@ Silo volume should cover the gap between deliveries, with a safety reserve. Walk
 
 [SREW storage silos](/silo-storage-systems) are built from mild steel to IS 1079 with a hopper bottom, in the 10 to 100 tonne storage range. For a plant that needs more than 100 tonnes of storage, use more than one silo and keep each binder separate.
 
-<figure><img src="/images/blog/silo1-800.webp" alt="Industrial storage silo fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Hopper bottom storage silo fabricated at the SREW works.</figcaption></figure>
+<figure><img src="/images/blog/cement-storage-silos-crane-erection-800.webp" alt="Cement storage silos during crane erection at a plant site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Hopper bottom storage silo fabricated at the SREW works.</figcaption></figure>
 
 ## Step 3: Pick the screw conveyor for the peak batch
 

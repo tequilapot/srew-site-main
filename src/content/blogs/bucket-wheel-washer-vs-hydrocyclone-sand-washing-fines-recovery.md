@@ -5,8 +5,8 @@
  "h1": "Bucket wheel washer vs hydrocyclone sand washing: which recovers more fines?",
  "lead": "Asking which recovers more fines is a little like asking whether a net or a sieve catches more fish. They work at different sizes, and the best plants use both.",
  "hero": {
-  "src": "/images/blog/wash4-800.webp",
-  "alt": "Series bucket wheel sand washer made by SREW Projects"
+  "src": "/images/blog/srew-spiral-sand-washer-render-800.webp",
+  "alt": "Render of an SREW spiral sand washer on its frame"
  },
  "category": "Comparisons",
  "keyword": "hydrocyclone sand washing",

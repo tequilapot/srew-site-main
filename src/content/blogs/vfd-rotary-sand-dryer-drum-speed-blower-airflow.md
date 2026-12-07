@@ -5,7 +5,7 @@
  "h1": "How VFDs optimise rotary sand dryer drum speed and fan airflow",
  "lead": "A dryer running at one fixed speed is set up for one moisture level. Sand moisture changes every day. Variable frequency drives let the dryer follow it.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
+  "src": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
   "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
  },
  "category": "Engineering Deep-Dives",

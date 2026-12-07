@@ -5,11 +5,11 @@
  "h1": "Odisha project reference",
  "lead": "Project documentation",
  "hero": {
-  "src": "/images/projects/archive/project3.webp",
+  "src": "/images/projects/archive/stone-crusher-plant-conveyor-line.webp",
   "alt": "Odisha project reference photograph",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "projects"
  ],

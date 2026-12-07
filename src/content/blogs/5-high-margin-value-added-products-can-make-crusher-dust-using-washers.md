@@ -5,7 +5,7 @@
  "h1": "5 High-Margin Value-Added Products You Can Make from Crusher Dust Using Washers and Dryers",
  "lead": "Unwashed 0 to 6 mm crusher dust piles up in quarry yards and sells at rock-bottom rates. Adding washing, classification and thermal drying converts that by-product into five specification-grade construction materials.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Industry Applications",
@@ -104,7 +104,7 @@ Where quarries run hard, clean quartzitic or light-coloured stone, the fine frac
 | Paver & block fine aggregate | Silt removal and moisture stabilization | Bucket-wheel washer, dewatering screen |
 | Dry mineral filler | Thermal drying, fine screening, enclosed transfer | Sand dryer, vibrating screen, screw conveyors |
 
-<figure><img src="/images/blog/dryer1-800.webp" alt="Rotary drum sand dryer manufactured by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Rotary drum sand dryer manufactured by SREW Projects for converting wet washed sand into dry-mix grade</figcaption></figure>
+<figure><img src="/images/blog/rotary-sand-dryer-drum-800.webp" alt="Rotary drum sand dryer manufactured by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Rotary drum sand dryer manufactured by SREW Projects for converting wet washed sand into dry-mix grade</figcaption></figure>
 
 ## Building a practical upgrade path
 

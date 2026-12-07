@@ -5,7 +5,7 @@
  "h1": "Why AAC block and CLC brick manufacturers need precision screw conveyors and batching systems",
  "lead": "In standard concrete, a slight binder error mostly changes strength margin. In AAC blocks and CLC bricks, an inaccurate screw conveyor ruins cake rise, green cutting and autoclave yield.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement and fly ash screw conveyor fabricated by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",

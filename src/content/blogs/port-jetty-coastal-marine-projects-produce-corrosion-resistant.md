@@ -5,7 +5,7 @@
  "h1": "How port, jetty, and coastal marine projects produce corrosion-resistant concrete with RMC plants",
  "lead": "Salt spray, tidal wetting and chloride ions destroy ordinary M25 concrete inside a decade. Producing durable marine concrete takes strict binder dosing, multi-silo storage and low-chloride washed sand.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
+  "src": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
   "alt": "VSI crusher tower for producing cubical M-Sand at an SREW Projects installation"
  },
  "category": "Industry Applications",

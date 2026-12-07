@@ -90,7 +90,7 @@ Keep each zone card to one laminated sheet with 10 to 12 clear items, using simp
 
 Show helpers what "good" looks like versus "bad" on actual equipment during a planned shutdown:
 
-<figure><img src="/images/blog/jaw1-800.webp" alt="Jaw crusher installation by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Jaw crusher installation by SREW Projects. Visual torque stripes, gauge bands, and clean walkways make daily helper checks fast and reliable.</figcaption></figure>
+<figure><img src="/images/blog/jaw-crusher-installation-crane-800.webp" alt="Jaw crusher installation by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Jaw crusher installation by SREW Projects. Visual torque stripes, gauge bands, and clean walkways make daily helper checks fast and reliable.</figcaption></figure>
 
 1. **Mark gauges with green and red tape.** Instead of asking a helper to remember that cone lube pressure must stay between 2.0 and 3.5 bar, mark the safe green arc right on the gauge glass. Anyone can spot a needle entering the red zone in one glance.
 2. **Paint torque witness stripes.** Draw a straight paint line across critical nut, washer, and flange faces on vibrating screen bolts, [VSI crusher](/vsi-crusher-m-sand) lid bolts, and motor mounts. A broken line proves the bolt has turned.

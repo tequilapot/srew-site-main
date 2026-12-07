@@ -5,7 +5,7 @@
  "h1": "How high-frequency linear motion dewatering screens bring sand moisture below 12 percent",
  "lead": "Washed sand leaves the washer as slurry. The dewatering screen decides how dry it is when it reaches the stockpile. Here is what makes a screen drain well.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Engineering Deep-Dives",
@@ -75,7 +75,7 @@ When washed sand leaves a bucket wheel washer or a hydrocyclone, it is a wet slu
 
 Because the motion is a straight line, the sand travels in a controlled bed. The bed acts as a filter, and the screen slowly drains it.
 
-<figure><img src="/images/blog/dws2-800.webp" alt="Dewatering screen for M-Sand made by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>A dewatering screen for M-Sand made by SREW Projects in Hyderabad.</figcaption></figure>
+<figure><img src="/images/blog/dewatering-screen-m-sand-conveyors-800.webp" alt="Dewatering screen for M-Sand made by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>A dewatering screen for M-Sand made by SREW Projects in Hyderabad.</figcaption></figure>
 
 ## What decides the final moisture
 

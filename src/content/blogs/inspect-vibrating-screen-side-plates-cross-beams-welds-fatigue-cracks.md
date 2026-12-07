@@ -5,7 +5,7 @@
  "h1": "How to inspect vibrating screen side plates, cross-beams, and welds for fatigue cracks",
  "lead": "A vibrating screen takes millions of high-G shake cycles every month. Small hairline cracks near a cross-beam flange or spring bracket grow fast if missed, turning a quick repair into a wrecked screen box.",
  "hero": {
-  "src": "/images/blog/scr1-800.webp",
+  "src": "/images/blog/vibrating-screen-installation-site-800.webp",
   "alt": "Vibrating screen installation by SREW Projects at an aggregate plant"
  },
  "category": "Maintenance & Wear Parts",
@@ -86,7 +86,7 @@ Never try to inspect a screen covered in wet stone cake or dust. Stop the line, 
 | Feed box and discharge lip | Side-wall corner joints, liner bolt holes | Tears starting from square cut-outs or corner welds |
 | Spring mounts and base frame | Coil spring seat rings, snubber stops, sub-frame welds | Broken spring coils, polished rub marks on side plates |
 
-<figure><img src="/images/blog/scr6-800.webp" alt="3-deck vibrating screen made by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>3-deck vibrating screen built by SREW Projects. Checking cross-beam ends, spring brackets, and exciter mounts catches fatigue early.</figcaption></figure>
+<figure><img src="/images/blog/srew-inclined-vibrating-screen-render-800.webp" alt="Render of an SREW inclined vibrating screen" width="800" height="600" loading="lazy" decoding="async" /><figcaption>3-deck vibrating screen built by SREW Projects. Checking cross-beam ends, spring brackets, and exciter mounts catches fatigue early.</figcaption></figure>
 
 ## Step-by-step crack inspection method
 

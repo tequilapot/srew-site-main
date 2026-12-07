@@ -5,7 +5,7 @@
  "h1": "Using rotary dryers to dry bentonite, dolomite, gypsum and other industrial minerals",
  "lead": "Sand is the easy case. Minerals bring stickiness, heat limits and fine dust. Here is how to judge whether a rotary dryer suits your material.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",

@@ -106,7 +106,7 @@ Spring cones offer no live hydraulic pressure signal to feed back into an automa
 | Crushing force & shape | Moderate, standard eccentric throw | High throughput, simple shaft layout | Highest force, superior cubical shaping |
 | Initial CapEx | Lowest | Moderate (from ₹16,50,000 + GST) | Highest (₹48,55,000 + GST) |
 
-<figure><img src="/images/blog/cone5-800.webp" alt="Multi-cylinder hydraulic cone crusher by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Multi-cylinder hydraulic cone crusher built by SREW Projects for high-output secondary crushing</figcaption></figure>
+<figure><img src="/images/blog/srew-hydraulic-cone-crusher-render-800.webp" alt="Render of an SREW multi-cylinder hydraulic cone crusher" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Multi-cylinder hydraulic cone crusher built by SREW Projects for high-output secondary crushing</figcaption></figure>
 
 ## Matching durability and CapEx to your quarry
 

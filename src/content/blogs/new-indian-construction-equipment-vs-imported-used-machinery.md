@@ -5,8 +5,8 @@
  "h1": "Buying new Indian construction equipment vs imported used machinery",
  "lead": "A used import looks cheap on the invoice. The real comparison is the cost per tonne over five years, including the days the machine is not running.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large stone crusher plant project by SREW Projects"
+  "src": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+  "alt": "Feed hopper tower and conveyor at a stone crusher plant by SREW Projects"
  },
  "category": "Comparisons",
  "keyword": "stone crusher plant",

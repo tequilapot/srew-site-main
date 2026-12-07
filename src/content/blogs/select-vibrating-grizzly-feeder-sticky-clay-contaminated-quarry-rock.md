@@ -5,7 +5,7 @@
  "h1": "How to select the right vibrating grizzly feeder (VGF) for sticky or clay-contaminated quarry rock",
  "lead": "Clay turns an ordinary feeder into a blockage. The fix is mostly geometry and bar spacing, not a bigger motor.",
  "hero": {
-  "src": "/images/blog/feed1-800.webp",
+  "src": "/images/blog/vibrating-grizzly-feeder-fabrication-800.webp",
   "alt": "Vibrating grizzly feeder manufactured by SREW Projects"
  },
  "category": "Buyer Guides",

@@ -5,7 +5,7 @@
  "h1": "How to safely dismantle, transport and re-erect a modular RMC or crushing plant",
  "lead": "Moving a plant to a new quarry or project is cheaper than buying new, but only if it goes back together right. This is the sequence that keeps a relocation on schedule.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
+  "src": "/images/blog/surge-hopper-crane-erection-800.webp",
   "alt": "Crane erection of a surge hopper at an SREW Projects site"
  },
  "category": "Maintenance & Wear Parts",

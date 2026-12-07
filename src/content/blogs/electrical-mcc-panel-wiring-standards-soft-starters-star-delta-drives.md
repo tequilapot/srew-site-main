@@ -5,7 +5,7 @@
  "h1": "Electrical MCC Panel Wiring Standards, Soft Starters, and Star-Delta Drives in Crushing Plants",
  "lead": "Crushing plants chew up poorly wired panels with dust, vibration and massive starting currents. Choosing the right starter and panel build standard keeps high-HP crushers running reliably.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant electrical MCC control panel board manufactured by SREW Projects"
  },
  "category": "Engineering Deep-Dives",
@@ -85,7 +85,7 @@ Before comparing panel quotations, verify the build details inside the cabinet r
 3. **Wire identification and dressing:** PVC slotted wiring channels with at least 30 percent spare space for heat dissipation, crimped copper lugs on every power and control termination, and printed ferrule numbers matching the schematic drawing at both ends of every wire.
 4. **Control voltage and protection:** Using 110 V AC or 24 V DC control transformers instead of raw 415 V phase-to-phase coils protects pushbuttons and field limit switches from damp-ground faults.
 
-<figure><img src="/images/blog/panel2-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW Projects electrical control panel built for aggregate processing plants, showing door-mounted meters, indicators and selector switches.</figcaption></figure>
+<figure><img src="/images/blog/electrical-control-panel-front-view-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW Projects electrical control panel built for aggregate processing plants, showing door-mounted meters, indicators and selector switches.</figcaption></figure>
 
 ## Choosing starters: DOL vs Star-Delta vs Soft Starter
 

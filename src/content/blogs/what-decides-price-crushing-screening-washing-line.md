@@ -5,7 +5,7 @@
  "h1": "What decides the price of a complete crushing, screening and washing line",
  "lead": "Two lines with the same tonnage can differ by a large margin in price. The difference is almost always in the scope, not the brand.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Costs & ROI",

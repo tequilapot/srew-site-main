@@ -5,8 +5,8 @@
  "h1": "Eliminating cement silo bridging with tri-lobe roots blowers and fluidisation pads: a worked example",
  "lead": "Cement that will not leave the silo is a design problem, not bad luck. This worked example shows how a plant diagnosed bridging and fixed it with aeration.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "roots blower",

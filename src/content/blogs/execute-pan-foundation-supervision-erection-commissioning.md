@@ -5,7 +5,7 @@
  "h1": "How we execute pan-India foundation supervision, erection, and commissioning",
  "lead": "Even a heavy-duty crusher or batching plant will vibrate, crack bolts, or choke conveyors if erected on out-of-level foundations. A disciplined five-stage installation sequence ensures smooth commissioning across any Indian state.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
+  "src": "/images/blog/surge-hopper-crane-erection-800.webp",
   "alt": "Crane erection of a surge hopper and steel structure at an SREW Projects plant site"
  },
  "category": "Regional Guides",

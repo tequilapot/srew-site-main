@@ -5,7 +5,7 @@
  "h1": "Worked example: how standardised screw conveyors and roots blowers saved a plant on a peak pour weekend",
  "lead": "Peak pour weekends test every part of a plant. This worked example shows how standardised conveyors and blowers turn a breakdown into a short delay instead of a lost pour.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",
@@ -99,7 +99,7 @@ What happens:
 | Procedure | In people's heads | Written, with photos |
 | Time to recover | Days | Hours |
 
-<figure><img src="/images/blog/screw3-800.webp" alt="Top view of a screw conveyor trough and flight made by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Top view of a screw conveyor trough and flight made by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/screw-conveyor-trough-top-view-800.webp" alt="Top view of a screw conveyor trough and flight made by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Top view of a screw conveyor trough and flight made by SREW Projects.</figcaption></figure>
 
 ## How to standardise your own plant
 

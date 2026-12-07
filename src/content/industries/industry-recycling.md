@@ -5,11 +5,11 @@
  "h1": "C&D Waste Recycling Systems",
  "lead": "Eco-Friendly Circular Economy & Recycled Building Materials",
  "hero": {
-  "src": "/images/Industries/C&D.webp",
-  "alt": "C&amp;D Waste Recycling Systems",
+  "src": "/images/Industries/cd-waste-recycling-plant.webp",
+  "alt": "C&D Waste Recycling Systems",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "cd-recycling-plant",
   "hydraulic-impact-crusher",

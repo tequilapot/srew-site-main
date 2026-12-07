@@ -5,7 +5,7 @@
  "h1": "Role of Fluidized Bed Dryers in Frac Sand and Resin-Coated Foundry Sand Production",
  "lead": "Frac sand and resin-coated foundry sand fail quality checks if moisture or discharge temperature drifts. Here is where fluidized bed dryers fit in the circuit and how upstream washing, conveying and silo storage support them.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Industrial sand drying equipment manufactured by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",
@@ -106,7 +106,7 @@ Thermal drying is the most expensive way to remove water. Every percentage point
 2. **Maximize mechanical dewatering:** Pair the washer with a properly sized [dewatering screen](/dewatering-screen) (SREW offers DWS-1230, DWS-1536 and DWS-1842 from ₹3,75,000 to ₹7,00,000 + GST) to drop feed moisture mechanically before thermal energy is applied.
 3. **Meter steady feed:** Feed the dryer via a controlled hopper and [belt conveyor](/belt-conveyor-manufacturer) (published from ₹28,000 per metre + GST for 650 mm and 800 mm widths) so sudden moisture surges do not stall fluidization.
 
-<figure><img src="/images/blog/washplant-800.webp" alt="150 TPH crushing, screening and washing plant built by SREW Projects" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Upstream washing and dewatering circuit that lowers feed moisture before thermal drying</figcaption></figure>
+<figure><img src="/images/blog/crushing-screening-washing-plant-site-800.webp" alt="150 TPH crushing, screening and washing plant built by SREW Projects" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Upstream washing and dewatering circuit that lowers feed moisture before thermal drying</figcaption></figure>
 
 ## Post-dryer conveying and dry silo storage
 

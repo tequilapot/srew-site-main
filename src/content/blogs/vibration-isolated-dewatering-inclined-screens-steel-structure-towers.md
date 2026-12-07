@@ -5,8 +5,8 @@
  "h1": "How to select vibration-isolated dewatering and inclined screens for steel-structure towers",
  "lead": "A screen is a controlled earthquake bolted to a building. The tower must be stiff, and the screen must be isolated, or the structure will pay for it.",
  "hero": {
-  "src": "/images/blog/scr5-800.webp",
-  "alt": "Triple shaft vibrating screen by SREW Projects"
+  "src": "/images/blog/srew-triple-shaft-vibrating-screen-render-800.webp",
+  "alt": "Render of an SREW triple shaft vibrating screen"
  },
  "category": "Buyer Guides",
  "keyword": "dewatering screen",

@@ -5,8 +5,8 @@
  "h1": "How high-chrome castings and tungsten carbide tips extend VSI rotor life",
  "lead": "A VSI throws rock at 40 to 70 metres per second. The parts in the path of that rock wear fast unless they are made from the right material.",
  "hero": {
-  "src": "/images/blog/vsi2-800.webp",
-  "alt": "VSI crusher sand making machine by SREW Projects"
+  "src": "/images/blog/srew-vsi-crusher-render-800.webp",
+  "alt": "Render of an SREW VSI crusher sand making machine"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "vsi crusher",

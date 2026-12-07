@@ -5,8 +5,8 @@
  "h1": "High-altitude and cold-weather RMC plants for hydro and tunnel projects in Himachal, Uttarakhand and J&K",
  "lead": "Pouring structural concrete at 2,000 to 4,000 metres in the Himalayas changes every assumption about water temperature, aggregate moisture, silo flow and transport.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial steel storage silo fabricated by SREW Projects for bulk cement and mineral storage"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Regional Guides",
  "keyword": "rmc plants",

@@ -5,7 +5,7 @@
  "h1": "How Screw Conveyor Pitch, Flight Thickness, and Fill Factor Determine Cement Transfer TPH",
  "lead": "Two cement screw conveyors with the same tube diameter can deliver very different tonnes per hour. Pitch, fill factor, inclination and flight thickness explain why.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects in Hyderabad"
  },
  "category": "Engineering Deep-Dives",
@@ -81,7 +81,7 @@ Each geometric variable plays a distinct role:
 - **Pitch (P):** Axial distance between two consecutive turns of the flight. Standard full pitch equals 1.0 x D. Increasing pitch pushes more volume per revolution, but on steep angles excess pitch lets powder slip backward over the flight edge.
 - **Fill factor:** The percentage of cross-sectional area actually occupied by material. Cement is fluidisable and abrasive, so engineers design tubular cement screws around 30 to 45 percent fill factor rather than running 100 percent full.
 
-<figure><img src="/images/blog/screw3-800.webp" alt="Top view of a screw conveyor trough and flight made by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Top view of a screw conveyor trough and helical flight built at the SREW Projects works.</figcaption></figure>
+<figure><img src="/images/blog/screw-conveyor-trough-top-view-800.webp" alt="Top view of a screw conveyor trough and flight made by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Top view of a screw conveyor trough and helical flight built at the SREW Projects works.</figcaption></figure>
 
 ## How inclination cuts real cement TPH
 

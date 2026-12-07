@@ -5,7 +5,7 @@
  "h1": "Tubular screw conveyor, U-trough screw conveyor or bucket elevator for cement and sand",
  "lead": "Moving powder or sand up a short distance can be done three ways. Each has a sweet spot and a weak point.",
  "hero": {
-  "src": "/images/blog/screw3-800.webp",
+  "src": "/images/blog/screw-conveyor-trough-top-view-800.webp",
   "alt": "Top view of a screw conveyor trough and flight made by SREW Projects"
  },
  "category": "Comparisons",

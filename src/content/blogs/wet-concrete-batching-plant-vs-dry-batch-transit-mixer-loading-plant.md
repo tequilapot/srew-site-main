@@ -5,8 +5,8 @@
  "h1": "Wet concrete batching plant vs. dry-batch transit mixer loading plant compared",
  "lead": "Skipping the central stationary mixer cuts upfront equipment cost, but pushes all mixing work onto the transit mixer drum. Choosing between wet and dry batching changes quality consistency, cycle speed and fleet maintenance.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo fabricated by SREW Projects for concrete and aggregate plants"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Comparisons",
  "keyword": "batching plant concrete mixer",

@@ -5,7 +5,7 @@
  "h1": "Continuous duty vs batch operation sand dryers: which does a dry-mix mortar plant need?",
  "lead": "A mortar plant is only as steady as its sand. Whether you dry that sand continuously or in batches changes your output, your fuel bill and how quickly you can change grades.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Buyer Guides",

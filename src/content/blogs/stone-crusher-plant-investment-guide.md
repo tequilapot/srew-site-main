@@ -4,7 +4,7 @@
  "description": "Essential B2B business guide to stone crusher plant investments. Covers raw quarry lease costs, licenses, daily operating costs, and ROI payback models.",
  "h1": "Stone Crusher Plant Complete Investment & Business Guide",
  "lead": "Essential B2B business guide to stone crusher plant investments. Covers raw quarry lease costs, licenses, daily operating costs, and ROI payback models.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What is the most effective dust suppression system?",

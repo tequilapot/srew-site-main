@@ -5,8 +5,8 @@
  "h1": "VSI sand maker vs roll crusher for IS 383 Zone II M-Sand: how to choose",
  "lead": "Both machines can make sand from crushed stone, but they shape the grains and grading curve very differently. The right choice depends on your rock and your market.",
  "hero": {
-  "src": "/images/blog/vsi2-800.webp",
-  "alt": "VSI crusher sand making machine by SREW Projects"
+  "src": "/images/blog/srew-vsi-crusher-render-800.webp",
+  "alt": "Render of an SREW VSI crusher sand making machine"
  },
  "category": "Comparisons",
  "keyword": "vsi crusher",

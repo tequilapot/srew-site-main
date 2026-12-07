@@ -5,8 +5,8 @@
  "h1": "Safe Bulk Cement Bulker Unloading Procedures: Preventing Silo Over-Pressurization and Blowouts",
  "lead": "Most cement silo roof blowouts and dust clouds happen during the first or last five minutes of bulker unloading. A disciplined hook-up and pressure-monitoring routine stops expensive damage before it starts.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "cement silo",

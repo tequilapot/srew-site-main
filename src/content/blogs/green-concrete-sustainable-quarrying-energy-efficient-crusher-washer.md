@@ -5,8 +5,8 @@
  "h1": "Green concrete and sustainable quarrying: energy-efficient crusher and washer innovations",
  "lead": "Concrete's environmental footprint starts in the quarry. The aggregate and sand you supply can make a project greener, and cheaper to produce.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine by SREW Projects"
+  "src": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+  "alt": "Render of an SREW bucket wheel sand washing machine"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "m sand plant",

@@ -5,8 +5,8 @@
  "h1": "What drives price differences between similar-looking 60 cu.m/hr RMC plant quotes?",
  "lead": "Two quotations can both say \"60 cu.m/hr automatic RMC batching plant\" on page one and differ by 25 to 40 percent on the bottom line. The gap is almost always hidden in the component schedule and steel tonnage.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial steel storage silo built by SREW Projects, showing heavy plate construction used in concrete and aggregate installations"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Costs & ROI",
  "keyword": "rmc plant price",
@@ -100,7 +100,7 @@ Many low-headline RMC quotes exclude silos altogether or include only one small 
 
 For comparison, SREW Projects publishes its [industrial storage silos](/silo-storage-systems) (10 to 100 t, mild steel IS 1079, 10 mm sheet) at ₹8,00,000 + GST ex-works Hyderabad, and heavy-duty [screw conveyors](/belt-conveyor-manufacturer) (200 to 600 mm diameter) starting from ₹75,000 (10 ft) + GST. When you see the real material cost of heavy plate silos and properly sized screws, it becomes clear why stripped-down RMC quotes leave them out or undersize them.
 
-<figure><img src="/images/blog/screw1-800.webp" alt="Cement screw conveyor fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A cement screw conveyor built by SREW Projects; flight thickness, motor sizing and sealing directly affect batching speed and maintenance.</figcaption></figure>
+<figure><img src="/images/blog/cement-screw-conveyor-installation-800.webp" alt="Cement screw conveyor fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A cement screw conveyor built by SREW Projects; flight thickness, motor sizing and sealing directly affect batching speed and maintenance.</figcaption></figure>
 
 ## 4. Load cells, moisture sensors and PLC automation
 

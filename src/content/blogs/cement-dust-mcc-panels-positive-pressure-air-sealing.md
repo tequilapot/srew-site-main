@@ -5,7 +5,7 @@
  "h1": "How cement dust ruins MCC panels, and how positive pressure air sealing stops it",
  "lead": "A control panel that works in March and trips randomly by July is usually not faulty. It is full of dust. Here is why dust is so destructive and the sealing methods that stop it.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
@@ -101,7 +101,7 @@ A sealed enclosure with IP54 or better is the minimum for a dusty plant. For con
 
 Sealing alone is not enough, because enclosures breathe as they heat and cool. A small fan with a filter pushes clean air into the cabinet or room, so any leak flows outward.
 
-<figure><img src="/images/blog/panel2-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical panel for a processing plant, the kind of equipment that needs a sealed, pressurised room in dusty areas.</figcaption></figure>
+<figure><img src="/images/blog/electrical-control-panel-front-view-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical panel for a processing plant, the kind of equipment that needs a sealed, pressurised room in dusty areas.</figcaption></figure>
 
 - Draw air from a clean location, ideally above ground level and away from the crusher or silo vents.
 - Use a coarse filter ahead of a finer one so the fine filter lasts longer.

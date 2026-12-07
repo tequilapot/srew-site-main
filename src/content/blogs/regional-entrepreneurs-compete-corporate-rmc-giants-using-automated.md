@@ -5,8 +5,8 @@
  "h1": "How Regional Entrepreneurs Compete with Corporate RMC Giants Using Automated Plants and GPS Fleets",
  "lead": "National ready-mix brands win contracts on consistency and delivery tracking, not magic. Regional producers can match both with disciplined automation and reliable aggregate supply.",
  "hero": {
-  "src": "/images/insights/regional.webp",
-  "alt": "Illustration of a local concrete producer beside a mixer truck"
+  "src": "/images/insights/concrete-plant-engineer-illustration.webp",
+  "alt": "Illustration of an engineer at a concrete plant with silos"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plants",

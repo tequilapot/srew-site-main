@@ -5,8 +5,8 @@
  "h1": "AI gradation cameras and smart sensors for consistent M-Sand quality",
  "lead": "M-Sand buyers do not complain about the average. They complain about the batch that was different. Sensors aim to remove those batches.",
  "hero": {
-  "src": "/images/insights/camera.webp",
-  "alt": "Illustration of a camera monitoring aggregate on a belt"
+  "src": "/images/insights/conveyor-camera-monitoring-illustration.webp",
+  "alt": "Illustration of a camera monitoring aggregate on a conveyor"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "m sand",

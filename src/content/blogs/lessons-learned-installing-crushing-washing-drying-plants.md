@@ -5,7 +5,7 @@
  "h1": "Lessons learned from installing crushing, washing, sand drying and concrete support plants",
  "lead": "Most installation problems are decided before the crane arrives. These lessons come from the points where plants most often lose weeks.",
  "hero": {
-  "src": "/images/blog/erect2-800.webp",
+  "src": "/images/blog/crusher-plant-conveyors-vsi-tower-800.webp",
   "alt": "Crusher plant installation by SREW Projects at Singareni"
  },
  "category": "Case Studies & Worked Examples",

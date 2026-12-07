@@ -5,8 +5,8 @@
  "h1": "How to choose vibrating screens and motors for high-moisture and dusty quarry conditions",
  "lead": "A screen that works well in dry season can blind completely in monsoon. Moisture and dust attack both the deck and the motor. Here is how to specify for both.",
  "hero": {
-  "src": "/images/blog/scr4-800.webp",
-  "alt": "Modular press-fit screen panels used by SREW Projects"
+  "src": "/images/blog/polyurethane-modular-screen-panel-800.webp",
+  "alt": "Blue polyurethane modular screen panel for vibrating screen decks"
  },
  "category": "Buyer Guides",
  "keyword": "vibrating screen",
@@ -86,7 +86,7 @@ Dust attacks differently. It works into bearings, seals and terminal boxes, and 
 
 A screen needs its feed spread evenly across the width. A bunched feed overloads one side and starves the other, and in wet conditions the overloaded side blinds first.
 
-<figure><img src="/images/blog/scr6-800.webp" alt="3-deck vibrating screen made by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A three deck vibrating screen made by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/srew-inclined-vibrating-screen-render-800.webp" alt="Render of an SREW inclined vibrating screen" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A three deck vibrating screen made by SREW Projects.</figcaption></figure>
 
 ## Specifying the drive for dust
 

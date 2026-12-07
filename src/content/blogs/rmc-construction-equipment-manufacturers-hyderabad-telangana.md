@@ -5,8 +5,8 @@
  "h1": "Choosing RMC and construction equipment manufacturers in Hyderabad and Telangana",
  "lead": "Telangana's construction and infrastructure boom has created a large local equipment market. Buying from a manufacturer you can visit and call has real advantages, if you check the right things.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large stone crusher plant project by SREW Projects"
+  "src": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+  "alt": "Feed hopper tower and conveyor at a stone crusher plant by SREW Projects"
  },
  "category": "Regional Guides",
  "keyword": "rmc plant hyderabad",

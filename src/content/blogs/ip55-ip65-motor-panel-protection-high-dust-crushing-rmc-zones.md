@@ -5,7 +5,7 @@
  "h1": "IP55 and IP65 motor and panel protection explained for dusty crushing and RMC zones",
  "lead": "Dust kills motors and panels slowly. The IP rating on the nameplate tells you how well the enclosure resists it, but only if the rest of the installation is done properly.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Engineering Deep-Dives",

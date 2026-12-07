@@ -5,7 +5,7 @@
  "h1": "Twelve essential safety rules around crushers, conveyors and mixers",
  "lead": "Most plant injuries come from a short list of repeat causes. These twelve rules address them in plain words that a supervisor can put on a notice board.",
  "hero": {
-  "src": "/images/blog/conv4-800.webp",
+  "src": "/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp",
   "alt": "Conveyor tower at a stone crusher plant by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

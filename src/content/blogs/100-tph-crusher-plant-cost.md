@@ -4,7 +4,7 @@
  "description": "Expert guide on 100 TPH stone crusher plant costs, power specifications, detailed equipment configuration, land requirements.",
  "h1": "100 TPH Crusher Plant Machinery Setup & Price Analysis",
  "lead": "Expert guide on 100 TPH stone crusher plant costs, power specifications, detailed equipment configuration, land requirements, and complete project setup costs.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "Should I choose a secondary Jaw Crusher or a Cone Crusher for 100 TPH?",

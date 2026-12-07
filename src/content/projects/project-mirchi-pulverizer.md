@@ -5,11 +5,11 @@
  "h1": "Mirchi pulverizer",
  "lead": "Mirchi (chilli) pulverizer built by S.R.Engineering Works: a hammer mill with a cyclone and a bag filter.",
  "hero": {
-  "src": "/images/projects/mirchi/800.webp",
+  "src": "/images/projects/mirchi-pulverizer-hammer-mill-cyclone-800.webp",
   "alt": "Hammer mill with cyclone and bag filter, the mirchi pulverizer built by S.R.Engineering Works",
-  "srcset": "/images/projects/mirchi/480.webp 480w, /images/projects/mirchi/800.webp 800w"
+  "srcset": "/images/projects/mirchi-pulverizer-hammer-mill-cyclone-480.webp 480w, /images/projects/mirchi-pulverizer-hammer-mill-cyclone-800.webp 800w"
  },
- "ogImage": "/images/projects/mirchi/800.webp",
+ "ogImage": "/images/projects/mirchi-pulverizer-hammer-mill-cyclone-800.webp",
  "downloads": [
   {
    "name": "Specification sheet",

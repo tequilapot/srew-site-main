@@ -5,7 +5,7 @@
  "h1": "How S-Type Tension Load Cells Achieve +/- 0.5% Weighing Accuracy in Aggregate and Cement Hoppers",
  "lead": "An S-type load cell can hold +/- 0.5% batch accuracy on a test bench and still drift by 4% on a crushing or batching tower if the mechanical hangers bind. Here is what keeps hopper weighing accurate.",
  "hero": {
-  "src": "/images/blog/hopper1-800.webp",
+  "src": "/images/blog/surge-hopper-crusher-plant-tower-800.webp",
   "alt": "Surge hopper on a stone crusher plant tower fabricated by SREW Projects"
  },
  "category": "Engineering Deep-Dives",
@@ -79,7 +79,7 @@ Hanging the hopper from tension cells gives three built-in advantages:
 2. **Protection from spill piles:** The cells sit high at the hopper ears rather than underneath the discharge gate, away from spilled stone dust, wash water and shovel impacts.
 3. **Easy capacity scaling:** Standard industrial S-type cells cover 50 kg up to 10,000 kg per point, making three-point or four-point suspension straightforward for 1 to 20 tonne weigh hoppers.
 
-<figure><img src="/images/blog/feed1-800.webp" alt="Vibrating grizzly feeder manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Vibrating grizzly feeder manufactured by SREW Projects. Isolation springs and surge control keep heavy feeder vibration away from adjacent weighing structures.</figcaption></figure>
+<figure><img src="/images/blog/vibrating-grizzly-feeder-fabrication-800.webp" alt="Vibrating grizzly feeder manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Vibrating grizzly feeder manufactured by SREW Projects. Isolation springs and surge control keep heavy feeder vibration away from adjacent weighing structures.</figcaption></figure>
 
 ## The five mechanical rules behind +/- 0.5% accuracy
 

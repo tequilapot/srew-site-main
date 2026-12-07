@@ -80,7 +80,7 @@ Each polymer protects steel from water and chemical corrosion because none of th
 | Noise reduction | Excellent | Good | Moderate |
 | Max continuous temp | Around 70 degrees C | Around 80 degrees C | Around 80 degrees C (avoid hot dryer chutes) |
 
-<figure><img src="/images/blog/wash4-800.webp" alt="Series bucket wheel sand washer made by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Series bucket wheel sand washer manufactured by SREW Projects. Feed boxes, overflow chutes and discharge zones see constant wet sand abrasion.</figcaption></figure>
+<figure><img src="/images/blog/srew-spiral-sand-washer-render-800.webp" alt="Render of an SREW spiral sand washer on its frame" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Spiral sand washer design by SREW Projects. Feed boxes, overflow chutes and discharge zones see constant wet sand abrasion.</figcaption></figure>
 
 ## 1. Polyurethane (PU): the workhorse of sand washing circuits
 
@@ -92,7 +92,7 @@ Common places PU pays off quickly:
 - **Pump discharge boxes and underflow chutes:** Slurry exiting a hydrocyclone apex or [series sand washer](/series-sand-washer) carries concentrated sand at high velocity; 12 to 25 mm steel-backed PU liners absorb that sliding energy cleanly.
 - **Bucket wheel lip guards and overflow weirs:** Protect high-wear edges without adding heavy dead weight to rotating assemblies.
 
-<figure><img src="/images/blog/dws2-800.webp" alt="Dewatering screen for M-Sand made by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Dewatering screen for M-Sand built by SREW Projects in Hyderabad, using polyurethane screening media to handle high-frequency wet sand dewatering.</figcaption></figure>
+<figure><img src="/images/blog/dewatering-screen-m-sand-conveyors-800.webp" alt="Dewatering screen for M-Sand made by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Dewatering screen for M-Sand built by SREW Projects in Hyderabad, using polyurethane screening media to handle high-frequency wet sand dewatering.</figcaption></figure>
 
 ## 2. Wear rubber: built for coarse rock impact and noise control
 

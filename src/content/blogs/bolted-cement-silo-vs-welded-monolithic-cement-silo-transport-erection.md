@@ -5,8 +5,8 @@
  "h1": "Bolted Cement Silo vs. Welded Monolithic Cement Silo: Transport, Erection & Resale Value",
  "lead": "Two 100-tonne cement silos hold the exact same binder on paper, yet choosing between bolted panels and a welded monolithic cylinder changes freight bills, site crane hire and future resale options.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel cement storage silo fabricated by SREW Projects in Hyderabad"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Comparisons",
  "keyword": "cement silo",
@@ -101,7 +101,7 @@ Quality control during bolted assembly is non-negotiable. Uneven bolt torque or 
 
 For permanent quarries and fixed commercial dry-mix plants under 60 tonnes located near the fabricator, a welded monolithic silo is hard to beat for sheer leak-proof simplicity. For highway EPC contractors, metro casting yards and multi-site RMC operators running 80 to 100+ tonne silos, bolted construction pays back the extra erection days on the very first relocation or resale transaction.
 
-<figure><img src="/images/blog/silo1-800.webp" alt="Industrial storage silo fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Industrial hopper-bottom steel storage silo built at SREW Projects works in Hyderabad</figcaption></figure>
+<figure><img src="/images/blog/cement-storage-silos-crane-erection-800.webp" alt="Cement storage silos during crane erection at a plant site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Industrial hopper-bottom steel storage silo built at SREW Projects works in Hyderabad</figcaption></figure>
 
 ## Specifying the right steel and ancillary package
 

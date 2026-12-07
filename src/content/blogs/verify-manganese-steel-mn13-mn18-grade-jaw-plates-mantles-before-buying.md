@@ -5,7 +5,7 @@
  "h1": "How to verify manganese steel (Mn13 and Mn18) grade before buying jaw plates and mantles",
  "lead": "A jaw plate that looks right and wears out in half the time usually has the wrong chemistry. Three simple checks catch most of the problems before you pay.",
  "hero": {
-  "src": "/images/blog/jawplate-800.webp",
+  "src": "/images/blog/manganese-jaw-crusher-jaw-plate-800.webp",
   "alt": "Manganese steel jaw plates for a stone crusher, SREW Projects"
  },
  "category": "Buyer Guides",

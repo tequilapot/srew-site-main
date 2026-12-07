@@ -5,11 +5,11 @@
  "h1": "M-Sand Plant Manufacturer in Hyderabad",
  "lead": "SREW Projects designs and builds manufactured sand plants around your rock, feed size, target sand grade and finished output.",
  "hero": {
-  "src": "/images/Industries/sand.webp",
+  "src": "/images/Industries/m-sand-plant-stockpiles.webp",
   "alt": "Sand processing equipment at a SREW Projects site",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "industries",
   "vsi-crusher-m-sand",

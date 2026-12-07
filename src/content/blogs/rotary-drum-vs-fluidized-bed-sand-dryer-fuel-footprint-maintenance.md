@@ -5,8 +5,8 @@
  "h1": "Rotary drum vs fluidized bed sand dryer: fuel efficiency, footprint and maintenance",
  "lead": "Both dryers remove water from sand, but they trade fuel, space and upkeep in different ways. Matching them to your feed matters more than any brochure efficiency number.",
  "hero": {
-  "src": "/images/blog/dryer3-800.webp",
-  "alt": "SREW Projects sand dryer for drying washed sand"
+  "src": "/images/blog/rotary-sand-dryer-drum-dispatch-800.webp",
+  "alt": "Rotary sand dryer drum by SREW Projects, loaded for dispatch"
  },
  "category": "Comparisons",
  "keyword": "rotary dryer",

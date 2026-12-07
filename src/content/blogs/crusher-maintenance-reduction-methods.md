@@ -4,7 +4,7 @@
  "description": "Expert maintenance guide for aggregate quarry operators. Covers wear metallurgy selection, automated lubrication, and preventive maintenance checks.",
  "h1": "Reduce Stone Crusher Plant Maintenance & Wear Costs",
  "lead": "Expert maintenance guide for aggregate quarry operators. Covers wear metallurgy selection, automated lubrication, and preventive maintenance checks.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "How can I prevent structural steel cracking in vibrating screens?",

@@ -97,7 +97,7 @@ The screen decides how much material can be separated per hour. A rule of thumb 
 
 SREW's [3 deck high frequency vibrating screen](/vibrating-screen-3-deck) for 100 to 200 TPH is published at ₹7,00,000 + GST. The full range of [vibrating screens](/vibrating-screen-manufacturer) runs from the SREW-VS164 at 60 to 80 TPH to heavy duty models to order for 100 to 250 TPH.
 
-<figure><img src="/images/blog/scr6-800.webp" alt="3-deck vibrating screen made by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A three deck vibrating screen made by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/srew-inclined-vibrating-screen-render-800.webp" alt="Render of an SREW inclined vibrating screen" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A three deck vibrating screen made by SREW Projects.</figcaption></figure>
 
 ## Why real output differs from the nameplate
 

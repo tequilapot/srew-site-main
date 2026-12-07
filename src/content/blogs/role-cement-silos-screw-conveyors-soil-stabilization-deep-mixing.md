@@ -5,7 +5,7 @@
  "h1": "Role of cement silos and screw conveyors in soil stabilization and deep mixing piling rigs",
  "lead": "Deep soil mixing rigs and lime-cement road stabilization spreads burn through tonnes of dry powder every shift. Any interruption in binder flow stops the rig or leaves weak soil columns underground.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects"
  },
  "category": "Industry Applications",
@@ -83,7 +83,7 @@ Depending on ground water and design strength, contractors run either **wet mixi
 | Cement screw conveyor | Dust-free lift and volumetric dosing to weigh hopper | Flight jamming, motor overload, surging grout density |
 | Butterfly and pinch valves | Isolates silo during maintenance and cuts off exact batch weight | Cement leakage and over-dosed grout batches |
 
-<figure><img src="/images/blog/silo2-800.webp" alt="Steel storage silo built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Steel storage silo built by SREW Projects for bulk cement and mineral binders.</figcaption></figure>
+<figure><img src="/images/blog/steel-storage-silos-sunset-800.webp" alt="Steel storage silos and a crane at a plant site at sunset" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Steel storage silo built by SREW Projects for bulk cement and mineral binders.</figcaption></figure>
 
 ## Specifying screw conveyors for cement, lime and GGBS
 

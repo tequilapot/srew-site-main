@@ -5,7 +5,7 @@
  "h1": "How automated slump control and GPS fleet sync can eliminate rejected concrete loads: a worked example",
  "lead": "A rejected load is cement, sand, aggregate, mixer time, diesel and a customer relationship, all poured away. Here is a transparent calculation of how better control stops it.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel for a processing plant by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",

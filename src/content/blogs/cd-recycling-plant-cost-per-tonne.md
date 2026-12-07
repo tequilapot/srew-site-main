@@ -7,8 +7,8 @@
   "category": "Costs & ROI",
   "keyword": "C&D waste recycling plant cost",
   "hero": {
-    "src": "/images/insights/cd-plant-cost.webp",
-    "alt": "Illustration of a plant drawing, calculator, hard hat and concrete samples"
+    "src": "/images/insights/cd-plant-cost-estimate-illustration.webp",
+    "alt": "Illustration of a C&D plant drawing, a calculator and debris samples"
   },
   "published": "2026-12-04",
   "tags": [

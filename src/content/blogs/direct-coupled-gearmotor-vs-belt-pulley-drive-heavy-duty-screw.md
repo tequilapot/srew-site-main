@@ -5,7 +5,7 @@
  "h1": "Direct-coupled gearmotor vs. belt-and-pulley drive on heavy-duty screw conveyors",
  "lead": "A stalled cement or sand screw conveyor stops an entire batching or washing shift. Choosing between a direct-coupled gearmotor and a belt-and-pulley drive decides how reliably torque reaches the auger shaft.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects"
  },
  "category": "Comparisons",

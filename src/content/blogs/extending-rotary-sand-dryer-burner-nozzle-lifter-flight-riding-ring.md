@@ -5,7 +5,7 @@
  "h1": "Extending rotary sand dryer burner nozzle, lifter flight, and riding ring life",
  "lead": "Burner nozzles, internal lifter flights, and riding rings account for most rotary sand dryer maintenance bills. Almost all premature wear comes from flame impingement, wet feed shocks, and skewed trunnion rollers.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Maintenance & Wear Parts",
@@ -75,7 +75,7 @@ The burner sits in the toughest environment on the plant: radiant heat ahead, ab
 
 ## Extending internal lifter flight life
 
-<figure><img src="/images/blog/dryer2-800.webp" alt="Rotary drum sand dryer shell under fabrication at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Rotary drum sand dryer shell under fabrication at the SREW Projects works. Well-aligned flights and riding rings keep thermal transfer and drum tracking stable.</figcaption></figure>
+<figure><img src="/images/blog/rotary-dryer-shell-fabrication-800.webp" alt="Rotary drum sand dryer shell under fabrication at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Rotary drum sand dryer shell under fabrication at the SREW Projects works. Well-aligned flights and riding rings keep thermal transfer and drum tracking stable.</figcaption></figure>
 
 Internal flights lift wet sand through the hot gas stream to create a uniform falling curtain. When flights bend, cake up, or thin down, sand slides along the bottom shell instead of cascading, driving exhaust temperatures up and cutting output.
 

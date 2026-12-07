@@ -5,7 +5,7 @@
  "h1": "Using SCADA production reports to tighten RMC cement reconciliation: a worked example",
  "lead": "Cement is the single costliest consumable in an RMC plant, yet many yards only notice a stock gap at month-end. This worked example shows how automated SCADA reports and silo weighing bring variance down toward 0.2 percent.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel for a processing plant by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",

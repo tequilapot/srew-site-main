@@ -105,7 +105,7 @@ Overload is a quiet hazard. A platform that is used as a store, a beam used for 
 
 The [annual structural inspection checklist](/blogs/annual-structural-mechanical-safety-inspection-checklist-batching-crushing-plants) tells you what to verify behind those markings.
 
-<figure><img src="/images/blog/conv1-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Belt conveyors at a crusher plant, where guards, pull cords and walkway markings protect people.</figcaption></figure>
+<figure><img src="/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Belt conveyors at a crusher plant, where guards, pull cords and walkway markings protect people.</figcaption></figure>
 
 ## Where to put markings in a crushing plant
 

@@ -7,7 +7,7 @@
  "category": "Engineering Deep-Dives",
  "keyword": "recycled concrete aggregate",
  "hero": {
-  "src": "/images/insights/recycled-aggregate.webp",
+  "src": "/images/insights/recycled-aggregate-pavers-illustration.webp",
   "alt": "Illustration of graded concrete, brick fragments and finished paving blocks"
  },
  "published": "2026-12-04",

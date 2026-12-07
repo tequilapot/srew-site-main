@@ -5,8 +5,8 @@
  "h1": "Role of P-sand (plaster sand) washing and grading plants in replacing scarce river sand",
  "lead": "Builders switched to M-Sand for concrete years ago, yet many masons still hesitate to plaster walls with raw crusher dust. Producing smooth, workable P-sand (plaster sand) requires dedicated grading, washing and dewatering.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine by SREW Projects"
+  "src": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+  "alt": "Render of an SREW bucket wheel sand washing machine"
  },
  "category": "Industry Applications",
  "keyword": "sand washing machine",
@@ -83,7 +83,7 @@ Producing P-sand inside an existing stone crusher plant does not require rebuild
 3. **Hydrocyclone silt split.** Overflow water carrying suspended silt and useful 75 to 150 micron sand is pumped through a hydrocyclone unit inside a [fine sand recycling machine](/fine-sand-recycling-machine), returning the 75 to 150 micron fraction to maintain cohesive mortar body while rejecting true clay and ultrafine rock flour.
 4. **High-frequency dewatering.** Washed grains discharge onto a polyurethane-deck [dewatering screen](/dewatering-screen) that vibrates free surface water down to roughly 12 to 15 percent moisture, leaving damp, non-dripping P-sand ready for immediate truck loading.
 
-<figure><img src="/images/blog/dws1-800.webp" alt="Dewatering screen built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Dewatering screen built by SREW Projects to drain washed fine sand down to handleable moisture.</figcaption></figure>
+<figure><img src="/images/blog/dewatering-screen-sand-washing-plant-800.webp" alt="Dewatering screen built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Dewatering screen built by SREW Projects to drain washed fine sand down to handleable moisture.</figcaption></figure>
 
 ## Matching equipment capacity to quarry output
 

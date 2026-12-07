@@ -4,7 +4,7 @@
  "description": "Essential troubleshooting guide for conveyor failures in industrial crushing plants. Details belt mistracking, splice wear, and pulley slippage.",
  "h1": "B2B Guide to Conveyor Failures, Belt Tracking & Prevention",
  "lead": "Essential troubleshooting guide for conveyor failures in industrial crushing plants. Details belt mistracking, splice wear, and pulley slippage.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What pulley lagging should I use in wet M-Sand plants?",

@@ -5,7 +5,7 @@
  "h1": "Evaluating Manufacturing Lead Times and Dispatch Schedules for Turnkey Crushing Plants",
  "lead": "An unrealistic delivery promise costs more than a slightly longer lead time that is actually met. Here is how to audit a crushing plant vendor's dispatch schedule from purchase order to first rock crushed.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "Crushing equipment loaded for dispatch from the SREW Projects facility in Hyderabad"
  },
  "category": "Buyer Guides",
@@ -106,7 +106,7 @@ Smart dispatch schedules split deliveries into three practical waves:
 
 You can see how large multi-stage equipment arrives and stages on site in SREW's [200 TPH stone crusher dispatch](/project-200-tph-stone-crusher), [100 TPH stone crusher plant](/project-100-tph-stone-crusher) and [250 TPH Singareni aggregate installation](/project-singareni).
 
-<figure><img src="/images/blog/erect1-800.webp" alt="Crane erection of a surge hopper at an SREW Projects site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Crane erection of a surge hopper on site. Phased dispatch ensures heavy tower steel arrives just as concrete footings finish curing.</figcaption></figure>
+<figure><img src="/images/blog/surge-hopper-crane-erection-800.webp" alt="Crane erection of a surge hopper at an SREW Projects site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Crane erection of a surge hopper on site. Phased dispatch ensures heavy tower steel arrives just as concrete footings finish curing.</figcaption></figure>
 
 ## Four hidden schedule killers outside the factory
 

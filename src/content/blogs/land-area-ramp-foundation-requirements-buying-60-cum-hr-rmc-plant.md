@@ -5,8 +5,8 @@
  "h1": "Land area, ramp, and foundation requirements before buying a 60 cu.m/hr RMC plant",
  "lead": "Buying the machinery is only half of launching a 60 cu.m/hr RMC plant. Plot geometry, ramp gradient, silo footings and truck traffic loops decide whether the yard actually works.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel cement storage silo erected on concrete foundation pads at a plant yard"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plant",

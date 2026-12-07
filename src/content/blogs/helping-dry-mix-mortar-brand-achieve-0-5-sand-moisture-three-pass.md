@@ -5,7 +5,7 @@
  "h1": "Worked example: reaching under 0.5% sand moisture for a dry-mix mortar brand with a rotary dryer",
  "lead": "Tile adhesives, ready-mix plaster and precision grouts spoil in the bag if sand retains more than 0.5% moisture. Getting washed sand reliably below that threshold takes disciplined dewatering, drum residence time and cool, dry storage.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Case Studies & Worked Examples",

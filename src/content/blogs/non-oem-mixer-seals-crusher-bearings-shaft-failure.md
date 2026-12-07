@@ -5,8 +5,8 @@
  "h1": "Why using non-OEM mixer seals and crusher bearings leads to catastrophic shaft failure",
  "lead": "A seal costs a few hundred rupees and a shaft costs lakhs. Most shaft failures start with a part that looked right but was not.",
  "hero": {
-  "src": "/images/blog/shaft-800.webp",
-  "alt": "Crusher eccentric shaft machined for SREW Projects"
+  "src": "/images/blog/crusher-cast-steel-component-800.webp",
+  "alt": "Black cast steel crusher component with mounting holes, SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "crusher spare parts",

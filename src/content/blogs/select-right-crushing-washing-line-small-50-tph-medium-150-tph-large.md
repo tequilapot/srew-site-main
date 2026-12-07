@@ -5,7 +5,7 @@
  "h1": "How to Select the Right Crushing and Washing Line for Small (50 TPH), Medium (150 TPH), and Large (300 TPH) Units",
  "lead": "Buying a sand washer that is too small turns your crusher yard into a bottleneck, while oversizing wastes water, power and capital. Here is how to match crushing and washing stages across 50, 150 and 300 TPH plants.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and sand washing plant built by SREW Projects"
  },
  "category": "Buyer Guides",
@@ -90,7 +90,7 @@ A 50 TPH unit fits rural infrastructure packages, captive block or paver factori
 - **Washing line:** When clay and ultra-fines are moderate, a compact screw washer or small bucket-wheel washer paired with the **DWS-1230** [dewatering screen](/dewatering-screen) (30 to 50 TPH, 1.2 x 3.0 m PU deck, 2 x 3.7 kW, ₹3,75,000 + GST) handles the load cleanly. For lower-volume specialty or silica sand washing (around 10 TPH), SREW's single-screw spiral sand washing machine (5 HP) starts at ₹2,50,000 + GST.
 - **Why this works:** Power draw stays low, civil settling pits stay compact, and two operators can run the entire yard.
 
-<figure><img src="/images/blog/wash3-800.webp" alt="Bucket wheel sand washing machine by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Bucket wheel sand washing machine by SREW Projects. Low power draw and steady fines retention suit commercial M-Sand yards.</figcaption></figure>
+<figure><img src="/images/blog/srew-bucket-wheel-sand-washer-render-800.webp" alt="Render of an SREW bucket wheel sand washing machine" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Bucket wheel sand washing machine by SREW Projects. Low power draw and steady fines retention suit commercial M-Sand yards.</figcaption></figure>
 
 ## Line 2: Medium unit (150 TPH crushing, 60 to 100 TPH washing)
 

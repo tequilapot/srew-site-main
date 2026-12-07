@@ -5,8 +5,8 @@
  "h1": "Overcoming extreme quarry dust with enclosed screens, bag filters and IP65 panels",
  "lead": "This is a worked example, not a client report. It walks through how a dusty plant is brought under control, one source at a time, with equipment choices explained.",
  "hero": {
-  "src": "/images/blog/scr6-800.webp",
-  "alt": "3-deck vibrating screen made by SREW Projects"
+  "src": "/images/blog/srew-inclined-vibrating-screen-render-800.webp",
+  "alt": "Render of an SREW inclined vibrating screen"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "dust suppression system for crusher plant",

@@ -5,7 +5,7 @@
  "h1": "On-site batching operator and maintenance crew training included with every plant setup",
  "lead": "A brand-new plant rarely fails because of steel or motors. Most early breakdowns trace back to untrained operators bypassing interlocks, missing lubrication points or misreading panel alarms.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Regional Guides",

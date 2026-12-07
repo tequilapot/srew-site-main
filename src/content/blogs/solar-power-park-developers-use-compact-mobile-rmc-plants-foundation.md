@@ -89,7 +89,7 @@ To keep piling crews fed, EPC contractors establish a compact batching yard at a
 | Aggregate feeding | Belt conveyor or skip hoist | Moves 10 mm, 20 mm and M-Sand into batching bins |
 | Automation | PLC [control panel automation](/control-panel-automation) | Logs batch weights and moisture compensation per pile lot |
 
-<figure><img src="/images/blog/silo1-800.webp" alt="Industrial storage silo fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Industrial storage silo fabricated by SREW Projects for bulk cement and fly ash.</figcaption></figure>
+<figure><img src="/images/blog/cement-storage-silos-crane-erection-800.webp" alt="Cement storage silos during crane erection at a plant site" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Industrial storage silo fabricated by SREW Projects for bulk cement and fly ash.</figcaption></figure>
 
 ## Silos and conveyors: protecting mix quality in dusty deserts
 

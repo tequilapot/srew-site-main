@@ -5,8 +5,8 @@
  "h1": "How Bucket Wheel Sand Washers Separate Clay, Silt, and Organic Impurities from Crushed Fines",
  "lead": "Dry VSI crushing shapes good M-Sand, but excess 75-micron rock flour and quarry clay still ruin concrete water demand. Washing separates what screens cannot.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine built by SREW Projects in Hyderabad"
+  "src": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+  "alt": "Render of an SREW bucket wheel sand washing machine"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "m sand silt content limit",

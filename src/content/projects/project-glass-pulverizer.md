@@ -5,11 +5,11 @@
  "h1": "Glass pulverizer plant",
  "lead": "Dual-line glass pulverizer plant built by S.R.Engineering Works.",
  "hero": {
-  "src": "/images/projects/gpulv/800.webp",
+  "src": "/images/projects/glass-pulverizer-plant-cyclones-800.webp",
   "alt": "Dual-line pulverizing plant with paired cyclones and filter housings",
-  "srcset": "/images/projects/gpulv/480.webp 480w, /images/projects/gpulv/800.webp 800w, /images/projects/gpulv/1280.webp 1280w"
+  "srcset": "/images/projects/glass-pulverizer-plant-cyclones-480.webp 480w, /images/projects/glass-pulverizer-plant-cyclones-800.webp 800w, /images/projects/glass-pulverizer-plant-cyclones-1280.webp 1280w"
  },
- "ogImage": "/images/projects/gpulv/800.webp",
+ "ogImage": "/images/projects/glass-pulverizer-plant-cyclones-800.webp",
  "downloads": [
   {
    "name": "Specification sheet",

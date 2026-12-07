@@ -5,8 +5,8 @@
  "h1": "The growing demand for multi-product plants combining crushing, M-Sand washing and RMC",
  "lead": "One site, one rock source, three products: aggregates, washed sand and concrete. The idea is old, but tighter sand supply and logistics costs are making it common.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large stone crusher plant project by SREW Projects"
+  "src": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+  "alt": "Feed hopper tower and conveyor at a stone crusher plant by SREW Projects"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plants",

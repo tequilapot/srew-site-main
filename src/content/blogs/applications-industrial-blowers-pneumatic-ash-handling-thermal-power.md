@@ -5,8 +5,8 @@
  "h1": "Applications of industrial blowers in pneumatic ash handling for thermal power plants",
  "lead": "Coal-fired thermal power plants generate hundreds of tonnes of dry fly ash daily across dozens of ESP hoppers. Moving that abrasive, hot powder cleanly to storage silos without fugitive dust relies on well-matched industrial blowers and sealed silo systems.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Industry Applications",
  "keyword": "",
@@ -76,7 +76,7 @@ Because fly ash is strongly abrasive, excessive pipeline air velocity wears out 
 3. **Hopper and silo fluidization.** Low-pressure dedicated roots blowers supply warm, dry air through porous fluidizing stones inside ESP cones and main [storage silos](/silo-storage-systems) so settled fly ash flows like liquid toward discharge valves.
 4. **Flue-gas and sorbent injection.** Where boilers inject hydrated lime or dry sorbents for emission control, positive-displacement blowers meter powder smoothly into duct nozzles.
 
-<figure><img src="/images/blog/screw2-800.webp" alt="Screw conveyor being manufactured at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Screw conveyor under fabrication at the SREW Projects works for dry powder discharge.</figcaption></figure>
+<figure><img src="/images/blog/screw-conveyor-flight-fabrication-800.webp" alt="Screw conveyor being manufactured at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Screw conveyor under fabrication at the SREW Projects works for dry powder discharge.</figcaption></figure>
 
 ## Receiving silos and dry discharge equipment
 

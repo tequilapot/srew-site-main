@@ -5,7 +5,7 @@
  "h1": "Revenue and profit margin calculator for a 60 cu.m/hr commercial RMC plant in Tier-1 and Tier-2 cities",
  "lead": "A 60 cu.m/hr RMC plant sounds like 480 cu.m per shift on paper. In real commercial operations, utilization, mix grades, transit mixer diesel and customer credit days decide whether the plant prints healthy cash or strains working capital.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
+  "src": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
   "alt": "VSI crusher tower at an M-Sand plant built by SREW Projects, supplying cubical fine aggregate that directly lowers RMC cement cost per cubic metre"
  },
  "category": "Costs & ROI",

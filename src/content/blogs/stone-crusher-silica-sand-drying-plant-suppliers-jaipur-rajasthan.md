@@ -5,7 +5,7 @@
  "h1": "Choosing stone crusher and silica sand drying plant suppliers in Jaipur and Rajasthan",
  "lead": "Rajasthan mines sandstone, limestone, marble and silica in large volumes, in heat and dust that punish machines. Supplier choice here is about durability.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
+  "src": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
   "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
  },
  "category": "Regional Guides",

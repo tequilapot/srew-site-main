@@ -5,7 +5,7 @@
  "h1": "Essential Critical Spare Parts Every RMC and Crushing Plant Should Keep in On-Site Stock",
  "lead": "A low-cost limit switch or a split V-belt can stop a multi-crore plant for two days if nobody stocked a spare. Smart site inventory balances cash tied up against downtime risk.",
  "hero": {
-  "src": "/images/blog/jawplate-800.webp",
+  "src": "/images/blog/manganese-jaw-crusher-jaw-plate-800.webp",
   "alt": "Manganese steel jaw crusher wear plates supplied by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
@@ -79,7 +79,7 @@ Instead of stocking everything randomly, group parts by what stops production lo
 - **Class B (Low-cost breakdown stoppers):** Sensors, seals, V-belts, idlers and relays that cost very little compared to an hour of lost dispatch. Keep multiples on the shelf.
 - **Class C (Long-lead insurance items):** Specialized bearings, eccentric shafts or custom gearbox seals if your site is remote and runs double shifts.
 
-<figure><img src="/images/blog/conv2-800.webp" alt="Conveyor idler rollers manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Conveyor idler rollers from SREW Projects, a standard fast-moving spare for aggregate handling lines.</figcaption></figure>
+<figure><img src="/images/blog/conveyor-idler-rollers-stack-800.webp" alt="Conveyor idler rollers manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Conveyor idler rollers from SREW Projects, a standard fast-moving spare for aggregate handling lines.</figcaption></figure>
 
 ## Crushing, screening and M-Sand spares to stock
 
@@ -93,7 +93,7 @@ Every [jaw crusher](/jaw-crusher-manufacturer), [cone crusher](/cone-crusher-man
 | Belt & screw conveyors | Carrying idlers, return rollers, impact rollers, skirt rubber strips, belt fastener clips, screw hanger bearings and shaft seals | Keep 10 percent of active idler count on shelf |
 | Control & automation | MCC contactors, overload relays, PLC I/O spares, fuses, E-stop switches, ammeter CTs | Test spare relays before storing in dry cabinet |
 
-<figure><img src="/images/blog/blowbar-800.webp" alt="Impact crusher blow bar, a wear part supplied by SREW Projects" width="800" height="800" loading="lazy" decoding="async" /><figcaption>Impact crusher blow bar wear part supplied by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/hsi-crusher-blow-bars-800.webp" alt="Blue HSI impact crusher blow bars, wear parts supplied by SREW Projects" width="800" height="800" loading="lazy" decoding="async" /><figcaption>Impact crusher blow bar wear part supplied by SREW Projects.</figcaption></figure>
 
 ## Silo, screw conveyor and RMC batching spares to stock
 

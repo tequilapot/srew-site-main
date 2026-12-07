@@ -5,8 +5,8 @@
  "h1": "60 cu.m/hr vs. 90 cu.m/hr vs. 120 cu.m/hr RMC plant: scaling for commercial dispatch",
  "lead": "Moving from a 60 cu.m/hr plant to 90 or 120 cu.m/hr changes much more than the mixer drum. It reshapes your truck fleet, silo inventory, aggregate feed and break-even volume.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial steel storage silo for cement and fly ash built by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Comparisons",
  "keyword": "rmc plant",

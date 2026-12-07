@@ -5,7 +5,7 @@
  "h1": "Post-installation first 100 hours: break-in torquing and oil change schedule for new plants",
  "lead": "A newly commissioned crushing or processing plant settles during its first weeks under rock load. Skipping the first 100-hour break-in torquing and oil flush leaves loose bolts, stretched belts, and metal wear particles inside brand-new gearboxes.",
  "hero": {
-  "src": "/images/blog/erect2-800.webp",
+  "src": "/images/blog/crusher-plant-conveyors-vsi-tower-800.webp",
   "alt": "Crusher plant installation by SREW Projects at Singareni"
  },
  "category": "Maintenance & Wear Parts",
@@ -90,7 +90,7 @@ Use this practical schedule alongside the exact torque and lubricant tables in y
 
 ## Key torquing rules during break-in
 
-<figure><img src="/images/blog/cone1-800.webp" alt="Cone crusher installed at a customer site by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Cone crusher installed at a customer site by SREW Projects. Checking foundation bolts, drive belts, and lube oil cleanliness in the first 100 hours protects bearings and gears.</figcaption></figure>
+<figure><img src="/images/blog/cone-crusher-assembly-site-800.webp" alt="Cone crusher installed at a customer site by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Cone crusher installed at a customer site by SREW Projects. Checking foundation bolts, drive belts, and lube oil cleanliness in the first 100 hours protects bearings and gears.</figcaption></figure>
 
 1. **Always check torque cold or at steady ambient temperature** with power locked out, and use a calibrated torque wrench on critical crusher, screen, and motor mount fasteners rather than guessing with a cheater pipe.
 2. **Apply torque witness paint** right after the 24-hour re-torque. Any nut that turns later will immediately break the paint stripe.

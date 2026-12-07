@@ -5,11 +5,11 @@
  "h1": "Mobile crusher chassis",
  "lead": "Mobile crusher chassis fabricated by S.R.Engineering Works.",
  "hero": {
-  "src": "/images/projects/chassis/800.webp",
+  "src": "/images/projects/mobile-crusher-chassis-fabrication-yard-800.webp",
   "alt": "Mobile crusher chassis with a twin axle and four tyres in the fabrication yard",
-  "srcset": "/images/projects/chassis/480.webp 480w, /images/projects/chassis/800.webp 800w, /images/projects/chassis/1280.webp 1280w"
+  "srcset": "/images/projects/mobile-crusher-chassis-fabrication-yard-480.webp 480w, /images/projects/mobile-crusher-chassis-fabrication-yard-800.webp 800w, /images/projects/mobile-crusher-chassis-fabrication-yard-1280.webp 1280w"
  },
- "ogImage": "/images/projects/chassis/800.webp",
+ "ogImage": "/images/projects/mobile-crusher-chassis-fabrication-yard-800.webp",
  "downloads": [
   {
    "name": "Specification sheet",

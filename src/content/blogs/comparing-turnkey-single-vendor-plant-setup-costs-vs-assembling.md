@@ -5,8 +5,8 @@
  "h1": "Comparing Turnkey Single-Vendor Plant Setup Costs vs. Assembling Individual Machines Yourself",
  "lead": "Buying a jaw from one dealer, a cone from another and fabricating conveyors locally looks cheaper on paper. Here is where self-assembly saves money and where hidden rework wipes out the gain.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large stone crusher plant project by SREW Projects"
+  "src": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+  "alt": "Feed hopper tower and conveyor at a stone crusher plant by SREW Projects"
  },
  "category": "Costs & ROI",
  "keyword": "rmc plant setup cost",

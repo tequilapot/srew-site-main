@@ -5,8 +5,8 @@
  "h1": "How to pick the right wear-part and spare-part kit when ordering a VSI sand maker",
  "lead": "A VSI rotor spinning at 1,500+ RPM turns abrasive stone into M-Sand or silica sand fast, and eats tips just as quickly if you buy the wrong spare-part kit with the machine.",
  "hero": {
-  "src": "/images/blog/vsi2-800.webp",
-  "alt": "VSI crusher sand making machine built by SREW Projects in Hyderabad"
+  "src": "/images/blog/srew-vsi-crusher-render-800.webp",
+  "alt": "Render of an SREW VSI crusher sand making machine"
  },
  "category": "Buyer Guides",
  "keyword": "silica sand",

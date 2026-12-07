@@ -5,7 +5,7 @@
  "h1": "Safe Handling and Lifting Procedures for Heavy Crusher Mantles, Jaw Plates, and Dryer Drums",
  "lead": "Changing a manganese jaw plate, pulling a worn cone mantle, or rolling a rotary dryer drum off a trailer puts multi-tonne suspended loads inches away from mechanics' hands. A disciplined lift plan keeps every crew member out of the crush zone.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
+  "src": "/images/blog/surge-hopper-crane-erection-800.webp",
   "alt": "Crane erection of a surge hopper at an SREW Projects site"
  },
  "category": "Site, Safety & Compliance",

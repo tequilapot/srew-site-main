@@ -5,7 +5,7 @@
  "h1": "How to audit your crushing and RMC plant's power factor and TPH efficiency every quarter",
  "lead": "Two numbers tell you whether a plant is healthy: how well it uses electricity and how much it really produces per running hour.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel for a processing plant by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

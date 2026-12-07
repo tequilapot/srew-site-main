@@ -5,8 +5,8 @@
  "h1": "Cutting vibrating screen mesh changeover time with modular polyurethane panels: a worked example",
  "lead": "Replacing a tensioned wire mesh on a cramped screen deck can cost half a production shift. This worked example shows how modular polyurethane panels turn full-deck teardowns into quick section swaps.",
  "hero": {
-  "src": "/images/blog/scr4-800.webp",
-  "alt": "Modular press-fit screen panels used by SREW Projects"
+  "src": "/images/blog/polyurethane-modular-screen-panel-800.webp",
+  "alt": "Blue polyurethane modular screen panel for vibrating screen decks"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "vibrating screen mesh",
@@ -75,7 +75,7 @@ Assume a 150 TPH secondary and tertiary crushing line running a 3-deck [vibratin
 - **Problem with full-width wire mesh:** The feed end of the middle deck wears out first while the discharge half still has 60 percent life left. Because the sheet is one tensioned piece, a tear forces a complete replacement.
 - **Observed pattern (assumed):** With rusted clamp bolts, cramped inter-deck clearance on the middle deck and two-stage re-tensioning, a wire mesh swap keeps the plant down for roughly 4 hours.
 
-<figure><img src="/images/blog/scr3-800.webp" alt="Woven wire mesh on a vibrating screen deck, SREW Projects" width="500" height="333" loading="lazy" decoding="async" /><figcaption>Traditional woven wire mesh held by side tension rails on a vibrating screen deck.</figcaption></figure>
+<figure><img src="/images/blog/woven-wire-screen-mesh-800.webp" alt="Woven wire mesh on a vibrating screen deck, SREW Projects" width="500" height="333" loading="lazy" decoding="async" /><figcaption>Traditional woven wire mesh held by side tension rails on a vibrating screen deck.</figcaption></figure>
 
 ## Why wire mesh changeovers eat up 4 hours
 

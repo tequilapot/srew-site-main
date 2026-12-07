@@ -5,7 +5,7 @@
  "h1": "Fines recovery ROI: how hydrocyclone sand washers turn waste slurry into sellable M-Sand",
  "lead": "The overflow from a sand washer looks like dirty water. To a plant owner it is sand, leaving the plant, tonne after tonne, into a pond.",
  "hero": {
-  "src": "/images/blog/pump1-800.webp",
+  "src": "/images/blog/slurry-pump-sand-washing-plant-800.webp",
   "alt": "Slurry pump used in an SREW Projects sand washing plant"
  },
  "category": "Costs & ROI",

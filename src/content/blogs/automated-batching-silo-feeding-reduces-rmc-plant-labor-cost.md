@@ -5,8 +5,8 @@
  "h1": "How automated batching and silo feeding reduce labour cost at a concrete plant",
  "lead": "Automation does not remove people from a plant. It removes the repetitive jobs people do worst: reading dials, writing weights and shifting bags.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Costs & ROI",
  "keyword": "rmc batching plant",

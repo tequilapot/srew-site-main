@@ -5,8 +5,8 @@
  "h1": "How to Shortlist the Top 3 RMC Plant and Sand Washing Manufacturers on IndiaMART",
  "lead": "Posting one inquiry on IndiaMART brings twenty phone calls within an hour, many from traders using stock catalog photos. Here is a four-step filter to narrow that list to three real manufacturers.",
  "hero": {
-  "src": "/images/blog/wash1-800.webp",
-  "alt": "Sand washing machine fabricated at the SREW Projects manufacturing facility"
+  "src": "/images/blog/bucket-wheel-sand-washer-works-800.webp",
+  "alt": "Bucket wheel sand washer at the SREW Projects works"
  },
  "category": "Buyer Guides",
  "keyword": "rmc plant",

@@ -5,7 +5,7 @@
  "h1": "How to evaluate turnkey crushing and washing quotes apples-to-apples on IndiaMART",
  "lead": "Searching for a turnkey crushing and sand washing plant on IndiaMART returns five quotes in an afternoon, often with wide price gaps for the same stated TPH. Here is how to strip away marketing labels and compare engineering reality.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH stone crushing, screening and washing plant built by SREW Projects showing integrated circuit layout"
  },
  "category": "Costs & ROI",
@@ -97,7 +97,7 @@ Washing quotations are where the largest hidden scope gaps hide. A quote that sa
 
 SREW's integrated 100 to 250 TPH sand washing plant (washer + cyclone + dewatering screen + pumps) is published at ₹35,00,000 + GST ex-works Hyderabad. If a vendor claims to supply a complete 150 TPH washing line for half the realistic component cost, check whether the hydrocyclone, slurry pump and dewatering screen have been dropped.
 
-<figure><img src="/images/blog/dws1-800.webp" alt="Dewatering screen built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Dewatering screen built by SREW Projects; deck area, twin vibrating motors and PU panels must be checked line by line across competing quotes.</figcaption></figure>
+<figure><img src="/images/blog/dewatering-screen-sand-washing-plant-800.webp" alt="Dewatering screen built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Dewatering screen built by SREW Projects; deck area, twin vibrating motors and PU panels must be checked line by line across competing quotes.</figcaption></figure>
 
 ## Step 3: Check conveyor metres, steel weight and electricals
 

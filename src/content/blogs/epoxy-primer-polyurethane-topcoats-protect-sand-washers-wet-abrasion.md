@@ -5,8 +5,8 @@
  "h1": "How Epoxy Primer and Polyurethane Topcoats Protect Sand Washers from Wet Abrasion and Rust",
  "lead": "Mild steel inside a sand washer lives in aerated water and sliding silica grit every shift. Standard alkyd paint blisters in one monsoon; a two-pack epoxy and polyurethane system buys years of shell life.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine manufactured by SREW Projects"
+  "src": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+  "alt": "Render of an SREW bucket wheel sand washing machine"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "silica sand",
@@ -99,7 +99,7 @@ A two-pack epoxy cures through an exothermic chemical reaction between base resi
 
 Epoxy has one well-known weakness: sunlight breaks down its surface resin, causing chalking and loss of film thickness within months outdoors. An aliphatic polyurethane topcoat solves this. It bonds chemically to the epoxy primer, resists UV degradation under harsh quarry sunlight, and stays tough enough to handle occasional tool knocks, grease and high-pressure hose washdowns.
 
-<figure><img src="/images/blog/wash1-800.webp" alt="Sand washing machine built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A SREW Projects sand washing machine showing structural tank walls, weir plates and drive mountings exposed to continuous wet splash.</figcaption></figure>
+<figure><img src="/images/blog/bucket-wheel-sand-washer-works-800.webp" alt="Bucket wheel sand washer at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A SREW Projects sand washing machine showing structural tank walls, weir plates and drive mountings exposed to continuous wet splash.</figcaption></figure>
 
 ## Surface preparation: where 80 percent of failures begin
 

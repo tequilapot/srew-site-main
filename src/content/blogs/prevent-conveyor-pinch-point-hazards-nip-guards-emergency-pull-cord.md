@@ -5,7 +5,7 @@
  "h1": "How to Prevent Conveyor Pinch-Point Hazards with Nip Guards and Emergency Pull-Cord Switches",
  "lead": "Belt conveyors move hundreds of tonnes quietly between crushers, screens, and bins, making it easy for workers to underestimate how fast a pinch point can pull in a sleeve, glove, or scraper bar.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
+  "src": "/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp",
   "alt": "Belt conveyors at a crusher plant built by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

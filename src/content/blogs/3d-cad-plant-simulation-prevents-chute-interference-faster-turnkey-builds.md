@@ -5,8 +5,8 @@
  "h1": "How 3D CAD plant simulation prevents chute interference and speeds up custom turnkey builds",
  "lead": "A clash found on a screen costs nothing. The same clash found on site, with steel already cut and galvanised, costs weeks.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large stone crusher plant project by SREW Projects"
+  "src": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+  "alt": "Feed hopper tower and conveyor at a stone crusher plant by SREW Projects"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "stone crusher plant layout",

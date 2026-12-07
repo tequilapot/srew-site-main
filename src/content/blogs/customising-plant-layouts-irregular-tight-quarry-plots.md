@@ -104,7 +104,7 @@ These are the tools a designer uses.
 5. **Place stockpiles radially.** Radial stackers or a few short conveyors can build several piles in a small area.
 6. **Consider a mobile or modular plant.** On very tight or temporary plots, a [mobile plant](/mobile-stone-crusher-plant) replaces fixed structures.
 
-<figure><img src="/images/blog/plant8-800.webp" alt="Large stone crusher plant project by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A stone crusher plant with feed hopper and conveyors fitted to the site.</figcaption></figure>
+<figure><img src="/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp" alt="Feed hopper tower and conveyor at a stone crusher plant by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A stone crusher plant with feed hopper and conveyors fitted to the site.</figcaption></figure>
 
 ## Step 5: Draw truck and loader flow
 

@@ -5,8 +5,8 @@
  "h1": "Worked example: how microwave moisture sensors help cut cement over-dosing by around 15 kg per cubic metre",
  "lead": "Does silica sand absorb moisture? Quartz grains barely absorb water internally, yet fine sand stockpiles trap huge amounts of surface film between particles. Guessing that water percentage forces plants to over-dose cement for safety.",
  "hero": {
-  "src": "/images/blog/dryer3-800.webp",
-  "alt": "SREW Projects rotary sand dryer for producing consistent dry sand for construction mixes"
+  "src": "/images/blog/rotary-sand-dryer-drum-dispatch-800.webp",
+  "alt": "Rotary sand dryer drum by SREW Projects, loaded for dispatch"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "does silica sand absorb moisture",

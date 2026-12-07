@@ -7,38 +7,803 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/images/blog/blowbar-800.webp",
+      "destination": "/images/blog/hsi-crusher-blow-bars-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/cone1-800.webp",
+      "destination": "/images/blog/cone-crusher-assembly-site-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/cone4-800.webp",
+      "destination": "/images/blog/cone-crusher-mantle-wear-part-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/cone5-800.webp",
+      "destination": "/images/blog/srew-hydraulic-cone-crusher-render-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/conv1-800.webp",
+      "destination": "/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/conv2-800.webp",
+      "destination": "/images/blog/conveyor-idler-rollers-stack-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/conv4-800.webp",
+      "destination": "/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/delivery1-800.webp",
+      "destination": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/delivery2-800.webp",
+      "destination": "/images/blog/vibrating-screen-loading-on-trailer-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dryer1-800.webp",
+      "destination": "/images/blog/rotary-sand-dryer-drum-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dryer2-800.webp",
+      "destination": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dryer3-800.webp",
+      "destination": "/images/blog/rotary-sand-dryer-drum-dispatch-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dws1-800.webp",
+      "destination": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/dws2-800.webp",
+      "destination": "/images/blog/dewatering-screen-m-sand-conveyors-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/erect1-800.webp",
+      "destination": "/images/blog/surge-hopper-crane-erection-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/erect2-800.webp",
+      "destination": "/images/blog/crusher-plant-conveyors-vsi-tower-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/feed1-800.webp",
+      "destination": "/images/blog/vibrating-grizzly-feeder-fabrication-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/hopper1-800.webp",
+      "destination": "/images/blog/surge-hopper-crusher-plant-tower-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/jaw1-800.webp",
+      "destination": "/images/blog/jaw-crusher-installation-crane-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/jawplate-800.webp",
+      "destination": "/images/blog/manganese-jaw-crusher-jaw-plate-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/liner1-800.webp",
+      "destination": "/images/blog/manganese-crusher-liner-plates-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/mob2-800.webp",
+      "destination": "/images/blog/mobile-jaw-crusher-plant-works-shed-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/panel1-800.webp",
+      "destination": "/images/blog/crusher-plant-control-panel-board-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/panel2-800.webp",
+      "destination": "/images/blog/electrical-control-panel-front-view-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/plant8-800.webp",
+      "destination": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/pump1-800.webp",
+      "destination": "/images/blog/slurry-pump-sand-washing-plant-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/scr1-800.webp",
+      "destination": "/images/blog/vibrating-screen-installation-site-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/scr3-800.webp",
+      "destination": "/images/blog/woven-wire-screen-mesh-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/scr4-800.webp",
+      "destination": "/images/blog/polyurethane-modular-screen-panel-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/scr5-800.webp",
+      "destination": "/images/blog/srew-triple-shaft-vibrating-screen-render-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/scr6-800.webp",
+      "destination": "/images/blog/srew-inclined-vibrating-screen-render-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/screw1-800.webp",
+      "destination": "/images/blog/cement-screw-conveyor-installation-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/screw2-800.webp",
+      "destination": "/images/blog/screw-conveyor-flight-fabrication-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/screw3-800.webp",
+      "destination": "/images/blog/screw-conveyor-trough-top-view-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/shaft-800.webp",
+      "destination": "/images/blog/crusher-cast-steel-component-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/silo1-800.webp",
+      "destination": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/silo2-800.webp",
+      "destination": "/images/blog/steel-storage-silos-sunset-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/spring-800.webp",
+      "destination": "/images/blog/crusher-coil-springs-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/vsi1-800.webp",
+      "destination": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/vsi2-800.webp",
+      "destination": "/images/blog/srew-vsi-crusher-render-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/wash1-800.webp",
+      "destination": "/images/blog/bucket-wheel-sand-washer-works-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/wash2-800.webp",
+      "destination": "/images/blog/bucket-wheel-sand-washer-fabrication-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/wash3-800.webp",
+      "destination": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/wash4-800.webp",
+      "destination": "/images/blog/srew-spiral-sand-washer-render-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/wash6-800.webp",
+      "destination": "/images/blog/cylindrical-drum-on-skid-works-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/blog/washplant-800.webp",
+      "destination": "/images/blog/crushing-screening-washing-plant-site-800.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/archive/project1.webp",
+      "destination": "/images/projects/archive/crusher-plant-feed-hopper-conveyor.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/archive/project2.jpg",
+      "destination": "/images/projects/archive/crusher-plant-conveyors-vsi-tower.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/archive/project3.webp",
+      "destination": "/images/projects/archive/stone-crusher-plant-conveyor-line.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/archive/project4.webp",
+      "destination": "/images/projects/archive/jaw-crusher-hopper-station.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/archive/project5.webp",
+      "destination": "/images/projects/archive/cd-recycling-rotary-drum-conveyors.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/hero-background.jpg",
+      "destination": "/images/crusher-plant-jaw-crusher-site-team.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/Industries/C&D.webp",
+      "destination": "/images/Industries/cd-waste-recycling-plant.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Industries/construction.webp",
+      "destination": "/images/Industries/construction-aggregate-crushing-plant.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Industries/mining.webp",
+      "destination": "/images/Industries/mining-crushing-plant-conveyors.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Industries/sand.webp",
+      "destination": "/images/Industries/m-sand-plant-stockpiles.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/auger.webp",
+      "destination": "/images/insights/cement-screw-conveyor-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/automation.webp",
+      "destination": "/images/insights/plc-control-panel-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/batching.webp",
+      "destination": "/images/insights/aggregate-batching-conveyor-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/bearing.webp",
+      "destination": "/images/insights/bearing-vibration-check-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/binder.webp",
+      "destination": "/images/insights/cement-binder-materials-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/blower.webp",
+      "destination": "/images/insights/roots-blower-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/calendar.webp",
+      "destination": "/images/insights/project-planning-calendar-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/camera.webp",
+      "destination": "/images/insights/conveyor-camera-monitoring-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/cd-plant-cost.webp",
+      "destination": "/images/insights/cd-plant-cost-estimate-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/cd-plant-setup.webp",
+      "destination": "/images/insights/cd-waste-recycling-plant-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/cd-weighbridge.webp",
+      "destination": "/images/insights/cd-debris-weighbridge-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/cone.webp",
+      "destination": "/images/insights/cone-crusher-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/controls.webp",
+      "destination": "/images/insights/plant-control-room-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/conveyor.webp",
+      "destination": "/images/insights/aggregate-belt-conveyor-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/costs.webp",
+      "destination": "/images/insights/plant-cost-planning-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/dewater.webp",
+      "destination": "/images/insights/dewatering-screen-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/dispatch.webp",
+      "destination": "/images/insights/concrete-mixer-dispatch-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/drawings.webp",
+      "destination": "/images/insights/equipment-drawings-review-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/dryer.webp",
+      "destination": "/images/insights/rotary-sand-dryer-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/dust.webp",
+      "destination": "/images/insights/dust-suppression-crusher-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/enclosure.webp",
+      "destination": "/images/insights/enclosed-urban-plant-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/exports.webp",
+      "destination": "/images/insights/equipment-export-port-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/fabrication.webp",
+      "destination": "/images/insights/ss-tank-fabrication-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/feeder.webp",
+      "destination": "/images/insights/grizzly-feeder-hopper-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/grading.webp",
+      "destination": "/images/insights/aggregate-sieve-grading-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/green-building.webp",
+      "destination": "/images/insights/green-building-concrete-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/hydrocyclone.webp",
+      "destination": "/images/insights/hydrocyclone-cluster-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/impact.webp",
+      "destination": "/images/insights/hsi-impact-rotor-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/jaw.webp",
+      "destination": "/images/insights/jaw-crusher-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/liners.webp",
+      "destination": "/images/insights/chute-wear-liners-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/logwasher.webp",
+      "destination": "/images/insights/log-washer-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/maintenance.webp",
+      "destination": "/images/insights/gearbox-maintenance-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/mixer.webp",
+      "destination": "/images/insights/twin-shaft-mixer-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/mixing.webp",
+      "destination": "/images/insights/concrete-batching-site-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/mobile-batching.webp",
+      "destination": "/images/insights/mobile-batching-plant-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/mobile.webp",
+      "destination": "/images/insights/mobile-crushing-plant-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/modular.webp",
+      "destination": "/images/insights/compact-batching-plant-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/mortar.webp",
+      "destination": "/images/insights/dry-mortar-plant-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/parts.webp",
+      "destination": "/images/insights/crusher-wear-parts-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/plant.webp",
+      "destination": "/images/insights/quarry-crushing-line-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/power.webp",
+      "destination": "/images/insights/industrial-motor-quarry-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/pulverizer.webp",
+      "destination": "/images/insights/chilli-pulverizer-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/pump.webp",
+      "destination": "/images/insights/concrete-boom-pump-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/recycled-aggregate.webp",
+      "destination": "/images/insights/recycled-aggregate-pavers-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/regional.webp",
+      "destination": "/images/insights/concrete-plant-engineer-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/remote.webp",
+      "destination": "/images/insights/motor-inspection-smart-glasses-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/rmc.webp",
+      "destination": "/images/insights/concrete-batching-plant-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/roads.webp",
+      "destination": "/images/insights/highway-interchange-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/screen.webp",
+      "destination": "/images/insights/vibrating-screen-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/screw.webp",
+      "destination": "/images/insights/spiral-sand-classifier-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/silica.webp",
+      "destination": "/images/insights/silica-sand-stockpiles-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/silo.webp",
+      "destination": "/images/insights/cement-silos-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/testing.webp",
+      "destination": "/images/insights/concrete-slump-test-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/training.webp",
+      "destination": "/images/insights/operator-scada-training-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/transit.webp",
+      "destination": "/images/insights/transit-mixer-pour-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/urban.webp",
+      "destination": "/images/insights/aggregate-stockpiles-city-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/video.webp",
+      "destination": "/images/insights/mobile-crusher-video-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/vsi.webp",
+      "destination": "/images/insights/vsi-crusher-rotor-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/washing.webp",
+      "destination": "/images/insights/bucket-wheel-sand-washer-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/water.webp",
+      "destination": "/images/insights/clarifier-water-recycling-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/wear.webp",
+      "destination": "/images/insights/bolted-wear-plates-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/weighbridge.webp",
+      "destination": "/images/insights/tipper-weighbridge-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/insights/weighing.webp",
+      "destination": "/images/insights/aggregate-weigh-hopper-illustration.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/cd100/:file",
+      "destination": "/images/projects/100-tph-cd-recycling-plant-rotary-drum-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/chassis/:file",
+      "destination": "/images/projects/mobile-crusher-chassis-fabrication-yard-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/glass-3q/:file",
+      "destination": "/images/projects/glass-crusher-three-quarter-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/glass-angle/:file",
+      "destination": "/images/projects/glass-crusher-angled-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/glass-front/:file",
+      "destination": "/images/projects/glass-crusher-front-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/glass-hopper/:file",
+      "destination": "/images/projects/glass-crusher-hopper-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/glass-motor/:file",
+      "destination": "/images/projects/glass-crusher-motor-side-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/glass-rear/:file",
+      "destination": "/images/projects/glass-crusher-rear-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/gpulv/:file",
+      "destination": "/images/projects/glass-pulverizer-plant-cyclones-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m2/:file",
+      "destination": "/images/projects/2-tph-mini-mobile-jaw-crusher-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m30a/:file",
+      "destination": "/images/projects/30-tph-mobile-crushing-plant-works-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m30b/:file",
+      "destination": "/images/projects/30-tph-wheeled-mobile-crushing-plant-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m60a/:file",
+      "destination": "/images/projects/60-tph-mobile-crusher-hopper-frame-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m60b/:file",
+      "destination": "/images/projects/60-tph-mobile-crusher-jaw-setup-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m60c/:file",
+      "destination": "/images/projects/60-tph-mobile-crusher-jaw-under-hopper-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m60d/:file",
+      "destination": "/images/projects/60-tph-mobile-crusher-side-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m60e/:file",
+      "destination": "/images/projects/60-tph-mobile-crusher-hopper-close-up-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/m60f/:file",
+      "destination": "/images/projects/60-tph-mobile-crusher-frame-works-yard-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/mirchi/:file",
+      "destination": "/images/projects/mirchi-pulverizer-hammer-mill-cyclone-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/p150a/:file",
+      "destination": "/images/projects/150-tph-crushing-screening-washing-plant-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/p150b/:file",
+      "destination": "/images/projects/150-tph-plant-impact-crusher-platform-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/p150c/:file",
+      "destination": "/images/projects/150-tph-stone-crusher-plant-side-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/p150d/:file",
+      "destination": "/images/projects/150-tph-stone-crusher-plant-full-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/s100/:file",
+      "destination": "/images/projects/100-tph-stone-crusher-plant-conveyors-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/s200/:file",
+      "destination": "/images/projects/200-tph-stone-crusher-equipment-on-trailer-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/s250a/:file",
+      "destination": "/images/projects/250-tph-stone-crusher-plant-feed-tower-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/s250b/:file",
+      "destination": "/images/projects/250-tph-stone-crusher-plant-side-view-:file",
+      "permanent": true
+    },
+    {
+      "source": "/images/projects/shed/:file",
+      "destination": "/images/projects/steel-shed-fabrication-platform-:file",
+      "permanent": true
+    },
+    {
       "source": "/images/Industries/C&D.jpg",
-      "destination": "/images/Industries/C&D.webp",
+      "destination": "/images/Industries/cd-waste-recycling-plant.webp",
       "permanent": true
     },
     {
       "source": "/images/Industries/construction.jpg",
-      "destination": "/images/Industries/construction.webp",
+      "destination": "/images/Industries/construction-aggregate-crushing-plant.webp",
       "permanent": true
     },
     {
       "source": "/images/Industries/mining.jpg",
-      "destination": "/images/Industries/mining.webp",
+      "destination": "/images/Industries/mining-crushing-plant-conveyors.webp",
       "permanent": true
     },
     {
       "source": "/images/Industries/sand.jpg",
-      "destination": "/images/Industries/sand.webp",
+      "destination": "/images/Industries/m-sand-plant-stockpiles.webp",
       "permanent": true
     },
     {
-      "source": "/images/Projects/:name(project[1345]).jpg",
-      "destination": "/images/projects/archive/:name.webp",
+      "source": "/images/Projects/project1.jpg",
+      "destination": "/images/projects/archive/crusher-plant-feed-hopper-conveyor.webp",
       "permanent": true
     },
     {
-      "source": "/images/Projects/:name(project[1345]).webp",
-      "destination": "/images/projects/archive/:name.webp",
+      "source": "/images/Projects/project3.jpg",
+      "destination": "/images/projects/archive/stone-crusher-plant-conveyor-line.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/project4.jpg",
+      "destination": "/images/projects/archive/jaw-crusher-hopper-station.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/project5.jpg",
+      "destination": "/images/projects/archive/cd-recycling-rotary-drum-conveyors.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/project1.webp",
+      "destination": "/images/projects/archive/crusher-plant-feed-hopper-conveyor.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/project3.webp",
+      "destination": "/images/projects/archive/stone-crusher-plant-conveyor-line.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/project4.webp",
+      "destination": "/images/projects/archive/jaw-crusher-hopper-station.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Projects/project5.webp",
+      "destination": "/images/projects/archive/cd-recycling-rotary-drum-conveyors.webp",
       "permanent": true
     },
     {
       "source": "/images/Projects/project2.jpg",
-      "destination": "/images/projects/archive/project2.jpg",
+      "destination": "/images/projects/archive/crusher-plant-conveyors-vsi-tower.jpg",
       "permanent": true
     },
     {

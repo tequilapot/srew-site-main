@@ -4,7 +4,7 @@
  "description": "Imported European crushing machinery vs Made in India SREW Projects plants: capital cost, wear metallurgy and spare parts availability compared.",
  "h1": "Imported vs Made in India Crushing Plants: B2B Comparison Guide",
  "lead": "Expert comparison between imported European crushing machinery and Made in India SREW Projects plants. Covers capital cost, wear metallurgy, and spare parts availability.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What alloy does SREW Projects use for heavy jaw crusher plates?",

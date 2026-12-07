@@ -5,9 +5,9 @@
  "h1": "2 TPH mobile crusher",
  "lead": "2 TPH mobile jaw crusher with screen on a wheeled chassis, built by S.R.Engineering Works.",
  "hero": {
-  "src": "/images/projects/m2/800.webp",
+  "src": "/images/projects/2-tph-mini-mobile-jaw-crusher-800.webp",
   "alt": "2 TPH mobile jaw crusher with screen on wheeled chassis",
-  "srcset": "/images/projects/m2/480.webp 480w, /images/projects/m2/800.webp 800w, /images/projects/m2/1080.webp 1080w"
+  "srcset": "/images/projects/2-tph-mini-mobile-jaw-crusher-480.webp 480w, /images/projects/2-tph-mini-mobile-jaw-crusher-800.webp 800w, /images/projects/2-tph-mini-mobile-jaw-crusher-1080.webp 1080w"
  },
  "ogImage": "/images/logo.png",
  "downloads": [

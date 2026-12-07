@@ -4,7 +4,7 @@
  "description": "Expert comparison between VSI and HSI crushers. Discover differences in sand production efficiency, wear-parts cost, and rock abrasiveness limits.",
  "h1": "VSI vs HSI Crusher: Sizing, Sand Production & Sizing Sizing",
  "lead": "Expert comparison between VSI and HSI crushers. Discover differences in sand production efficiency, wear-parts cost, and rock abrasiveness limits.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "Can I use an HSI for granite aggregate crushing?",

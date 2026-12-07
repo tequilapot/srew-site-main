@@ -5,7 +5,7 @@
  "h1": "UPS battery and SCADA database backup maintenance for RMC batching computers",
  "lead": "A dying UPS battery or a corrupted batching database can halt concrete dispatch for an entire day even when every mixer motor and silo gate is healthy.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher and material handling plant control panel board built by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
@@ -98,7 +98,7 @@ A UPS alone cannot save SCADA hardware if site earthing is poor or high-voltage 
 
 Hard drives fail, power glitches corrupt SQL tables, and USB sticks carried by drivers introduce malware. A batching computer without an off-machine backup is one bad click away from losing months of mix designs and accounts.
 
-<figure><img src="/images/blog/panel2-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical control panel for a processing plant built by SREW Projects. Clean, isolated control power keeps PLC and SCADA systems stable.</figcaption></figure>
+<figure><img src="/images/blog/electrical-control-panel-front-view-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical control panel for a processing plant built by SREW Projects. Clean, isolated control power keeps PLC and SCADA systems stable.</figcaption></figure>
 
 Build a three-copy backup habit:
 

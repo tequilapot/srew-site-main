@@ -5,7 +5,7 @@
  "h1": "OEM extended warranty vs pay-per-visit service for crushing and drying plants",
  "lead": "Both options can be the right one. The difference is how many breakdowns you expect and how much each hour of stoppage costs you.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Costs & ROI",

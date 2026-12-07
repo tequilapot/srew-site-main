@@ -5,8 +5,8 @@
  "h1": "How to balance VSI rotors and vibrating screen exciter shafts to eliminate destructive vibration",
  "lead": "Vibration is a symptom, and unbalance is the commonest cause on VSIs and screens. Fixing it early saves bearings, frames and welds.",
  "hero": {
-  "src": "/images/blog/vsi2-800.webp",
-  "alt": "VSI crusher sand making machine by SREW Projects"
+  "src": "/images/blog/srew-vsi-crusher-render-800.webp",
+  "alt": "Render of an SREW VSI crusher sand making machine"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "vsi crusher",

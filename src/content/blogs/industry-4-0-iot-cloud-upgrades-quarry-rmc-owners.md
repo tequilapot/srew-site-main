@@ -5,7 +5,7 @@
  "h1": "Industry 4.0 for Indian quarry and RMC owners: affordable IoT and cloud upgrades",
  "lead": "You do not need a full digital factory to benefit from data. A few sensors, a good PLC panel and a simple dashboard can show where a plant is losing tonnes and money.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Future Tech & Sustainability",

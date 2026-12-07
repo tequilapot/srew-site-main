@@ -5,11 +5,11 @@
  "h1": "100 TPH stone crusher plant",
  "lead": "100 TPH stone crusher plant built by S.R.Engineering Works.",
  "hero": {
-  "src": "/images/projects/s100/800.webp",
+  "src": "/images/projects/100-tph-stone-crusher-plant-conveyors-800.webp",
   "alt": "100 TPH stone crusher plant with conveyors, a screen house and aggregate stockpiles",
-  "srcset": "/images/projects/s100/480.webp 480w, /images/projects/s100/800.webp 800w, /images/projects/s100/1280.webp 1280w"
+  "srcset": "/images/projects/100-tph-stone-crusher-plant-conveyors-480.webp 480w, /images/projects/100-tph-stone-crusher-plant-conveyors-800.webp 800w, /images/projects/100-tph-stone-crusher-plant-conveyors-1280.webp 1280w"
  },
- "ogImage": "/images/projects/s100/800.webp",
+ "ogImage": "/images/projects/100-tph-stone-crusher-plant-conveyors-800.webp",
  "downloads": [
   {
    "name": "Specification sheet",

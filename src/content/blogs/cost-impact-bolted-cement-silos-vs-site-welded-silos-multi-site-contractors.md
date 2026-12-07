@@ -5,8 +5,8 @@
  "h1": "Cost impact of bolted cement silos vs site-welded silos for multi-site contractors",
  "lead": "A silo is a long-lived asset, but contractors move. The cost of getting it up, taking it down and putting it up again is where bolted and welded designs part ways.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Costs & ROI",
  "keyword": "cement silo",

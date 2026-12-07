@@ -75,7 +75,7 @@ A primary mining station has three linked jobs: absorb shock from truck dumps, r
 2. **Primary size reduction.** A [heavy duty jaw crusher](/jaw-crusher-manufacturer) takes 340 to 600 mm boulders and compresses them between fixed and swing manganese plates down to a nominal 100 to 175 mm discharge suitable for high-speed belting.
 3. **Impact-protected overland conveying.** Crushed rock drops onto a sacrificial feeder belt or rock-box chute before loading an overland [belt conveyor](/belt-conveyor-manufacturer) that carries ore across ridges, haul roads or railway sidings to the main screening plant.
 
-<figure><img src="/images/blog/feed1-800.webp" alt="Vibrating grizzly feeder manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Vibrating grizzly feeder manufactured by SREW Projects to scalp fines ahead of the primary jaw.</figcaption></figure>
+<figure><img src="/images/blog/vibrating-grizzly-feeder-fabrication-800.webp" alt="Vibrating grizzly feeder manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Vibrating grizzly feeder manufactured by SREW Projects to scalp fines ahead of the primary jaw.</figcaption></figure>
 
 ## Choosing between grease-type and European-type jaw crushers
 

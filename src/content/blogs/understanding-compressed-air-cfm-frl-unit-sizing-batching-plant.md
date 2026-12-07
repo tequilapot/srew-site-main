@@ -5,8 +5,8 @@
  "h1": "Understanding Compressed Air CFM and FRL Unit Sizing for Batching Plant Pneumatic Cylinders",
  "lead": "Sluggish aggregate bin gates and sticking cement butterfly valves rarely mean bad pneumatic cylinders. Usually the compressor CFM, receiver volume or FRL unit is starved during peak cycle overlap.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo fabricated by SREW Projects for bulk cement and fly ash handling"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "batching plant",
@@ -93,7 +93,7 @@ A quick engineering approximation for a single stroke of a double-acting cylinde
 
 Add the FAD CFM of all actuators across a 60-second peak batching minute, then multiply by **1.35 to 1.40** to cover hose fitting leaks, silencer backpressure and future wear on piston seals. Always buy a compressor rated by **FAD (Free Air Delivery)** at 7.5 to 8 bar rather than piston displacement, which overstates real output by 20 to 30 percent.
 
-<figure><img src="/images/blog/panel2-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW Projects electrical control panel. Clean solenoid coil switching and timed silo aeration outputs depend on stable plant power and reliable air pressure.</figcaption></figure>
+<figure><img src="/images/blog/electrical-control-panel-front-view-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW Projects electrical control panel. Clean solenoid coil switching and timed silo aeration outputs depend on stable plant power and reliable air pressure.</figcaption></figure>
 
 ## Step 2: Size the air receiver and distribution header
 

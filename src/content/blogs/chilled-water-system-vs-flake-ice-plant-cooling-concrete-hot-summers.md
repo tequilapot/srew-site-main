@@ -5,7 +5,7 @@
  "h1": "Chilled water system vs. flake ice plant for cooling concrete in hot Indian summers",
  "lead": "When ambient temperatures cross 42 C across Telangana, Rajasthan or Gujarat, uncooled concrete sets too fast and cracks under thermal stress. Choosing between chilled water and flake ice depends on how many degrees you need to drop.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Industrial plant control panel board manufactured by SREW Projects"
  },
  "category": "Comparisons",

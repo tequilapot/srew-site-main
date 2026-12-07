@@ -5,8 +5,8 @@
  "h1": "Multi-location rollout: standardizing 60 cu.m/hr RMC plants across 4 highway packages (worked example)",
  "lead": "Running four highway concrete sites with four different equipment layouts creates spares chaos and dispatch delays. This worked example shows how standardizing the plant footprint and material-handling chain keeps multi-package production steady.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects for bulk cement and mineral storage"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "rmc plants",

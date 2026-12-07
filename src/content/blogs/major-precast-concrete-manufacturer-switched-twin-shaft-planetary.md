@@ -5,7 +5,7 @@
  "h1": "Why a precast concrete manufacturer moves to twin-shaft or planetary batching: a worked example",
  "lead": "Precast yards cast dry, zero-slump or high-strength mixes that expose weak mixing and uneven sand feeding immediately. This worked example outlines the engineering reasons precast plants upgrade their batching and material-handling setup.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Control panel board built by SREW Projects for automated plant operations"
  },
  "category": "Case Studies & Worked Examples",

@@ -5,7 +5,7 @@
  "h1": "IS 383 Zone II M-Sand, IS 4926 and CE marking: what each standard means for your plant equipment",
  "lead": "Three standards come up in almost every M-Sand and RMC plant discussion. They govern different things, and mixing them up leads to wrong purchases.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
+  "src": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
   "alt": "VSI crusher tower at an M-Sand plant built by SREW Projects"
  },
  "category": "Engineering Deep-Dives",

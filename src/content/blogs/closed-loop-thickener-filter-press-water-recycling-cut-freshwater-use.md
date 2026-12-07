@@ -5,7 +5,7 @@
  "h1": "Worked example: cutting freshwater makeup by up to 90% with a closed-loop thickener and filter press",
  "lead": "Open settling ponds waste land, lose water to evaporation and demand constant excavator desilting. Adding a high-rate thickener and filter press closes the water loop so only moisture carried out in sand and filter cake needs replacing.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen manufactured by SREW Projects for sand washing and water recovery"
  },
  "category": "Case Studies & Worked Examples",

@@ -5,8 +5,8 @@
  "h1": "Digital plant roadmap: five practical steps to automate an existing manual stone crusher",
  "lead": "You do not need a new plant to get the benefits of automation. You need a sensible order of work. This roadmap gives five steps that build on each other.",
  "hero": {
-  "src": "/images/insights/controls.webp",
-  "alt": "Illustration of a quarry control room"
+  "src": "/images/insights/plant-control-room-illustration.webp",
+  "alt": "Illustration of an operator at plant monitoring screens"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "stone crusher plant",
@@ -95,7 +95,7 @@ These changes can be built into a new panel. The [belt conveyor safety checks](/
 
 A programmable logic controller handles the sequence, the alarms and the feeder. The feeder is where the gain is. A [vibrating grizzly feeder](/grizzly-feeder-manufacturer) controlled from crusher motor current keeps the crusher full without choking it. When current rises toward the limit, the feeder slows. When current falls, it speeds up.
 
-<figure><img src="/images/blog/panel1-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW crusher plant control panel. A PLC panel replaces manual push buttons.</figcaption></figure>
+<figure><img src="/images/blog/crusher-plant-control-panel-board-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW crusher plant control panel. A PLC panel replaces manual push buttons.</figcaption></figure>
 
 Pair it with a variable frequency drive on the feeder for smooth control. The [VFD guide](/blogs/vfd-drives-blowers-crushers-conveyors-lower-power-bills) explains where drives pay.
 

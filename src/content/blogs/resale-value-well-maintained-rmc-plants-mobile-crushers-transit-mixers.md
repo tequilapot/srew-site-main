@@ -89,7 +89,7 @@ A stationary crusher embedded in heavy reinforced concrete pedestals requires cr
 
 SREW's mobile units, illustrated in our [60 TPH mobile crusher project](/project-60-tph-mobile-crusher) and [30 TPH mobile crusher project](/project-30-tph-mobile-crusher), are built around standard replaceable wear liners and heavy-duty chassis frames. New published SREW mobile prices ex-works Hyderabad start at ₹56,00,000 + GST for a 50 TPH wheel-mounted plant, ₹60,00,000 + GST for a 50 to 100 TPH tyre-mounted plant, and ₹65,00,000 + GST for a 100 TPH mobile jaw crusher plant. When a well-maintained machine avoids frame cracking and keeps OEM bearing specs, second-hand buyers gladly pay a strong fraction of replacement cost to skip manufacturing lead times.
 
-<figure><img src="/images/blog/mob2-800.webp" alt="Mobile stone crusher plant by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Wheel-mounted mobile stone crusher plant built by SREW Projects; clean chassis welds and standard bolted modules preserve 5-year resale value.</figcaption></figure>
+<figure><img src="/images/blog/mobile-jaw-crusher-plant-works-shed-800.webp" alt="Mobile stone crusher plant by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Wheel-mounted mobile stone crusher plant built by SREW Projects; clean chassis welds and standard bolted modules preserve 5-year resale value.</figcaption></figure>
 
 ## What preserves RMC plant and silo resale value
 

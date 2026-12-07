@@ -5,7 +5,7 @@
  "h1": "How to Choose Polyurethane vs. Woven Wire Screen Media for Abrasive Basalt and Granite",
  "lead": "Screening hard granite or abrasive basalt punishes wire mesh fast, yet switching blindly to polyurethane can choke screen capacity by 25 percent. Here is how quarry managers choose the right media for each deck.",
  "hero": {
-  "src": "/images/blog/scr3-800.webp",
+  "src": "/images/blog/woven-wire-screen-mesh-800.webp",
   "alt": "Woven wire mesh fitted on a vibrating screen deck by SREW Projects"
  },
  "category": "Buyer Guides",
@@ -88,7 +88,7 @@ Screen media performance comes down to two numbers that move in opposite directi
 
 Because PU panels have thicker bridges between holes, a 16 ft x 4 ft screen fitted with PU has substantially less open screening area than the exact same frame fitted with woven wire. On a heavily loaded [3-deck vibrating screen](/vibrating-screen-3-deck), that gap shows up immediately as 10 mm chips riding into the 20 mm bin.
 
-<figure><img src="/images/blog/scr4-800.webp" alt="Modular press-fit screen panels used by SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Modular press-fit screen panels used by SREW Projects. Modular sections let maintenance crews replace only the worn feed-end panels rather than the entire deck.</figcaption></figure>
+<figure><img src="/images/blog/polyurethane-modular-screen-panel-800.webp" alt="Blue polyurethane modular screen panel for vibrating screen decks" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Modular press-fit screen panels used by SREW Projects. Modular sections let maintenance crews replace only the worn feed-end panels rather than the entire deck.</figcaption></figure>
 
 ## Choosing media deck by deck on a 3-deck vibrating screen
 

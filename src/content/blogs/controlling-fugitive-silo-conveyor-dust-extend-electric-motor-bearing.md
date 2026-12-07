@@ -5,7 +5,7 @@
  "h1": "Controlling Fugitive Silo and Conveyor Dust to Extend Electric Motor and Bearing Lifespan",
  "lead": "Fine silica dust and hydrated cement powder do far more than trigger pollution notices. They pack motor cooling fins until windings cook and creep past bearing seals to grind shafts down in months.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

@@ -5,7 +5,7 @@
  "h1": "How voltage fluctuations and single-phasing damage heavy crusher motors, and relay solutions",
  "lead": "Most motor burn-outs are not caused by the load. They are caused by the supply. Learn to read the warning signs and fit the right protection.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

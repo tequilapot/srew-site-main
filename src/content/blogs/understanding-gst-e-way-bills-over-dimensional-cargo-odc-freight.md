@@ -5,7 +5,7 @@
  "h1": "Understanding GST, E-Way Bills, Over-Dimensional Cargo (ODC) Freight, and Transit Insurance",
  "lead": "An ex-works machine price is only the starting number on your invoice. GST cashflow, multi-trailer e-way bills, ODC highway permits and transit insurance decide whether your equipment arrives safely and on budget.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Costs & ROI",
@@ -87,7 +87,7 @@ Any consignment above the statutory GST threshold requires an electronic e-way b
 - **Multi-vehicle shipments:** A 100 TPH or 200 TPH plant does not fit on one truck. Primary [jaw crushers](/jaw-crusher-manufacturer), screen boxes, hopper plates, belt conveyor trusses and control panels travel across multiple trailers over several days. Ensure the supplier and transporter follow multi-vehicle e-way bill procedures accurately so no trailer is detained at an e-quarry or highway tax checkpost.
 - **ODC validity windows:** Standard e-way bills grant 1 day per 200 km. Over-Dimensional Cargo moves far slower, receiving 1 day per 20 km under ODC rules. Always ensure the e-way bill is marked as ODC where applicable and extended before expiry if weather, traffic restrictions or bridge diversions delay transit.
 
-<figure><img src="/images/blog/delivery2-800.webp" alt="Vibrating screen dispatched from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Vibrating screen loaded for dispatch; multi-truck scheduling and e-way bills keep site unloading on track.</figcaption></figure>
+<figure><img src="/images/blog/vibrating-screen-loading-on-trailer-800.webp" alt="Vibrating screen dispatched from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Vibrating screen loaded for dispatch; multi-truck scheduling and e-way bills keep site unloading on track.</figcaption></figure>
 
 ## 3. Over-Dimensional Cargo (ODC) freight
 

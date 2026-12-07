@@ -5,8 +5,8 @@
  "h1": "The cost of wear parts over 100,000 tonnes: jaw plates, blow bars, VSI tips and screen mesh",
  "lead": "The cheapest part is not the one with the lowest price. It is the one with the lowest cost per tonne. This guide gives you a method to compare, using your own numbers.",
  "hero": {
-  "src": "/images/blog/blowbar-800.webp",
-  "alt": "Impact crusher blow bar, a wear part supplied by SREW Projects"
+  "src": "/images/blog/hsi-crusher-blow-bars-800.webp",
+  "alt": "Blue HSI impact crusher blow bars, wear parts supplied by SREW Projects"
  },
  "category": "Costs & ROI",
  "keyword": "crusher spare parts",
@@ -97,7 +97,7 @@ The life of a part depends more on your rock and your practice than on the part 
 
 When you test two plate brands this way, you may find that the plate costing 20 percent more and lasting 40 percent longer has the lower cost per tonne. Equally, a cheap part that fails early can cost more than any premium option.
 
-<figure><img src="/images/blog/jawplate-800.webp" alt="Manganese steel jaw plates for a stone crusher, SREW Projects" width="500" height="377" loading="lazy" decoding="async" /><figcaption>Manganese steel jaw plates, one of the main wear parts to cost per tonne.</figcaption></figure>
+<figure><img src="/images/blog/manganese-jaw-crusher-jaw-plate-800.webp" alt="Manganese steel jaw plates for a stone crusher, SREW Projects" width="500" height="377" loading="lazy" decoding="async" /><figcaption>Manganese steel jaw plates, one of the main wear parts to cost per tonne.</figcaption></figure>
 
 ## Reading the results part by part
 

@@ -7,8 +7,8 @@
   "category": "Site, Safety & Compliance",
   "keyword": "construction waste management",
   "hero": {
-    "src": "/images/insights/cd-weighbridge.webp",
-    "alt": "Illustration of a site engineer checking a rubble truck at a weighbridge"
+    "src": "/images/insights/cd-debris-weighbridge-illustration.webp",
+    "alt": "Illustration of a tipper of demolition debris on a weighbridge"
   },
   "published": "2026-12-04",
   "tags": [

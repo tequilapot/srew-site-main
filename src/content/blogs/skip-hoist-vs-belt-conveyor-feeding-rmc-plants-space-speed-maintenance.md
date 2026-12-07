@@ -5,7 +5,7 @@
  "h1": "Skip hoist vs. belt conveyor feeding in RMC plants: space, speed, and maintenance guide",
  "lead": "The way stone and sand climb from the weigh bins to the mixer decides your plot length, cycle time and weekly maintenance headaches. Here is how skip hoists and belt conveyors compare.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
+  "src": "/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp",
   "alt": "Inclined belt conveyor structures built by SREW Projects for continuous aggregate feeding"
  },
  "category": "Buyer Guides",

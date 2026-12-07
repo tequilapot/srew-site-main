@@ -5,8 +5,8 @@
  "h1": "Polyurethane screen panels or woven wire mesh: lifespan and cost per tonne compared",
  "lead": "Screen media is a consumable you will buy again and again. Choosing between polyurethane and wire mesh is a question of cost per tonne screened, not price per square metre.",
  "hero": {
-  "src": "/images/blog/scr4-800.webp",
-  "alt": "Modular press-fit screen panels used by SREW Projects"
+  "src": "/images/blog/polyurethane-modular-screen-panel-800.webp",
+  "alt": "Blue polyurethane modular screen panel for vibrating screen decks"
  },
  "category": "Comparisons",
  "keyword": "vibrating screen mesh",

@@ -5,7 +5,7 @@
  "h1": "Upgrading Your Old Stone Crusher: When to Retro-Fit a VSI and Washing Unit vs. Full Replacement",
  "lead": "Many older two-stage stone crushers make flaky aggregate and unsaleable crusher dust. Adding a VSI and washing unit can unlock Zone II M-Sand margins, but only if the existing plant can carry the extra load.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
+  "src": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
   "alt": "VSI crusher tower installed at an M-Sand plant by SREW Projects"
  },
  "category": "Buyer Guides",

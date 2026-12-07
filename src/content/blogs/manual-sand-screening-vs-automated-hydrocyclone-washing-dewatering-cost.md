@@ -5,7 +5,7 @@
  "h1": "Cost comparison: manual sand screening vs automated hydrocyclone washing and dewatering",
  "lead": "Hand-screened sand looks cheap because the machine is simple. The real cost shows up in labour, lost fines and customers who return the load.",
  "hero": {
-  "src": "/images/blog/dws2-800.webp",
+  "src": "/images/blog/dewatering-screen-m-sand-conveyors-800.webp",
   "alt": "Dewatering screen for M-Sand made by SREW Projects in Hyderabad"
  },
  "category": "Costs & ROI",

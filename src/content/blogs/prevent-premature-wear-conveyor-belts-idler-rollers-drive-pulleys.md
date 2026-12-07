@@ -5,7 +5,7 @@
  "h1": "How to prevent premature wear on conveyor belts, idlers and drive pulleys",
  "lead": "Belts rarely fail from age. They fail from misalignment, spillage, and idlers that stopped turning months ago.",
  "hero": {
-  "src": "/images/blog/conv2-800.webp",
+  "src": "/images/blog/conveyor-idler-rollers-stack-800.webp",
   "alt": "Conveyor idler rollers manufactured by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

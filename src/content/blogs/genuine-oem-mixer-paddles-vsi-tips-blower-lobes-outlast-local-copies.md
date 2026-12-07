@@ -5,8 +5,8 @@
  "h1": "Why genuine OEM mixer paddles, VSI tips, and blower lobes outlast local copies 3x",
  "lead": "A local copy looks 30 percent cheaper on the invoice until it wears out in a third of the hours and stops the plant twice as often. Here is why metallurgy and tolerances decide real wear cost.",
  "hero": {
-  "src": "/images/blog/blowbar-800.webp",
-  "alt": "High-chrome wear component and impact tip from SREW Projects compared for metallurgy and wear life"
+  "src": "/images/blog/hsi-crusher-blow-bars-800.webp",
+  "alt": "Blue HSI impact crusher blow bars, wear parts supplied by SREW Projects"
  },
  "category": "Comparisons",
  "keyword": "roots blower",

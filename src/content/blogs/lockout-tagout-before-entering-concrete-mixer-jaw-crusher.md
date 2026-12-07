@@ -5,7 +5,7 @@
  "h1": "Lockout and tagout before entering a concrete mixer or jaw crusher",
  "lead": "A machine that someone thinks is off has killed more workers than machines that were obviously running. Lockout and tagout is how you stop guessing.",
  "hero": {
-  "src": "/images/blog/jaw1-800.webp",
+  "src": "/images/blog/jaw-crusher-installation-crane-800.webp",
   "alt": "Jaw crusher installation by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

@@ -5,7 +5,7 @@
  "h1": "Shipping heavy batching plants, bolted silos, and rotary dryers across India: logistics guide",
  "lead": "Fabricating a plant on time only gets you halfway there. Moving 20-metre rotary dryer drums, oversized silo shells, and multi-tonne crusher skids safely across state highways requires disciplined dispatch planning.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "Heavy crusher and processing plant equipment loaded onto a trailer for delivery from SREW Projects Hyderabad"
  },
  "category": "Regional Guides",

@@ -5,7 +5,7 @@
  "h1": "How to assess energy efficiency (kWh per ton) across crushing, washing and drying lines",
  "lead": "Two plants with the same rated tonnage can have very different power bills. Here is how to compare them with numbers you can verify, not brochure claims.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Buyer Guides",

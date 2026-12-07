@@ -5,7 +5,7 @@
  "h1": "How foundation settlement causes load cell weighing errors and conveyor misalignment",
  "lead": "When a belt starts to wander or a weigh hopper drifts, people blame the belt or the load cell. The cause is often the ground under them.",
  "hero": {
-  "src": "/images/blog/conv4-800.webp",
+  "src": "/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp",
   "alt": "Conveyor tower at a stone crusher plant by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

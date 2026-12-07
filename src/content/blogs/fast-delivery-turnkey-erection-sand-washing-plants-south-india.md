@@ -5,7 +5,7 @@
  "h1": "Fast delivery and turnkey erection of sand washing plants across South India: how to plan it",
  "lead": "Fast delivery is not only about how quickly a plant is fabricated. It is about how ready your site is when the trucks arrive.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Regional Guides",

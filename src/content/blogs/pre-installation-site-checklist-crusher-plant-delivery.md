@@ -5,7 +5,7 @@
  "h1": "Pre-installation site checklist: preparing land, roads and utilities before plant delivery",
  "lead": "Trucks carrying a crusher plant should never arrive at a site that is not ready for them. This checklist covers the work that has to be finished before dispatch.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
+  "src": "/images/blog/surge-hopper-crane-erection-800.webp",
   "alt": "Crane erection of a surge hopper at an SREW Projects site"
  },
  "category": "Site, Safety & Compliance",

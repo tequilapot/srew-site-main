@@ -5,7 +5,7 @@
  "h1": "Dried silica sand and screw conveyors in dry-mix mortar and tile adhesive plants",
  "lead": "Dry-mix mortar and tile adhesive only work if the sand is truly dry and accurately dosed. Here is how the sand side of these plants is set up.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",

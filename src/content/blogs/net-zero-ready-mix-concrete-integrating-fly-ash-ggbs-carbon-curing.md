@@ -5,7 +5,7 @@
  "h1": "Net-Zero Ready Mix Concrete: Integrating Fly Ash, GGBS, and Carbon-Curing Tech in Batching Plants",
  "lead": "Green building ratings and metro infrastructure tenders are pushing Indian RMC producers to slash OPC clinker ratios. Delivering low-carbon concrete reliably requires serious upgrades on the silo, screw, and aggregate handling side.",
  "hero": {
-  "src": "/images/insights/binder.webp",
+  "src": "/images/insights/cement-binder-materials-illustration.webp",
   "alt": "Illustration of cementitious materials beside a mixer truck"
  },
  "category": "Future Tech & Sustainability",

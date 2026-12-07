@@ -5,8 +5,8 @@
  "h1": "Gearbox and drive types in bucket wheel sand washers and log washers",
  "lead": "A sand washer turns slowly under heavy load, and that duty is hard on gearboxes. The drive type you choose decides how often you open it up.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine by SREW Projects"
+  "src": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+  "alt": "Render of an SREW bucket wheel sand washing machine"
  },
  "category": "Buyer Guides",
  "keyword": "sand washing machine",

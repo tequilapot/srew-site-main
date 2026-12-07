@@ -5,7 +5,7 @@
  "h1": "How water filtration media manufacturers grade and dry quartz sand with trommels and dryers",
  "lead": "Rapid sand filters, industrial RO pre-treatment vessels and sewage tertiary filters reject quartz sand that contains dust, moisture or oversize grains. Turning raw silica sand into certified filter media takes disciplined washing, rotary drying and tight fraction screening.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",
@@ -91,7 +91,7 @@ A commercial quartz filter media plant follows five linked stages from raw feed 
 | Dry multi-deck screen | Splits narrow effective-size media grades | Mesh tension, blinding check and hourly sieve test |
 | Silo storage and bagging | Prevents moisture pick-up and cross-contamination | Sealed silo vents and dedicated grade chutes |
 
-<figure><img src="/images/blog/dryer2-800.webp" alt="Rotary drum sand dryer shell under fabrication at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Rotary drum sand dryer shell under fabrication at the SREW Projects works.</figcaption></figure>
+<figure><img src="/images/blog/rotary-dryer-shell-fabrication-800.webp" alt="Rotary drum sand dryer shell under fabrication at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Rotary drum sand dryer shell under fabrication at the SREW Projects works.</figcaption></figure>
 
 ## Matching rotary drum dryer design to quartz sand
 

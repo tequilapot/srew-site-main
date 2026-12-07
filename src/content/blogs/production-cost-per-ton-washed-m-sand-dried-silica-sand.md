@@ -5,8 +5,8 @@
  "h1": "Calculating production cost per ton of washed M-Sand and dried silica sand",
  "lead": "Quoted sand prices tell you what the market pays. Your cost per ton tells you whether the plant makes money. Here is how to build that number from the ground up.",
  "hero": {
-  "src": "/images/blog/wash1-800.webp",
-  "alt": "Sand washing machine built by SREW Projects"
+  "src": "/images/blog/bucket-wheel-sand-washer-works-800.webp",
+  "alt": "Bucket wheel sand washer at the SREW Projects works"
  },
  "category": "Costs & ROI",
  "keyword": "silica sand cost",
@@ -97,7 +97,7 @@ Washing needs make-up water to replace what leaves with the sand and sludge. Inc
 
 Drying silica sand removes water, so fuel use depends on the moisture going in and the moisture you need out. Better dewatering before the dryer reduces fuel, so a good dewatering screen often pays back through the fuel bill. See [the VFD sand dryer guide](/blogs/vfd-rotary-sand-dryer-drum-speed-blower-airflow).
 
-<figure><img src="/images/blog/dryer1-800.webp" alt="Rotary drum sand dryer manufactured by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>A rotary drum sand dryer made by SREW Projects, the main fuel user in the dried silica sand line</figcaption></figure>
+<figure><img src="/images/blog/rotary-sand-dryer-drum-800.webp" alt="Rotary drum sand dryer manufactured by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>A rotary drum sand dryer made by SREW Projects, the main fuel user in the dried silica sand line</figcaption></figure>
 
 ## Block 5: labour, wear parts and maintenance
 

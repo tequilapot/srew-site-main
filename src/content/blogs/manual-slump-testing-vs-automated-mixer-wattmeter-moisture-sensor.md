@@ -5,7 +5,7 @@
  "h1": "Manual slump testing vs. automated mixer wattmeter and moisture sensor slump control",
  "lead": "Waiting for a manual slump cone check after the truck is loaded catches errors too late. Microwave moisture sensors and mixer wattmeters aim to catch water swings before concrete ever leaves the mixer.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel for automated processing plants built by SREW Projects"
  },
  "category": "Comparisons",

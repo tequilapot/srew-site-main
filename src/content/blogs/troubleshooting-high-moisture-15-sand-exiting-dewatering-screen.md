@@ -5,7 +5,7 @@
  "h1": "Troubleshooting high moisture (>15%) in sand exiting the dewatering screen",
  "lead": "A healthy dewatering screen drops washed sand moisture to 12-15% so trucks can load right away. When puddles form under the stockpile, one of five mechanical or slurry issues is trapping water in the bed.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen manufactured by SREW Projects for M-Sand and washed sand plants"
  },
  "category": "Maintenance & Wear Parts",

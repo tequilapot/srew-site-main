@@ -5,7 +5,7 @@
  "h1": "Rotary and fluidized bed sand dryers in wall putty and construction chemical plants",
  "lead": "Wall putty, tile adhesive and waterproofing powders all depend on dry sand and fillers. A little moisture ruins a whole batch.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",
