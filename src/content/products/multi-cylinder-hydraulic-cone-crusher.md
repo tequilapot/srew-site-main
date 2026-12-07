@@ -1,7 +1,7 @@
 ---
 {
  "title": "Multi-Cylinder Hydraulic Cone Crusher | SREW Projects",
- "description": "High performance multi-cylinder hydraulic cone crusher for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
+ "description": "Multi-cylinder hydraulic cone crushers, 50 to 150 TPH, ₹48.55 lakh + GST, for secondary and tertiary crushing. Built by SREW Projects in Hyderabad.",
  "h1": "Multi-Cylinder Hydraulic Cone Crusher",
  "lead": "High performance multi-cylinder hydraulic cone crusher for commercial aggregate and mining industries.",
  "hero": {

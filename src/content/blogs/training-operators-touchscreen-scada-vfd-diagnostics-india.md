@@ -1,7 +1,7 @@
 ---
 {
- "title": "Training Plant Operators on Touchscreen SCADA and VFD Diagnostics",
- "description": "How to train crusher plant operators on touchscreen SCADA and VFD diagnostics: skills to teach, alarm handling, fault codes, safe practice, simulations and a 30 day plan.",
+ "title": "Training Plant Operators on Touchscreen SCADA & VFD Diagnostics",
+ "description": "How to train crusher plant operators on touchscreen SCADA and VFD diagnostics: skills to teach, alarm handling, fault codes, safe practice.",
  "h1": "Upskilling operators on touchscreen SCADA and VFD diagnostics at crushing plants",
  "lead": "A screen full of alarms is only useful to someone who knows which one matters. Training turns a display into a tool.",
  "hero": {

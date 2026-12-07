@@ -1,7 +1,7 @@
 ---
 {
  "title": "Vibrating Screen vs Rotary Trommel for Wet, Sticky Material",
- "description": "Compare vibrating screens and rotary trommels for wet, sticky and scalping duties: how each works, where each wins, blinding, capacity, wear and a decision table.",
+ "description": "Compare vibrating screens and rotary trommels for wet, sticky and scalping duties: how each works, where each wins, blinding, capacity.",
  "h1": "Vibrating screen or rotary trommel for wet, sticky and scalping duties",
  "lead": "Wet clay and sticky overburden blind a screen deck within minutes. Sometimes the answer is a better vibrating screen, and sometimes it is a trommel.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Concurrent vs Counter-Current Airflow in a Rotary Sand Dryer",
- "description": "How concurrent and counter-current airflow differ in a rotary drum sand dryer: temperature profile, efficiency, dust carryover, final moisture and which suits your sand.",
+ "description": "How concurrent and counter-current airflow differ in a rotary drum sand dryer: temperature profile, efficiency, dust carryover.",
  "h1": "How concurrent and counter-current airflow work inside a rotary drum sand dryer",
  "lead": "Hot gas can enter at the same end as the wet sand or at the opposite end. That single choice changes efficiency, dust and how dry the sand gets.",
  "hero": {

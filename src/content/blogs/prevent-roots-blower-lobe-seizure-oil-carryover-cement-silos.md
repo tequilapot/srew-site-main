@@ -1,7 +1,7 @@
 ---
 {
  "title": "Prevent Roots Blower Lobe Seizure & Silo Oil Carryover",
- "description": "Stop roots blower lobe seizure and oil contamination in cement silos: check intake filters, silo top dust collectors, PRVs, check valves and roots blower oil levels.",
+ "description": "Stop roots blower lobe seizure and oil contamination in cement silos: check intake filters, silo top dust collectors, PRVs.",
  "h1": "How to prevent roots blower lobe seizure and oil carryover into cement silos",
  "lead": "A seized roots blower halts bulker unloading, while oil mist carried into a cement silo silently ruins mortar strength and blinds filter bags. Both failures trace back to four simple checks.",
  "hero": {

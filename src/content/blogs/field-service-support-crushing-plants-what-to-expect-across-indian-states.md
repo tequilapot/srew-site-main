@@ -1,7 +1,7 @@
 ---
 {
  "title": "Field Service Support for Crushing Plants: What to Expect",
- "description": "What good field service looks like for crushing and washing plants across India: response times, spares, remote diagnostics, visits, training and how to write service terms.",
+ "description": "What good field service looks like for crushing and washing plants across India: response times, spares, remote diagnostics, visits.",
  "h1": "What to expect from field service support on a crushing plant across Indian states",
  "lead": "A plant that is two states away from its maker still needs to run. Service terms decide how quickly that happens.",
  "hero": {

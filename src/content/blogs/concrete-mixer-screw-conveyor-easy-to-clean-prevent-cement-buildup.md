@@ -1,7 +1,7 @@
 ---
 {
  "title": "Concrete Mixer and Screw Conveyor Design for Easy Cleaning",
- "description": "Design features that stop cement build-up in concrete mixers and screw conveyors: access doors, liners, flights, drain points and a cleaning routine to check before buying.",
+ "description": "Design features that stop cement build-up in concrete mixers and screw conveyors: access doors, liners, flights.",
  "h1": "What makes a concrete mixer and screw conveyor easy to clean and free of cement build-up",
  "lead": "Hardened cement costs more than any wear part. These are the design features to check before you buy, and the cleaning habits that make them work.",
  "hero": {

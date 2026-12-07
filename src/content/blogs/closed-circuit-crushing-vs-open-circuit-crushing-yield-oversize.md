@@ -1,7 +1,7 @@
 ---
 {
  "title": "Closed-Circuit vs Open-Circuit Crushing: Yield & Oversize",
- "description": "Compare closed-circuit and open-circuit stone crushing flowsheets: return conveyors, oversize control, circulating load, aggregate gradation and plant throughput.",
+ "description": "Compare closed-circuit and open-circuit stone crushing flowsheets: return conveyors, oversize control, circulating load.",
  "h1": "Closed-circuit crushing vs. open-circuit crushing: yield and oversize control compared",
  "lead": "Letting oversize stone drop straight into a stockpile looks simpler on a plant layout, until concrete buyers reject your 20 mm aggregate for flaky tails. Closed-circuit crushing fixes gradation at the cost of return conveyors and circulating load.",
  "hero": {

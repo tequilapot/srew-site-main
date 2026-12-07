@@ -1,7 +1,7 @@
 ---
 {
- "title": "Plant Layout and Foundation Drawings: What to Ask Before You Buy",
- "description": "What a serious plant buyer should get from a supplier before ordering: 2D layout, 3D model, foundation load drawings, motor list and a checklist to review them.",
+ "title": "Plant Layout & Foundation Drawings: What to Ask Before You Buy",
+ "description": "What a serious plant buyer should get from a supplier before ordering: 2D layout, 3D model, foundation load drawings.",
  "h1": "2D and 3D plant layout and civil foundation drawings: what to ask for before you buy",
  "lead": "A good layout drawing prevents more mistakes than any other document. Ask for it before you pay the advance, not after.",
  "hero": {

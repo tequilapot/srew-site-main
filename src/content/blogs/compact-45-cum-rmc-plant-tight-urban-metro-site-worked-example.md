@@ -1,7 +1,7 @@
 ---
 {
  "title": "Compact 45 m³/hr RMC Plant on a Tight Urban Metro Site: Worked Example",
- "description": "A worked example of planning a compact 45 m³/hr RMC plant on a cramped urban metro site: footprint, silos, aggregate storage, logistics, noise and dust control.",
+ "description": "A worked example of planning a compact 45 m³/hr RMC plant on a cramped urban metro site: footprint, silos, aggregate storage, logistics.",
  "h1": "Worked example: how a compact 45 cu.m/hr RMC plant can solve a tight urban metro site",
  "lead": "Metro and flyover projects in Indian cities often have room for a batching plant only in a narrow strip of land. This worked example shows how a compact plant can fit.",
  "hero": {

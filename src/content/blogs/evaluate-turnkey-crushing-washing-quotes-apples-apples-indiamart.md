@@ -1,7 +1,7 @@
 ---
 {
- "title": "How to Compare Turnkey Crushing and Washing Quotes Apples-to-Apples",
- "description": "A buyer's checklist to compare IndiaMART turnkey crushing and sand washing quotes fairly: actual TPH, motor kW, steel weight, wear parts, exclusions and erection scope.",
+ "title": "How to Compare Turnkey Crushing & Washing Quotes Apples-to-Apples",
+ "description": "A buyer's checklist to compare IndiaMART turnkey crushing and sand washing quotes fairly: actual TPH, motor kW, steel weight, wear parts.",
  "h1": "How to evaluate turnkey crushing and washing quotes apples-to-apples on IndiaMART",
  "lead": "Searching for a turnkey crushing and sand washing plant on IndiaMART returns five quotes in an afternoon, often with wide price gaps for the same stated TPH. Here is how to strip away marketing labels and compare engineering reality.",
  "hero": {

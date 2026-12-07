@@ -1,7 +1,7 @@
 ---
 {
- "title": "Worked Example: Standard Screw Conveyors and Blowers on a Peak Pour",
- "description": "An illustrative worked example of how standard screw conveyor and roots blower parts let an RMC plant recover from a breakdown in hours during a peak pour weekend.",
+ "title": "Worked Example: Standard Screw Conveyors & Blowers on a Peak Pour",
+ "description": "An illustrative worked example of how standard screw conveyor and roots blower parts let an RMC plant recover from a breakdown in hours during a peak pour.",
  "h1": "Worked example: how standardised screw conveyors and roots blowers saved a plant on a peak pour weekend",
  "lead": "Peak pour weekends test every part of a plant. This worked example shows how standardised conveyors and blowers turn a breakdown into a short delay instead of a lost pour.",
  "hero": {

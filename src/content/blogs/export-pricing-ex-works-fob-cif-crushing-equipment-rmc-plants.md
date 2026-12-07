@@ -1,7 +1,7 @@
 ---
 {
  "title": "Ex-Works vs FOB vs CIF: Export Pricing for Plant Buyers",
- "description": "Plain-language guide to ex-works, FOB and CIF pricing for crushers, sand plants and silos: what each term covers, who pays for what, and a checklist for importers.",
+ "description": "Plain-language guide to ex-works, FOB and CIF pricing for crushers, sand plants and silos: what each term covers, who pays for what.",
  "h1": "Export pricing explained: ex-works vs FOB vs CIF for crushing equipment and RMC plants",
  "lead": "The same machine can be quoted at three prices without any change to the steel. The difference is who pays for loading, freight and insurance, and who carries the risk on the way.",
  "hero": {

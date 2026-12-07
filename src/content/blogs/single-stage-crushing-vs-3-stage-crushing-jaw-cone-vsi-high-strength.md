@@ -1,7 +1,7 @@
 ---
 {
  "title": "Single-Stage vs 3-Stage Crushing (Jaw+Cone+VSI) for Concrete",
- "description": "Compare single-stage jaw crushing against 3-stage jaw, cone and VSI crushing for M40 to M80 high-strength concrete: flakiness index, M-Sand shape and cement demand.",
+ "description": "Compare single-stage jaw crushing against 3-stage jaw, cone and VSI crushing for M40 to M80 high-strength concrete: flakiness index.",
  "h1": "Single-stage crushing vs. 3-stage crushing (jaw, cone and VSI) for high-strength concrete",
  "lead": "Crushing granite or basalt in one pass through a jaw crusher makes cheap stone, not high-strength concrete aggregate. Understanding why M40+ mixes demand 3-stage jaw, cone and VSI crushing saves cement and prevents pump blockages.",
  "hero": {

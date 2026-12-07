@@ -1,6 +1,6 @@
 ---
 {
- "title": "Voltage Fluctuations and Single-Phasing: Protect Crusher Motors",
+ "title": "Voltage Fluctuations & Single-Phasing: Protect Crusher Motors",
  "description": "How low voltage, imbalance and a lost phase overheat and burn out heavy crusher motors, and the relays, starters and checks that protect them.",
  "h1": "How voltage fluctuations and single-phasing damage heavy crusher motors, and relay solutions",
  "lead": "Most motor burn-outs are not caused by the load. They are caused by the supply. Learn to read the warning signs and fit the right protection.",

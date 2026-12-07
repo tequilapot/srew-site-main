@@ -1,7 +1,7 @@
 ---
 {
  "title": "Grizzly Vibrating Feeder vs Apron Feeder for ROM Boulders",
- "description": "Compare a vibrating grizzly feeder and an apron feeder for run-of-mine quarry rock: boulder size, wear, scalping, maintenance and which suits your primary crusher.",
+ "description": "Compare a vibrating grizzly feeder and an apron feeder for run-of-mine quarry rock: boulder size, wear, scalping.",
  "h1": "Grizzly vibrating feeder vs apron feeder for large run-of-mine quarry boulders",
  "lead": "The feeder under your hopper decides how smoothly the primary crusher runs. For big boulders and mixed fines, the two main choices behave very differently.",
  "hero": {

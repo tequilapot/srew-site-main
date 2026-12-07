@@ -1,7 +1,7 @@
 ---
 {
- "title": "Monsoon Maintenance: Prevent Cement Caking in Silos and Screws",
- "description": "Monsoon maintenance for cement silos and screw conveyors: sealing, breathers and filters, dry air, aeration, housekeeping, restart steps and a weekly checklist.",
+ "title": "Monsoon Maintenance: Prevent Cement Caking in Silos & Screws",
+ "description": "Monsoon maintenance for cement silos and screw conveyors: sealing, breathers and filters, dry air, aeration, housekeeping.",
  "h1": "Monsoon maintenance guide: preventing cement caking in silos and screw conveyors",
  "lead": "Cement turns to rock when it meets moisture. The monsoon tests every seal, vent and cover on a silo and its conveyors.",
  "hero": {

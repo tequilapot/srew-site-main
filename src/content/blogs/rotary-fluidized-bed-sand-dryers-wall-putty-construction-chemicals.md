@@ -1,7 +1,7 @@
 ---
 {
  "title": "Rotary vs Fluidized Bed Sand Dryers in Putty & Chemical Plants",
- "description": "How wall putty and construction chemical plants dry sand and fillers with rotary and fluidized bed dryers, what moisture they need, and how to size dust control and storage.",
+ "description": "How wall putty and construction chemical plants dry sand and fillers with rotary and fluidized bed dryers, what moisture they need.",
  "h1": "Rotary and fluidized bed sand dryers in wall putty and construction chemical plants",
  "lead": "Wall putty, tile adhesive and waterproofing powders all depend on dry sand and fillers. A little moisture ruins a whole batch.",
  "hero": {

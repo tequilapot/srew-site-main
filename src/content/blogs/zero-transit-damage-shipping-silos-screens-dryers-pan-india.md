@@ -1,7 +1,7 @@
 ---
 {
  "title": "Shipping Silos, Screens and Dryers Pan-India Without Damage",
- "description": "A packing, loading, lashing and receiving checklist for sending silos, vibrating screens and sand dryers across India, with claim steps and inspection photos to take.",
+ "description": "A packing, loading, lashing and receiving checklist for sending silos, vibrating screens and sand dryers across India.",
  "h1": "How to ensure zero transit damage when shipping silos, screens and dryers pan-India",
  "lead": "A plant that arrives bent or scratched starts its life with a dispute. Most damage is preventable if the loading, lashing and receiving steps are written down and followed.",
  "hero": {

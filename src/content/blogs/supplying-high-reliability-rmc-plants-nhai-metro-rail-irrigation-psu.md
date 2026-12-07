@@ -1,7 +1,7 @@
 ---
 {
  "title": "High-Reliability RMC & Aggregate Setups for NHAI, Metro & PSU Work",
- "description": "What NHAI highway, metro rail, irrigation and PSU contractors require for uninterrupted RMC and aggregate supply, from cubical VSI M-Sand to silos and automation.",
+ "description": "What NHAI highway, metro rail, irrigation and PSU contractors require for uninterrupted RMC and aggregate supply.",
  "h1": "Supplying high-reliability RMC plants to NHAI, metro rail, irrigation, and PSU contractors",
  "lead": "Highway pavers, metro viaducts and dam pours impose harsh penalties for cold joints or failed cube tests. Contractor concrete plants stay reliable only when the aggregate, M-Sand and silo chain behind them is built for continuous duty.",
  "hero": {

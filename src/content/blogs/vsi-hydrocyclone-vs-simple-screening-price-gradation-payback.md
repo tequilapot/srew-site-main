@@ -1,7 +1,7 @@
 ---
 {
  "title": "VSI Plus Hydrocyclone vs Simple Screening: When It Pays Off",
- "description": "Compare simple screening with a VSI and hydrocyclone circuit for M-Sand: gradation control, fines recovery, capital cost, running cost and a payback checklist.",
+ "description": "Compare simple screening with a VSI and hydrocyclone circuit for M-Sand: gradation control, fines recovery, capital cost.",
  "h1": "Price vs gradation precision: when a VSI plus hydrocyclone setup pays off over simple screening",
  "lead": "Simple screening is cheaper to build. A VSI with a hydrocyclone gives a better product. The question is whether the better product earns back the difference.",
  "hero": {

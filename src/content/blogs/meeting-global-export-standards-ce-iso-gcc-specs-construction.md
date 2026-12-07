@@ -1,6 +1,6 @@
 ---
 {
- "title": "Export Standards for Crushing Equipment: CE, ISO and GCC Specs",
+ "title": "Export Standards for Crushing Equipment: CE, ISO & GCC Specs",
  "description": "What Indian aggregate and crushing plant buyers and exporters need to know about CE marking, ISO 9001 quality systems and GCC specifications for machinery.",
  "h1": "Meeting Global Export Standards: CE, ISO, and GCC Specs for Indian Construction Equipment",
  "lead": "Export orders and multinational EPC tenders check compliance dossiers before they check price. Understanding CE, ISO and GCC rules saves months of customs and site delays.",

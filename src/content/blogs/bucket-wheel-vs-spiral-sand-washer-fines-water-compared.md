@@ -1,7 +1,7 @@
 ---
 {
  "title": "Bucket Wheel vs Spiral Sand Washer: Fines and Water Compared",
- "description": "Bucket wheel and spiral screw sand washers compared on fines retention, silt removal, water use, capacity, footprint and cost, with SREW published prices and selection tips.",
+ "description": "Bucket wheel and spiral screw sand washers compared on fines retention, silt removal, water use, capacity, footprint and cost.",
  "h1": "Bucket wheel vs spiral screw sand washer: fines retention and water use compared",
  "lead": "Two machines wash sand in very different ways. The better one for you depends on how much fine sand you want to keep, and how much water you have.",
  "hero": {

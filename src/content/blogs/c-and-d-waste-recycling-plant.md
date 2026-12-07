@@ -1,7 +1,7 @@
 ---
 {
  "title": "C&D Waste Recycling Plant: Process, Machines & Rules | SREW Projects",
- "description": "How a construction and demolition (C&D) waste recycling plant works: sorting, magnetic separation, crushing, screening and sand production, plus the rules that apply in India.",
+ "description": "How a construction and demolition (C&D) waste recycling plant works: sorting, magnetic separation, crushing, screening and sand production.",
  "h1": "C&D waste recycling plant: process, machines and rules in India",
  "lead": "Construction and demolition debris can be turned into recycled aggregate and sand. Here is how a recycling plant does it, and what the rules expect.",
  "category": "Technical Guides",

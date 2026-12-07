@@ -1,7 +1,7 @@
 ---
 {
  "title": "Apron Feeders, Jaw Crushers and Overland Conveyors in Mining",
- "description": "How mines match heavy-duty apron or grizzly feeders, primary jaw crushers and overland belt conveyors to handle run-of-mine boulders without blockages or surges.",
+ "description": "How mines match heavy-duty apron or grizzly feeders, primary jaw crushers and overland belt conveyors to handle run-of-mine boulders without blockages or.",
  "h1": "How mining operations use heavy-duty apron feeders, jaw crushers, and overland conveyors",
  "lead": "Run-of-mine blasting yields jagged boulders, wet clay overburden and 35-tonne dumper surges. A primary crushing station only hits shift targets when the feeder, heavy-duty jaw crusher and overland belt conveyor are sized as one continuous train.",
  "hero": {

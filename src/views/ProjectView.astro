@@ -26,7 +26,7 @@ const ld = {
   description: d.description,
   image: d.hero ? abs(d.hero.src) : undefined,
   creator: { '@id': SITE.url + '/#organization' },
-  about: used.map((p) => ({ '@type': 'Product', name: p.data.name, url: abs(`/${p.id}`) })),
+  about: used.map((p) => ({ '@id': abs(`/${p.id}`) + '#product', name: p.data.name, url: abs(`/${p.id}`) })),
 };
 ---
 <Base title={d.title} description={d.description} ogImage={d.ogImage || d.hero?.src} crumbs={crumbs} jsonld={[ld]}>

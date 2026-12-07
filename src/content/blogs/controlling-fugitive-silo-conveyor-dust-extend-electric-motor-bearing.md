@@ -1,7 +1,7 @@
 ---
 {
  "title": "Controlling Silo & Conveyor Dust to Extend Motor & Bearing Life",
- "description": "How fugitive cement silo and conveyor transfer dust destroys electric motors and pillow-block bearings, and practical dust sealing, bag-filter, and chute fixes.",
+ "description": "How fugitive cement silo and conveyor transfer dust destroys electric motors and pillow-block bearings, and practical dust sealing, bag-filter.",
  "h1": "Controlling Fugitive Silo and Conveyor Dust to Extend Electric Motor and Bearing Lifespan",
  "lead": "Fine silica dust and hydrated cement powder do far more than trigger pollution notices. They pack motor cooling fins until windings cook and creep past bearing seals to grind shafts down in months.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Remote PLC Diagnostics for Batching Sensor Calibration: Example",
- "description": "An illustrative worked example of diagnosing load cell and gate sensor drift over remote PLC access in minutes, plus IS 4925 calibration checks and site safeguards.",
+ "description": "An illustrative worked example of diagnosing load cell and gate sensor drift over remote PLC access in minutes.",
  "h1": "Worked example: resolving a batching sensor calibration drift via remote PLC diagnostics",
  "lead": "A sudden weight error on a batching hopper can halt transit mixers for an entire day while waiting for a service technician to travel. Remote PLC diagnostics cut fault isolation down to minutes when the underlying issue is configuration or signal drift.",
  "hero": {

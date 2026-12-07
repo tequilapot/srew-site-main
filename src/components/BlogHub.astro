@@ -11,14 +11,14 @@ const { all, items, page, base, name, cats } = Astro.props;
 const total = pages(all.length);
 const href = (n: number) => (n === 1 ? base : `${base}/page/${n}`);
 const title = name
-  ? `${name}${page > 1 ? ` (page ${page})` : ''}: Crushing, Sand & Plant Guides | SREW Projects`
+  ? `${name}${page > 1 ? ` (page ${page})` : ''}: Plant Guides | SREW Projects`
   : `Crusher, M-Sand & Plant Guides${page > 1 ? ` (page ${page})` : ''} | SREW Projects`;
-const description = name
+const description = (page > 1 ? `Page ${page} of ${total}. `: '') + (name
   ? `${name} from the SREW Projects engineering team, Hyderabad: ${all.length} practical articles on crushing, screening, sand washing, drying and plant setup in India.`
-  : `${all.length} engineering guides from SREW Projects: crusher plant costs, M-Sand, sand washing and drying, comparisons, maintenance, compliance and regional buying guides for India.`;
+  : `${all.length} engineering guides from SREW Projects: crusher plant costs, M-Sand, sand washing and drying, comparisons, maintenance, compliance and regional buying guides for India.`);
 const crumbs = name ? [{ name: 'Insights', href: '/blogs' }, { name, href: base }] : [{ name: 'Insights', href: '/blogs' }];
 if (page > 1) crumbs.push({ name: `Page ${page}` } as any);
-const ld = { '@type': 'CollectionPage', '@id': `${SITE.url}${href(page)}#collection`, name: name || 'SREW Projects insights', isPartOf: { '@id': `${SITE.url}/#website` }, hasPart: items.map((b) => ({ '@type': 'Article', headline: b.data.h1, url: `${SITE.url}/blogs/${b.id}` })) };
+const ld = { '@type': 'CollectionPage', '@id': `${SITE.url}${href(page)}#collection`, name: name || 'SREW Projects insights', isPartOf: { '@id': `${SITE.url}/#website` }, hasPart: items.map((b) => ({ '@id': `${SITE.url}/blogs/${b.id}#article`, headline: b.data.h1, url: `${SITE.url}/blogs/${b.id}` })) };
 const win = [...new Set([1, page - 2, page - 1, page, page + 1, page + 2, total])].filter((n) => n >= 1 && n <= total).sort((a, b) => a - b);
 ---
 <Base title={title} description={description} crumbs={crumbs} jsonld={[ld]}>

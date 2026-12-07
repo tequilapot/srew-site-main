@@ -1,7 +1,7 @@
 ---
 {
  "title": "48 C Summer Heat in Concrete Batching: Worked Example",
- "description": "A worked example of managing 48 degree C summer ambient heat in concrete batching with chilled water, shaded aggregate bins, silo ventilation and reliable conveyors.",
+ "description": "A worked example of managing 48 degree C summer ambient heat in concrete batching with chilled water, shaded aggregate bins.",
  "h1": "Managing 48 degree C summer ambient heat in continuous concrete batching: a worked example",
  "lead": "When summer daytime temperatures climb toward 48 degree C in central and northern India, sun-baked aggregates and hot silo cement push concrete past placement temperature limits. This worked example lays out how plants protect mix temperature and equipment uptime.",
  "hero": {

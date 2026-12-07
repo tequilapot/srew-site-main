@@ -1,7 +1,7 @@
 ---
 {
- "title": "Dewatering Screen | SREW Projects",
- "description": "Explore SREW dewatering screens for washed-sand applications. Share feed conditions, target moisture and project details to receive a suitable configuration and quotation.",
+ "title": "Dewatering Screen, from ₹3.75 Lakh | SREW Projects",
+ "description": "Dewatering screens for washed sand and M-Sand, 30 to 200 TPH, from ₹3.75 lakh + GST. Share feed and target moisture for a configuration and quote.",
  "h1": "Dewatering Screen for Sand and M-Sand Washing Plants",
  "lead": "A dewatering screen removes free water from washed sand, cutting moisture to roughly 12-15% so sand can be stockpiled and dispatched immediately. SREW Projects dewatering screens use twin vibrating motors, a linear motion and polyurethane decks, and pair with our sand washers and slurry pumps.",
  "hero": {
@@ -87,8 +87,8 @@
 <tr><td>DWS-1842</td><td>150-200 TPH</td><td>1.8 x 4.2 m, 2 x 7.5 kW</td><td>₹7,00,000 + GST (₹8,26,000 incl. 18% GST)</td></tr></tbody></table>
 <p>Prices + GST, ex-works Hyderabad.</p>
 <h2>Dewatering Screen gallery</h2>
-<div class="fig-grid"><figure><img alt="Dewatering Screen by SREW Projects Hyderabad, slurry pump assembly sand washing side" decoding="async" loading="lazy" src="/images/seo/slurry-pump-assembly-sand-washing-side.webp"/><figcaption>Dewatering Screen by SREW Projects Hyderabad, slurry pump assembly sand washing side</figcaption></figure>
-<figure><img alt="Dewatering Screen by SREW Projects Hyderabad, 150 tph stone crushing screening washing plant" decoding="async" loading="lazy" src="/images/seo/150-tph-stone-crushing-screening-washing-plant.webp"/><figcaption>Dewatering Screen by SREW Projects Hyderabad, 150 tph stone crushing screening washing plant</figcaption></figure></div>
+<div class="fig-grid"><figure><img width="1600" height="739" alt="Dewatering Screen by SREW Projects Hyderabad, slurry pump assembly sand washing side" decoding="async" loading="lazy" src="/images/seo/slurry-pump-assembly-sand-washing-side.webp"/><figcaption>Dewatering Screen by SREW Projects Hyderabad, slurry pump assembly sand washing side</figcaption></figure>
+<figure><img width="1600" height="900" alt="Dewatering Screen by SREW Projects Hyderabad, 150 tph stone crushing screening washing plant" decoding="async" loading="lazy" src="/images/seo/150-tph-stone-crushing-screening-washing-plant.webp"/><figcaption>Dewatering Screen by SREW Projects Hyderabad, 150 tph stone crushing screening washing plant</figcaption></figure></div>
 <p><details><summary>What moisture does a dewatering screen achieve?</summary><p>Typically 12-15% for washed M-sand, depending on gradation.</p>
 </details><details><summary>What is the price?</summary><p>DWS-1230 ₹3,75,000; DWS-1536 ₹5,50,000; DWS-1842 ₹7,00,000 (+ GST, ex-works Hyderabad).</p>
 </details></p>

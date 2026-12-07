@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fix Low Output and Slow Cycles in a 60 cu.m/hr RMC Plant",
- "description": "A troubleshooting guide for a 60 cu.m/hr RMC plant producing below rating: time each cycle stage, then check feeding, weighing, mixing, discharge, controls and trucks.",
+ "description": "A troubleshooting guide for a 60 cu.m/hr RMC plant producing below rating: time each cycle stage, then check feeding, weighing, mixing, discharge.",
  "h1": "Troubleshooting low output and slow batch cycles in a 60 cu.m/hr RMC plant",
  "lead": "When output falls short, the plant is rarely slow everywhere. One stage is holding up the rest. The trick is to find which.",
  "hero": {

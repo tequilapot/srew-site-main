@@ -1,7 +1,7 @@
 ---
 {
- "title": "Vibrating Screens and Magnetic Separators in Steel Slag Recovery",
- "description": "How steel slag plants combine jaw or cone crushing, magnetic separation and heavy-duty multi-deck vibrating screens to recover metallic iron and road-grade slag aggregate.",
+ "title": "Vibrating Screens & Magnetic Separators in Steel Slag Recovery",
+ "description": "How steel slag plants combine jaw or cone crushing, magnetic separation and heavy-duty multi-deck vibrating screens to recover metallic iron and road-grade.",
  "h1": "Using vibrating screens and magnetic separators in steel slag processing and recovery",
  "lead": "Steelmaking slag dumps hold up to 10 to 15 percent trapped metallic iron alongside dense, sharp mineral rock. Unlocking both streams safely requires multi-stage crushing, strong magnetic separation and heavy vibrating screens that survive hot, abrasive slag.",
  "hero": {

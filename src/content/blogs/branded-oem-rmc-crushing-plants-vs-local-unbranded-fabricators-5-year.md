@@ -1,7 +1,7 @@
 ---
 {
  "title": "OEM RMC & Crushing Plants vs Local Fabricators: 5-Year Risk",
- "description": "A 5-year risk analysis comparing established OEM crushing and RMC plant makers against local unbranded fabricators: metallurgy, spares interchangeability and downtime.",
+ "description": "A 5-year risk analysis comparing established OEM crushing and RMC plant makers against local unbranded fabricators: metallurgy.",
  "h1": "Branded OEM RMC and crushing plants vs. local unbranded fabricators: 5-year risk analysis",
  "lead": "A local fabricator quote often looks 20 to 30 percent cheaper on day one. Over five years of 10-hour shifts, structural fatigue, unmachined bearing housings and non-standard spares quietly erase that saving.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Pre-Call Checklist Before You Phone the Plant Manufacturer",
- "description": "Fifteen checks to run before you call the manufacturer's service desk about a crusher, screen, dryer or conveyor fault, and the information that gets a faster answer.",
+ "description": "Fifteen checks to run before you call the manufacturer's service desk about a crusher, screen, dryer or conveyor fault.",
  "h1": "A pre-call diagnostic checklist before you contact your plant manufacturer's service desk",
  "lead": "Most service calls start with the same ten questions. Answer them before you dial and you can cut the waiting time from days to hours.",
  "hero": {

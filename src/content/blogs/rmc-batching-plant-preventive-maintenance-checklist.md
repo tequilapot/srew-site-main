@@ -1,7 +1,7 @@
 ---
 {
  "title": "RMC Batching Plant Maintenance Checklist: Daily, Weekly, Monthly",
- "description": "Preventive maintenance checklist for RMC batching plants: mixer, scales, silos, screw conveyors, belts and controls, split into daily, weekly and monthly tasks.",
+ "description": "Preventive maintenance checklist for RMC batching plants: mixer, scales, silos, screw conveyors, belts and controls, split into daily.",
  "h1": "Daily, weekly and monthly preventive maintenance checklist for RMC batching plants",
  "lead": "Most batching plant breakdowns start as small things nobody checked: a slipping belt, a leaking seal, a load cell that drifted. This checklist puts the routine on paper.",
  "hero": {

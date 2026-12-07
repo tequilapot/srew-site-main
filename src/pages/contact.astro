@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import QuoteForm from '../components/QuoteForm.astro';
 import Icon from '../components/Icon.astro';
+import MapEmbed from '../components/MapEmbed.astro';
 import { SITE } from '../lib/site';
 const crumbs = [{ name: 'Contact' }];
 const ld = { '@type': 'ContactPage', name: 'Contact SREW Projects', about: { '@id': SITE.url + '/#organization' } };
@@ -28,9 +29,14 @@ const ld = { '@type': 'ContactPage', name: 'Contact SREW Projects', about: { '@i
           <li><a href="/blogs/stone-crusher-plant-setup-cost">Stone crusher plant cost</a></li>
           <li><a href="/spare-parts">Spare parts</a></li>
           <li><a href="/faq">FAQs</a></li>
+          <li><a href="/stone-crusher-manufacturer-hyderabad">Stone crusher manufacturer in Hyderabad</a></li>
+          <li><a href="/stone-crusher-plant-telangana">Stone crusher plants in Telangana</a></li>
         </ul></div>
       </aside>
     </div>
+  </section>
+  <section class="sec sec--tight" id="map">
+    <div class="wrap"><MapEmbed heading="Find our works in Dullapally, Hyderabad" /></div>
   </section>
   <script is:inline>
     (function(){var p=new URLSearchParams(location.search).get('product');if(!p)return;var f=document.querySelector('form[data-lead]');if(!f)return;var i=f.querySelector('[name=interest]'),s=f.querySelector('[name=subject]'),m=f.querySelector('[name=message]');if(i)i.value=p;if(s)s.value='Quote: '+p;if(m&&!m.value)m.value='I need a quote for: '+p;})();

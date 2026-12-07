@@ -1,7 +1,7 @@
 ---
 {
- "title": "Modular Bolt-On Wear Liners and Standardised Spares: Why They Win",
- "description": "Why modular bolt-on wear liners and standardised spares cut downtime and cost in crushing and conveying plants: how they work, where to use them and how to specify.",
+ "title": "Modular Bolt-On Wear Liners & Standardised Spares: Why They Win",
+ "description": "Why modular bolt-on wear liners and standardised spares cut downtime and cost in crushing and conveying plants: how they work.",
  "h1": "Why modular bolt-on wear liners and standardised spares are the future of heavy equipment",
  "lead": "A wear liner that you can change in an hour beats one that takes a day. Modular and standardised parts turn big, slow repairs into small, fast ones.",
  "hero": {

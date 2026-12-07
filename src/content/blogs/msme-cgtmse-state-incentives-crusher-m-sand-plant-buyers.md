@@ -1,6 +1,6 @@
 ---
 {
- "title": "MSME, CGTMSE and State Incentives for Crusher and M-Sand Plants",
+ "title": "MSME, CGTMSE & State Incentives for Crusher and M-Sand Plants",
  "description": "How Indian buyers of crushers and M-Sand plants can check MSME registration, CGTMSE guarantee cover and state schemes, and what to prepare before applying.",
  "h1": "MSME benefits, CGTMSE loans and state incentives for crusher and M-Sand plant buyers",
  "lead": "Schemes change by state and by year, so no article can promise a subsidy. What this guide gives you is the checklist of documents and questions that make a loan or incentive application move quickly.",

@@ -1,8 +1,8 @@
 ---
 {
- "title": "Crusher, Screen & Conveyor Spare Parts | SREW Projects",
- "description": "Wear parts and spares for jaw & cone crushers, vibrating screens, feeders and conveyors. Call or WhatsApp +91 87907 59460 for urgent supply.",
- "h1": "Spare Parts",
+ "title": "Crusher Spare Parts in Hyderabad | SREW Projects",
+ "description": "Crusher spare parts in Hyderabad: wear parts for jaw and cone crushers, vibrating screens, feeders and conveyors. Call +91 87907 59460 for urgent supply.",
+ "h1": "Crusher Spare Parts",
  "hero": {
   "src": "/images/spare-parts/stone-crusher-jaw-plates-500x500.webp",
   "alt": "Manganese Steel Jaw Plates for Rock Crushing",

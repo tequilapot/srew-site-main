@@ -1,7 +1,7 @@
 ---
 {
- "title": "Worked Example: Urgent Crushing and RMC Package Before Monsoon",
- "description": "An illustrative schedule for an urgent turnkey crushing, M-Sand and RMC package ahead of monsoon dam concreting: critical path, parallel work, risks and a 10 week plan.",
+ "title": "Worked Example: Urgent Crushing & RMC Package Before Monsoon",
+ "description": "An illustrative schedule for an urgent turnkey crushing, M-Sand and RMC package ahead of monsoon dam concreting: critical path, parallel work.",
  "h1": "Worked example: delivering an urgent turnkey crushing and RMC package before monsoon dam concreting",
  "lead": "Dam concreting often has a hard weather deadline. This worked example shows how a team might plan a fast supply of crushing plant, M-Sand and concrete plant, and where the schedule usually breaks.",
  "hero": {

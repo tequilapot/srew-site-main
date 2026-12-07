@@ -1,7 +1,7 @@
 ---
 {
- "title": "Choosing a Plant Supplier: Telangana and Andhra Pradesh Contractors",
- "description": "How contractors in Telangana and Andhra Pradesh evaluate crushing, screening and M-Sand plant suppliers: references, service, dispatch, spares and published prices.",
+ "title": "Choosing a Plant Supplier: Telangana & Andhra Pradesh Contractors",
+ "description": "How contractors in Telangana and Andhra Pradesh evaluate crushing, screening and M-Sand plant suppliers: references, service, dispatch.",
  "h1": "How infrastructure contractors in Telangana and Andhra Pradesh choose a crushing and sand plant supplier",
  "lead": "Contractors who work on tight programmes judge suppliers by whether the plant arrives on time, runs, and gets fixed quickly. A shortlist should test each of those things.",
  "hero": {

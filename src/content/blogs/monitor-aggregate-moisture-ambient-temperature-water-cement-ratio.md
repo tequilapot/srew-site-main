@@ -1,7 +1,7 @@
 ---
 {
- "title": "Aggregate Moisture and Temperature Control for Water-Cement Ratio",
- "description": "How RMC plants keep water-cement ratio steady by measuring aggregate moisture, adjusting for heat and storing sand properly, with a daily routine and a simple log.",
+ "title": "Aggregate Moisture & Temperature Control for Water-Cement Ratio",
+ "description": "How RMC plants keep water-cement ratio steady by measuring aggregate moisture, adjusting for heat and storing sand properly.",
  "h1": "Monitoring aggregate moisture and ambient temperature for a consistent concrete water-cement ratio",
  "lead": "Water-cement ratio drifts for two reasons the mixer cannot see: wet sand and hot weather. Measure both, and the concrete stays on target.",
  "hero": {

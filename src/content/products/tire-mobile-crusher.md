@@ -1,7 +1,7 @@
 ---
 {
  "title": "Tire Mobile Crusher Manufacturer | SREW Projects",
- "description": "High performance tire mobile crusher for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
+ "description": "Tyre mounted mobile crushers, 50 to 100 TPH, ₹60 lakh + GST, ex-works Hyderabad, for quarries and sites that need relocation. Built by SREW Projects.",
  "h1": "Tire Mobile Crusher",
  "lead": "High performance tire mobile crusher for commercial aggregate and mining industries.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Operator Skill Matrix and Certification for Multi-Shift Plants",
- "description": "Build a skill matrix and certification path for plant operators: define levels, assess skills, cross-train shifts, record sign-offs and keep a reliable multi-shift team.",
+ "title": "Operator Skill Matrix & Certification for Multi-Shift Plants",
+ "description": "Build a skill matrix and certification path for plant operators: define levels, assess skills, cross-train shifts.",
  "h1": "Operator skill matrix and certification: building a reliable multi-shift plant team",
  "lead": "Plants do not stop because machines fail alone. They stop because the right person was not on shift. A skill matrix makes that risk visible and gives you a way to fix it.",
  "hero": {

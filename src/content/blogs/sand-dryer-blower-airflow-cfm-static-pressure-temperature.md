@@ -1,7 +1,7 @@
 ---
 {
  "title": "Sand Dryer Blower Airflow, Static Pressure & Temperature",
- "description": "How to size and check the blower on a rotary sand dryer: airflow in CFM or m3/hr, static pressure in mmWC, gas temperature, dust loading, and symptoms of a mismatched fan.",
+ "description": "How to size and check the blower on a rotary sand dryer: airflow in CFM or m3/hr, static pressure in mmWC, gas temperature, dust loading.",
  "h1": "Airflow, static pressure and temperature in sand dryer blowers: how to read the numbers",
  "lead": "A rotary sand dryer is a heat exchanger with a fan. If the airflow and pressure are wrong, the best burner and drum cannot make it work.",
  "hero": {

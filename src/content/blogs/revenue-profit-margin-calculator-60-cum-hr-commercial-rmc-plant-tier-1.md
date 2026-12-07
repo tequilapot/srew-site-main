@@ -1,7 +1,7 @@
 ---
 {
- "title": "60 cu.m/hr Commercial RMC Plant: Revenue and Margin Calculator",
- "description": "How to model revenue, gross margin, utilization, fleet cost and payback for a 60 cu.m/hr commercial RMC plant in Tier-1 vs Tier-2 Indian cities without guesswork.",
+ "title": "60 cu.m/hr Commercial RMC Plant: Revenue & Margin Calculator",
+ "description": "How to model revenue, gross margin, utilization, fleet cost and payback for a 60 cu.m/hr commercial RMC plant in Tier-1 vs Tier-2 Indian cities without.",
  "h1": "Revenue and profit margin calculator for a 60 cu.m/hr commercial RMC plant in Tier-1 and Tier-2 cities",
  "lead": "A 60 cu.m/hr RMC plant sounds like 480 cu.m per shift on paper. In real commercial operations, utilization, mix grades, transit mixer diesel and customer credit days decide whether the plant prints healthy cash or strains working capital.",
  "hero": {

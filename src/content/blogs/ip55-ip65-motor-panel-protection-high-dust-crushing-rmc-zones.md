@@ -1,7 +1,7 @@
 ---
 {
  "title": "IP55 vs IP65 Motor and Panel Protection in High-Dust Plants",
- "description": "What IP55 and IP65 ratings mean for motors and control panels in crusher and RMC dust, how to choose, cooling trade offs, cable entries and maintenance checks.",
+ "description": "What IP55 and IP65 ratings mean for motors and control panels in crusher and RMC dust, how to choose, cooling trade offs.",
  "h1": "IP55 and IP65 motor and panel protection explained for dusty crushing and RMC zones",
  "lead": "Dust kills motors and panels slowly. The IP rating on the nameplate tells you how well the enclosure resists it, but only if the rest of the installation is done properly.",
  "hero": {

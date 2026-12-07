@@ -1,7 +1,7 @@
 ---
 {
  "title": "Coil Springs vs Rubber Buffers on Vibrating Screens",
- "description": "Compare coil springs and rubber buffers for isolating vibrating and dewatering screens: transmissibility, stiffness, damping, life, noise, maintenance and selection tips.",
+ "description": "Compare coil springs and rubber buffers for isolating vibrating and dewatering screens: transmissibility, stiffness, damping, life, noise.",
  "h1": "Vibration isolation on vibrating and dewatering screens: coil springs or rubber buffers",
  "lead": "A vibrating screen shakes itself and everything it touches unless the springs do their job. Choosing the right isolator protects the structure, the bearings and your neighbours.",
  "hero": {

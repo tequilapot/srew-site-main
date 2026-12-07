@@ -1,7 +1,7 @@
 ---
 {
  "title": "Sand Dryer Fuel Cost: Diesel vs Furnace Oil vs Gas vs Biomass",
- "description": "How to compare diesel, furnace oil, natural gas and biomass for a rotary sand dryer by cost per tonne of sand, using your own fuel prices, with a worked formula.",
+ "description": "How to compare diesel, furnace oil, natural gas and biomass for a rotary sand dryer by cost per tonne of sand, using your own fuel prices.",
  "h1": "Burner fuel cost comparison for sand dryers: diesel, furnace oil, natural gas and biomass",
  "lead": "Fuel is the biggest running cost of a sand dryer, and the cheapest fuel per litre is not always the cheapest per tonne of dry sand. Here is the maths you can run with today's local prices.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "SPCB Consent to Establish for Crushers and RMC Plants",
- "description": "A practical guide to State Pollution Control Board Consent to Establish and Consent to Operate for stone crushers and RMC units: documents, dust controls and timeline tips.",
+ "description": "A practical guide to State Pollution Control Board Consent to Establish and Consent to Operate for stone crushers and RMC units: documents.",
  "h1": "Navigating State Pollution Control Board (SPCB) Consent to Establish for crushers and RMC plants",
  "lead": "Machines can be ordered in a week. Consent takes longer, and the plant cannot legally run without it. Start the paperwork before you pay the advance.",
  "hero": {

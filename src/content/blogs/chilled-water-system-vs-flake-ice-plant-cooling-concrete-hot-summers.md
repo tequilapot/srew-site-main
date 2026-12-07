@@ -1,7 +1,7 @@
 ---
 {
  "title": "Chilled Water vs Flake Ice Plant for Hot-Weather Concrete",
- "description": "Compare chilled water systems and flake ice plants for cooling concrete in Indian summers: latent heat cooling, water-cement ratio control, power and maintenance.",
+ "description": "Compare chilled water systems and flake ice plants for cooling concrete in Indian summers: latent heat cooling, water-cement ratio control.",
  "h1": "Chilled water system vs. flake ice plant for cooling concrete in hot Indian summers",
  "lead": "When ambient temperatures cross 42 C across Telangana, Rajasthan or Gujarat, uncooled concrete sets too fast and cracks under thermal stress. Choosing between chilled water and flake ice depends on how many degrees you need to drop.",
  "hero": {

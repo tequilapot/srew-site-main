@@ -1,7 +1,7 @@
 ---
 {
  "title": "Why Heavy ISMB/ISMC Columns Matter in 4-Bin Inline RMC Plants",
- "description": "How column sections, bracing, base plates and welds decide the life of a 4-bin inline RMC plant structure, and what to check in the steel drawing before you order.",
+ "description": "How column sections, bracing, base plates and welds decide the life of a 4-bin inline RMC plant structure.",
  "h1": "Structural steel design: why heavy ISMB and ISMC columns matter in 4-bin inline RMC plants",
  "lead": "The bins, mixer and weigh hoppers get the attention. The structure under them carries the load, the vibration and the vibration's fatigue for ten years or more.",
  "hero": {

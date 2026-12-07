@@ -1,7 +1,7 @@
 ---
 {
  "title": "Export Quality & NDT Welding Standards for Indian Plant Builds",
- "description": "How Indian heavy fabrication moves from shop floor to export job sites: ISO 9001:2015 routines, weld inspection, NDT methods, plate checks and pre-dispatch sign-off.",
+ "description": "How Indian heavy fabrication moves from shop floor to export job sites: ISO 9001:2015 routines, weld inspection, NDT methods.",
  "h1": "From Indian factory floor to global job sites: export quality and NDT welding standards explained",
  "lead": "Moving heavy silos, structures and crushing equipment from a factory floor in India to an overseas job site leaves no margin for rework. Quality has to be verified before the crate closes.",
  "hero": {

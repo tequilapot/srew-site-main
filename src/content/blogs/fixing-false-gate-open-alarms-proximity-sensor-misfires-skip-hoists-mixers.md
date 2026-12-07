@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fixing False Gate Alarms and Proximity Sensor Misfires",
- "description": "Troubleshooting false gate-open alarms and proximity sensor faults on skip hoists, mixer doors and conveyors: causes, tests, wiring checks and a fault-finding table.",
+ "description": "Troubleshooting false gate-open alarms and proximity sensor faults on skip hoists, mixer doors and conveyors: causes, tests.",
  "h1": "Fixing false gate-open alarms and proximity sensor misfires on skip hoists and mixers",
  "lead": "A sensor that cries wolf costs more than one that fails outright. Operators learn to ignore alarms, and then the real one is missed.",
  "hero": {

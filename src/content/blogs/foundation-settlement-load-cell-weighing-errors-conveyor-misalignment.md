@@ -1,7 +1,7 @@
 ---
 {
- "title": "Foundation Settlement: Weighing Errors and Conveyor Misalignment",
- "description": "How uneven foundation settlement tilts weigh hoppers and twists conveyor frames, the warning signs, how to survey and correct them, and how to prevent it from the start.",
+ "title": "Foundation Settlement: Weighing Errors & Conveyor Misalignment",
+ "description": "How uneven foundation settlement tilts weigh hoppers and twists conveyor frames, the warning signs, how to survey and correct them.",
  "h1": "How foundation settlement causes load cell weighing errors and conveyor misalignment",
  "lead": "When a belt starts to wander or a weigh hopper drifts, people blame the belt or the load cell. The cause is often the ground under them.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Preventive Maintenance Saves Lakhs on Mixers and Crushers",
- "description": "Stop costly mid-pour twin-shaft mixer breakdowns and crusher bearing seizures: compare planned liner and seal checks against emergency repair, crane and lost-load bills.",
+ "description": "Stop costly mid-pour twin-shaft mixer breakdowns and crusher bearing seizures: compare planned liner and seal checks against emergency repair.",
  "h1": "How Preventive Maintenance Saves Lakhs in Emergency Twin-Shaft Mixer and Crusher Repairs",
  "lead": "A planned Sunday liner swap costs parts and a few hours of labour. A mid-pour twin-shaft mixer seizure or a scorched crusher shaft costs cranes, ruined concrete, emergency air-freighted parts and lost clients.",
  "hero": {

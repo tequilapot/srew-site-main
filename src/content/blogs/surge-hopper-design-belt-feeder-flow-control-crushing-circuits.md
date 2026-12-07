@@ -1,7 +1,7 @@
 ---
 {
- "title": "Surge Hopper Design and Feeder Flow Control in Crushing Circuits",
- "description": "How surge hoppers and belt or vibrating feeders smooth feed to crushers: hopper shape, wall angle, liners, feeder types, flow control, level sensing and common problems.",
+ "title": "Surge Hopper Design & Feeder Flow Control in Crushing Circuits",
+ "description": "How surge hoppers and belt or vibrating feeders smooth feed to crushers: hopper shape, wall angle, liners, feeder types, flow control.",
  "h1": "Understanding surge hopper design and belt feeder flow control in crushing circuits",
  "lead": "A crusher performs best when fed steadily. The hopper and feeder in front of it turn lumpy, uneven loader dumps into a controlled stream.",
  "hero": {

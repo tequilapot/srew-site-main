@@ -1,7 +1,7 @@
 ---
 {
- "title": "Dust-Free Enclosed Plants and Low-Noise Roots Blowers for Approvals",
- "description": "How enclosed sheds, silo bag filters, covered conveyors and low-noise roots blowers help crushing, M-Sand and concrete sites clear urban pollution board approvals.",
+ "title": "Dust-Free Enclosed Plants & Low-Noise Roots Blowers for Approvals",
+ "description": "How enclosed sheds, silo bag filters, covered conveyors and low-noise roots blowers help crushing.",
  "h1": "How Dust-Free Enclosed Plants and Low-Noise Roots Blowers Secure Faster Urban Approvals",
  "lead": "Urban infrastructure sites need concrete, aggregates and stored binders right next to roads and homes. Designing dust enclosure and blower silencing into the layout from day one cuts inspection objections and speeds up clearances.",
  "hero": {

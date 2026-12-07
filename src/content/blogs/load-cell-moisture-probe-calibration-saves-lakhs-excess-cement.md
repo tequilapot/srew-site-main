@@ -1,7 +1,7 @@
 ---
 {
  "title": "Load Cell and Moisture Probe Calibration That Saves Cement",
- "description": "How small weighing and moisture errors become large cement losses in concrete and mortar plants, with a calibration routine, a worked cost method and a record sheet.",
+ "description": "How small weighing and moisture errors become large cement losses in concrete and mortar plants, with a calibration routine.",
  "h1": "How regular load cell and moisture probe calibration saves lakhs in excess cement",
  "lead": "A one percent error in the cement scale is not one percent of the profit. It is often most of it. Here is how to see the loss and stop it.",
  "hero": {

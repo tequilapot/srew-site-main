@@ -1,7 +1,7 @@
 ---
 {
  "title": "CE Marking and Machinery Safety Rules for Export Equipment",
- "description": "A plain guide to CE marking and the EU Machinery Directive for crushers, screens and conveyors: what it requires, who is responsible and what documents an exporter prepares.",
+ "description": "A plain guide to CE marking and the EU Machinery Directive for crushers, screens and conveyors: what it requires.",
  "h1": "Understanding CE marking and machinery safety directives for export-bound equipment",
  "lead": "CE marking is a legal declaration by the maker, not a stamp you buy. If you sell to Europe or to buyers who ask for it, you need to know what stands behind it.",
  "hero": {

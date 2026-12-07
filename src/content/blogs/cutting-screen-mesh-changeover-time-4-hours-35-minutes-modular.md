@@ -1,7 +1,7 @@
 ---
 {
  "title": "Cutting Screen Mesh Changeover Time with Modular PU Panels",
- "description": "A worked example comparing woven wire mesh and modular press-fit polyurethane panels on a 3-deck vibrating screen, including changeover steps, blinding checks and cost.",
+ "description": "A worked example comparing woven wire mesh and modular press-fit polyurethane panels on a 3-deck vibrating screen, including changeover steps.",
  "h1": "Cutting vibrating screen mesh changeover time with modular polyurethane panels: a worked example",
  "lead": "Replacing a tensioned wire mesh on a cramped screen deck can cost half a production shift. This worked example shows how modular polyurethane panels turn full-deck teardowns into quick section swaps.",
  "hero": {

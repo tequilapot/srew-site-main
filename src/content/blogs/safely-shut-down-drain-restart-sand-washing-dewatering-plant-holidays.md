@@ -1,7 +1,7 @@
 ---
 {
  "title": "Shut Down, Drain & Restart a Sand Washing Plant Safely",
- "description": "Step-by-step shutdown, draining, flushing and restart SOP for bucket wheel sand washers, hydrocyclones, slurry pumps and dewatering screens before and after holidays.",
+ "description": "Step-by-step shutdown, draining, flushing and restart SOP for bucket wheel sand washers, hydrocyclones.",
  "h1": "How to Safely Shut Down, Drain, and Restart a Sand Washing and Dewatering Plant After Holidays",
  "lead": "Stopping a wet sand plant with slurry still sitting in pipes and tubs turns fine silt into concrete-hard sediment over a three-day holiday. Fifteen minutes of flushing saves hours of digging.",
  "hero": {

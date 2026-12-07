@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fine Sand Recycling Machine Manufacturer | SREW Projects",
- "description": "High performance fine sand recycling machine for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
+ "description": "Fine sand recycling machines for sand washing and M-Sand plants. Built by SREW Projects, Hyderabad. Price on request; share your feed details for a quote.",
  "h1": "Fine Sand Recycling Machine",
  "lead": "High performance fine sand recycling machine for commercial aggregate and mining industries.",
  "hero": {

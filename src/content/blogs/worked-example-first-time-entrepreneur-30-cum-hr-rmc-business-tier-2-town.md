@@ -1,7 +1,7 @@
 ---
 {
  "title": "Worked Example: Planning a 30 cu.m/hr RMC Business, Tier-2 Town",
- "description": "An illustrative plan for a first-time entrepreneur starting a 30 cu.m per hour ready mix business in a tier-2 town: demand, aggregate supply, capital blocks, risks and checks.",
+ "description": "An illustrative plan for a first-time entrepreneur starting a 30 cu.m per hour ready mix business in a tier-2 town: demand, aggregate supply.",
  "h1": "Worked example: how a first-time entrepreneur could plan a 30 cu.m/hr RMC business in a tier-2 town",
  "lead": "This is a planning example, not a customer story. It shows the questions a first-time RMC entrepreneur should answer before buying anything.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Reading Dewatering Screen & Hydrocyclone Datasheets Like an Engineer",
- "description": "How to read a dewatering screen and hydrocyclone datasheet: slurry flow, cut point (d50), G-force, PU aperture, pump head and motor kW for M-Sand washing plants.",
+ "description": "How to read a dewatering screen and hydrocyclone datasheet: slurry flow, cut point (d50), G-force, PU aperture.",
  "h1": "How to read a technical datasheet for a dewatering screen and hydrocyclone like an engineer",
  "lead": "Two washing datasheets can claim 150 TPH while leaving your stockpile dripping wet or flushing 15 percent of fine sand to the pond. Learn which datasheet numbers actually govern performance.",
  "hero": {

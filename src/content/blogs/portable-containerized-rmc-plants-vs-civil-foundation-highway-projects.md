@@ -1,7 +1,7 @@
 ---
 {
  "title": "Containerised vs Civil-Foundation RMC Plants for Highway Work",
- "description": "Compare portable containerised batching plants with civil-foundation plants for highway projects: set-up time, output, relocation, costs and the aggregate chain.",
+ "description": "Compare portable containerised batching plants with civil-foundation plants for highway projects: set-up time, output, relocation.",
  "h1": "Portable containerised RMC plants vs civil-foundation batching plants for highway projects",
  "lead": "Highway packages run for two or three years and move along a corridor. The right plant depends on how long it stays in one place and how much concrete it must make.",
  "hero": {

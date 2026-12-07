@@ -1,7 +1,7 @@
 ---
 {
  "title": "How to Clear a Choked Jaw or Cone Crusher Cavity Safely",
- "description": "Step-by-step safe procedures to clear a stalled or choked jaw or cone crusher cavity using hydraulic release and mechanical tools without dangerous oxy-fuel torch cutting.",
+ "description": "Step-by-step safe procedures to clear a stalled or choked jaw or cone crusher cavity using hydraulic release and mechanical tools without dangerous oxy-fuel.",
  "h1": "How to clear a choked jaw or cone crusher cavity safely without torch-cutting risks",
  "lead": "Reaching for a gas cutter to slice bridged rock or trapped tramp iron inside a jammed crusher cavity can shatter manganese steel and drop tonnes of pressurized rock onto a fitter.",
  "hero": {

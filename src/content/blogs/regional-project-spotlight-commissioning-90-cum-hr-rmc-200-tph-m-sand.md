@@ -1,7 +1,7 @@
 ---
 {
  "title": "Commissioning a 90 cu.m/hr RMC & 200 TPH M-Sand Unit in South India",
- "description": "Engineering blueprint for co-locating a 90 cu.m/hr RMC plant with a 200 TPH M-Sand crushing and washing unit in South India: mass balance, water loop, and power.",
+ "description": "Engineering blueprint for co-locating a 90 cu.m/hr RMC plant with a 200 TPH M-Sand crushing and washing unit in South India: mass balance, water loop.",
  "h1": "Regional project spotlight: commissioning a 90 cu.m/hr RMC and 200 TPH M-Sand unit in South India",
  "lead": "Co-locating a 200 TPH granite crushing and M-Sand line beside a 90 cu.m/hr RMC batching plant eliminates double-handling freight and guarantees sand grading. Here is the engineering blueprint behind South India integrated yards.",
  "hero": {

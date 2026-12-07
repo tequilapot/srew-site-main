@@ -1,7 +1,7 @@
 ---
 {
- "title": "Pulse-Jet Baghouses and Wet Scrubbers for Crushing and Drying",
- "description": "How pulse-jet baghouse dust collectors and wet scrubbers work in crushing, screening and sand drying, when each suits, air to cloth ratio and a maintenance routine.",
+ "title": "Pulse-Jet Baghouses & Wet Scrubbers for Crushing and Drying",
+ "description": "How pulse-jet baghouse dust collectors and wet scrubbers work in crushing, screening and sand drying, when each suits.",
  "h1": "Pulse-jet baghouse dust collectors and wet scrubbers: controlling emissions in crushing and drying",
  "lead": "Dust is the most visible emission from a crushing or drying plant. Two technologies handle most of it, and they suit different jobs. This guide shows how to choose.",
  "hero": {

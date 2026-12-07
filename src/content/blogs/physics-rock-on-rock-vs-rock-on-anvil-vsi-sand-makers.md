@@ -1,7 +1,7 @@
 ---
 {
  "title": "Rock-on-Rock vs Rock-on-Anvil Crushing in VSI Sand Makers",
- "description": "How a VSI throws rock at a rock bed or at anvils: impact energy, particle shape, wear, power and sand output, and how to choose between the two modes for M-Sand.",
+ "description": "How a VSI throws rock at a rock bed or at anvils: impact energy, particle shape, wear, power and sand output.",
  "h1": "The physics of rock-on-rock vs rock-on-anvil crushing in VSI sand makers",
  "lead": "A VSI is one rotor but two crushing modes. The mode decides the shape of your sand, the wear bill and the power per tonne.",
  "hero": {

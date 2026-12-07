@@ -1,8 +1,8 @@
 ---
 {
- "title": "Belt Conveyor Manufacturer | SREW Projects",
- "description": "High performance belt conveyor for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Belt Conveyor",
+ "title": "Belt Conveyor Manufacturer, ₹28,000/m | SREW Projects",
+ "description": "Belt conveyors for aggregate, sand and mining plants at ₹28,000 per metre + GST, ex-works Hyderabad. Built by SREW Projects. Get a quote.",
+ "h1": "Belt Conveyor Manufacturer",
  "lead": "High performance belt conveyor for commercial aggregate and mining industries.",
  "hero": {
   "src": "/images/real/belt-conveyors-crusher-plant-srew-projects.webp",

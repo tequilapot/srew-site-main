@@ -1,7 +1,7 @@
 ---
 {
- "title": "Preventing Rust, Roof Leaks and Rat-Holing in Bolted Steel Silos",
- "description": "A maintenance guide for bolted steel cement silos: inspect seals and bolts, stop roof leaks, control rust, keep filters working and prevent rat-holing in the cone.",
+ "title": "Preventing Rust, Roof Leaks & Rat-Holing in Bolted Steel Silos",
+ "description": "A maintenance guide for bolted steel cement silos: inspect seals and bolts, stop roof leaks, control rust.",
  "h1": "Preventing silo rust, roof leaks and cement rat-holing in bolted steel silos",
  "lead": "Most silo problems start as small leaks. Find them early and cement stays dry, flows well and the steel lasts for decades.",
  "hero": {

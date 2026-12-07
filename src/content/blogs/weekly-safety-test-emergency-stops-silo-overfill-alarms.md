@@ -1,7 +1,7 @@
 ---
 {
  "title": "Weekly Tests for E-Stops, Anti-Fall Locks and Silo Alarms",
- "description": "A weekly safety test routine for pull-cord emergency stops, anti-fall devices on skip hoists and cement silo overfill alarms at crushing, conveying and storage plants.",
+ "description": "A weekly safety test routine for pull-cord emergency stops, anti-fall devices on skip hoists and cement silo overfill alarms at crushing.",
  "h1": "How to test emergency stop pull cords, skip anti-fall locks and silo overfill alarms every week",
  "lead": "Safety devices only work if they are tested. This weekly routine takes about 40 minutes for a typical plant and gives you a record you can show an auditor.",
  "hero": {

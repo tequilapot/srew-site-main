@@ -1,7 +1,7 @@
 ---
 {
- "title": "Vibrating Screens and Motors for Wet, Dusty Quarry Conditions",
- "description": "Choose vibrating screens and exciter motors for wet, sticky and dusty quarry feed: stroke, slope, panel material, sealing, motor protection and maintenance checks.",
+ "title": "Vibrating Screens & Motors for Wet, Dusty Quarry Conditions",
+ "description": "Choose vibrating screens and exciter motors for wet, sticky and dusty quarry feed: stroke, slope, panel material, sealing.",
  "h1": "How to choose vibrating screens and motors for high-moisture and dusty quarry conditions",
  "lead": "A screen that works well in dry season can blind completely in monsoon. Moisture and dust attack both the deck and the motor. Here is how to specify for both.",
  "hero": {

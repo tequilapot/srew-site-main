@@ -1,0 +1,76 @@
+---
+// Local landing page (Hyderabad, Telangana). All copy lives in src/data/local-pages.json and comes from published site facts.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Answer from '../components/Answer.astro';
+import Faq from '../components/Faq.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import BlogCard from '../components/BlogCard.astro';
+import SectionHead from '../components/SectionHead.astro';
+import MapEmbed from '../components/MapEmbed.astro';
+import Icon from '../components/Icon.astro';
+import { SITE, abs } from '../lib/site';
+import pagesData from '../data/local-pages.json';
+
+interface Props { slug: string }
+const pg = pagesData.find((p) => p.slug === Astro.props.slug)!;
+const [products, projects, blogs] = await Promise.all([getCollection('products'), getCollection('projects'), getCollection('blogs')]);
+const pick = <T extends { id: string }>(ids: string[], list: T[]) => ids.map((id) => list.find((x) => x.id === id)).filter(Boolean) as T[];
+const prods = pick(pg.products, products);
+const projs = pick(pg.projects, projects);
+const guides = pick(pg.blogs, blogs);
+const crumbs = [{ name: pg.crumb }];
+const url = abs('/' + pg.slug);
+const ld = [
+  { '@type': 'WebPage', '@id': url + '#webpage', url, name: pg.title, description: pg.description, about: { '@id': SITE.url + '/#localbusiness' }, publisher: { '@id': SITE.url + '/#organization' }, inLanguage: 'en-IN' },
+  { '@type': 'FAQPage', mainEntity: pg.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+---
+<Base title={pg.title} description={pg.description} crumbs={crumbs} jsonld={ld} ogImage={pg.hero.src}>
+  <PageHero title={pg.h1} lead={pg.lead} eyebrow={pg.eyebrow} crumbs={crumbs} image={pg.hero}>
+    <p class="phero__btns"><a class="btn btn--accent" href="/contact">Get a quote <Icon name="arrow" size={18} /></a> <a class="btn btn--ghost-light" href={SITE.phoneHref}><Icon name="phone" size={18} /> {SITE.phoneDisplay}</a></p>
+  </PageHero>
+  <div class="wrap sec sec--tight">
+    <div class="layout">
+      <div>
+        <div class="block"><Answer text={pg.answer} /></div>
+        {pg.sections.map((s) => (
+          <div class="block prose">
+            <h2>{s.h}</h2>
+            {s.p?.map((t) => <p>{t}</p>)}
+            {s.list && <ul>{s.list.map((t) => <li>{t}</li>)}</ul>}
+          </div>
+        ))}
+        <div class="block"><MapEmbed /></div>
+        <div class="block"><Faq faqs={pg.faqs} heading="Questions from local buyers" /></div>
+      </div>
+      <aside class="aside-sticky">
+        <QuoteForm heading="Request a plant quote" compact />
+        <div class="relbox"><p>Related pages</p><ul>{pg.links.map(([href, label]) => <li><a href={href}>{label}</a></li>)}</ul></div>
+      </aside>
+    </div>
+  </div>
+  <section class="sec sec--mist">
+    <div class="wrap">
+      <SectionHead eyebrow="Equipment" title="Machines and plants we build" href="/products" cta="All products" />
+      <div class="grid g4 keep2">{prods.map((p) => <ProductCard p={p} />)}</div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <SectionHead eyebrow="Proof on site" title="Projects and case studies" href="/projects" cta="All projects" />
+      <div class="grid g3">{projs.map((p) => <ProjectCard p={p} />)}</div>
+    </div>
+  </section>
+  {guides.length > 0 && (
+    <section class="sec sec--mist">
+      <div class="wrap">
+        <SectionHead eyebrow="Insights" title="Guides for plant buyers" href="/blogs" cta="All guides" />
+        <div class="grid g4 keep2">{guides.map((b) => <BlogCard b={b} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>

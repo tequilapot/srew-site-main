@@ -1,7 +1,7 @@
 ---
 {
  "title": "Construction Equipment Manufacturers in Hyderabad & Telangana",
- "description": "How to choose RMC, crushing, M-Sand and material handling equipment makers in Hyderabad and Telangana: what to check, what local supply gives you and where SREW fits.",
+ "description": "How to choose RMC, crushing, M-Sand and material handling equipment makers in Hyderabad and Telangana: what to check.",
  "h1": "Choosing RMC and construction equipment manufacturers in Hyderabad and Telangana",
  "lead": "Telangana's construction and infrastructure boom has created a large local equipment market. Buying from a manufacturer you can visit and call has real advantages, if you check the right things.",
  "hero": {

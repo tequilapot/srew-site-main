@@ -1,8 +1,8 @@
 ---
 {
- "title": "Horizontal Shaft Impact (HSI) Crushers | SREW Projects",
- "description": "High-ratio primary or secondary impact crushing for limestone, brick, and recycling operations. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Horizontal Shaft Impact (HSI) Crushers",
+ "title": "HSI Impact Crusher Manufacturer | SREW Projects",
+ "description": "HSI impact crushers for high-ratio primary or secondary crushing of limestone, brick and recycled material. Built by SREW Projects, Hyderabad.",
+ "h1": "HSI Impact Crusher (Horizontal Shaft Impactor)",
  "lead": "High-ratio primary or secondary impact crushing for limestone, brick, and recycling operations.",
  "hero": {
   "src": "/images/seo/hsi-horizontal-impact-crusher.webp",

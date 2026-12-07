@@ -1,7 +1,7 @@
 ---
 {
  "title": "Old Stone Crusher Upgrade: VSI & Washing Retrofit vs. New",
- "description": "Decide whether to retrofit a VSI crusher and sand washing line onto an old stone crusher or invest in a full plant replacement, with cost, layout and structural checks.",
+ "description": "Decide whether to retrofit a VSI crusher and sand washing line onto an old stone crusher or invest in a full plant replacement, with cost.",
  "h1": "Upgrading Your Old Stone Crusher: When to Retro-Fit a VSI and Washing Unit vs. Full Replacement",
  "lead": "Many older two-stage stone crushers make flaky aggregate and unsaleable crusher dust. Adding a VSI and washing unit can unlock Zone II M-Sand margins, but only if the existing plant can carry the extra load.",
  "hero": {

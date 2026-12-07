@@ -1,7 +1,7 @@
 ---
 {
  "title": "Remote Video Commissioning and AR Glasses for Field Service",
- "description": "How remote video commissioning and AR smart glasses help field service on crushing and conveying plants: setup, checklists, limits, data needs and when to send an engineer.",
+ "description": "How remote video commissioning and AR smart glasses help field service on crushing and conveying plants: setup, checklists, limits.",
  "h1": "How remote video commissioning and AR glasses speed up field service support",
  "lead": "Sending an engineer across the country takes days. A good video session can solve many problems in an hour. Here is how remote commissioning works, and where it stops.",
  "hero": {

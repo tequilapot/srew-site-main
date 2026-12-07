@@ -1,7 +1,7 @@
 ---
 {
  "title": "S1 Continuous Duty Motors for 24/7 Crushers and Conveyors",
- "description": "What S1 duty means on a motor nameplate, how it differs from S3 and S6, and how to size, cool and protect motors on crushers, blowers and conveyors running all day.",
+ "description": "What S1 duty means on a motor nameplate, how it differs from S3 and S6, and how to size, cool and protect motors on crushers.",
  "h1": "Understanding S1 continuous duty electric motors for 24/7 crushers, blowers and conveyors",
  "lead": "A motor nameplate carries a duty code that few buyers read. On a plant that runs all night it is one of the most important lines on the plate.",
  "hero": {

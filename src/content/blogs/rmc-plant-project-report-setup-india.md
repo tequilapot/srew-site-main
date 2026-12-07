@@ -1,7 +1,7 @@
 ---
 {
  "title": "RMC Plant Project Report: Setting Up a Commercial Plant in India",
- "description": "A project report outline for a commercial RMC plant in India: market study, site, approvals, plant and silo selection, aggregates and M-Sand, fleet, staffing and finance.",
+ "description": "A project report outline for a commercial RMC plant in India: market study, site, approvals, plant and silo selection, aggregates and M-Sand, fleet.",
  "h1": "Project report: how to set up a commercial RMC plant in India from scratch",
  "lead": "Banks and investors want a project report before they fund an RMC plant. This outline covers each section and the questions it must answer, so your report reflects the real business.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Hydrocyclones for Fine Filler Recovery from Crusher Dust",
- "description": "How hydrocyclones separate fine mineral powder from crusher dust and washing slurry, what particle sizes they reach, and when a filler recovery line makes commercial sense.",
+ "description": "How hydrocyclones separate fine mineral powder from crusher dust and washing slurry, what particle sizes they reach.",
  "h1": "Using hydrocyclones to recover ultra-fine mineral fillers from crusher dust",
  "lead": "Crusher dust and washing silt are a disposal cost. With the right cyclones, screens and settling, the finest fraction can become a saleable filler.",
  "hero": {

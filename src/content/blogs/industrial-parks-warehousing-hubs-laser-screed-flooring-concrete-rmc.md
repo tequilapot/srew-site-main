@@ -1,7 +1,7 @@
 ---
 {
  "title": "Laser-Screed Flooring Concrete for Warehouses from RMC Units",
- "description": "How warehouse and industrial park floors are poured with laser screeds, what the concrete needs from the RMC plant, and where sand, aggregate and storage matter.",
+ "description": "How warehouse and industrial park floors are poured with laser screeds, what the concrete needs from the RMC plant, and where sand.",
  "h1": "How industrial parks and warehousing hubs use laser-screed flooring concrete from dedicated RMC units",
  "lead": "A warehouse floor is judged by how flat it is, and flatness starts at the batching plant. Consistent concrete is what a laser screed needs most.",
  "hero": {

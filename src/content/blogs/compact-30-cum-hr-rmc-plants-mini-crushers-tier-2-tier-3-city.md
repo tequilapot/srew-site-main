@@ -1,7 +1,7 @@
 ---
 {
  "title": "Compact 30 cu.m/hr RMC Plants & Mini Crushers for Tier-2 Cities",
- "description": "How tier-2 and tier-3 city entrepreneurs pair a compact 30 cu.m/hr RMC plant with a mini stone crusher, silos and conveyors, with published SREW prices and sizing checks.",
+ "description": "How tier-2 and tier-3 city entrepreneurs pair a compact 30 cu.m/hr RMC plant with a mini stone crusher, silos and conveyors.",
  "h1": "Best compact 30 cu.m/hr RMC plants and mini crushers for tier-2 and tier-3 city entrepreneurs",
  "lead": "Rising housing, municipal roads and commercial builds in smaller Indian cities reward compact, low-capex setups. Pairing a 30 cu.m/hr batching plant with controlled aggregate supply keeps margins predictable.",
  "hero": {

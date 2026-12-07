@@ -1,7 +1,7 @@
 ---
 {
  "title": "5 Year Total Cost of Ownership of a 200 TPH Crushing Plant",
- "description": "Break down the five year cost of owning a 200 TPH crushing and screening plant: purchase, civil, power, wear parts, labour, maintenance and resale, with a worked model.",
+ "description": "Break down the five year cost of owning a 200 TPH crushing and screening plant: purchase, civil, power, wear parts, labour, maintenance and resale.",
  "h1": "Total cost of ownership for a 200 TPH crushing and screening plant over five years",
  "lead": "The price on the quotation is the smallest number in the story. Over five years, power, wear parts and labour usually cost more than the plant did.",
  "hero": {

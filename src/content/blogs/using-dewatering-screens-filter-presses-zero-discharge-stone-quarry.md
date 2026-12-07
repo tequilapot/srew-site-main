@@ -1,6 +1,6 @@
 ---
 {
- "title": "Dewatering Screens and Filter Presses in Zero-Discharge Quarries",
+ "title": "Dewatering Screens & Filter Presses in Zero-Discharge Quarries",
  "description": "How stone quarries combine hydrocyclones, dewatering screens and filter presses to cut water loss, recover fine sand and achieve zero-discharge operation.",
  "h1": "Using dewatering screens and filter presses in zero-discharge stone quarry operations",
  "lead": "Open settling ponds eat up quarry land, lose water to evaporation and draw pollution board notices during monsoon overflow. Pairing hydrocyclones and dewatering screens with a filter press turns wash water into a closed loop.",

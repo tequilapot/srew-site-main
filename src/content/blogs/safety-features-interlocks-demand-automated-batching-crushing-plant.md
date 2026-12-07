@@ -1,7 +1,7 @@
 ---
 {
- "title": "Safety Features and Interlocks to Demand in an Automated Plant",
- "description": "Safety features and interlocks to specify in an automated crushing or batching plant: emergency stops, guards, lock-out, start-up alarms, sequencing and fire protection.",
+ "title": "Safety Features & Interlocks to Demand in an Automated Plant",
+ "description": "Safety features and interlocks to specify in an automated crushing or batching plant: emergency stops, guards, lock-out, start-up alarms.",
  "h1": "Essential safety features and interlocks to demand in any automated crushing or batching plant",
  "lead": "A safe plant is designed that way, not hoped into being. The checklist below is what to ask any supplier to show you before you order.",
  "hero": {

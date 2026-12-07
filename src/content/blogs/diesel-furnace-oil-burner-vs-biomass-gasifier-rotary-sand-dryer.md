@@ -1,7 +1,7 @@
 ---
 {
  "title": "Diesel or Furnace Oil Burner vs Biomass Gasifier for Sand Dryers",
- "description": "Compare diesel and furnace oil burners with biomass wood pellet gasifiers for rotary sand dryers: fuel use per tonne, running cost method, ash, control and approvals.",
+ "description": "Compare diesel and furnace oil burners with biomass wood pellet gasifiers for rotary sand dryers: fuel use per tonne, running cost method, ash.",
  "h1": "Diesel or furnace oil burner vs biomass wood pellet gasifier for rotary sand dryers",
  "lead": "Fuel is the biggest running cost of a sand drying plant. Oil burners are simple and biomass is cheaper per unit of heat, but each has trade-offs. This guide gives you a way to compare them with your own prices.",
  "hero": {

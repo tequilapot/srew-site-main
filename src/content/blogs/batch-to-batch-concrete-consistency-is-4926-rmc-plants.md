@@ -1,6 +1,6 @@
 ---
 {
- "title": "Batch-to-Batch Concrete Consistency and IS 4926 in RMC Plants",
+ "title": "Batch-to-Batch Concrete Consistency & IS 4926 in RMC Plants",
  "description": "How RMC plants keep batches consistent and meet IS 4926: weighing tolerances, moisture correction, calibration, sampling and records. An independent guide.",
  "h1": "Batch-to-batch concrete consistency and IS 4926 compliance in RMC plants",
  "lead": "Two truck loads of the same grade can behave very differently on site. Consistency is a discipline of weighing, moisture, calibration and records, and IS 4926 sets the framework.",

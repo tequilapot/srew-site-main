@@ -1,7 +1,7 @@
 ---
 {
  "title": "Choosing SCADA & PLC Control Panels for Multi-Grade RMC Plants",
- "description": "How to choose a SCADA and PLC control panel for multi-grade RMC batching plants: recipe memory, load cell resolution, moisture correction, interlocks and audit logs.",
+ "description": "How to choose a SCADA and PLC control panel for multi-grade RMC batching plants: recipe memory, load cell resolution, moisture correction.",
  "h1": "Choosing the best SCADA and PLC control panel for multi-grade RMC batching plants",
  "lead": "Multi-grade RMC plants switch between M15 blinding, M40 pumpable mixes and fibre-reinforced grades all day. The right SCADA and PLC panel keeps every batch accurate and traceable.",
  "hero": {

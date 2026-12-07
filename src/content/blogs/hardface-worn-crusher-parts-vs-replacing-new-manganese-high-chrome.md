@@ -1,7 +1,7 @@
 ---
 {
  "title": "Hardfacing Crusher Parts vs New Manganese & High-Chrome Castings",
- "description": "Know when hardfacing worn crusher wear parts saves money and when replacing with new Mn13, Mn18 or high-chrome castings avoids cracking, spalling and shaft overload.",
+ "description": "Know when hardfacing worn crusher wear parts saves money and when replacing with new Mn13, Mn18 or high-chrome castings avoids cracking.",
  "h1": "When to hardface worn crusher parts vs. replacing with new manganese or high-chrome castings",
  "lead": "Rebuilding a worn liner with weld metal looks cheaper than buying a new casting, until a cracked jaw plate or spalled blow bar stops the entire crusher mid-shift.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Turnkey C&D Waste & M-Sand Plants for Indian Municipalities",
- "description": "How municipal corporations plan C&D waste recycling and M-Sand plants in Indian metros: sorting, crushing, washing, dust rules, land sizing and SREW project builds.",
+ "description": "How municipal corporations plan C&D waste recycling and M-Sand plants in Indian metros: sorting, crushing, washing, dust rules.",
  "h1": "Turnkey C&D waste recycling and M-Sand plants for municipal corporations across Indian metros",
  "lead": "Indian metros generate thousands of tonnes of concrete, brick and road rubble daily. Turning that stream into usable aggregate and washed M-Sand requires a circuit built for mixed, contaminated feed rather than clean quarry rock.",
  "hero": {

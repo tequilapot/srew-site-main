@@ -50,6 +50,8 @@ if (priceNum > 0) {
     priceSpecification: { '@type': 'UnitPriceSpecification', price: priceNum, priceCurrency: 'INR', valueAddedTaxIncluded: false },
   };
 }
+// Google requires offers, review or rating on Product. Without a published price, describe the item as a plain Thing.
+if (!(priceNum > 0)) { productLd['@type'] = 'Thing'; delete productLd.brand; delete productLd.manufacturer; delete productLd.category; delete productLd.additionalProperty; }
 const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const webpageLd = { '@type': 'WebPage', url: abs(`/${entry.id}`), name: d.title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } };
 const videoLd = d.videos.map((v) => ({ '@type': 'VideoObject', name: v.title, description: v.desc || v.title, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, uploadDate: '2026-04-05' }));

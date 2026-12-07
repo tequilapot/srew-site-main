@@ -1,7 +1,7 @@
 ---
 {
  "title": "Crusher & Screen Problems: Choking, Pegging, Blinding Fixes",
- "description": "Ten common crushing and screening problems, from crusher choking and bridging to screen pegging and blinding, with their causes and practical fixes for Indian quarries.",
+ "description": "Ten common crushing and screening problems, from crusher choking and bridging to screen pegging and blinding.",
  "h1": "10 common crushing and screening problems (choking, pegging, blinding) and how to fix them",
  "lead": "Most lost hours in a crusher plant come from a short list of repeat problems. Here they are, with what causes each one and what operators can do about it.",
  "hero": {

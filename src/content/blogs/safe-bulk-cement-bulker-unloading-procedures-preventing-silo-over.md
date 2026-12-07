@@ -1,7 +1,7 @@
 ---
 {
  "title": "Safe Cement Bulker Unloading: Prevent Silo Over-Pressurization",
- "description": "Step-by-step bulk cement bulker unloading checklist to prevent silo over-pressurization, filter blowouts, and pipe bursts using relief valves and level alarms.",
+ "description": "Step-by-step bulk cement bulker unloading checklist to prevent silo over-pressurization, filter blowouts.",
  "h1": "Safe Bulk Cement Bulker Unloading Procedures: Preventing Silo Over-Pressurization and Blowouts",
  "lead": "Most cement silo roof blowouts and dust clouds happen during the first or last five minutes of bulker unloading. A disciplined hook-up and pressure-monitoring routine stops expensive damage before it starts.",
  "hero": {

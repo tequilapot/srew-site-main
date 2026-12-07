@@ -1,7 +1,7 @@
 ---
 {
  "title": "VFD Drives on Blowers, Crushers and Conveyors: Power Savings",
- "description": "Where variable frequency drives cut electricity cost in a crushing or batching plant: blowers, conveyors and feeders, plus where a VFD does not pay and how to size one.",
+ "description": "Where variable frequency drives cut electricity cost in a crushing or batching plant: blowers, conveyors and feeders.",
  "h1": "How VFD drives on blowers, crushers and conveyors lower monthly power bills",
  "lead": "Electricity is one of the largest running costs in a plant. A variable frequency drive can lower it, but only on the right motors. This guide shows which ones.",
  "hero": {

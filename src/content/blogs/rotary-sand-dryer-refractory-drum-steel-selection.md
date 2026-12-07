@@ -1,7 +1,7 @@
 ---
 {
  "title": "Rotary Sand Dryer Refractory and Drum Steel: A Buyer's Guide",
- "description": "Which parts of a rotary sand dryer need refractory, and which drum steel suits each zone. Hot gas temperature, abrasion, shell thickness and checks before you buy.",
+ "description": "Which parts of a rotary sand dryer need refractory, and which drum steel suits each zone. Hot gas temperature, abrasion.",
  "h1": "How to select refractory and drum steel for a rotary sand dryer",
  "lead": "A rotary dryer drum lives with flame at one end and abrasive sand along its whole length. The materials chosen for each zone decide how many seasons it lasts.",
  "hero": {

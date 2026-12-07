@@ -1,7 +1,7 @@
 ---
 {
  "title": "About SREW Projects | Crusher Plant Maker, Hyderabad",
- "description": "Meet SREW Projects, a crushing, screening and material handling equipment supplier in Hyderabad. Equipment and manufacturing scope are agreed for each project.",
+ "description": "About SREW Projects (S.R.Engineering Works), a crushing, screening and material handling equipment manufacturer in Dullapally, Hyderabad.",
  "h1": "About SREW Projects",
  "hero": {
   "src": "/images/about-company.webp",

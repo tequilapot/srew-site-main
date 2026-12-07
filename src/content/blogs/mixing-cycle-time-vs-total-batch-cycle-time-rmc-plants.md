@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mixing Cycle Time vs Total Batch Cycle Time in RMC Plants",
- "description": "Why a 30 second mixing time does not mean 120 batches an hour: how weighing, charging, discharge and truck changeover set real RMC batch cycle time and plant output.",
+ "description": "Why a 30 second mixing time does not mean 120 batches an hour: how weighing, charging, discharge and truck changeover set real RMC batch cycle time and.",
  "h1": "Mixing cycle time (30 seconds) vs total batch cycle time in RMC plants",
  "lead": "Brochures quote output from the mixer. Real output comes from the whole batch cycle, and the mixing seconds are only part of it.",
  "hero": {

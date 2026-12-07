@@ -1,7 +1,7 @@
 ---
 {
  "title": "How to Select Motor HP for Inclined Cement Screw Conveyors",
- "description": "Select the motor HP of an inclined cement screw conveyor: capacity, length, incline, material factor, lift power, starting torque, gearbox and a worked example with checks.",
+ "description": "Select the motor HP of an inclined cement screw conveyor: capacity, length, incline, material factor, lift power, starting torque.",
  "h1": "How to select the right motor HP for an inclined cement screw conveyor",
  "lead": "Too small a motor stalls when cement packs in the trough. Too large wastes power and stresses the shaft. Here is how to size it sensibly.",
  "hero": {

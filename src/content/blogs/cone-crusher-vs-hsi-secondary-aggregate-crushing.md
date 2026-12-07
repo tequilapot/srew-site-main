@@ -1,7 +1,7 @@
 ---
 {
  "title": "Cone Crusher vs HSI for Secondary Aggregate Crushing",
- "description": "Cone crusher or HSI for secondary crushing? Compare rock abrasiveness, product shape, wear cost, capacity and price, with SREW model specs and published prices.",
+ "description": "Cone crusher or HSI for secondary crushing? Compare rock abrasiveness, product shape, wear cost, capacity and price.",
  "h1": "Cone crusher vs horizontal shaft impactor (HSI) for secondary aggregate crushing",
  "lead": "Both machines sit after the jaw. Which one fits depends mostly on the rock you crush and the shape your customers expect.",
  "hero": {

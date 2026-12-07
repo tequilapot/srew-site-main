@@ -1,8 +1,8 @@
 ---
 {
- "title": "Control Panel Board Manufacturer | SREW Projects",
- "description": "High performance control panel board for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Control Panel Board",
+ "title": "Crusher Control Panel Manufacturer, Hyderabad | SREW",
+ "description": "Control panel boards and PLC automation for crushing and screening plants, built in-house at the SREW Projects works in Hyderabad. Price on request.",
+ "h1": "Crusher Control Panel Board",
  "lead": "High performance control panel board for commercial aggregate and mining industries.",
  "hero": {
   "src": "/images/Products/srew-panel-board.webp",

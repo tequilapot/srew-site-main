@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fluidized Bed Dryers in Frac & Resin-Coated Foundry Sand Plants",
- "description": "How fluidized bed dryers control moisture and sand temperature for frac sand and resin-coated foundry sand, and how they pair with washing, conveyors and silos.",
+ "description": "How fluidized bed dryers control moisture and sand temperature for frac sand and resin-coated foundry sand, and how they pair with washing.",
  "h1": "Role of Fluidized Bed Dryers in Frac Sand and Resin-Coated Foundry Sand Production",
  "lead": "Frac sand and resin-coated foundry sand fail quality checks if moisture or discharge temperature drifts. Here is where fluidized bed dryers fit in the circuit and how upstream washing, conveying and silo storage support them.",
  "hero": {

@@ -1,6 +1,6 @@
 ---
 {
- "title": "Multi-Product Plants: Crushing, M-Sand Washing and RMC Together",
+ "title": "Multi-Product Plants: Crushing, M-Sand Washing & RMC Together",
  "description": "Why builders and quarry owners are combining crushing, M-Sand washing and ready mix in one site, the layout logic, the economics and the risks to plan for.",
  "h1": "The growing demand for multi-product plants combining crushing, M-Sand washing and RMC",
  "lead": "One site, one rock source, three products: aggregates, washed sand and concrete. The idea is old, but tighter sand supply and logistics costs are making it common.",

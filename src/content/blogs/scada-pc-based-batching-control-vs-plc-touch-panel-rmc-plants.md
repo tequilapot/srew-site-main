@@ -1,7 +1,7 @@
 ---
 {
  "title": "SCADA PC Batching Control vs PLC Touch Panel for RMC Plants",
- "description": "Compare PC-based SCADA batching control with a standalone PLC and touch panel for an RMC plant: cost, reliability, reports, remote access, cyber risk and which suits you.",
+ "description": "Compare PC-based SCADA batching control with a standalone PLC and touch panel for an RMC plant: cost, reliability, reports, remote access.",
  "h1": "SCADA PC-based batching control vs standalone PLC touch panel for RMC plants",
  "lead": "Two control philosophies dominate small and mid-sized RMC plants: a PC running batching software, and a PLC with a touch panel. Each has strengths. This guide helps you choose.",
  "hero": {

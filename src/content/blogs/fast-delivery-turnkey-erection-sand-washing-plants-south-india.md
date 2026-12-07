@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fast Turnkey Delivery of Sand Washing Plants in South India",
- "description": "How to plan fast delivery and turnkey erection of sand washing plants across South India: lead times, civil readiness, transport, commissioning and a buyer checklist.",
+ "description": "How to plan fast delivery and turnkey erection of sand washing plants across South India: lead times, civil readiness, transport.",
  "h1": "Fast delivery and turnkey erection of sand washing plants across South India: how to plan it",
  "lead": "Fast delivery is not only about how quickly a plant is fabricated. It is about how ready your site is when the trucks arrive.",
  "hero": {

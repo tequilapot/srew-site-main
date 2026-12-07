@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Microwave Moisture Sensors Adjust Batch Water in Real Time",
- "description": "How microwave moisture sensors measure sand moisture, how the reading becomes a water correction in each batch, and where they work best in concrete, mortar and dryer lines.",
+ "description": "How microwave moisture sensors measure sand moisture, how the reading becomes a water correction in each batch, and where they work best in concrete.",
  "h1": "How microwave moisture sensors adjust batch water automatically in real time",
  "lead": "The sensor does not adjust anything on its own. It supplies one number that the batching controller turns into a water correction. Understanding that chain helps you place and trust it.",
  "hero": {

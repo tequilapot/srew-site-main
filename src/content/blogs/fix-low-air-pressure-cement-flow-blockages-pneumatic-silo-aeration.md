@@ -1,7 +1,7 @@
 ---
 {
- "title": "Fixing Low Air Pressure and Cement Blockages in Silo Aeration",
- "description": "Troubleshoot low air pressure and cement flow blockages in silo aeration: blower and filter, air lines and moisture, aeration pads, bridging and a step by step fault chain.",
+ "title": "Fixing Low Air Pressure & Cement Blockages in Silo Aeration",
+ "description": "Troubleshoot low air pressure and cement flow blockages in silo aeration: blower and filter, air lines and moisture, aeration pads.",
  "h1": "Fixing low air pressure and cement flow blockages in pneumatic silo aeration systems",
  "lead": "When cement stops flowing from a silo, the first guess is usually the screw conveyor. More often the cause is air: not enough, wet or in the wrong place. Follow this chain from blower to cement.",
  "hero": {

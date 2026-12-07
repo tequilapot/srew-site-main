@@ -1,7 +1,7 @@
 ---
 {
  "title": "Matching Silos, Screw Conveyors and Blowers to an RMC Plant",
- "description": "Size cement silos, screw conveyors and blowers to your RMC plant output: storage days, conveyor rates, pneumatic fill lines and the sequence that avoids bottlenecks.",
+ "description": "Size cement silos, screw conveyors and blowers to your RMC plant output: storage days, conveyor rates.",
  "h1": "How to match silos, screw conveyors and blowers to your main RMC plant",
  "lead": "The mixer gets the attention, but the silos, screw conveyors and blowers around it decide whether the plant runs a full shift. Here is how to size the supporting equipment to the plant you are buying.",
  "hero": {

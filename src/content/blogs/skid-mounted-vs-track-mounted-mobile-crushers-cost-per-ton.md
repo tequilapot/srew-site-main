@@ -1,7 +1,7 @@
 ---
 {
  "title": "Skid-Mounted vs Track-Mounted Mobile Crushers: Cost Per Ton",
- "description": "Compare skid-mounted, wheel-mounted and track-mounted mobile crushers on mobility, set-up time, capital cost and cost per ton, with a worked example and checklist.",
+ "description": "Compare skid-mounted, wheel-mounted and track-mounted mobile crushers on mobility, set-up time, capital cost and cost per ton.",
  "h1": "Skid-mounted vs track-mounted mobile crushers: mobility against cost per ton",
  "lead": "Mobility costs money, and not every site pays it back. This comparison shows when to move, when to stay put and how to compare machines on cost per ton instead of price tag.",
  "hero": {

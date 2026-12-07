@@ -1,7 +1,7 @@
 ---
 {
  "title": "Moisture Compensation and Batching Software for RMC Labour",
- "description": "Compare moisture compensation and batching software for RMC plants: what to test, which sensors matter, how much labour it really saves and what to ask vendors.",
+ "description": "Compare moisture compensation and batching software for RMC plants: what to test, which sensors matter.",
  "h1": "How to evaluate automated moisture compensation and batching software to cut labour in an RMC plant",
  "lead": "Automation is sold on labour savings, but most of the value is in consistent water-cement ratio. Here is a practical way to judge a system before you pay for it.",
  "hero": {

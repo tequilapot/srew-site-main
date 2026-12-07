@@ -1,7 +1,7 @@
 ---
 {
- "title": "Settling Pond vs Thickener and Filter Press for Sand Wash Water",
- "description": "Compare settling ponds with thickener plus filter press for sand washing wastewater: land, water use, sludge handling, approvals and where hydrocyclones fit first.",
+ "title": "Settling Pond vs Thickener & Filter Press for Sand Wash Water",
+ "description": "Compare settling ponds with thickener plus filter press for sand washing wastewater: land, water use, sludge handling.",
  "h1": "Settling pond vs thickener plus filter press for sand washing wastewater",
  "lead": "Every sand washing plant has to decide what happens to the muddy water. The two main answers are a pond and a thickener with a filter press. Each suits a different site.",
  "hero": {

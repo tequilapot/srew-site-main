@@ -1,7 +1,7 @@
 ---
 {
- "title": "Crane Rigging, Erection and Laser Levelling of Silos and Crushers",
- "description": "A step-by-step site guide to lifting plans, crane selection, rigging, erection sequence and laser levelling for cement silos, crushers and screens, with safety checks.",
+ "title": "Crane Rigging, Erection & Laser Levelling of Silos and Crushers",
+ "description": "A step-by-step site guide to lifting plans, crane selection, rigging, erection sequence and laser levelling for cement silos, crushers and screens.",
  "h1": "Step-by-step guide to crane rigging, erection and laser levelling of cement silos and crushers",
  "lead": "Most damage to new crushers and silos happens in the last hundred metres: unloading, lifting and setting on the foundation. A planned lift avoids it.",
  "hero": {

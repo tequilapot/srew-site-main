@@ -1,7 +1,7 @@
 ---
 {
- "title": "Worked Example: Noise and Dust Controls for an Urban RMC Plant",
- "description": "A labelled worked example of the dust and noise measures an urban RMC plant needs to pass a pollution control board inspection, with CPCB noise limits and a checklist.",
+ "title": "Worked Example: Noise & Dust Controls for an Urban RMC Plant",
+ "description": "A labelled worked example of the dust and noise measures an urban RMC plant needs to pass a pollution control board inspection.",
  "h1": "Worked example: acoustic enclosures and dust suppression for an urban RMC plant inspection",
  "lead": "Urban RMC plants sit close to homes, so dust and noise complaints arrive quickly. This worked example shows the measures that usually make the difference at an inspection.",
  "hero": {

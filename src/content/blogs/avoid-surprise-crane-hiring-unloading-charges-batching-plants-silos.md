@@ -1,7 +1,7 @@
 ---
 {
  "title": "Avoid Crane Hire and Unloading Surprises on Plants and Silos",
- "description": "Budget crane hire, unloading, rigging and idle-day charges for heavy silos and plant structures. A checklist of what to settle in the quotation before dispatch.",
+ "description": "Budget crane hire, unloading, rigging and idle-day charges for heavy silos and plant structures.",
  "h1": "How to avoid surprise crane hiring and unloading charges on heavy batching plants and silos",
  "lead": "The machine price is quoted, the freight is quoted, and then a crane invoice arrives that nobody planned for. This guide shows how to settle every handling cost before the truck leaves.",
  "hero": {

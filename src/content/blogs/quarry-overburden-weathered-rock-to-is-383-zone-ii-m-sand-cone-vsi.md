@@ -1,7 +1,7 @@
 ---
 {
- "title": "Turning Quarry Rejects into IS 383 Zone II M-Sand with Cone and VSI",
- "description": "Can quarry overburden and rejects become Zone II M-Sand? Test the rock, scalp out clay, crush with cone and VSI, wash to control fines and check IS 383 grading.",
+ "title": "Turning Quarry Rejects into IS 383 Zone II M-Sand with Cone & VSI",
+ "description": "Can quarry overburden and rejects become Zone II M-Sand? Test the rock, scalp out clay, crush with cone and VSI.",
  "h1": "Using cone crushers and VSI sand makers to turn quarry overburden and rejects into IS 383 Zone II M-Sand",
  "lead": "Quarry owners sit on heaps of weathered rock and reject. Some of it can become good M-Sand, and some cannot. The difference is found in testing, not in hope.",
  "hero": {

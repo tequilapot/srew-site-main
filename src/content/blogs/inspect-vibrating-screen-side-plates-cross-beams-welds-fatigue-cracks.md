@@ -1,7 +1,7 @@
 ---
 {
  "title": "Inspecting Vibrating Screen Side Plates & Cross-Beams for Cracks",
- "description": "Where fatigue cracks start on vibrating screen side plates, cross-beams, and huck-bolted joints, how to inspect them during shutdowns, and proper repair rules.",
+ "description": "Where fatigue cracks start on vibrating screen side plates, cross-beams, and huck-bolted joints, how to inspect them during shutdowns.",
  "h1": "How to inspect vibrating screen side plates, cross-beams, and welds for fatigue cracks",
  "lead": "A vibrating screen takes millions of high-G shake cycles every month. Small hairline cracks near a cross-beam flange or spring bracket grow fast if missed, turning a quick repair into a wrecked screen box.",
  "hero": {

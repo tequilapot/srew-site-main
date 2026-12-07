@@ -1,7 +1,7 @@
 ---
 {
- "title": "Screw Conveyor Hanger Bearing Failures and Shaft Deflection Fixes",
- "description": "A practical diagnostic guide to screw conveyor hanger bearing failures and shaft deflection: symptoms, causes, measurements and fixes for cement, sand and mineral service.",
+ "title": "Screw Conveyor Hanger Bearing Failures & Shaft Deflection Fixes",
+ "description": "A practical diagnostic guide to screw conveyor hanger bearing failures and shaft deflection: symptoms, causes, measurements and fixes for cement.",
  "h1": "Diagnosing screw conveyor hanger bearing failures and shaft deflection",
  "lead": "A hanger bearing is small, hidden and cheap, which is why it is the part that stops a whole conveyor. Here is how to read the symptoms before it does.",
  "hero": {

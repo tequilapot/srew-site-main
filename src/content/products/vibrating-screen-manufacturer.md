@@ -1,8 +1,8 @@
 ---
 {
- "title": "Vibrating Screen Manufacturer | SREW Projects",
- "description": "High-efficiency aggregate grading and sorting for commercial quarries. Designed and built by SREW Projects, Hyderabad. View specifications and get a quote.",
- "h1": "Vibrating Screen",
+ "title": "Vibrating Screen Manufacturer in Hyderabad | SREW",
+ "description": "Vibrating screens for grading aggregates and sand, 60 to 250 TPH, from ₹7 lakh + GST. Designed and built by SREW Projects, Hyderabad.",
+ "h1": "Vibrating Screen Manufacturer",
  "lead": "High-efficiency aggregate grading and sorting for commercial quarries.",
  "hero": {
   "src": "/images/Products/vibrating-screen.webp",

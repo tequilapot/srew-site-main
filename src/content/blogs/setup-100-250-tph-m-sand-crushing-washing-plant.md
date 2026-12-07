@@ -1,7 +1,7 @@
 ---
 {
  "title": "How to Set Up a 100 to 250 TPH M-Sand Crushing & Washing Plant",
- "description": "Step-by-step setup of a 100 to 250 TPH M-Sand crushing and washing plant: rock tests, flow sheet, VSI and washer sizing, water, layout, approvals, published prices.",
+ "description": "Step-by-step setup of a 100 to 250 TPH M-Sand crushing and washing plant: rock tests, flow sheet, VSI and washer sizing, water, layout, approvals.",
  "h1": "Step-by-step guide to setting up a 100 to 250 TPH M-Sand crushing and washing plant",
  "lead": "A mid to large M-Sand plant combines a crushing circuit, a VSI, a washing line and a water system. This is the order in which we plan them with customers.",
  "hero": {

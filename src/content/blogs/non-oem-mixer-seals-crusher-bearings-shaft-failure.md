@@ -1,7 +1,7 @@
 ---
 {
  "title": "Non-OEM Seals and Bearings: How They Lead to Shaft Failure",
- "description": "Why wrong seals and bearings destroy shafts in mixers and crushers: tolerances, fits, grease and heat explained, with a checklist for choosing and installing replacements.",
+ "description": "Why wrong seals and bearings destroy shafts in mixers and crushers: tolerances, fits, grease and heat explained.",
  "h1": "Why using non-OEM mixer seals and crusher bearings leads to catastrophic shaft failure",
  "lead": "A seal costs a few hundred rupees and a shaft costs lakhs. Most shaft failures start with a part that looked right but was not.",
  "hero": {

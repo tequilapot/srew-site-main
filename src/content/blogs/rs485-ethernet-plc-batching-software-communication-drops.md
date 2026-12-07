@@ -1,7 +1,7 @@
 ---
 {
- "title": "Fix RS485 and Ethernet Drops Between PLC and Batching Software",
- "description": "Why batching plant PLCs lose contact with weighing indicators and the batching PC, and how to trace RS485 and Ethernet faults: wiring, earthing, noise, settings.",
+ "title": "Fix RS485 & Ethernet Drops Between PLC and Batching Software",
+ "description": "Why batching plant PLCs lose contact with weighing indicators and the batching PC, and how to trace RS485 and Ethernet faults: wiring, earthing, noise.",
  "h1": "Troubleshooting RS485 and Ethernet communication drops between the PLC and batching software",
  "lead": "A batching plant that freezes mid-batch with a communication error loses concrete, time and customer trust. Most of these faults trace back to a short list of wiring and settings problems.",
  "hero": {

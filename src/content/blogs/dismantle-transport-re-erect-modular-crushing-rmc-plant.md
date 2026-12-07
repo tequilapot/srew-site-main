@@ -1,7 +1,7 @@
 ---
 {
  "title": "Dismantle, Move and Re-Erect a Modular Crusher or RMC Plant",
- "description": "A step-by-step plan to relocate a modular crushing plant or RMC plant safely: survey, match-marking, lifting, transport permits, new foundations, alignment and trials.",
+ "description": "A step-by-step plan to relocate a modular crushing plant or RMC plant safely: survey, match-marking, lifting, transport permits, new foundations.",
  "h1": "How to safely dismantle, transport and re-erect a modular RMC or crushing plant",
  "lead": "Moving a plant to a new quarry or project is cheaper than buying new, but only if it goes back together right. This is the sequence that keeps a relocation on schedule.",
  "hero": {

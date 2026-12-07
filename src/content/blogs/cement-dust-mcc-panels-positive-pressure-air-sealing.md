@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Cement Dust Ruins MCC Panels and How to Stop It",
- "description": "Why cement and crusher dust kill motor control panels, the failure signs to watch, and how sealing, filtered positive pressure air and cable entry design protect them.",
+ "description": "Why cement and crusher dust kill motor control panels, the failure signs to watch, and how sealing.",
  "h1": "How cement dust ruins MCC panels, and how positive pressure air sealing stops it",
  "lead": "A control panel that works in March and trips randomly by July is usually not faulty. It is full of dust. Here is why dust is so destructive and the sealing methods that stop it.",
  "hero": {

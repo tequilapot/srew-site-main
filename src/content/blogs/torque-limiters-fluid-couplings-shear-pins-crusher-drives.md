@@ -1,7 +1,7 @@
 ---
 {
- "title": "Torque Limiters, Fluid Couplings and Shear Pins in Crusher Drives",
- "description": "How torque limiters, fluid couplings and shear pins protect crusher motors, belts and shafts from tramp iron and stalls, with a simple guide to choosing and maintaining each.",
+ "title": "Torque Limiters, Fluid Couplings & Shear Pins in Crusher Drives",
+ "description": "How torque limiters, fluid couplings and shear pins protect crusher motors, belts and shafts from tramp iron and stalls.",
  "h1": "Torque limiters, fluid couplings and shear pins: how heavy crusher drives are protected",
  "lead": "A crusher will meet uncrushable steel sooner or later. The drive protection you fit decides whether that costs you a pin or a shaft.",
  "hero": {

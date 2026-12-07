@@ -1,7 +1,7 @@
 ---
 {
  "title": "Worked Example: Silica Sand Line Ready for a Glass Quality Audit",
- "description": "A labelled worked example of preparing a silica sand washing and drying line for a glass maker audit: specification, process control, sampling, records and risks.",
+ "description": "A labelled worked example of preparing a silica sand washing and drying line for a glass maker audit: specification, process control, sampling.",
  "h1": "Worked example: preparing a silica sand washing and drying line for a glass manufacturer's quality audit",
  "lead": "Glass makers audit suppliers because a few percent of iron or clay can ruin a furnace batch. This example shows what an audit-ready line looks like.",
  "hero": {

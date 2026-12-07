@@ -1,7 +1,7 @@
 ---
 {
  "title": "River Sand vs Washed M-Sand vs Dried Silica Sand Compared",
- "description": "How natural river sand, washed M-Sand and dried silica sand differ in source, grading, fines, shape, moisture and best use in concrete, plaster, mortar and industry.",
+ "description": "How natural river sand, washed M-Sand and dried silica sand differ in source, grading, fines, shape, moisture and best use in concrete, plaster.",
  "h1": "Natural river sand vs washed M-Sand vs dried silica sand: construction specs compared",
  "lead": "Three sands, three supply chains, three sets of specs. Using the wrong one costs strength, finish or money.",
  "hero": {

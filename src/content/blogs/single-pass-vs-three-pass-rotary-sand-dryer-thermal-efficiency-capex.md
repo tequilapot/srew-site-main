@@ -1,7 +1,7 @@
 ---
 {
  "title": "Single-Pass vs Three-Pass Rotary Sand Dryer: Efficiency & CapEx",
- "description": "Compare single-pass and three-pass rotary sand dryers on thermal efficiency, CapEx, footprint, fuel burn, abrasive wear and moisture handling for Indian sand plants.",
+ "description": "Compare single-pass and three-pass rotary sand dryers on thermal efficiency, CapEx, footprint, fuel burn.",
  "h1": "Single-Pass vs. Three-Pass Rotary Sand Dryer: Thermal Efficiency and CapEx Compared",
  "lead": "Both single-pass and three-pass rotary dryers dry washed M-Sand and silica to under 1 percent moisture, yet they trade fuel economy, footprint and maintenance very differently.",
  "hero": {

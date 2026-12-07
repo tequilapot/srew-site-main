@@ -1,7 +1,7 @@
 ---
 {
  "title": "First 100 Hours Break-In Torquing & Oil Change Schedule for Plants",
- "description": "Essential post-installation first 100 hours checklist for new crusher and processing plants: anchor bolt re-torquing, break-in oil changes, V-belts, and bearings.",
+ "description": "Essential post-installation first 100 hours checklist for new crusher and processing plants: anchor bolt re-torquing, break-in oil changes, V-belts.",
  "h1": "Post-installation first 100 hours: break-in torquing and oil change schedule for new plants",
  "lead": "A newly commissioned crushing or processing plant settles during its first weeks under rock load. Skipping the first 100-hour break-in torquing and oil flush leaves loose bolts, stretched belts, and metal wear particles inside brand-new gearboxes.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Single-Vendor vs Multi-Vendor Plant: Crusher, Washer and RMC",
- "description": "Should one supplier deliver the crusher, sand washer and RMC side of your plant, or should you mix vendors? Compare guarantees, interfaces, cost, spares and risk.",
+ "description": "Should one supplier deliver the crusher, sand washer and RMC side of your plant, or should you mix vendors?",
  "h1": "Single-vendor integrated plant vs a multi-vendor equipment mix for crushing, washing and RMC",
  "lead": "Buying everything from one supplier sounds simple. Buying each machine from the best specialist sounds smart. Both can work, if you manage the interfaces.",
  "hero": {

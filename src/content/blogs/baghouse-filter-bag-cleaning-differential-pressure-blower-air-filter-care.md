@@ -1,7 +1,7 @@
 ---
 {
  "title": "Baghouse Bag Cleaning, DP Checks and Blower Filter Care",
- "description": "Maintenance guide for baghouse filter bags, differential pressure readings and roots blower air filters: cleaning methods, alarm limits, fault symptoms and a schedule.",
+ "description": "Maintenance guide for baghouse filter bags, differential pressure readings and roots blower air filters: cleaning methods, alarm limits.",
  "h1": "Baghouse filter bag cleaning, differential pressure checks and blower air filter care",
  "lead": "Dust collectors and blower filters are the lungs of a cement and crushing plant. When they clog, power use rises, dust escapes and machines run hot.",
  "hero": {

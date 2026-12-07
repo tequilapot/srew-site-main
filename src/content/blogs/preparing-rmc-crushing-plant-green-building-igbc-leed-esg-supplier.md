@@ -1,7 +1,7 @@
 ---
 {
  "title": "Preparing Crushing & RMC Plants for IGBC, LEED & ESG Audits",
- "description": "Practical engineering and documentation steps to help stone crushers, M-Sand lines and RMC yards pass IGBC, LEED green building and corporate ESG supplier audits.",
+ "description": "Practical engineering and documentation steps to help stone crushers, M-Sand lines and RMC yards pass IGBC.",
  "h1": "Preparing Your RMC and Crushing Plant for Green Building (IGBC/LEED) and ESG Supplier Audits",
  "lead": "Major real-estate developers and EPC contractors increasingly audit their aggregate and concrete suppliers for green building compliance and ESG metrics. Preparation starts at the plant layout.",
  "hero": {

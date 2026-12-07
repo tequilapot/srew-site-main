@@ -1,7 +1,7 @@
 ---
 {
  "title": "What RMC Owners and Quarry Operators Expect in After-Sales",
- "description": "A practical roundup of what RMC owners and quarry operators actually evaluate in an equipment supplier's after-sales team: spares, response time, diagnostics and training.",
+ "description": "A practical roundup of what RMC owners and quarry operators actually evaluate in an equipment supplier's after-sales team: spares, response time.",
  "h1": "What RMC owners and quarry operators look for in an after-sales service team",
  "lead": "Machinery buyers rarely remember a smooth sales pitch once a plant starts running two shifts. Across quarries and concrete yards, owners judge a supplier by how fast their after-sales team keeps production moving.",
  "hero": {

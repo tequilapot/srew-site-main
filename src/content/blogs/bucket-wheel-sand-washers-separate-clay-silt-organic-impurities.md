@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Bucket Wheel Sand Washers Remove Clay, Silt & Impurities",
- "description": "How bucket wheel sand washers separate clay, micro-fines and silt from crushed rock fines to meet IS 383 M-Sand silt limits, paired with hydrocyclones and dewatering.",
+ "description": "How bucket wheel sand washers separate clay, micro-fines and silt from crushed rock fines to meet IS 383 M-Sand silt limits.",
  "h1": "How Bucket Wheel Sand Washers Separate Clay, Silt, and Organic Impurities from Crushed Fines",
  "lead": "Dry VSI crushing shapes good M-Sand, but excess 75-micron rock flour and quarry clay still ruin concrete water demand. Washing separates what screens cannot.",
  "hero": {

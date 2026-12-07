@@ -1,7 +1,7 @@
 ---
 {
  "title": "Shafted vs Shaftless Screw Conveyor for Wet Sand and Sludge",
- "description": "Compare shafted and shaftless screw conveyors for wet dewatered sand and sludge: clogging, torque, wear, inclination, cost, maintenance and which one to choose.",
+ "description": "Compare shafted and shaftless screw conveyors for wet dewatered sand and sludge: clogging, torque, wear, inclination, cost.",
  "h1": "Shafted or shaftless screw conveyor for wet dewatered sand and sludge",
  "lead": "Wet sand and sludge cling to every surface. In that duty, the centre shaft of a screw conveyor can be the very part that causes trouble.",
  "hero": {

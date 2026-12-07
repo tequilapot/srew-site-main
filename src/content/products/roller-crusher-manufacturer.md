@@ -1,8 +1,8 @@
 ---
 {
- "title": "Roller Crusher Manufacturer | SREW Projects",
- "description": "High performance roller crusher for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Roller Crusher",
+ "title": "Roller Crusher Manufacturer, ₹13.5 Lakh | SREW Projects",
+ "description": "Roller crushers rated 20 TPH for coal and limestone, ₹13.5 lakh + GST, ex-works Hyderabad. Built by SREW Projects. Get specifications and a quote.",
+ "h1": "Roller Crusher Manufacturer",
  "lead": "High performance roller crusher for commercial aggregate and mining industries.",
  "hero": {
   "src": "/images/Products/srew-roller-crusher.webp",

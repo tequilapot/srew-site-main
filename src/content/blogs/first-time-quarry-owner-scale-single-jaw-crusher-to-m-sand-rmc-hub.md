@@ -1,7 +1,7 @@
 ---
 {
  "title": "From One Jaw Crusher to an Integrated M-Sand and RMC Hub",
- "description": "A staged path for first-time quarry owners: start with a jaw crusher, add screening, a 3-stage plant, M-Sand washing, then ready-mix, with cash checks at every stage.",
+ "description": "A staged path for first-time quarry owners: start with a jaw crusher, add screening, a 3-stage plant, M-Sand washing, then ready-mix.",
  "h1": "How first-time quarry owners scale from a single jaw crusher to an integrated M-Sand and RMC hub",
  "lead": "Nobody should start with the whole hub. Start with the part that earns, and let each stage fund and test the next.",
  "hero": {

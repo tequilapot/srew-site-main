@@ -1,7 +1,7 @@
 ---
 {
- "title": "Polyurethane Panels vs Woven Wire Mesh: Life and Cost Per Tonne",
- "description": "Compare polyurethane screen panels with high-tensile woven wire mesh on wear life, open area, blinding, noise and cost per tonne, with a method to calculate it yourself.",
+ "title": "Polyurethane Panels vs Woven Wire Mesh: Life & Cost Per Tonne",
+ "description": "Compare polyurethane screen panels with high-tensile woven wire mesh on wear life, open area, blinding, noise and cost per tonne.",
  "h1": "Polyurethane screen panels or woven wire mesh: lifespan and cost per tonne compared",
  "lead": "Screen media is a consumable you will buy again and again. Choosing between polyurethane and wire mesh is a question of cost per tonne screened, not price per square metre.",
  "hero": {

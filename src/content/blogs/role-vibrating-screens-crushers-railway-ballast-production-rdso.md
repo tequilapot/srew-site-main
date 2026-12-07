@@ -1,7 +1,7 @@
 ---
 {
  "title": "Vibrating Screens and Crushers for RDSO Railway Ballast",
- "description": "How stone crushing and multi-deck vibrating screening lines produce cubical, clean railway track ballast meeting RDSO size, flakiness and abrasion requirements.",
+ "description": "How stone crushing and multi-deck vibrating screening lines produce cubical, clean railway track ballast meeting RDSO size.",
  "h1": "Role of vibrating screens and crushers in railway ballast production to RDSO specifications",
  "lead": "Producing railway track ballast is not the same as crushing 20 mm concrete aggregate. Passing RDSO gradation, impact and abrasion checks depends on gentle stage reduction and accurate multi-deck vibrating screens.",
  "hero": {

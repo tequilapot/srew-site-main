@@ -1,7 +1,7 @@
 ---
 {
  "title": "AI Gradation Cameras & Sensors for Consistent M-Sand",
- "description": "How camera-based gradation analysis and smart sensors help M-Sand plants hold a steady grading curve, where they fit in the circuit, what they cost to run and their limits.",
+ "description": "How camera-based gradation analysis and smart sensors help M-Sand plants hold a steady grading curve, where they fit in the circuit.",
  "h1": "AI gradation cameras and smart sensors for consistent M-Sand quality",
  "lead": "M-Sand buyers do not complain about the average. They complain about the batch that was different. Sensors aim to remove those batches.",
  "hero": {

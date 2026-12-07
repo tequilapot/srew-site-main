@@ -1,7 +1,7 @@
 ---
 {
  "title": "Twin-Shaft vs Planetary Mixer Specs: Procurement Checklist",
- "description": "A procurement checklist for comparing twin-shaft and planetary concrete mixers: rated output, motor, liners, gearbox, mixing time, uniformity, warranty and spares.",
+ "description": "A procurement checklist for comparing twin-shaft and planetary concrete mixers: rated output, motor, liners, gearbox, mixing time, uniformity.",
  "h1": "Twin-shaft vs planetary concrete mixer specs: a procurement manager's checklist",
  "lead": "A quotation for a concrete mixer lists dozens of numbers. This checklist shows which ones to question and what answers to expect.",
  "hero": {

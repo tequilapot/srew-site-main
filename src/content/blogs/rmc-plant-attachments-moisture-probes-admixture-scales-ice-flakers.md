@@ -1,7 +1,7 @@
 ---
 {
  "title": "RMC Plant Add-Ons: Moisture Probes, Admixture Scales, Ice Flakers",
- "description": "Which RMC plant attachments pay back: aggregate moisture probes, admixture scales and ice flakers, with what each fixes, when to skip it and what SREW can supply.",
+ "description": "Which RMC plant attachments pay back: aggregate moisture probes, admixture scales and ice flakers, with what each fixes.",
  "h1": "RMC plant add-ons that raise output: moisture probes, admixture scales and ice flakers",
  "lead": "Most RMC plants are bought with a base specification and upgraded later. These three attachments decide how consistent your concrete is and how often a truck waits.",
  "hero": {

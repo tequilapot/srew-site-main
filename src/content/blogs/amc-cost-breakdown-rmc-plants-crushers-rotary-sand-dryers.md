@@ -1,7 +1,7 @@
 ---
 {
- "title": "AMC Cost Breakdown for RMC Plants, Crushers and Rotary Dryers",
- "description": "What an annual maintenance contract covers for RMC plants, crushers and rotary sand dryers, the cost drivers, what to exclude, and how to compare AMC quotations.",
+ "title": "AMC Cost Breakdown for RMC Plants, Crushers & Rotary Dryers",
+ "description": "What an annual maintenance contract covers for RMC plants, crushers and rotary sand dryers, the cost drivers, what to exclude.",
  "h1": "Annual maintenance contract (AMC) cost breakdown for RMC plants, crushers and rotary sand dryers",
  "lead": "AMC quotations vary widely because scope varies widely. This guide lists the cost heads so you can compare like with like.",
  "hero": {

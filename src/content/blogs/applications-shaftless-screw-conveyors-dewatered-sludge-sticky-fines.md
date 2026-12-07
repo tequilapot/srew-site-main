@@ -1,7 +1,7 @@
 ---
 {
  "title": "Shaftless Screw Conveyors for Dewatered Sludge & Sticky Fines",
- "description": "Where shaftless screw conveyors beat belt conveyors and shafted screws when moving filter-press cake, wash-plant silt and sticky dewatered sludge without clogging.",
+ "description": "Where shaftless screw conveyors beat belt conveyors and shafted screws when moving filter-press cake.",
  "h1": "Applications of shaftless screw conveyors in dewatered sludge and sticky fines handling",
  "lead": "Sticky filter-press silt and wet clay cake wrap around centre shafts, jam hanger bearings and smear return rollers on belt conveyors. Removing the centre shaft solves all three failures at once.",
  "hero": {

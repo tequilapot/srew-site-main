@@ -1,7 +1,7 @@
 ---
 {
- "title": "Zero-Speed, Pull-Cord Switches and Overload Relays on Conveyors",
- "description": "How zero-speed switches, pull-cord emergency switches, overload relays and interlocks protect belt conveyors: what each does, where to fit it, wiring logic and testing.",
+ "title": "Zero-Speed, Pull-Cord Switches & Overload Relays on Conveyors",
+ "description": "How zero-speed switches, pull-cord emergency switches, overload relays and interlocks protect belt conveyors: what each does, where to fit it.",
  "h1": "How zero-speed switches, pull-cord switches and overload relays protect conveyor lines",
  "lead": "Most conveyor damage happens in the minutes after something goes wrong and before anyone notices. Protective devices shorten that gap to seconds.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Closed-Circuit Crushing and Screening: Getting to Zero Oversize",
- "description": "How a closed circuit crushing and screening plant works, why oversize leaks through, how to balance circulating load, screen area and crusher setting, and how to tune it.",
+ "title": "Closed-Circuit Crushing & Screening: Getting to Zero Oversize",
+ "description": "How a closed circuit crushing and screening plant works, why oversize leaks through, how to balance circulating load, screen area and crusher setting.",
  "h1": "The science of closed-circuit crushing and screening synchronisation for zero oversize",
  "lead": "In a closed circuit, the screen sends oversize back to the crusher. When the circuit is balanced, nothing oversize leaves the plant. When it is not, you get leaks and chokes. Here is how to balance it.",
  "hero": {

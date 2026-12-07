@@ -1,7 +1,7 @@
 ---
 {
- "title": "Fix VFD Overcurrent Trips and Soft Starter Faults on Crushers",
- "description": "Troubleshooting guide for VFD overcurrent trips and soft starter faults on crusher drives: causes, checks in order, mechanical overload, settings, cooling and wiring.",
+ "title": "Fix VFD Overcurrent Trips & Soft Starter Faults on Crushers",
+ "description": "Troubleshooting guide for VFD overcurrent trips and soft starter faults on crusher drives: causes, checks in order, mechanical overload, settings.",
  "h1": "Electrical troubleshooting: fixing VFD overcurrent trips and soft starter faults on crushers",
  "lead": "When a drive trips on overcurrent, the first suspect is usually not the drive. It is whatever the motor is pushing against.",
  "hero": {

@@ -1,8 +1,8 @@
 ---
 {
- "title": "Cone Crusher Manufacturer | SREW Projects",
- "description": "High-precision secondary and tertiary shaping crushers for aggregate cubicity. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Cone Crusher",
+ "title": "Cone Crusher Manufacturer, 50-250 TPH | SREW Projects",
+ "description": "Cone crushers for secondary and tertiary crushing and cubical aggregate, 50 to 250 TPH, from ₹16.5 lakh + GST. Built by SREW Projects in Hyderabad.",
+ "h1": "Cone Crusher Manufacturer",
  "lead": "High-precision secondary and tertiary shaping crushers for aggregate cubicity.",
  "hero": {
   "src": "/images/real/cone-crusher-plant-srew-projects.webp",

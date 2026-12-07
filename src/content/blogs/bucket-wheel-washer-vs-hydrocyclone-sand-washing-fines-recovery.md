@@ -1,7 +1,7 @@
 ---
 {
  "title": "Bucket Wheel Washer vs Hydrocyclone: Which Recovers More Fines?",
- "description": "Bucket wheel washers and hydrocyclones compared on fines recovery, silt removal, water use and cost, and why good M-Sand plants combine both instead of choosing one.",
+ "description": "Bucket wheel washers and hydrocyclones compared on fines recovery, silt removal, water use and cost.",
  "h1": "Bucket wheel washer vs hydrocyclone sand washing: which recovers more fines?",
  "lead": "Asking which recovers more fines is a little like asking whether a net or a sieve catches more fish. They work at different sizes, and the best plants use both.",
  "hero": {

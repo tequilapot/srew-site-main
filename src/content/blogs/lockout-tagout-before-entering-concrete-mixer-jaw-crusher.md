@@ -1,7 +1,7 @@
 ---
 {
  "title": "Lockout/Tagout Before Entering a Mixer or Jaw Crusher",
- "description": "A step-by-step lockout and tagout procedure for entering a concrete mixer or jaw crusher: isolation, locks, tags, zero-energy checks, permits, standby person and restart.",
+ "description": "A step-by-step lockout and tagout procedure for entering a concrete mixer or jaw crusher: isolation, locks, tags, zero-energy checks, permits.",
  "h1": "Lockout and tagout before entering a concrete mixer or jaw crusher",
  "lead": "A machine that someone thinks is off has killed more workers than machines that were obviously running. Lockout and tagout is how you stop guessing.",
  "hero": {

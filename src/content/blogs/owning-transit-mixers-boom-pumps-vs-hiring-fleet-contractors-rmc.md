@@ -1,6 +1,6 @@
 ---
 {
- "title": "Own Transit Mixers and Pumps or Hire Fleet Contractors for RMC?",
+ "title": "Own Transit Mixers & Pumps or Hire Fleet Contractors for RMC?",
  "description": "Owned transit mixers and boom pumps or a hired fleet for RMC: utilisation, cost per cubic metre, control, risk and a simple break-even method.",
  "h1": "Owning transit mixers and boom pumps vs hiring dedicated fleet contractors for RMC",
  "lead": "The plant makes concrete, the fleet earns the money. Whether you own or hire the trucks changes your margin, your control and your risk.",

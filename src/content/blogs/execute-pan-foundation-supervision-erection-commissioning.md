@@ -1,7 +1,7 @@
 ---
 {
  "title": "Pan-India Crusher Plant Foundation, Erection & Commissioning",
- "description": "Step-by-step execution of pan-India crusher and sand plant installation: GA drawings, civil foundation checks, crane erection, wiring, cold trials, and handover.",
+ "description": "Step-by-step execution of pan-India crusher and sand plant installation: GA drawings, civil foundation checks, crane erection, wiring, cold trials.",
  "h1": "How we execute pan-India foundation supervision, erection, and commissioning",
  "lead": "Even a heavy-duty crusher or batching plant will vibrate, crack bolts, or choke conveyors if erected on out-of-level foundations. A disciplined five-stage installation sequence ensures smooth commissioning across any Indian state.",
  "hero": {

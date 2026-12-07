@@ -1,7 +1,7 @@
 ---
 {
  "title": "Plant Troubleshooting: Fix on Site or Call the OEM Engineer",
- "description": "A practical guide for crusher and screening plant operators on which problems to fix on site, which to stop for, and what to prepare before calling the manufacturer.",
+ "description": "A practical guide for crusher and screening plant operators on which problems to fix on site, which to stop for.",
  "h1": "Operator troubleshooting guide: what to fix on site and when to call OEM engineers",
  "lead": "Good operators fix small faults before they become big ones. The skill is knowing where the line sits, and having the right information ready when you call.",
  "hero": {

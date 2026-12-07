@@ -1,7 +1,7 @@
 ---
 {
  "title": "High-Capacity RMC Plants for Highway, Expressway & Airport Work",
- "description": "How 90 to 120 cu.m/hr RMC plants support expressway, highway and airport projects in India, and why on-site aggregate, M-Sand and silo capacity decide the pace.",
+ "description": "How 90 to 120 cu.m/hr RMC plants support expressway, highway and airport projects in India, and why on-site aggregate.",
  "h1": "How high-capacity RMC plants speed up expressway, highway and airport projects",
  "lead": "On a large infrastructure package, concrete supply sets the speed of everything else. Here is how contractors plan high-output batching and the material supply behind it.",
  "hero": {

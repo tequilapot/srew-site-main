@@ -1,7 +1,7 @@
 ---
 {
  "title": "Plant Safety Signage, Pipe Colour Codes and Load Markings",
- "description": "How to set up safety signs, pipe colour codes and load capacity markings across a crushing, batching or processing plant, with standards to check and a monthly audit routine.",
+ "description": "How to set up safety signs, pipe colour codes and load capacity markings across a crushing, batching or processing plant.",
  "h1": "Safety signage, colour-coded piping and load-capacity markings across industrial plants",
  "lead": "A visitor, a new operator or a rescue team should be able to read a plant at a glance. Signs, colours and markings make that possible. Here is a practical scheme.",
  "hero": {

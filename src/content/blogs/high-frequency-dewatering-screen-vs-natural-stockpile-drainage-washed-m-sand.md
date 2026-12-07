@@ -1,7 +1,7 @@
 ---
 {
  "title": "Dewatering Screen vs Stockpile Drainage for Washed M-Sand",
- "description": "Compare a high-frequency dewatering screen with natural stockpile drainage for washed M-Sand: moisture, speed, space, fines loss, cost and when each method makes sense.",
+ "description": "Compare a high-frequency dewatering screen with natural stockpile drainage for washed M-Sand: moisture, speed, space, fines loss.",
  "h1": "High-frequency dewatering screen vs natural stockpile drainage for washed M-Sand",
  "lead": "Washed sand leaves the washer soaking wet. You can let it drain for days or take the water out in seconds. The right choice depends on your space, output and customer.",
  "hero": {

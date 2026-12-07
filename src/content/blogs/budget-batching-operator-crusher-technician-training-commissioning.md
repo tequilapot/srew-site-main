@@ -1,7 +1,7 @@
 ---
 {
  "title": "Budgeting Operator and Technician Training at Commissioning",
- "description": "How to plan and budget for operator, maintenance and safety training at plant commissioning: syllabus, days needed, cost lines and how to measure whether it worked.",
+ "description": "How to plan and budget for operator, maintenance and safety training at plant commissioning: syllabus, days needed.",
  "h1": "How to budget for batching operator and crusher technician training during commissioning",
  "lead": "Training is the cheapest part of a plant and the first one cut. A short, structured programme at commissioning pays back in avoided downtime within months.",
  "hero": {

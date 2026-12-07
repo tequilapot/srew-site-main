@@ -1,7 +1,7 @@
 ---
 {
  "title": "Crushing and Screening Plants for ABC and WMM Road Layers",
- "description": "How crusher and screening plants produce graded aggregate for WMM and base course layers: sizes, gradation control, plant set-up and the checks road contractors should run.",
+ "description": "How crusher and screening plants produce graded aggregate for WMM and base course layers: sizes, gradation control.",
  "h1": "The role of crushing and screening plants in aggregate base course (ABC) and WMM road layers",
  "lead": "Road base layers are only as good as their grading. The crushing and screening plant is where grading is made, and where it can be lost.",
  "hero": {

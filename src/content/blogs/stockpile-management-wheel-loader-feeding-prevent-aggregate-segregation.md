@@ -1,7 +1,7 @@
 ---
 {
  "title": "Stockpile Management to Prevent Aggregate Segregation",
- "description": "Practical stockpile building and wheel loader feeding practices that prevent aggregate segregation: layers, drop heights, conical pile problems, bins, sampling and checks.",
+ "description": "Practical stockpile building and wheel loader feeding practices that prevent aggregate segregation: layers, drop heights, conical pile problems, bins.",
  "h1": "Stockpile management and wheel loader feeding practices that prevent aggregate segregation",
  "lead": "Good aggregate can be spoiled between the screen and the truck. Segregation happens in stockpiles and loader buckets, and it is easy to prevent with a few habits.",
  "hero": {

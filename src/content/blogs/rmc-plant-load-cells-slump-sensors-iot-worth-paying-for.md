@@ -1,7 +1,7 @@
 ---
 {
  "title": "RMC Plant Load Cells, Slump Sensors and IoT: What Pays Back",
- "description": "Which RMC plant instruments pay back: load cells, moisture probes, slump sensors on mixers and IoT telemetry. A ranked buyer view with questions for suppliers.",
+ "description": "Which RMC plant instruments pay back: load cells, moisture probes, slump sensors on mixers and IoT telemetry.",
  "h1": "Load cells, slump sensors and IoT telemetry in RMC plants: what is worth paying for?",
  "lead": "Instrument brochures promise a lot. This is a practical ranking of RMC plant sensors by how directly they protect quality and margin.",
  "hero": {

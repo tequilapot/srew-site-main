@@ -1,7 +1,7 @@
 ---
 {
  "title": "Faster Mix Design Changeovers: More Cubic Meters Dispatched per Day",
- "description": "Where an RMC plant loses minutes at every mix design change, and how recipe storage, bin layout, admixture dosing and wash cycles turn them into extra cubic meters daily.",
+ "description": "Where an RMC plant loses minutes at every mix design change, and how recipe storage, bin layout.",
  "h1": "How faster mix design changeovers lift daily cubic meter dispatch on RMC plants",
  "lead": "A 60 cu.m/hr plant rarely delivers 60 cu.m in an hour. The lost minutes hide between batches, and mix changeovers are one of the largest leaks.",
  "hero": {

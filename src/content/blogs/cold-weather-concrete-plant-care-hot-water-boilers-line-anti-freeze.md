@@ -1,7 +1,7 @@
 ---
 {
- "title": "Cold-Weather Concrete Plant Care: Boilers and Anti-Freeze Tips",
- "description": "How to keep a concrete plant running in cold weather: heated mixing water, aggregate care, frozen line prevention, admixture storage, gearbox oil and a winter checklist.",
+ "title": "Cold-Weather Concrete Plant Care: Boilers & Anti-Freeze Tips",
+ "description": "How to keep a concrete plant running in cold weather: heated mixing water, aggregate care, frozen line prevention, admixture storage.",
  "h1": "Cold-weather concrete and plant care: hot water boilers and line anti-freeze tips",
  "lead": "Cold does two things to a concrete plant. It slows the concrete, and it freezes anything that holds water. A winter routine addresses both.",
  "hero": {

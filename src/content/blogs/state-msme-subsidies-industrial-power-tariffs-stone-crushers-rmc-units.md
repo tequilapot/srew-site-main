@@ -1,7 +1,7 @@
 ---
 {
- "title": "MSME Subsidies and Power Tariffs for Crusher and Processing Units",
- "description": "What to check about MSME schemes, capital subsidies, interest support and industrial power tariffs when you plan a stone crusher or processing unit in India, with a checklist.",
+ "title": "MSME Subsidies & Power Tariffs for Crusher and Processing Units",
+ "description": "What to check about MSME schemes, capital subsidies, interest support and industrial power tariffs when you plan a stone crusher or processing unit in.",
  "h1": "State MSME subsidies and industrial power tariffs for stone crushers and processing units: what to check",
  "lead": "Schemes and tariffs differ by state and change often. This guide shows what to look for and who to ask, rather than quoting figures that may be out of date.",
  "hero": {

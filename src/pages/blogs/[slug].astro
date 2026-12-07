@@ -41,7 +41,7 @@ const articleLd = {
   author: { '@type': 'Organization', name: d.author, url: SITE.url + '/about' },
   publisher: { '@id': SITE.url + '/#organization' },
   mainEntityOfPage: abs(`/blogs/${entry.id}`),
-  about: relProducts.map((p) => ({ '@type': 'Product', name: p.data.name, url: abs(`/${p.id}`) })),
+  about: relProducts.map((p) => ({ '@id': abs(`/${p.id}`) + '#product', name: p.data.name, url: abs(`/${p.id}`) })),
   keywords: [d.keyword, ...d.secondaryKeywords].filter(Boolean).join(', '),
   articleSection: d.category,
   wordCount: wordCount,

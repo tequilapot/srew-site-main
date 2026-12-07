@@ -1,7 +1,7 @@
 ---
 {
  "title": "Why Precast Factories Use Planetary Mixers & Automated Batching",
- "description": "Why precast concrete factories use planetary mixers and automated batching: uniform small batches, stiff mixes, colours, repeatability, plus the aggregate and sand they need.",
+ "description": "Why precast concrete factories use planetary mixers and automated batching: uniform small batches, stiff mixes, colours, repeatability.",
  "h1": "Why precast concrete factories rely on planetary mixers and automated batching",
  "lead": "Precast elements are judged on finish, dimensions and early strength. That puts different demands on mixing and batching than ready mix concrete.",
  "hero": {

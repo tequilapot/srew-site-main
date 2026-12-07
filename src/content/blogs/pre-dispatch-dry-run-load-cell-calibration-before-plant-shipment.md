@@ -1,7 +1,7 @@
 ---
 {
- "title": "Pre-Dispatch Dry Run and Load Cell Calibration Before Shipment",
- "description": "What to witness before a plant leaves the works: no-load and trial dry runs, vibration and temperature checks, load cell calibration with test weights, and sign-off.",
+ "title": "Pre-Dispatch Dry Run & Load Cell Calibration Before Shipment",
+ "description": "What to witness before a plant leaves the works: no-load and trial dry runs, vibration and temperature checks, load cell calibration with test weights.",
  "h1": "How a pre-dispatch dry run and load cell calibration are done before plant shipment",
  "lead": "A fault found in the works costs an afternoon. The same fault found on site costs a week. A pre-dispatch dry run is the cheapest insurance a buyer can ask for.",
  "hero": {

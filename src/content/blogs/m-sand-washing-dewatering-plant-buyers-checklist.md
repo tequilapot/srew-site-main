@@ -1,7 +1,7 @@
 ---
 {
  "title": "M-Sand Washing & Dewatering Plant Buyer's Checklist (2026)",
- "description": "A buyer's checklist for turnkey M-Sand washing and dewatering plants: feed tests, washer type, fines recovery, dewatering screen size, water, pumps, layout and scope.",
+ "description": "A buyer's checklist for turnkey M-Sand washing and dewatering plants: feed tests, washer type, fines recovery, dewatering screen size, water, pumps.",
  "h1": "The buyer's checklist for turnkey M-Sand washing and dewatering plants",
  "lead": "A sand washing plant looks simple: a washer, a pump, a screen. The difference between a plant that sells every tonne and one that fills a pond with lost sand is in the details below.",
  "hero": {

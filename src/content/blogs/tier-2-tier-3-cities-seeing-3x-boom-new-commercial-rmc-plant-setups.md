@@ -1,7 +1,7 @@
 ---
 {
  "title": "Why Tier-2 & Tier-3 Cities Are Seeing a Boom in New RMC Setups",
- "description": "Why commercial RMC plants are multiplying across tier-2 and tier-3 Indian cities, what drives the shift from site mixing, and how silo and M-Sand planning helps.",
+ "description": "Why commercial RMC plants are multiplying across tier-2 and tier-3 Indian cities, what drives the shift from site mixing.",
  "h1": "How tier-2 and tier-3 cities are seeing a 3x boom in new commercial RMC plant setups",
  "lead": "Ready mix concrete is no longer limited to metros. District headquarters, industrial corridors and smart city towns are rapidly replacing roadside mixers with commercial RMC setups.",
  "hero": {

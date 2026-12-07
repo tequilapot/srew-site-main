@@ -1,7 +1,7 @@
 ---
 {
  "title": "Dewatering Screens in Coal Washing and Mineral Beneficiation",
- "description": "What a dewatering screen does in coal washing and mineral beneficiation circuits, how it differs from a sizing screen, and how to choose deck, motors and capacity.",
+ "description": "What a dewatering screen does in coal washing and mineral beneficiation circuits, how it differs from a sizing screen, and how to choose deck.",
  "h1": "The role of dewatering screens in coal washing and mineral beneficiation circuits",
  "lead": "Washing leaves material wet. The dewatering screen is the step that turns a slurry into a product you can stack, load and sell.",
  "hero": {

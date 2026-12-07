@@ -1,7 +1,7 @@
 ---
 {
  "title": "From River Sand Trader to M-Sand Manufacturer: A Practical Path",
- "description": "How a river sand trader can become an M-Sand manufacturer: market shift, rock source, plant choice, washing, approvals, costs and the steps of a turnkey transition.",
+ "description": "How a river sand trader can become an M-Sand manufacturer: market shift, rock source, plant choice, washing, approvals.",
  "h1": "From river sand trader to M-Sand manufacturer: how the turnkey plant transition works",
  "lead": "Many sand traders already own the hardest part of an M-Sand business: customers. This guide maps the path from buying and reselling sand to making it.",
  "hero": {

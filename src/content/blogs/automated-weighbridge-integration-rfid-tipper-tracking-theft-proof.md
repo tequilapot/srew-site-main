@@ -1,7 +1,7 @@
 ---
 {
  "title": "Automated Weighbridge & RFID Tipper Tracking for Quarries",
- "description": "How quarry and crusher owners eliminate unbilled tipper trips, tare-weight manipulation and stock leakage by integrating RFID gates, cameras and automated weighbridges.",
+ "description": "How quarry and crusher owners eliminate unbilled tipper trips, tare-weight manipulation and stock leakage by integrating RFID gates.",
  "h1": "Automated Weighbridge Integration and RFID Tipper Tracking for Theft-Proof Quarry Operations",
  "lead": "Manual weighbridge slips and cash gate registers leak 3 to 8 percent of quarry revenue without anyone noticing. Automated RFID gates turn dispatch into a tamper-proof record.",
  "hero": {

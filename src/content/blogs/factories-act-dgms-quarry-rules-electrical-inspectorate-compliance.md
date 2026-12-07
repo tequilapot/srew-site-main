@@ -1,7 +1,7 @@
 ---
 {
  "title": "Factories Act, DGMS & Electrical Compliance for Plants",
- "description": "How Indian quarry and stone crusher plant owners separate DGMS mine safety, Factories Act registration, and CEIG electrical approvals cleanly without overlap errors.",
+ "description": "How Indian quarry and stone crusher plant owners separate DGMS mine safety, Factories Act registration.",
  "h1": "Factories Act, DGMS Quarry Rules, and Electrical Inspectorate Compliance for Plant Owners",
  "lead": "Setting up a crusher near a quarry triggers three different safety regulators. Knowing where mine jurisdiction ends and factory or electrical rules begin saves months of approval delays.",
  "hero": {

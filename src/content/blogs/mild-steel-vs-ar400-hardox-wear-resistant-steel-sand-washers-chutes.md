@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mild Steel vs AR400 Hardox Steel in Sand Washers and Chutes",
- "description": "Mild steel versus AR400 or Hardox wear plate in sand washers and chutes: where abrasion is worst, where liners pay back, how to weld them and a simple cost per tonne test.",
+ "description": "Mild steel versus AR400 or Hardox wear plate in sand washers and chutes: where abrasion is worst, where liners pay back.",
  "h1": "Mild steel or AR400 and Hardox wear plate for sand washers and chutes: what to pick",
  "lead": "Wet sand is brutally abrasive. Choosing where to spend on hard steel and where plain mild steel is enough decides how long a washer and its chutes last.",
  "hero": {

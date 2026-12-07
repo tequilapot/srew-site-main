@@ -1,8 +1,8 @@
 ---
 {
  "heroVideo": true,
- "title": "Crusher Plant Capacity & Price Guide | SREW Projects",
- "description": "Compare crusher plant configurations by feed material, required throughput, output size and project scope. Explore available options and request a configuration review from SREW Projects.",
+ "title": "Crusher Plant Price List, 2 to 250 TPH | SREW Projects",
+ "description": "Crusher plant prices and configurations from 2 to 250 TPH. Compare feed material, throughput and output size, then request a configuration review.",
  "h1": "Crusher Plant from 2 TPH to 250 TPH: Configurations and Prices",
  "lead": "Standard plants: 20-250 TPH. Mini mobile plants: 2-10 TPH.",
  "hero": {

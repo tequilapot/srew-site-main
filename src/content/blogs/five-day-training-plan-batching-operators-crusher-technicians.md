@@ -1,7 +1,7 @@
 ---
 {
  "title": "5-Day Training Plan for New Batching and Crusher Staff",
- "description": "A five-day training plan for new batching operators and crusher technicians: safety first, plant walk-through, controls, daily checks, faults and a supervised shift.",
+ "description": "A five-day training plan for new batching operators and crusher technicians: safety first, plant walk-through, controls, daily checks.",
  "h1": "A five-day training plan for new batching operators and crusher technicians",
  "lead": "A new operator learns fastest from a plan, not from watching. Five structured days can turn a new hire into a safe assistant.",
  "hero": {

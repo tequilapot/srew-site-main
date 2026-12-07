@@ -1,7 +1,7 @@
 ---
 {
- "title": "Retrofit Sand Washing and Dewatering onto a Dry Crushing Plant",
- "description": "How to add a sand washer, dewatering screen, pumps and water recycling to a running dry crusher plant: tie-in point, layout, water budget, power and shutdown plan.",
+ "title": "Retrofit Sand Washing & Dewatering onto a Dry Crushing Plant",
+ "description": "How to add a sand washer, dewatering screen, pumps and water recycling to a running dry crusher plant: tie-in point, layout, water budget.",
  "h1": "Retrofitting a sand washing and dewatering unit onto an existing dry crushing plant",
  "lead": "Many dry crushing plants already make sand that is almost saleable. A washing retrofit removes the excess fines and clay that hold the price down, often without stopping aggregate production for long.",
  "hero": {

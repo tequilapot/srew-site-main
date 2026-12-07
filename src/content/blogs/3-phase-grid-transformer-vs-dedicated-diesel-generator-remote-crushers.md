@@ -1,7 +1,7 @@
 ---
 {
  "title": "Grid Transformer vs Diesel Generator for Remote Crushers",
- "description": "Compare grid transformer and dedicated diesel generator power for remote crusher plants: capital cost, cost per kWh, reliability, sizing, permits and a decision method.",
+ "description": "Compare grid transformer and dedicated diesel generator power for remote crusher plants: capital cost, cost per kWh, reliability, sizing.",
  "h1": "Three-phase grid transformer power vs dedicated diesel generator for remote crushers",
  "lead": "Power is the second biggest running cost of a crusher after wear parts. Where it comes from decides both the start-up bill and the cost of every ton.",
  "hero": {

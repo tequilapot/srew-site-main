@@ -1,7 +1,7 @@
 ---
 {
  "title": "OEM Extended Warranty vs Pay-Per-Visit Service: Which Costs Less",
- "description": "Compare an OEM extended warranty with pay-per-visit service for crushing, screening and sand drying plants, with a break-even method and an illustrative example.",
+ "description": "Compare an OEM extended warranty with pay-per-visit service for crushing, screening and sand drying plants.",
  "h1": "OEM extended warranty vs pay-per-visit service for crushing and drying plants",
  "lead": "Both options can be the right one. The difference is how many breakdowns you expect and how much each hour of stoppage costs you.",
  "hero": {

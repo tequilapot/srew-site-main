@@ -1,6 +1,6 @@
 ---
 {
- "title": "Epoxy Primer and PU Topcoats for Sand Washers: Corrosion Guide",
+ "title": "Epoxy Primer & PU Topcoats for Sand Washers: Corrosion Guide",
  "description": "How zinc-phosphate or epoxy primers and polyurethane topcoats protect sand washers from wet silica abrasion, slurry immersion and rust in Indian plants.",
  "h1": "How Epoxy Primer and Polyurethane Topcoats Protect Sand Washers from Wet Abrasion and Rust",
  "lead": "Mild steel inside a sand washer lives in aerated water and sliding silica grit every shift. Standard alkyd paint blisters in one monsoon; a two-pack epoxy and polyurethane system buys years of shell life.",

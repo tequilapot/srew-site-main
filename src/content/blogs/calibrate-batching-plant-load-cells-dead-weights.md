@@ -1,7 +1,7 @@
 ---
 {
  "title": "How to Calibrate Batching Plant Load Cells with Dead Weights",
- "description": "Step by step load cell calibration with certified dead weights for aggregate, cement, water and admixture hoppers: preparation, test points, tolerances and record keeping.",
+ "description": "Step by step load cell calibration with certified dead weights for aggregate, cement, water and admixture hoppers: preparation, test points.",
  "h1": "How to calibrate batching plant load cells with dead weights: aggregate, cement, water and admixture",
  "lead": "A batching hopper is only as accurate as its load cells. Dead weight calibration is the simplest way to prove they still read true.",
  "hero": {

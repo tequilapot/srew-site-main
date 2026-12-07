@@ -1,7 +1,7 @@
 ---
 {
- "title": "Optimizing Batch Size and Mixer Fill Ratio to Cut RMC Power Cost",
- "description": "How matching concrete batch size to optimal twin-shaft mixer fill ratio cuts kWh per cu.m, reduces idle conveyor and screw runtime, and lowers RMC energy bills.",
+ "title": "Optimizing Batch Size & Mixer Fill Ratio to Cut RMC Power Cost",
+ "description": "How matching concrete batch size to optimal twin-shaft mixer fill ratio cuts kWh per cu.m, reduces idle conveyor and screw runtime.",
  "h1": "How optimizing batch size and mixer fill ratio cuts power cost per cubic meter of concrete",
  "lead": "Running a 1.5 cu.m twin-shaft mixer to produce 0.5 cu.m part-loads wastes far more than time. Under-filled batches multiply fixed no-load motor draw, gate cycles and screw start-ups per cubic metre dispatched.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Skip Hoist vs Belt Conveyor Feeding in RMC Plants",
- "description": "Compare skip hoist and inclined belt conveyor aggregate feeding in RMC plants: land footprint, batch cycle speed, spillage, safety interlocks and daily maintenance.",
+ "description": "Compare skip hoist and inclined belt conveyor aggregate feeding in RMC plants: land footprint, batch cycle speed, spillage.",
  "h1": "Skip hoist vs. belt conveyor feeding in RMC plants: space, speed, and maintenance guide",
  "lead": "The way stone and sand climb from the weigh bins to the mixer decides your plot length, cycle time and weekly maintenance headaches. Here is how skip hoists and belt conveyors compare.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Cheap Unbranded Screw Conveyors and Blowers: The Downtime Cost",
- "description": "How a low price on a screw conveyor or blower turns into higher total cost through bearings, flights, sealing and downtime, plus a checklist to compare quotes fairly.",
+ "title": "Cheap Unbranded Screw Conveyors & Blowers: The Downtime Cost",
+ "description": "How a low price on a screw conveyor or blower turns into higher total cost through bearings, flights, sealing and downtime.",
  "h1": "Why cheap unbranded screw conveyors and blowers often cost twice as much in downtime",
  "lead": "The cheapest quote on a screw conveyor or blower is rarely the cheapest machine to own. The difference is paid in stoppages, spares and lost production.",
  "hero": {

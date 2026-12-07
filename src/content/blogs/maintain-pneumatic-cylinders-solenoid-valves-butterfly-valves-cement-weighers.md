@@ -1,7 +1,7 @@
 ---
 {
- "title": "Maintaining Pneumatic Cylinders and Valves in Cement Weighers",
- "description": "Maintenance guide for pneumatic cylinders, solenoid valves and butterfly valves on cement weighers and silo outlets: air quality, lubrication, seals, cleaning and faults.",
+ "title": "Maintaining Pneumatic Cylinders & Valves in Cement Weighers",
+ "description": "Maintenance guide for pneumatic cylinders, solenoid valves and butterfly valves on cement weighers and silo outlets: air quality, lubrication, seals.",
  "h1": "How to maintain pneumatic cylinders, solenoid valves and butterfly valves in cement weighers",
  "lead": "Weighers depend on air. A cylinder that sticks or a valve that leaks turns an accurate batch into a wrong one.",
  "hero": {

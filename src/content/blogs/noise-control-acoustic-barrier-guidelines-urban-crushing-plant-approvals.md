@@ -1,7 +1,7 @@
 ---
 {
- "title": "Noise Control and Acoustic Barriers for Crushing Plant Approvals",
- "description": "Practical noise control for crushing plants near towns: sources, measurement, barriers, enclosures, layout, operating hours and what regulators look for in approvals.",
+ "title": "Noise Control & Acoustic Barriers for Crushing Plant Approvals",
+ "description": "Practical noise control for crushing plants near towns: sources, measurement, barriers, enclosures, layout.",
  "h1": "Noise control and acoustic barrier guidelines for crushing plant approvals in urban areas",
  "lead": "A crushing plant near houses will be judged by its neighbours first and its regulator second. Noise control wins both.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Flakiness, Elongation Index & Cubical Shape: The VSI Effect",
- "description": "What flakiness and elongation indices measure, why cubical aggregate makes better concrete and road base, how to test them, and how VSI and cone crushers improve shape.",
+ "description": "What flakiness and elongation indices measure, why cubical aggregate makes better concrete and road base, how to test them.",
  "h1": "Aggregate flakiness, elongation index and cubical shape: what VSI crushers can change",
  "lead": "Two aggregates can pass the same sieve and behave very differently in concrete. The difference is shape, and it can be measured.",
  "hero": {

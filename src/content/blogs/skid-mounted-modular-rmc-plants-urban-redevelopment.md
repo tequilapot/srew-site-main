@@ -1,7 +1,7 @@
 ---
 {
  "title": "Compact Skid-Mounted Modular RMC Plants for Urban Projects",
- "description": "Why compact skid-mounted modular RMC plants are being chosen for urban redevelopment: small footprints, quick set-up, relocation, dust control, and their limits in output.",
+ "description": "Why compact skid-mounted modular RMC plants are being chosen for urban redevelopment: small footprints, quick set-up, relocation, dust control.",
  "h1": "The rise of compact, skid-mounted modular RMC plants for urban redevelopment",
  "lead": "When the site is a few hundred square metres between two buildings, the plant has to be small, quick and quiet. That is the niche modular plants fill.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Hydraulic vs Spring Cone Crusher: CSS, Automation & Durability",
- "description": "Compare hydraulic cone crushers and spring cone crushers on CSS adjustment under load, tramp iron clearing, PLC automation, liner life and CapEx in stone quarries.",
+ "description": "Compare hydraulic cone crushers and spring cone crushers on CSS adjustment under load, tramp iron clearing, PLC automation.",
  "h1": "Hydraulic Cone Crusher vs. Spring Cone Crusher: Automation, CSS Adjustment & Durability",
  "lead": "Spring cone crushers dominated Indian quarries for decades, yet modern 100 to 250 TPH plants increasingly specify hydraulic cones. Here is how automation, CSS control and durability compare in daily shifts.",
  "hero": {

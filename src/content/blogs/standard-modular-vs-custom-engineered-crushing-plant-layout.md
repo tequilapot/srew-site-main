@@ -1,7 +1,7 @@
 ---
 {
  "title": "Standard Modular vs Custom Crushing Plant Layouts: How to Choose",
- "description": "Compare standard modular crusher plants with custom-engineered layouts on lead time, site fit, cost, expansion and risk, with a decision checklist for Indian quarries.",
+ "description": "Compare standard modular crusher plants with custom-engineered layouts on lead time, site fit, cost, expansion and risk.",
  "h1": "Standard modular crushing plants vs custom-engineered layouts: how to choose",
  "lead": "Most buyers start by asking for a price per TPH. The better first question is whether your site and stone allow a standard plant or demand a layout drawn around them.",
  "hero": {

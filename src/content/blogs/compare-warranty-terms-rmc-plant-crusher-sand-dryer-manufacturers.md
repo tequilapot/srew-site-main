@@ -1,7 +1,7 @@
 ---
 {
  "title": "How to Compare Warranty Terms on Plants and Crushers",
- "description": "A buyer's guide to comparing machinery warranties: what is covered, what is excluded, how claims work and which clauses matter on crushers, dryers and batching plants.",
+ "description": "A buyer's guide to comparing machinery warranties: what is covered, what is excluded, how claims work and which clauses matter on crushers.",
  "h1": "How to compare warranty terms across RMC plant, crusher and sand dryer manufacturers",
  "lead": "Two quotations can both say \"12 months warranty\" and mean very different things. This is how to read the small print before you place an order.",
  "hero": {

@@ -1,6 +1,6 @@
 ---
 {
- "title": "Grading and Drying Quartz Filter Sand with Trommels and Dryers",
+ "title": "Grading & Drying Quartz Filter Sand with Trommels and Dryers",
  "description": "How water filtration media producers wash, thermally dry in rotary drums and screen quartz sand into uniform effective-size grades with clean silo storage.",
  "h1": "How water filtration media manufacturers grade and dry quartz sand with trommels and dryers",
  "lead": "Rapid sand filters, industrial RO pre-treatment vessels and sewage tertiary filters reject quartz sand that contains dust, moisture or oversize grains. Turning raw silica sand into certified filter media takes disciplined washing, rotary drying and tight fraction screening.",

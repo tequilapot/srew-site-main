@@ -1,7 +1,7 @@
 ---
 {
  "title": "Hydraulic vs Spring-Release Cone Crushers for Hard Granite",
- "description": "Hydraulic versus spring-release cone crushers for hard Indian granite: tramp iron clearing, CSS adjustment, aggregate shape, liner life and total cost of ownership.",
+ "description": "Hydraulic versus spring-release cone crushers for hard Indian granite: tramp iron clearing, CSS adjustment, aggregate shape.",
  "h1": "Hydraulic vs. spring-release cone crushers: complete buyer comparison for hard granite",
  "lead": "Hard Indian granite exposes every weakness in a secondary crusher. Here is how hydraulic and spring-release cone crushers compare on tramp clearing, setting control and cost per tonne.",
  "hero": {

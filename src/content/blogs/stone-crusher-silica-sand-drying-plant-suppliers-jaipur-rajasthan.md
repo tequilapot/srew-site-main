@@ -1,7 +1,7 @@
 ---
 {
- "title": "Crusher & Silica Sand Dryer Suppliers in Jaipur and Rajasthan",
- "description": "How to choose stone crusher and silica sand drying plant suppliers in Jaipur and Rajasthan: rock, heat, dust, water, dryer sizing and service checks for buyers.",
+ "title": "Crusher & Silica Sand Dryer Suppliers in Jaipur & Rajasthan",
+ "description": "How to choose stone crusher and silica sand drying plant suppliers in Jaipur and Rajasthan: rock, heat, dust, water.",
  "h1": "Choosing stone crusher and silica sand drying plant suppliers in Jaipur and Rajasthan",
  "lead": "Rajasthan mines sandstone, limestone, marble and silica in large volumes, in heat and dust that punish machines. Supplier choice here is about durability.",
  "hero": {
