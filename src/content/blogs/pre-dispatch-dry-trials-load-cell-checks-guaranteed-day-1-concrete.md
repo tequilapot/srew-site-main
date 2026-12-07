@@ -1,7 +1,7 @@
 ---
 {
  "title": "Pre-Dispatch Dry Trials and Load Cell Checks: Worked Example",
- "description": "A worked example of pre-dispatch dry runs, load cell calibration checks, motor current logs and conveyor alignment tests before a concrete or crushing plant ships to site.",
+ "description": "A worked example of pre-dispatch dry runs, load cell calibration checks, motor current logs and conveyor alignment tests before a concrete or crushing plant.",
  "h1": "How pre-dispatch dry trials and load cell checks support Day-1 batching readiness: a worked example",
  "lead": "Discovering a swapped motor phase, sticking weigh gate or uncalibrated load cell after cranes leave site wastes precious commissioning days. This worked example outlines the shop-floor dry trials that catch snags before dispatch.",
  "hero": {

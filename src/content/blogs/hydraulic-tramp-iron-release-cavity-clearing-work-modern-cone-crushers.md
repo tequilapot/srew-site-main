@@ -1,7 +1,7 @@
 ---
 {
  "title": "Hydraulic Tramp Iron Release & Cavity Clearing in Cone Crushers",
- "description": "How hydraulic tramp iron release, nitrogen accumulators and long-stroke cavity clearing cylinders protect modern cone crushers and cut manual dig-out downtime.",
+ "description": "How hydraulic tramp iron release, nitrogen accumulators and long-stroke cavity clearing cylinders protect modern cone crushers and cut manual dig-out.",
  "h1": "How hydraulic tramp iron release and cavity clearing work in modern cone crushers",
  "lead": "An excavator bucket tooth or broken jaw plate entering a cone crusher can snap a main shaft in milliseconds. Hydraulic tramp iron release and long-stroke cavity clearing exist to absorb that shock and get the circuit running again without hours of crowbar work.",
  "hero": {

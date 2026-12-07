@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Integrated Crusher, M-Sand & RMC Plants Boost Quarry ROI",
- "description": "Operational overview of integrating stone crushing, VSI M-Sand washing and RMC batching at one quarry site to cut transport, balance stockpiles and raise margins.",
+ "description": "Operational overview of integrating stone crushing, VSI M-Sand washing and RMC batching at one quarry site to cut transport.",
  "h1": "Case Overview: How Integrated Crusher + M-Sand + RMC Plants Maximize Quarry Profitability",
  "lead": "Selling raw 20 mm stone leaves quarry owners exposed to price wars and excess dust stockpiles. Co-locating a VSI M-Sand line and an RMC unit captures value across the entire rock stream.",
  "hero": {

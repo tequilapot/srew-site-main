@@ -1,7 +1,7 @@
 ---
 {
  "title": "Continuous or Batch Sand Dryer for a Dry-Mix Mortar Plant?",
- "description": "Compare continuous rotary sand dryers with batch drying for dry-mix mortar plants: output, moisture control, grade changes, fuel, labour and a simple sizing example.",
+ "description": "Compare continuous rotary sand dryers with batch drying for dry-mix mortar plants: output, moisture control, grade changes, fuel.",
  "h1": "Continuous duty vs batch operation sand dryers: which does a dry-mix mortar plant need?",
  "lead": "A mortar plant is only as steady as its sand. Whether you dry that sand continuously or in batches changes your output, your fuel bill and how quickly you can change grades.",
  "hero": {

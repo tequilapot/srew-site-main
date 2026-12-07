@@ -1,7 +1,7 @@
 ---
 {
  "title": "UHMW-PE Liners Stop Wet Sand Bridging in Feed Hoppers",
- "description": "Why wet sand bridges and rat-holes in hoppers, how UHMW-PE liners cut wall friction, how to size, fix and replace them, and when steel liners are the better choice.",
+ "description": "Why wet sand bridges and rat-holes in hoppers, how UHMW-PE liners cut wall friction, how to size, fix and replace them.",
  "h1": "How UHMW-PE anti-friction liners prevent wet sand bridging in feed hoppers",
  "lead": "Wet sand sticks to steel walls, arches over the outlet and starves the machine below. A slippery lining often solves it better than a vibrator or a hammer.",
  "hero": {

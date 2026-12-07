@@ -1,6 +1,6 @@
 ---
 {
- "title": "Construction & Demolition (C&D) Waste Recycling | SREW Projects",
+ "title": "C&D Waste Recycling Plants & Systems | SREW Projects",
  "description": "Integrated trommel screens, magnetic separators, and impact crushers for converting building rubble into recycled aggregates and eco-sand.",
  "h1": "C&D Waste Recycling Systems",
  "lead": "Eco-Friendly Circular Economy & Recycled Building Materials",

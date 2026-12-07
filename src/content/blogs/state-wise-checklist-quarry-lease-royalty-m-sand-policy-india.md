@@ -1,7 +1,7 @@
 ---
 {
- "title": "Quarry Lease, Royalty and M-Sand Policy: A State-Wise Checklist",
- "description": "A checklist for starting a quarry or M-Sand unit in any Indian state: lease, clearances, royalty, transit passes and policy incentives, and how to verify rules.",
+ "title": "Quarry Lease, Royalty & M-Sand Policy: A State-Wise Checklist",
+ "description": "A checklist for starting a quarry or M-Sand unit in any Indian state: lease, clearances, royalty, transit passes and policy incentives.",
  "h1": "A state-wise checklist for quarry leases, mining royalties and M-Sand policy in India",
  "lead": "Rules differ by state and change often. This is a framework for finding the current rules, not a table of numbers that would be out of date by next quarter.",
  "hero": {

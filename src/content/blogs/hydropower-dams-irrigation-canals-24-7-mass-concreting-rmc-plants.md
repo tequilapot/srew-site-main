@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Dam and Canal Projects Run 24/7 Mass Concreting Plants",
- "description": "How hydropower dam and irrigation canal projects organise round the clock mass concreting: site batching, aggregate supply, cooling, shifts, QA and where crushers fit.",
+ "description": "How hydropower dam and irrigation canal projects organise round the clock mass concreting: site batching, aggregate supply, cooling, shifts.",
  "h1": "How hydropower dams and irrigation canal projects run 24/7 mass concreting plants",
  "lead": "A dam pour cannot stop for a night shift change. Everything from aggregate to ice to staffing has to be planned so the concrete keeps arriving.",
  "hero": {

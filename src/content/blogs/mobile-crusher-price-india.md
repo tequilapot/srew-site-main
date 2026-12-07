@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mobile Crusher Price in India (2026): 2 to 250 TPH | SREW Projects",
- "description": "Mobile crusher prices in India from SREW Projects: mini mobile plants from ₹5,20,000, wheel and tyre mounted plants, and modular mobile plants up to 250 TPH. Published ex-works prices.",
+ "description": "Mobile crusher prices in India from SREW Projects: mini mobile plants from ₹5,20,000, wheel and tyre mounted plants, and modular mobile plants up to 250 TPH.",
  "h1": "Mobile crusher price in India: 2026 price list by capacity",
  "lead": "Mobile crushers let you crush where the rock or debris is. Here are our published prices by type and capacity, and what changes the final figure.",
  "category": "Commercial Guides",

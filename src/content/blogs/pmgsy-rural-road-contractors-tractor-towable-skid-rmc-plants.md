@@ -1,7 +1,7 @@
 ---
 {
  "title": "PMGSY Rural Road Contractors and Skid or Towable RMC Plants",
- "description": "When tractor-towable and skid-mounted concrete batching plants suit PMGSY rural road work, how to plan culverts and CC roads, and what aggregate supply to arrange first.",
+ "description": "When tractor-towable and skid-mounted concrete batching plants suit PMGSY rural road work, how to plan culverts and CC roads.",
  "h1": "How rural road (PMGSY) contractors can use tractor-towable and skid-mounted RMC plants",
  "lead": "Rural road jobs are spread out, small in volume and far from a city plant. A small mobile batching plant can make sense, but only if the aggregates and the haul are planned first.",
  "hero": {

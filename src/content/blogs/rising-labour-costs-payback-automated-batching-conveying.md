@@ -1,7 +1,7 @@
 ---
 {
- "title": "Rising Labour Costs and Payback on Automated Batching and Conveying",
- "description": "A step by step payback method for automating batching and conveying as labour costs rise: headcount, errors, yield and maintenance, with a fill-in worked example.",
+ "title": "Rising Labour Costs & Payback on Automated Batching and Conveying",
+ "description": "A step by step payback method for automating batching and conveying as labour costs rise: headcount, errors, yield and maintenance.",
  "h1": "How rising labour costs shorten payback on automated batching and conveying",
  "lead": "When wages rise every year, the same machine that looked expensive last year looks cheaper this year. This guide shows how to test it with your own numbers.",
  "hero": {

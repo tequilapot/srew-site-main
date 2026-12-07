@@ -1,7 +1,7 @@
 ---
 {
  "title": "Triple Shaft Vibrating Screen Manufacturer | SREW Projects",
- "description": "High performance triple shaft vibrating screen for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
+ "description": "Triple shaft vibrating screens for grading aggregate and mined material. Built by SREW Projects, Hyderabad. Price on request.",
  "h1": "Triple Shaft Vibrating Screen",
  "lead": "High performance triple shaft vibrating screen for commercial aggregate and mining industries.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Checking V-Belt Tension, Pulley Alignment, and Conveyor Tracking",
- "description": "Step-by-step guide for checking V-belt tension, drive pulley alignment, and belt conveyor tracking in crusher and M-Sand plants to stop edge wear and belt slip.",
+ "title": "Checking V-Belt Tension, Pulley Alignment, & Conveyor Tracking",
+ "description": "Step-by-step guide for checking V-belt tension, drive pulley alignment, and belt conveyor tracking in crusher and M-Sand plants to stop edge wear and belt.",
  "h1": "Step-by-step guide to checking V-belt tension, pulley alignment, and conveyor tracking",
  "lead": "A slipping V-belt or a misaligned head pulley quietly burns through rubber, bearings, and motor power long before a belt snaps. Here is a field-tested sequence to inspect and correct all three.",
  "hero": {

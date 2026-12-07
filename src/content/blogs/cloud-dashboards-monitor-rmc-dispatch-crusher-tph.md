@@ -1,7 +1,7 @@
 ---
 {
  "title": "Cloud Dashboards for RMC Dispatch and Crusher TPH Monitoring",
- "description": "How real-time cloud dashboards show RMC dispatch and crusher tonnes per hour: the data sources, the screens worth building, the sensors needed and how owners use them.",
+ "description": "How real-time cloud dashboards show RMC dispatch and crusher tonnes per hour: the data sources, the screens worth building.",
  "h1": "How real-time cloud dashboards let owners monitor RMC dispatch and crusher TPH from anywhere",
  "lead": "Owners of crushers and RMC plants often run more than one site. A dashboard on the phone replaces the evening phone call asking how the day went.",
  "hero": {

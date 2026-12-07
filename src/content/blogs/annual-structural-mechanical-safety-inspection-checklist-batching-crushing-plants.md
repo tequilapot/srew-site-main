@@ -1,7 +1,7 @@
 ---
 {
- "title": "Annual Structural and Mechanical Inspection Checklist for Plants",
- "description": "An annual structural and mechanical inspection checklist for batching, crushing and conveying plants: foundations, welds, bolts, silos, screens, drives and records.",
+ "title": "Annual Structural & Mechanical Inspection Checklist for Plants",
+ "description": "An annual structural and mechanical inspection checklist for batching, crushing and conveying plants: foundations, welds, bolts, silos, screens.",
  "h1": "Annual structural and mechanical safety inspection checklist for batching and crushing plants",
  "lead": "A monthly walk-round catches loose guards. Once a year, a plant needs a deeper inspection that looks at steel, foundations and fatigue. This checklist shows what to include.",
  "hero": {

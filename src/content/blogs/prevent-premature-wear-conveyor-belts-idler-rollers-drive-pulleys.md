@@ -1,7 +1,7 @@
 ---
 {
  "title": "Prevent Premature Wear on Conveyor Belts, Idlers & Pulleys",
- "description": "Practical ways to stop early wear on conveyor belts, idlers and drive pulleys: alignment, tension, loading, cleaning, lagging and the warning signs to watch for.",
+ "description": "Practical ways to stop early wear on conveyor belts, idlers and drive pulleys: alignment, tension, loading, cleaning.",
  "h1": "How to prevent premature wear on conveyor belts, idlers and drive pulleys",
  "lead": "Belts rarely fail from age. They fail from misalignment, spillage, and idlers that stopped turning months ago.",
  "hero": {

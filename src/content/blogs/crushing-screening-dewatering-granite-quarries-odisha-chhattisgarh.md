@@ -1,7 +1,7 @@
 ---
 {
- "title": "Crushing, Screening and Dewatering for Odisha and Chhattisgarh Granite",
- "description": "How granite quarry owners in Odisha and Chhattisgarh can choose crushers, screens and dewatering equipment for hard, abrasive rock, heavy monsoon and wet fines.",
+ "title": "Crushing, Screening & Dewatering for Odisha and Chhattisgarh Granite",
+ "description": "How granite quarry owners in Odisha and Chhattisgarh can choose crushers, screens and dewatering equipment for hard, abrasive rock.",
  "h1": "Choosing crushing, screening and dewatering equipment for granite quarries in Odisha and Chhattisgarh",
  "lead": "Hard granite wears machines fast and the monsoon turns fines into mud. Equipment for quarries in eastern and central India has to handle both.",
  "hero": {

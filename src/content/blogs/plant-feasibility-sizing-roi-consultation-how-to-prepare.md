@@ -1,7 +1,7 @@
 ---
 {
- "title": "Plant Feasibility, Sizing and ROI Consultation: How to Prepare",
- "description": "Get more from a plant feasibility, sizing and ROI consultation: the inputs to bring, questions to ask, how sizing and payback are worked out, and what to do after.",
+ "title": "Plant Feasibility, Sizing & ROI Consultation: How to Prepare",
+ "description": "Get more from a plant feasibility, sizing and ROI consultation: the inputs to bring, questions to ask, how sizing and payback are worked out.",
  "h1": "Plant feasibility, sizing and ROI consultation: how to prepare for your upcoming project",
  "lead": "A one-hour consultation can save a year of rework, but only if you arrive with the right facts. This is the preparation list.",
  "hero": {

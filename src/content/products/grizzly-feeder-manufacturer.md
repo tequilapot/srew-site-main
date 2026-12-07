@@ -1,8 +1,8 @@
 ---
 {
- "title": "Heavy-Duty Grizzly Feeders Manufacturer | SREW Projects",
- "description": "Robust vibratory feeders designed to withstand heavy shock loads while pre-screening fines. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Heavy-Duty Grizzly Feeders",
+ "title": "Grizzly Feeder Manufacturer | SREW Projects",
+ "description": "Grizzly feeders of 50 to 250 TPH that take heavy shock loads and pre-screen fines, from ₹5 lakh + GST. Built by SREW Projects, Hyderabad.",
+ "h1": "Grizzly Feeder Manufacturer",
  "lead": "Robust vibratory feeders designed to withstand heavy shock loads while pre-screening fines.",
  "hero": {
   "src": "/images/home-products/grizzly-feeder-white.jpg",

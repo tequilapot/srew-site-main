@@ -1,7 +1,7 @@
 ---
 {
  "title": "GST, E-Way Bills, ODC Freight & Insurance for Plant Buyers",
- "description": "Navigate 18% GST, multi-vehicle e-way bills, Over-Dimensional Cargo (ODC) trailer freight and ex-works transit insurance when buying crushing, RMC or transit mixer gear.",
+ "description": "Navigate 18% GST, multi-vehicle e-way bills, Over-Dimensional Cargo (ODC) trailer freight and ex-works transit insurance when buying crushing.",
  "h1": "Understanding GST, E-Way Bills, Over-Dimensional Cargo (ODC) Freight, and Transit Insurance",
  "lead": "An ex-works machine price is only the starting number on your invoice. GST cashflow, multi-trailer e-way bills, ODC highway permits and transit insurance decide whether your equipment arrives safely and on budget.",
  "hero": {

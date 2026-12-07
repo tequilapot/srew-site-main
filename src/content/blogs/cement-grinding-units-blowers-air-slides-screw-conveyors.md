@@ -1,7 +1,7 @@
 ---
 {
- "title": "Blowers, Air Slides and Screw Conveyors in Cement Grinding Units",
- "description": "How a cement grinding unit moves powder with blowers, air slides and screw conveyors: what each does, how they are sized and what to check when specifying handling equipment.",
+ "title": "Blowers, Air Slides & Screw Conveyors in Cement Grinding Units",
+ "description": "How a cement grinding unit moves powder with blowers, air slides and screw conveyors: what each does.",
  "h1": "How cement grinding units use high-capacity blowers, air slides and screw conveyors",
  "lead": "In a grinding unit, powder handling is where reliability is won or lost. Each conveying method has a job, and the right mix depends on distance, height and capacity.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Export-Grade vs Domestic Crushing and Batching Equipment",
- "description": "What makes equipment export-grade: electrical standards, safety, corrosion protection, packing, documents and spares, and how to specify them when buying in India.",
+ "description": "What makes equipment export-grade: electrical standards, safety, corrosion protection, packing, documents and spares.",
  "h1": "Key differences between export-grade and domestic crushing and batching equipment in India",
  "lead": "Export-grade is not a different machine. It is the same machine with a stricter specification around it. Knowing the list helps buyers and sellers talk clearly.",
  "hero": {

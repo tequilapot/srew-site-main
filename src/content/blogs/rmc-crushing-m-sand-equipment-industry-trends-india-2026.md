@@ -1,7 +1,7 @@
 ---
 {
  "title": "7 Trends in India's RMC, Crushing & M-Sand Equipment Industry",
- "description": "Seven trends shaping crushing, M-Sand and RMC equipment in India in 2026: river sand limits, washed M-Sand, mobile plants, C&D recycling, automation, dust control and energy.",
+ "description": "Seven trends shaping crushing, M-Sand and RMC equipment in India in 2026: river sand limits, washed M-Sand, mobile plants, C&D recycling, automation.",
  "h1": "7 trends shaping India's RMC, crushing and M-Sand equipment industry in 2026",
  "lead": "The aggregates and concrete business in India is changing quickly. These are the shifts we see in enquiries and site visits, and what they mean for equipment buyers.",
  "hero": {

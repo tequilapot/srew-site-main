@@ -1,7 +1,7 @@
 ---
 {
  "title": "Pre-Dispatch Quality Checks: Weld Testing and Balancing",
- "description": "What a buyer should expect in a pre-dispatch quality routine for crushers, screens and structures: steel checks, weld inspection, balancing, trial runs and release records.",
+ "description": "What a buyer should expect in a pre-dispatch quality routine for crushers, screens and structures: steel checks, weld inspection, balancing.",
  "h1": "Pre-dispatch quality checks: weld testing and balancing before a plant leaves the works",
  "lead": "The cheapest place to find a defect is the works floor. This guide lists the checks a serious fabricator should run before dispatch and the records you can ask to see.",
  "hero": {

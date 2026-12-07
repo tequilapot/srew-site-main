@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mobile App Alerts for Cement Stock, Diesel and Slump Drift",
- "description": "How mobile app alerts for cement stock, diesel use and slump drift are changing batching plant control, what data is needed, sensors, setup and limits of automation.",
+ "description": "How mobile app alerts for cement stock, diesel use and slump drift are changing batching plant control, what data is needed, sensors.",
  "h1": "The future of batching control: mobile app alerts for cement stock, diesel use and slump drift",
  "lead": "A plant manager cannot watch a cement silo, a diesel tank and every batch at once. Sensors and phone alerts can do the watching.",
  "hero": {

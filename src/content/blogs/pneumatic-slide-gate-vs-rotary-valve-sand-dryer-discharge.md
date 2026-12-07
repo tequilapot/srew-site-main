@@ -1,7 +1,7 @@
 ---
 {
  "title": "Slide Gate vs Rotary Valve for Dried Sand Discharge from Dryers",
- "description": "Compare a pneumatic slide gate with a rotary valve for dried sand discharge: metering accuracy, air leakage, wear, heat tolerance, jamming and cost of ownership.",
+ "description": "Compare a pneumatic slide gate with a rotary valve for dried sand discharge: metering accuracy, air leakage, wear, heat tolerance.",
  "h1": "Pneumatic slide gate vs rotary valve for controlling sand discharge from dryers",
  "lead": "Dried sand is hot, abrasive and free flowing. The device at the dryer outlet must let it out at a steady rate without letting air in or out.",
  "hero": {

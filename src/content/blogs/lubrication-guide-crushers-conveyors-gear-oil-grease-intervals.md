@@ -1,7 +1,7 @@
 ---
 {
  "title": "Lubrication Guide: Crusher and Conveyor Oils and Greases",
- "description": "A practical lubrication guide for crushers and belt conveyors: where oil and grease go, ISO VG and NLGI grades, typical intervals, contamination control and record keeping.",
+ "description": "A practical lubrication guide for crushers and belt conveyors: where oil and grease go, ISO VG and NLGI grades, typical intervals.",
  "h1": "A lubrication guide for crushers and conveyors: oils, greases and intervals",
  "lead": "Lubrication is the cheapest maintenance there is, and the one most often done badly. This guide covers what goes where and how often.",
  "hero": {

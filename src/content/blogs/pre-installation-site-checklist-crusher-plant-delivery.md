@@ -1,7 +1,7 @@
 ---
 {
  "title": "Pre-Installation Site Checklist Before Crusher Plant Delivery",
- "description": "Prepare your site before a crusher, M-Sand or washing plant arrives: land levelling, access roads, foundations, crane space, power, water and approvals, as a checklist.",
+ "description": "Prepare your site before a crusher, M-Sand or washing plant arrives: land levelling, access roads, foundations, crane space, power, water and approvals.",
  "h1": "Pre-installation site checklist: preparing land, roads and utilities before plant delivery",
  "lead": "Trucks carrying a crusher plant should never arrive at a site that is not ready for them. This checklist covers the work that has to be finished before dispatch.",
  "hero": {

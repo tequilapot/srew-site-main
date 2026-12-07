@@ -1,7 +1,7 @@
 ---
 {
  "title": "What Drives Price Differences in 60 cu.m/hr RMC Plant Quotes?",
- "description": "Why two 60 cu.m/hr RMC plant quotations carry very different prices: mixer design, load cells, silo plate thickness, screw conveyors, PLC automation and steel weight.",
+ "description": "Why two 60 cu.m/hr RMC plant quotations carry very different prices: mixer design, load cells, silo plate thickness, screw conveyors.",
  "h1": "What drives price differences between similar-looking 60 cu.m/hr RMC plant quotes?",
  "lead": "Two quotations can both say \"60 cu.m/hr automatic RMC batching plant\" on page one and differ by 25 to 40 percent on the bottom line. The gap is almost always hidden in the component schedule and steel tonnage.",
  "hero": {

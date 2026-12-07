@@ -1,8 +1,8 @@
 ---
 {
  "title": "Loading Hopper Manufacturer | SREW Projects",
- "description": "High performance loading hopper for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Loading Hopper",
+ "description": "Loading hoppers for feeding crushers and conveyors, ₹2.5 lakh + GST, ex-works Hyderabad. Built by SREW Projects. Get a quote.",
+ "h1": "Loading Hopper Manufacturer",
  "lead": "High performance loading hopper for commercial aggregate and mining industries.",
  "hero": {
   "src": "/images/home-products/loading-hopper-white.webp",

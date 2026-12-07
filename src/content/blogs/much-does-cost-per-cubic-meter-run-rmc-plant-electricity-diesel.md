@@ -1,7 +1,7 @@
 ---
 {
  "title": "RMC Plant Electricity and Diesel Cost Per Cubic Meter",
- "description": "Calculate real electricity and diesel running cost per cubic metre for an RMC plant: plant kWh, DG backup, wheel loader fuel, transit mixer diesel and wastage checks.",
+ "description": "Calculate real electricity and diesel running cost per cubic metre for an RMC plant: plant kWh, DG backup, wheel loader fuel.",
  "h1": "How Much Does It Cost Per Cubic Meter to Run an RMC Plant in Electricity and Diesel?",
  "lead": "Brochure numbers tell you connected kW, not how many rupees leave your bank account for electricity and diesel per cubic metre dispatched. Here is the exact method to measure and control both.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "AAC Block & CLC Brick Plants: Precision Screw Conveyors & Batching",
- "description": "Why AAC block and CLC brick plants depend on VFD screw conveyors, sealed storage silos and PLC batching to hold dry density, cutting strength and low rejection rates.",
+ "description": "Why AAC block and CLC brick plants depend on VFD screw conveyors, sealed storage silos and PLC batching to hold dry density.",
  "h1": "Why AAC block and CLC brick manufacturers need precision screw conveyors and batching systems",
  "lead": "In standard concrete, a slight binder error mostly changes strength margin. In AAC blocks and CLC bricks, an inaccurate screw conveyor ruins cake rise, green cutting and autoclave yield.",
  "hero": {

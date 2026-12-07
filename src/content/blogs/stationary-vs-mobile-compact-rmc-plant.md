@@ -1,7 +1,7 @@
 ---
 {
  "title": "Stationary vs Mobile RMC Plant: Which Fits Your Projects?",
- "description": "Stationary and mobile or compact RMC plants compared on output, foundations, relocation, cost and quality, with a framework to match the plant to your project pipeline.",
+ "description": "Stationary and mobile or compact RMC plants compared on output, foundations, relocation, cost and quality.",
  "h1": "Stationary RMC plant vs mobile or compact RMC plant: which fits your project pipeline?",
  "lead": "The right concrete plant depends less on today's project than on where your next five projects will be. This guide helps you decide between a fixed plant and one that moves.",
  "hero": {

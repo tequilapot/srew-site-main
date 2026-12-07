@@ -1,7 +1,7 @@
 ---
 {
  "title": "First RMC Plant Purchase: A Beginner's Guide in 8 Steps",
- "description": "A plain-language guide for first-time buyers of a ready mix concrete batching plant: market check, sizing, site, mixer, controls, aggregate supply, funding and commissioning.",
+ "description": "A plain-language guide for first-time buyers of a ready mix concrete batching plant: market check, sizing, site, mixer, controls, aggregate supply.",
  "h1": "Buying your first ready mix concrete plant: a beginner's guide in eight steps",
  "lead": "Most first-time RMC buyers get the plant right and the business around it wrong. This guide walks through the order in which to make decisions, so the expensive ones are made last.",
  "hero": {

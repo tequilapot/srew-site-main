@@ -1,7 +1,7 @@
 ---
 {
  "title": "How to Measure & Improve OEE on Crushing and RMC Lines",
- "description": "Step-by-step guide to calculating Availability, Performance, and Quality OEE on stone crusher, M-Sand, and RMC batching lines, with practical fixes for hidden losses.",
+ "description": "Step-by-step guide to calculating Availability, Performance, and Quality OEE on stone crusher, M-Sand, and RMC batching lines.",
  "h1": "How to Measure and Improve OEE (Overall Equipment Effectiveness) on Crushing and RMC Lines",
  "lead": "Most crusher and RMC owners track total tonnes or cubic metres per day, which hides why a 200 TPH line only averages 125 TPH over a month. OEE splits that gap into three numbers you can actually fix.",
  "hero": {

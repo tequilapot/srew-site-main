@@ -1,7 +1,7 @@
 ---
 {
- "title": "Monthly Mechanical, Electrical and Structural Plant Safety Audit",
- "description": "A practical monthly safety audit for crushing, screening and conveying plants: mechanical, electrical and structural checks, scoring, records and who should sign off.",
+ "title": "Monthly Mechanical, Electrical & Structural Plant Safety Audit",
+ "description": "A practical monthly safety audit for crushing, screening and conveying plants: mechanical, electrical and structural checks, scoring.",
  "h1": "How to run a monthly mechanical, electrical and structural safety audit on your plant",
  "lead": "Most plant accidents have an early warning that someone could have seen. A monthly audit turns those warnings into a routine that takes half a day.",
  "hero": {

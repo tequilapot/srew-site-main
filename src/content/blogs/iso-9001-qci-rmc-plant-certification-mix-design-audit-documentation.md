@@ -1,7 +1,7 @@
 ---
 {
  "title": "ISO 9001 & QCI RMC Plant Audit Documentation Guide",
- "description": "Audit documentation checklist for QCI RMC plant certification and ISO 9001: calibration records, mix-design logs, silo and M-Sand traceability, and batch reports.",
+ "description": "Audit documentation checklist for QCI RMC plant certification and ISO 9001: calibration records, mix-design logs, silo and M-Sand traceability.",
  "h1": "ISO 9001, QCI RMC Plant Certification, and Mix-Design Audit Documentation Guide",
  "lead": "Commercial infrastructure buyers increasingly demand QCI RMC certification alongside ISO 9001 before awarding concrete orders. Passing the audit depends on clean, traceable daily records rather than last-minute paperwork.",
  "hero": {

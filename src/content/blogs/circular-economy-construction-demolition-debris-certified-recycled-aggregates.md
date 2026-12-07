@@ -1,7 +1,7 @@
 ---
 {
  "title": "Turning C&D Debris Into Specification-Grade Recycled Aggregate",
- "description": "How demolition debris becomes recycled aggregate that meets a specification: process steps, quality control, testing, permitted uses, standards and records buyers want.",
+ "description": "How demolition debris becomes recycled aggregate that meets a specification: process steps, quality control, testing, permitted uses.",
  "h1": "Circular economy in construction: turning demolition debris into recycled aggregate that meets a specification",
  "lead": "Recycled aggregate sells when buyers trust it. Trust comes from a controlled process, regular testing and honest labels about where it can be used.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Sand Dryer & Screw Conveyor Suppliers for Ahmedabad and Gujarat",
- "description": "A guide for Gujarat buyers choosing sand dryer, blower and screw conveyor suppliers: silica and dry mortar demand, dryer sizing, conveyor design and what to check.",
+ "title": "Sand Dryer & Screw Conveyor Suppliers for Ahmedabad & Gujarat",
+ "description": "A guide for Gujarat buyers choosing sand dryer, blower and screw conveyor suppliers: silica and dry mortar demand, dryer sizing.",
  "h1": "Choosing sand dryer, blower and screw conveyor suppliers for Ahmedabad and Gujarat",
  "lead": "Gujarat has one of India's busiest clusters of glass, ceramics, foundry and dry mortar plants, and they all need dry sand moved without dust. Here is how to choose suppliers.",
  "hero": {

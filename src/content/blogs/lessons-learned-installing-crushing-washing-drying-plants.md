@@ -1,7 +1,7 @@
 ---
 {
  "title": "Lessons from Installing Crushing, Washing and Drying Plants",
- "description": "Practical lessons on installing crusher, M-Sand, washing and drying plants: foundations, alignment, power, commissioning, training and the mistakes that cost the most.",
+ "description": "Practical lessons on installing crusher, M-Sand, washing and drying plants: foundations, alignment, power, commissioning.",
  "h1": "Lessons learned from installing crushing, washing, sand drying and concrete support plants",
  "lead": "Most installation problems are decided before the crane arrives. These lessons come from the points where plants most often lose weeks.",
  "hero": {

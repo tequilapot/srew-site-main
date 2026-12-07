@@ -1,7 +1,7 @@
 ---
 {
  "title": "Pulverizer Machine: Types, Uses & Price in India | SREW Projects",
- "description": "How a pulverizer machine works, where it is used (spices, minerals, glass), what to check before buying, and SREW Projects published price for a 1-5 TPH pulverizing plant.",
+ "description": "How a pulverizer machine works, where it is used (spices, minerals, glass), what to check before buying.",
  "h1": "Pulverizer machine guide: how it works, uses and price",
  "lead": "A pulverizer turns coarse material into fine powder. This guide explains the main parts, the common applications and how to size one for your output.",
  "category": "Technical Guides",

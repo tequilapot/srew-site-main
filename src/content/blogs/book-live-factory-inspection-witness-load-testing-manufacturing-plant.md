@@ -1,7 +1,7 @@
 ---
 {
  "title": "How to Book a Live Factory Inspection & Witness Testing at SREW",
- "description": "Step-by-step guide to scheduling a live factory inspection and pre-dispatch testing at SREW Projects in Dullapally, Hyderabad, plus what tests happen at the works vs site.",
+ "description": "Step-by-step guide to scheduling a live factory inspection and pre-dispatch testing at SREW Projects in Dullapally, Hyderabad.",
  "h1": "How to book a live factory inspection and witness load testing at our manufacturing plant",
  "lead": "Before dispatching heavy crushers, screens or silos across India, inspecting the fabrication floor in person is the smartest way to verify plate thickness, weld quality and machine balance.",
  "hero": {

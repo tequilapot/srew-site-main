@@ -1,7 +1,7 @@
 ---
 {
  "title": "Hardox AR400 Wear Plates vs Manganese Castings in Liners",
- "description": "Compare Hardox or AR400 abrasion-resistant steel plates with Hadfield manganese castings for crusher chutes, hoppers and mixer liners: impact, sliding wear and cost.",
+ "description": "Compare Hardox or AR400 abrasion-resistant steel plates with Hadfield manganese castings for crusher chutes, hoppers and mixer liners: impact.",
  "h1": "Hardox / AR400 wear plates vs. manganese castings in chutes and mixer liners",
  "lead": "Buying the wrong liner metal wastes more money than skipping liners altogether. Manganese steel wears rapidly without heavy impact, while hard wear plates can crack under violent rock drops.",
  "hero": {

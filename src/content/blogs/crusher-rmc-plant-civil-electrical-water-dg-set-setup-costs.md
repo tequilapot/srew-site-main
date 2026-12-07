@@ -1,7 +1,7 @@
 ---
 {
- "title": "Crusher and RMC Plant Setup Costs: Civil, Power, Water, DG Set",
- "description": "How to estimate civil works, transformer and cabling, water piping and DG set costs for a stone crusher or RMC plant, with sizing steps and the quotes to collect.",
+ "title": "Crusher & RMC Plant Setup Costs: Civil, Power, Water, DG Set",
+ "description": "How to estimate civil works, transformer and cabling, water piping and DG set costs for a stone crusher or RMC plant.",
  "h1": "Civil, transformer, water piping and DG set: the setup costs outside the machine quotation",
  "lead": "The machinery quotation is the number everyone remembers. Civil, power and water are the numbers that surprise. Here is how to estimate them properly.",
  "hero": {

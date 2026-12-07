@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Fast Spare Parts (Blowers, Conveyors, Screens) Protect Peak Output",
- "description": "Why breakdowns in silo aeration blowers, belt and screw conveyors, and vibrating screens stall peak-season dispatches, and how site kits plus fast OEM dispatch cut downtime.",
+ "description": "Why breakdowns in silo aeration blowers, belt and screw conveyors, and vibrating screens stall peak-season dispatches.",
  "h1": "Why same-day spare part availability (blowers, conveyors, screens) protects your peak season",
  "lead": "During the March to May construction rush, a single failed roller, torn screen mesh or stalled silo blower can halt an entire plant earning lakhs a day.",
  "hero": {

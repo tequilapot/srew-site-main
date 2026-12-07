@@ -1,7 +1,7 @@
 ---
 {
  "title": "120 TPH Crusher Plant Cost & Payback | SREW Projects",
- "description": "Review the cost factors, equipment scope and production assumptions for an indicative 120 TPH stone crusher plant. Request a project-specific quotation from SREW Projects.",
+ "description": "Review the cost factors, equipment scope and production assumptions for an indicative 120 TPH stone crusher plant.",
  "h1": "120 TPH Crusher Plant Setup Costs & Equipment Sizing",
  "lead": "Detailed B2B analysis of 120 TPH stone crusher plant costs, machinery blueprints, NHAI metal output configurations, and structural specifications.",
  "ogImage": "/images/hero-background.jpg",

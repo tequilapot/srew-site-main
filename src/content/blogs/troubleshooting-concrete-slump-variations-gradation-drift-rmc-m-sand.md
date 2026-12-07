@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fixing Concrete Slump Variations and M-Sand Gradation Drift",
- "description": "How to diagnose and fix concrete slump swings and M-Sand gradation drift: screen wear, VSI rotor speed, sand moisture, stockpile segregation, and weigh checks.",
+ "description": "How to diagnose and fix concrete slump swings and M-Sand gradation drift: screen wear, VSI rotor speed, sand moisture, stockpile segregation.",
  "h1": "Troubleshooting concrete slump variations and gradation drift in RMC and M-Sand plants",
  "lead": "When two transit mixers batched to the same M25 recipe arrive on site with totally different slumps, the problem usually sits in sand moisture or aggregate gradation before the mixer even starts.",
  "hero": {

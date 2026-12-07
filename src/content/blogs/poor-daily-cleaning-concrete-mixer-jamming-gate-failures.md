@@ -1,6 +1,6 @@
 ---
 {
- "title": "How Poor Daily Cleaning Jams Concrete Mixers and Discharge Gates",
+ "title": "How Poor Daily Cleaning Jams Concrete Mixers & Discharge Gates",
  "description": "Why skipped daily cleaning jams concrete mixers and discharge gates, with a shift-end cleaning routine, tools, water management and a quick fault table.",
  "h1": "How poor daily cleaning causes concrete mixer jamming and gate failures",
  "lead": "Hardened concrete does not leave. Every skipped wash adds a layer to the shafts, liners and gate, until the day the mixer will not turn.",

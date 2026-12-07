@@ -1,7 +1,7 @@
 ---
 {
  "title": "7 Questions to Ask an RMC Plant or Crusher Manufacturer",
- "description": "Seven essential questions to ask an RMC plant or crusher manufacturer in India before ordering: real capacity, wear parts, motors, automation, civil loads, scope and warranty.",
+ "description": "Seven essential questions to ask an RMC plant or crusher manufacturer in India before ordering: real capacity, wear parts, motors, automation, civil loads.",
  "h1": "7 questions to ask any RMC plant or crusher manufacturer before placing an order",
  "lead": "Machinery quotations look detailed until a missing conveyor, weak gearbox or slow spare supply stops your yard. Ask these seven questions before you release an advance.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "How a Twin-Shaft Concrete Mixer Works: Mixing Action Explained",
- "description": "How a twin-shaft concrete mixer works: counter-rotating shafts, paddle layout, mixing time and homogeneity, plus what aggregate and M-Sand quality changes in the result.",
+ "description": "How a twin-shaft concrete mixer works: counter-rotating shafts, paddle layout, mixing time and homogeneity.",
  "h1": "How a twin-shaft concrete mixer works: the mixing action, step by step",
  "lead": "The twin-shaft mixer is the heart of most commercial RMC plants. Here is what happens inside it during a 30 to 60 second mixing cycle, and why material quality matters as much as the machine.",
  "hero": {

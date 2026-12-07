@@ -1,7 +1,7 @@
 ---
 {
  "title": "3-Stage Crushing Plant Explained: Jaw, Cone and VSI Roles",
- "description": "How a three-stage stone crushing plant works: the jaw crusher as primary, the cone for secondary sizing and shape, the VSI for M-Sand, and how screens tie them together.",
+ "description": "How a three-stage stone crushing plant works: the jaw crusher as primary, the cone for secondary sizing and shape, the VSI for M-Sand.",
  "h1": "Inside a 3-stage stone crushing plant: what the jaw, cone and VSI each do",
  "lead": "Each crusher in a three-stage plant does one job well. Knowing which job helps you set the plant up, troubleshoot it and decide what to buy.",
  "hero": {

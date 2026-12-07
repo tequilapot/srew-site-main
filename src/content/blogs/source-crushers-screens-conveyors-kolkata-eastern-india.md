@@ -1,7 +1,7 @@
 ---
 {
  "title": "Sourcing Crushers, Screens & Conveyors in Kolkata & Eastern India",
- "description": "How buyers in Kolkata, West Bengal, Odisha and Jharkhand can choose heavy-duty crushers, screens and conveyors: rock types, logistics, wear life, spares and supplier checks.",
+ "description": "How buyers in Kolkata, West Bengal, Odisha and Jharkhand can choose heavy-duty crushers, screens and conveyors: rock types, logistics, wear life.",
  "h1": "Sourcing heavy-duty crushers, screens and conveyors in Kolkata and eastern India",
  "lead": "Eastern India's rock, rain and rail-heavy logistics put particular demands on crusher plants. Here is what to look for.",
  "hero": {

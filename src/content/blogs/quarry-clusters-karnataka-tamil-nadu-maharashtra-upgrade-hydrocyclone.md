@@ -1,7 +1,7 @@
 ---
 {
  "title": "Why Quarry Clusters Upgrade to Hydrocyclone Sand Washers",
- "description": "How quarry clusters in Karnataka, Tamil Nadu and Maharashtra use hydrocyclone sand washers and dewatering screens to hit IS 383 grading, recover fines and recycle water.",
+ "description": "How quarry clusters in Karnataka, Tamil Nadu and Maharashtra use hydrocyclone sand washers and dewatering screens to hit IS 383 grading.",
  "h1": "Why quarry clusters in Karnataka, Tamil Nadu, and Maharashtra upgrade to hydrocyclone washers",
  "lead": "Traditional bucket and spiral washers lose valuable 75 to 150 micron sand into settling ponds while sending wet material to stockpiles. Quarry belts across South and West India are closing that gap with hydrocyclones.",
  "hero": {

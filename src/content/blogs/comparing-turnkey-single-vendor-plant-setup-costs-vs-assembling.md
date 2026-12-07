@@ -1,7 +1,7 @@
 ---
 {
  "title": "Turnkey Single-Vendor Plant vs Self-Assembled Setup Cost",
- "description": "Compare turnkey single-vendor plant setup costs against buying separate crushers, screens, conveyors and panels yourself: steel rework, interlocks, warranty and risk.",
+ "description": "Compare turnkey single-vendor plant setup costs against buying separate crushers, screens, conveyors and panels yourself: steel rework, interlocks.",
  "h1": "Comparing Turnkey Single-Vendor Plant Setup Costs vs. Assembling Individual Machines Yourself",
  "lead": "Buying a jaw from one dealer, a cone from another and fabricating conveyors locally looks cheaper on paper. Here is where self-assembly saves money and where hidden rework wipes out the gain.",
  "hero": {

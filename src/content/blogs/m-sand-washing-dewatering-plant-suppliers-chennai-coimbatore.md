@@ -1,7 +1,7 @@
 ---
 {
- "title": "M-Sand Washing and Dewatering Plant Suppliers: Chennai, Coimbatore",
- "description": "How Tamil Nadu buyers in Chennai and Coimbatore can choose an M-Sand washing and dewatering plant supplier: local sand specs, water, service reach and SREW prices.",
+ "title": "M-Sand Washing & Dewatering Plant Suppliers: Chennai, Coimbatore",
+ "description": "How Tamil Nadu buyers in Chennai and Coimbatore can choose an M-Sand washing and dewatering plant supplier: local sand specs, water.",
  "h1": "Choosing M-Sand washing and dewatering plant suppliers in Chennai and Coimbatore",
  "lead": "Tamil Nadu has one of India's most mature M-Sand markets. Buyers around Chennai and Coimbatore are demanding about washed sand, so the plant supplier matters.",
  "hero": {

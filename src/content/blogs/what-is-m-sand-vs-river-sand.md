@@ -1,7 +1,7 @@
 ---
 {
  "title": "What Is M-Sand? M-Sand vs River Sand Explained | SREW Projects",
- "description": "M-Sand (manufactured sand) is crushed rock shaped and graded for concrete and plaster. How it differs from river sand, how it is made, and the IS 383 standard that covers it.",
+ "description": "M-Sand (manufactured sand) is crushed rock shaped and graded for concrete and plaster. How it differs from river sand, how it is made.",
  "h1": "What is M-Sand, and how does it compare with river sand?",
  "lead": "Manufactured sand has replaced river sand on most Indian construction sites. Here is what it is, how a plant makes it, and what to check for quality.",
  "category": "Technical Guides",

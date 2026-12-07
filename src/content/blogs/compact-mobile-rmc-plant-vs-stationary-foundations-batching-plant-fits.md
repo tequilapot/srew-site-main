@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mobile vs Stationary Foundations RMC Plant: Budget Guide",
- "description": "Compare compact mobile RMC plants and stationary foundation batching plants: civil work, relocation cost, silo setup, output stability and 3-year project payback.",
+ "description": "Compare compact mobile RMC plants and stationary foundation batching plants: civil work, relocation cost, silo setup.",
  "h1": "Compact mobile RMC plant vs. stationary foundations batching plant: which fits your budget?",
  "lead": "A compact mobile batching plant looks cheaper on day one because it skips heavy concrete pads, but project duration, silo capacity and resale value change the math over three years.",
  "hero": {

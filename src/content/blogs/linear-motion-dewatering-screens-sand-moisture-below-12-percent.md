@@ -1,7 +1,7 @@
 ---
 {
  "title": "Linear Motion Dewatering Screens: Getting Sand Moisture Below 12%",
- "description": "How high-frequency linear motion dewatering screens drain washed sand: stroke, frequency, deck angle, panels, bed depth, feed density and how to reach low moisture.",
+ "description": "How high-frequency linear motion dewatering screens drain washed sand: stroke, frequency, deck angle, panels, bed depth.",
  "h1": "How high-frequency linear motion dewatering screens bring sand moisture below 12 percent",
  "lead": "Washed sand leaves the washer as slurry. The dewatering screen decides how dry it is when it reaches the stockpile. Here is what makes a screen drain well.",
  "hero": {

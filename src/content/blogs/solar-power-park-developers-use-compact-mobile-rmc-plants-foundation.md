@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mobile RMC Plants for Solar Power Park Foundation Piling",
- "description": "Why utility-scale solar park EPCs use compact mobile RMC plants for tracker and module pile foundations, and how to size silos, conveyors and local aggregate supply.",
+ "description": "Why utility-scale solar park EPCs use compact mobile RMC plants for tracker and module pile foundations, and how to size silos.",
  "h1": "How solar power park developers use compact mobile RMC plants for foundation piling",
  "lead": "Utility solar parks cover hundreds of acres in arid, remote districts where commercial ready mix is hours away. Compact mobile RMC setups paired with bolted cement silos and local crushing solve concrete logistics for thousands of pile foundations.",
  "hero": {

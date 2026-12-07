@@ -1,7 +1,7 @@
 ---
 {
- "title": "Earthing Pits That Protect Load Cells and PLCs from Lightning",
- "description": "How a good earthing system with copper electrodes, surge protection and bonding protects plant PLCs, load cells and drives from lightning, with a build and test checklist.",
+ "title": "Earthing Pits That Protect Load Cells & PLCs from Lightning",
+ "description": "How a good earthing system with copper electrodes, surge protection and bonding protects plant PLCs, load cells and drives from lightning.",
  "h1": "How proper copper earthing pits protect sensitive load cells and PLCs from lightning surges",
  "lead": "Electronics fail first in a lightning season. Most of the damage is preventable with earthing that is built properly and tested every year.",
  "hero": {

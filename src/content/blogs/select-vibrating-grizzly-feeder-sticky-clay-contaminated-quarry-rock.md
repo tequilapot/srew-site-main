@@ -1,7 +1,7 @@
 ---
 {
  "title": "Selecting a Vibrating Grizzly Feeder for Sticky, Clay-Bearing Rock",
- "description": "How to choose a vibrating grizzly feeder for wet, clay-bearing quarry rock: pan width, bar spacing, slope, liners, exciter power and when to add a scalping screen or washing.",
+ "description": "How to choose a vibrating grizzly feeder for wet, clay-bearing quarry rock: pan width, bar spacing, slope, liners.",
  "h1": "How to select the right vibrating grizzly feeder (VGF) for sticky or clay-contaminated quarry rock",
  "lead": "Clay turns an ordinary feeder into a blockage. The fix is mostly geometry and bar spacing, not a bigger motor.",
  "hero": {

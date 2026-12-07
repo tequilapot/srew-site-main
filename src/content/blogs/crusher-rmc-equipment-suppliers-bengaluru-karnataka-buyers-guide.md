@@ -1,7 +1,7 @@
 ---
 {
  "title": "Crusher, VSI & RMC Equipment Suppliers in Bengaluru, Karnataka",
- "description": "How buyers in Bengaluru and Karnataka can choose crusher, VSI and RMC equipment suppliers: granite quarries, M-Sand demand, approvals, service support and supplier checks.",
+ "description": "How buyers in Bengaluru and Karnataka can choose crusher, VSI and RMC equipment suppliers: granite quarries, M-Sand demand, approvals.",
  "h1": "Sourcing crushers, VSI units and RMC equipment in Bengaluru and Karnataka: a buyer's guide",
  "lead": "Karnataka is one of India's biggest M-Sand and granite aggregate markets. Choosing equipment suppliers here comes down to rock, regulation and service.",
  "hero": {

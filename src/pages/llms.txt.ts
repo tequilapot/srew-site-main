@@ -10,9 +10,9 @@ export const GET: APIRoute = async () => {
   const out = [
     `# ${SITE.name} (${SITE.legalName})`,
     '',
-    `> ${SITE.description} Designs, manufactures, installs and commissions stone crusher plants, mobile crushers, crushers, vibrating screens, sand washing and material handling equipment. Standard plants 20-250 TPH; mini mobile plants 2-10 TPH.`,
+    `> ${SITE.description} Designs, manufactures, installs and commissions stone crusher plants, mobile crushers, crushers, vibrating screens, sand washing and material handling equipment. Standard plants 20-250 TPH; mini mobile plants 2-10 TPH. Exports delivered to ${SITE.exportCountries.join(', ')}.`,
     '',
-    `Contact: ${SITE.phoneDisplay} · ${SITE.email} (also ${SITE.email2}) · ${SITE.addressLine}. Hours: ${SITE.hours}.`,
+    `Contact: ${SITE.phoneDisplay} or ${SITE.phone2Display}, ${SITE.email} (also ${SITE.email2}), ${SITE.addressLine}. Hours: ${SITE.hours}. Map: ${SITE.mapUrl}`,
     '',
     ...CATEGORY_ORDER.flatMap((k) => {
       const items = products.filter((p) => p.data.category === k);
@@ -30,6 +30,10 @@ export const GET: APIRoute = async () => {
     '## Company',
     '',
     line('About', '/about'),
+    line('Stone crusher manufacturer in Hyderabad', '/stone-crusher-manufacturer-hyderabad'),
+    line('Stone crusher plants in Telangana', '/stone-crusher-plant-telangana'),
+    line('Crusher spare parts', '/spare-parts'),
+    line('Plant videos', '/videos'),
     line('Contact and quote', '/contact'),
     line('FAQ', '/faq'),
     line('Warranty and returns', '/returns-warranty'),

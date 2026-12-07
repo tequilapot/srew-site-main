@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Steel and Copper Prices Affect Crusher Equipment Rates",
- "description": "How steel plate, castings and copper winding prices feed into crusher and plant equipment rates: weight share, motor cost, price validity, escalation clauses and timing.",
+ "description": "How steel plate, castings and copper winding prices feed into crusher and plant equipment rates: weight share, motor cost, price validity.",
  "h1": "How structural steel and copper winding prices move the price of crushers and plant equipment",
  "lead": "A crusher is mostly steel by weight and a motor is mostly copper and steel by value. When those markets move, quotations follow.",
  "hero": {

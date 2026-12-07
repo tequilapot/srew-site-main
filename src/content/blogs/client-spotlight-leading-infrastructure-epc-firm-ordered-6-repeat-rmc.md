@@ -1,7 +1,7 @@
 ---
 {
  "title": "Why Infrastructure EPCs Standardise Across Six RMC Sites",
- "description": "An illustrative worked example showing why EPC contractors standardise silos, conveyors, M-Sand circuits and PLC panels across multi-site concrete deployments.",
+ "description": "An illustrative worked example showing why EPC contractors standardise silos, conveyors, M-Sand circuits and PLC panels across multi-site concrete.",
  "h1": "Worked example: why an infrastructure EPC standardises support equipment across six RMC sites",
  "lead": "Multi-corridor infrastructure EPCs do not buy equipment one site at a time by accident. Repeating a tested plant specification across six packages cuts mobilisation time, spare parts capital and operator errors.",
  "hero": {

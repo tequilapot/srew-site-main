@@ -1,7 +1,7 @@
 ---
 {
  "title": "How VFDs Optimise Rotary Sand Dryer Drum Speed and Airflow",
- "description": "How variable frequency drives control rotary sand dryer drum speed, ID fan airflow and feed rate to save fuel and power, with tuning steps and what to watch for.",
+ "description": "How variable frequency drives control rotary sand dryer drum speed, ID fan airflow and feed rate to save fuel and power.",
  "h1": "How VFDs optimise rotary sand dryer drum speed and fan airflow",
  "lead": "A dryer running at one fixed speed is set up for one moisture level. Sand moisture changes every day. Variable frequency drives let the dryer follow it.",
  "hero": {

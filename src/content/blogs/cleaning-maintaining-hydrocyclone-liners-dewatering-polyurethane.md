@@ -1,6 +1,6 @@
 ---
 {
- "title": "Cleaning Hydrocyclone Liners and Dewatering Polyurethane Panels",
+ "title": "Cleaning Hydrocyclone Liners & Dewatering Polyurethane Panels",
  "description": "How to inspect, clean, and maintain polyurethane hydrocyclone liners and dewatering screen PU panels in M-Sand washing plants to hold fines cut and moisture.",
  "h1": "Cleaning and maintaining hydrocyclone liners and dewatering polyurethane panels",
  "lead": "When a sand washing plant suddenly dumps clean fine sand into the settling pond or discharges wet, sloppy M-Sand, the culprit is usually inside the hydrocyclone or on the dewatering deck.",

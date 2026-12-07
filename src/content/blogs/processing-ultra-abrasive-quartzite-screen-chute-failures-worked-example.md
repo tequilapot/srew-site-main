@@ -1,7 +1,7 @@
 ---
 {
  "title": "Quartzite Screening Without Chute Failures: A Worked Example",
- "description": "A labelled worked example of cutting screen panel, chute and liner wear on ultra-abrasive quartzite: material choices, design changes and a cost per tonne check.",
+ "description": "A labelled worked example of cutting screen panel, chute and liner wear on ultra-abrasive quartzite: material choices.",
  "h1": "Processing ultra-abrasive quartzite without frequent screen and chute failures: a worked example",
  "lead": "Quartzite behaves like sandpaper on steel. Here is how a plant crew can keep screens and chutes alive, and how to prove the changes pay.",
  "hero": {

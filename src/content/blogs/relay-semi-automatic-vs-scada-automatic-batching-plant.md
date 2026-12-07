@@ -1,7 +1,7 @@
 ---
 {
  "title": "Relay Semi-Automatic vs SCADA Automatic Batching Plant Compared",
- "description": "Relay-based semi-automatic batching or a PLC and SCADA batching plant with locked recipes? Compare accuracy, records, operator skill, repairs and upgrade paths.",
+ "description": "Relay-based semi-automatic batching or a PLC and SCADA batching plant with locked recipes?",
  "h1": "Relay-based semi-automatic batching vs fully automated, recipe-locked SCADA batching",
  "lead": "Two batching plants can share the same mixer and bins and still behave very differently, because one is controlled by relays and an operator, the other by a PLC and locked recipes.",
  "hero": {

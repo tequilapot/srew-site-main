@@ -1,7 +1,7 @@
 ---
 {
- "title": "Silica Sand Washing and Dryer Suppliers: Gujarat and Rajasthan",
- "description": "How glass, foundry and dry-mix sand processors in Gujarat and Rajasthan can compare silica sand washing and rotary dryer suppliers: tests, design, fuel, service and pricing.",
+ "title": "Silica Sand Washing & Dryer Suppliers: Gujarat and Rajasthan",
+ "description": "How glass, foundry and dry-mix sand processors in Gujarat and Rajasthan can compare silica sand washing and rotary dryer suppliers: tests, design, fuel.",
  "h1": "Choosing silica sand washing and rotary dryer suppliers for glass and foundry users in Gujarat and Rajasthan",
  "lead": "Silica sand processors in western India sell to buyers who test every load for grade, iron and moisture. The washing and drying line decides whether those tests pass.",
  "hero": {

@@ -1,6 +1,6 @@
 ---
 {
- "title": "Hindi and Regional Language SOP Checklists for Plant Operators",
+ "title": "Hindi & Regional Language SOP Checklists for Plant Operators",
  "description": "How to write short, picture-led SOP checklists in Hindi, Telugu, Odia or Tamil for crusher, washing and RMC plant operators, with a sample start-up checklist.",
  "h1": "How to write simple Hindi and regional language SOP checklists for plant operators",
  "lead": "An SOP written in English and pinned in the office protects nobody. One page in the operator's own language, at the machine, does.",

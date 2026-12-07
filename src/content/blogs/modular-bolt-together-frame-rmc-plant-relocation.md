@@ -1,7 +1,7 @@
 ---
 {
  "title": "Modular Bolt-Together Frames and Rapid RMC Plant Relocation",
- "description": "How bolt-together modular frames let a concrete batching plant be dismantled, moved and re-erected quickly: joint design, module size, transport and foundation planning.",
+ "description": "How bolt-together modular frames let a concrete batching plant be dismantled, moved and re-erected quickly: joint design, module size.",
  "h1": "How modular bolt-together frame design enables rapid RMC plant relocation",
  "lead": "Relocating a plant in days instead of months depends on decisions made in the drawing office. This article explains the design features that matter and the questions to ask a maker.",
  "hero": {

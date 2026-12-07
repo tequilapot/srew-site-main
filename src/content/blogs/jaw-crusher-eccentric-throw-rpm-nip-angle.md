@@ -1,7 +1,7 @@
 ---
 {
  "title": "Jaw Crusher Eccentric Throw, RPM & Nip Angle Explained",
- "description": "What eccentric throw, speed and nip angle mean in a jaw crusher, how they affect capacity, product size and wear, and what to check when choosing or setting a primary jaw.",
+ "description": "What eccentric throw, speed and nip angle mean in a jaw crusher, how they affect capacity, product size and wear.",
  "h1": "Eccentric throw, RPM and nip angle in primary jaw crushers, explained",
  "lead": "Three numbers on a jaw crusher datasheet explain most of how it behaves: throw, speed and nip angle. Here is what each one does.",
  "hero": {

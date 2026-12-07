@@ -1,7 +1,7 @@
 ---
 {
  "title": "Precast Concrete: Twin-Shaft vs Planetary Batching Example",
- "description": "Worked example of why a precast concrete plant moves to twin-shaft or planetary mixing and upgrades its silos, screw conveyors, M-Sand and control panels to match.",
+ "description": "Worked example of why a precast concrete plant moves to twin-shaft or planetary mixing and upgrades its silos, screw conveyors.",
  "h1": "Why a precast concrete manufacturer moves to twin-shaft or planetary batching: a worked example",
  "lead": "Precast yards cast dry, zero-slump or high-strength mixes that expose weak mixing and uneven sand feeding immediately. This worked example outlines the engineering reasons precast plants upgrade their batching and material-handling setup.",
  "hero": {

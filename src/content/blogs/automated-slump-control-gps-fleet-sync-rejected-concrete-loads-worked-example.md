@@ -1,7 +1,7 @@
 ---
 {
  "title": "Slump Control and GPS Fleet Sync vs Rejected Loads: Example",
- "description": "A labelled worked example showing how moisture probes, automatic slump control and GPS fleet sync cut rejected concrete loads, with a loss calculator and checklist.",
+ "description": "A labelled worked example showing how moisture probes, automatic slump control and GPS fleet sync cut rejected concrete loads.",
  "h1": "How automated slump control and GPS fleet sync can eliminate rejected concrete loads: a worked example",
  "lead": "A rejected load is cement, sand, aggregate, mixer time, diesel and a customer relationship, all poured away. Here is a transparent calculation of how better control stops it.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Heavy-Duty Quarry vs Light-Duty Contractor Grade Equipment",
- "description": "What separates quarry-duty from contractor-grade crushing equipment: frames, shafts, bearings, liners, duty cycles and cost, with a table for choosing correctly.",
+ "description": "What separates quarry-duty from contractor-grade crushing equipment: frames, shafts, bearings, liners, duty cycles and cost.",
  "h1": "Heavy-duty quarry duty vs light-duty contractor grade equipment: what is the real difference?",
  "lead": "Two crushers can look the same on a brochure and last very different lives. Duty rating is the missing line in many quotations.",
  "hero": {

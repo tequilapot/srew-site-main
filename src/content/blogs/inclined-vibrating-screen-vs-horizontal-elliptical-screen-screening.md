@@ -1,7 +1,7 @@
 ---
 {
  "title": "Inclined vs Horizontal Elliptical Vibrating Screen Compared",
- "description": "Compare inclined circular-motion vibrating screens and horizontal triple-shaft elliptical screens on headroom, screening accuracy, sticky clay handling and cost.",
+ "description": "Compare inclined circular-motion vibrating screens and horizontal triple-shaft elliptical screens on headroom, screening accuracy.",
  "h1": "Inclined Vibrating Screen vs. Horizontal Elliptical Screen: Screening Accuracy & Headroom",
  "lead": "Choosing between a standard inclined vibrating screen and a horizontal triple-shaft elliptical screen shapes your tower height, conveyor angles and product sizing accuracy on sticky rock.",
  "hero": {

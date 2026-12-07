@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Tungsten Carbide Tips Extend VSI Rotor Life",
- "description": "How high-chrome castings and tungsten carbide tips protect VSI rotors, where wear happens, rock-on-rock versus rock-on-anvil, selection, replacement and cost per tonne.",
+ "description": "How high-chrome castings and tungsten carbide tips protect VSI rotors, where wear happens, rock-on-rock versus rock-on-anvil, selection.",
  "h1": "How high-chrome castings and tungsten carbide tips extend VSI rotor life",
  "lead": "A VSI throws rock at 40 to 70 metres per second. The parts in the path of that rock wear fast unless they are made from the right material.",
  "hero": {

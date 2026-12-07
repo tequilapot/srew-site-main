@@ -1,7 +1,7 @@
 ---
 {
- "title": "Inside a Three-Pass Rotary Sand Dryer: Lifter Flights and Heat Zones",
- "description": "How a three-pass rotary sand dryer works: the nested drum passes, cascading lifter flight shapes, the three heat transfer zones and what they mean for fuel and output.",
+ "title": "Inside a Three-Pass Rotary Sand Dryer: Lifter Flights & Heat Zones",
+ "description": "How a three-pass rotary sand dryer works: the nested drum passes, cascading lifter flight shapes.",
  "h1": "Inside a three-pass rotary sand dryer: lifter flights and heat transfer zones",
  "lead": "A rotary dryer looks like a tilted drum. Inside, flights lift sand through a curtain of hot gas, and the drum design decides how much heat is wasted.",
  "hero": {

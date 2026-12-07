@@ -1,7 +1,7 @@
 ---
 {
  "title": "Rotary Drum vs Fluidized Bed Sand Dryer: Fuel, Space, Upkeep",
- "description": "Rotary drum and fluidized bed sand dryers compared on fuel use, footprint, capacity, particle size tolerance, dust handling and maintenance, to help you pick the right one.",
+ "description": "Rotary drum and fluidized bed sand dryers compared on fuel use, footprint, capacity, particle size tolerance, dust handling and maintenance.",
  "h1": "Rotary drum vs fluidized bed sand dryer: fuel efficiency, footprint and maintenance",
  "lead": "Both dryers remove water from sand, but they trade fuel, space and upkeep in different ways. Matching them to your feed matters more than any brochure efficiency number.",
  "hero": {

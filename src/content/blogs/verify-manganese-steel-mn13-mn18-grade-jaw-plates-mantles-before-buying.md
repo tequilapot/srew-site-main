@@ -1,6 +1,6 @@
 ---
 {
- "title": "Verify Mn13 and Mn18 Manganese Steel Before Buying Jaw Plates",
+ "title": "Verify Mn13 & Mn18 Manganese Steel Before Buying Jaw Plates",
  "description": "How to check Mn13 and Mn18 manganese steel in jaw plates and cone mantles: chemistry certificates, spectrometer tests, hardness, weight and visual checks.",
  "h1": "How to verify manganese steel (Mn13 and Mn18) grade before buying jaw plates and mantles",
  "lead": "A jaw plate that looks right and wears out in half the time usually has the wrong chemistry. Three simple checks catch most of the problems before you pay.",

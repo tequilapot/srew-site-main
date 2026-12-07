@@ -1,7 +1,7 @@
 ---
 {
  "title": "Land, Water and Power Blueprint for a Quarry-to-RMC Business",
- "description": "Plan land zoning, stockpile layout, water recycling ponds, transformer kVA and DG backup for an integrated stone quarry, M-Sand and RMC plant operation in India.",
+ "description": "Plan land zoning, stockpile layout, water recycling ponds, transformer kVA and DG backup for an integrated stone quarry.",
  "h1": "Land, water and power blueprint for setting up an integrated quarry-to-RMC business model",
  "lead": "Combining stone crushing, M-Sand washing and ready-mix concrete on one site eliminates double transport and captures margin at every stage. Success depends on getting land zoning, water loops and power layout right before pouring the first foundation.",
  "hero": {

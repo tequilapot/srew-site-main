@@ -1,7 +1,7 @@
 ---
 {
  "title": "Regional Plant Manufacturer vs Distant Importer: How to Choose",
- "description": "How to compare a regional plant manufacturer with local spares against a distant importer: total cost, lead time, support, customisation, risk and a scoring sheet.",
+ "description": "How to compare a regional plant manufacturer with local spares against a distant importer: total cost, lead time, support, customisation.",
  "h1": "Choosing a regional plant manufacturer with local spares vs ordering from distant importers",
  "lead": "A plant that is cheaper at purchase can cost more over five years. The question is not which supplier is better. It is which one fits your site, your skills and your risk tolerance.",
  "hero": {

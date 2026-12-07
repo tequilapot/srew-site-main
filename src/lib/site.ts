@@ -27,6 +27,8 @@ export const SITE = {
   geo: { lat: 17.5403008, lng: 78.4641043 },
   mapUrl: 'https://maps.app.goo.gl/GwgbQJfisK2ouZcz8',
   hours: 'Mon to Sat, 9:00 to 18:00 IST',
+  // Google Maps embed for the works pin (no API key needed).
+  mapEmbed: 'https://maps.google.com/maps?q=17.5403008,78.4641043&z=15&output=embed',
   logo: '/images/logo.png',
   defaultOg: '/images/hero/srew-mobile-crushing-unit-1400.webp',
   // Countries outside India where SREW has delivered (owner-confirmed list; do not extend without confirmation).
@@ -34,14 +36,14 @@ export const SITE = {
   areaServed: ['Telangana', 'Andhra Pradesh', 'Maharashtra', 'Karnataka', 'Tamil Nadu', 'Odisha', 'West Bengal'],
   sameAs: [
     'https://www.facebook.com/profile.php?id=100070029793724',
-    'https://www.linkedin.com/company/thesrew',
+    // LinkedIn: linkedin.com/company/thesrew returns 404 (checked 7 Dec 2026). Add the correct company page URL here and in social.linkedin once the owner confirms it.
     'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
     'https://www.instagram.com/srenggworks/',
     'https://www.indiamart.com/srengineeringworks-266746886/',
     'https://share.google/hDqCzUIV3UuE8WGLg',
   ],
   social: {
-    linkedin: 'https://www.linkedin.com/company/thesrew',
+    linkedin: '',
     youtube: 'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
     facebook: 'https://www.facebook.com/profile.php?id=100070029793724',
     instagram: 'https://www.instagram.com/srenggworks/',

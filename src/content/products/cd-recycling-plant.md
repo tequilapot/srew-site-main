@@ -30,7 +30,7 @@
  "bullets": [
   "Dry crushing, screening and metal recovery",
   "Washing or sand drying can be quoted separately",
-  "Delivered projects at 40–50 TPH and 100 TPH"
+  "Delivered projects at 40 to 50 TPH and 100 TPH"
  ],
  "keySpecs": [
   {
@@ -85,7 +85,7 @@
   },
   {
    "q": "What capacity has SREW delivered?",
-   "a": "SREW delivered a 40–50 TPH C&D recycling and sand drying line in Hyderabad and a separate 100 TPH C&D recycling plant. These are project examples, not rated capacities for an untested feed."
+   "a": "SREW delivered a 40 to 50 TPH C&D recycling and sand drying line in Hyderabad and a separate 100 TPH C&D recycling plant. These are project examples, not rated capacities for an untested feed."
   }
  ]
 }
@@ -101,7 +101,7 @@
 </ol>
 <h2>See the plants we have delivered</h2>
 <ul>
-<li><a href="/project-hyderabad-recycling"><strong>40–50 TPH C&amp;D recycling and drying line in Hyderabad:</strong></a> trommel classification, magnetic recovery, jaw crushing and an LPG-fired sand dryer.</li>
+<li><a href="/project-hyderabad-recycling"><strong>40 to 50 TPH C&amp;D recycling and drying line in Hyderabad:</strong></a> trommel classification, magnetic recovery, jaw crushing and an LPG-fired sand dryer.</li>
 <li><a href="/project-100-tph-cd-recycling"><strong>100 TPH C&amp;D recycling plant:</strong></a> a separate construction and demolition waste crushing and screening project.</li>
 </ul>
 <h2>What to send for a plant quote</h2>

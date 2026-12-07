@@ -1,7 +1,7 @@
 ---
 {
  "title": "Industry 4.0 for Quarry & RMC Owners: Affordable IoT Upgrades",
- "description": "Affordable Industry 4.0 upgrades for Indian crusher, M-Sand and RMC plants: PLC panels, energy meters, belt scales, sensors and cloud dashboards, and where to start.",
+ "description": "Affordable Industry 4.0 upgrades for Indian crusher, M-Sand and RMC plants: PLC panels, energy meters, belt scales, sensors and cloud dashboards.",
  "h1": "Industry 4.0 for Indian quarry and RMC owners: affordable IoT and cloud upgrades",
  "lead": "You do not need a full digital factory to benefit from data. A few sensors, a good PLC panel and a simple dashboard can show where a plant is losing tonnes and money.",
  "hero": {

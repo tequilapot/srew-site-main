@@ -1,7 +1,7 @@
 ---
 {
- "title": "Ordering Wear Parts, Mixer Liners and Screw Conveyors Across India",
- "description": "How to order crusher wear parts, mixer liners and screw conveyor parts for dispatch anywhere in India: what to send, lead times, freight, packing and a first-year kit.",
+ "title": "Ordering Wear Parts, Mixer Liners & Screw Conveyors Across India",
+ "description": "How to order crusher wear parts, mixer liners and screw conveyor parts for dispatch anywhere in India: what to send, lead times, freight.",
  "h1": "Dispatch of crusher wear parts, mixer liners and screw conveyors across India",
  "lead": "When a plant stops for a worn liner, every hour costs money. Ordering the right part, in the right way, shortens the stoppage. This guide shows how to do it.",
  "hero": {

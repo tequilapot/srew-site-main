@@ -1,7 +1,7 @@
 ---
 {
- "title": "RMC Plant Setup for Fibre-Reinforced and Self-Compacting Concrete",
- "description": "What an RMC plant needs to batch fibre-reinforced concrete and SCC: fibre dosing, mixer choice, powder silos, fine sand control, admixture accuracy and recipe management.",
+ "title": "RMC Plant Setup for Fibre-Reinforced & Self-Compacting Concrete",
+ "description": "What an RMC plant needs to batch fibre-reinforced concrete and SCC: fibre dosing, mixer choice, powder silos, fine sand control.",
  "h1": "Customising an RMC plant for fibre-reinforced and self-compacting concrete (SCC)",
  "lead": "Standard RMC grades forgive small batching errors. Fibre-reinforced concrete and SCC do not. Here is what changes in the plant when you add them to your recipe list.",
  "hero": {

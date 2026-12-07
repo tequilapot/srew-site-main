@@ -1,7 +1,7 @@
 ---
 {
  "title": "From One Shift to 24/7 Operation Without Doubling Staff",
- "description": "What must change to run a crushing or concrete plant 24/7 without tripling headcount: automation, maintenance windows, spares, lighting, stock buffers and shift design.",
+ "description": "What must change to run a crushing or concrete plant 24/7 without tripling headcount: automation, maintenance windows, spares, lighting.",
  "h1": "Scaling from one shift to 24/7 operation without adding staff in proportion: what must change",
  "lead": "Adding shifts does not mean adding the same crew three times. It means redesigning how the plant is operated, maintained and supplied.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Delhi NCR Construction Equipment and Batching Plant Buyer Guide",
- "description": "A buyer guide for Delhi NCR, Noida and Faridabad: how to choose batching plant, crusher and C&D recycling equipment, with site, dust, approvals and supplier checks.",
+ "title": "Delhi NCR Construction Equipment & Batching Plant Buyer Guide",
+ "description": "A buyer guide for Delhi NCR, Noida and Faridabad: how to choose batching plant, crusher and C&D recycling equipment, with site, dust.",
  "h1": "Construction equipment and batching plant sourcing in Delhi NCR, Noida and Faridabad",
  "lead": "Delhi NCR has some of India's strictest dust rules and busiest construction sites. That shapes what equipment you can run and where.",
  "hero": {

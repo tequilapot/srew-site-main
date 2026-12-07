@@ -1,7 +1,7 @@
 ---
 {
  "title": "PPE for Crushing and RMC Plant Crews: What Each Task Needs",
- "description": "Which personal protective equipment crushing and RMC plant crews need: helmets, respirators, ear protection, eye and foot protection, gloves, harnesses and hi-vis, by task.",
+ "description": "Which personal protective equipment crushing and RMC plant crews need: helmets, respirators, ear protection, eye and foot protection, gloves.",
  "h1": "Mandatory PPE for crushing and RMC crews: helmets, respirators, hearing protection and harnesses",
  "lead": "PPE is the last line of defence, not the first. But on a crusher or batching plant, it is a line that must hold every shift.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Used or Refurbished RMC Plant & Cone Crusher: Worth Buying?",
- "description": "Evaluate used or refurbished RMC plants and cone crushers honestly: hidden rebuild bills, shaft fatigue, obsolete panels, dismantling costs and inspection checks.",
+ "description": "Evaluate used or refurbished RMC plants and cone crushers honestly: hidden rebuild bills, shaft fatigue, obsolete panels.",
  "h1": "Is a Refurbished or Used RMC Plant or Cone Crusher Worth the Lower Upfront Price?",
  "lead": "A 30 to 40 percent discount on a used cone crusher or RMC plant looks tempting until the first gearbox, eccentric bushing or PLC failure. Here is how to price the real rebuild risk.",
  "hero": {

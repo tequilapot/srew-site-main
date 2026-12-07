@@ -1,7 +1,7 @@
 ---
 {
  "title": "Damping Vibrating Screen Manufacturer | SREW Projects",
- "description": "High performance damping vibrating screen for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
+ "description": "Damping vibrating screens for grading aggregate in quarry and mining plants. Built by SREW Projects, Hyderabad. Price on request.",
  "h1": "Damping Vibrating Screen",
  "lead": "High performance damping vibrating screen for commercial aggregate and mining industries.",
  "hero": {

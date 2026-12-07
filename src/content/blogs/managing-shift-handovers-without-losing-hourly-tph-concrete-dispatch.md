@@ -1,7 +1,7 @@
 ---
 {
  "title": "Shift Handovers Without Losing Crusher TPH or RMC Dispatch Momentum",
- "description": "How quarry, M-Sand, and RMC teams run structured 10-minute shift handovers to prevent surge hopper starvation, silo bridging, and morning concrete dispatch delays.",
+ "description": "How quarry, M-Sand, and RMC teams run structured 10-minute shift handovers to prevent surge hopper starvation, silo bridging.",
  "h1": "Managing Shift Handovers Without Losing Hourly TPH or Concrete Dispatch Momentum",
  "lead": "Many plants lose 30 to 45 minutes of production twice a day simply because the outgoing crew stops feeding early and the incoming crew spends half an hour figuring out what is full, empty, or tripped.",
  "hero": {

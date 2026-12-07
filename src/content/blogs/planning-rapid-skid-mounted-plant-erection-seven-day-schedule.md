@@ -1,7 +1,7 @@
 ---
 {
  "title": "Rapid Erection of a Skid-Mounted Plant: A Seven Day Plan",
- "description": "What a seven day erection of a skid-mounted processing plant requires: pre-built modules, site readiness, cranes, utilities, commissioning steps and a day by day plan.",
+ "description": "What a seven day erection of a skid-mounted processing plant requires: pre-built modules, site readiness, cranes, utilities.",
  "h1": "Planning a rapid erection: what a seven day schedule for a skid-mounted plant really requires",
  "lead": "A one week erection is possible only when ninety percent of the work was done before the plant arrived. Here is what that preparation looks like.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Why Lower kWh-Per-Ton Efficiency Leads Crushing and Drying Buying",
- "description": "Why quarry and M-Sand buyers now rank kWh per tonne and fuel per tonne ahead of purchase price when evaluating stone crushers, conveyors and rotary sand dryers.",
+ "title": "Why Lower kWh-Per-Ton Efficiency Leads Crushing & Drying Buying",
+ "description": "Why quarry and M-Sand buyers now rank kWh per tonne and fuel per tonne ahead of purchase price when evaluating stone crushers.",
  "h1": "Why Lower kWh-Per-Ton Energy Efficiency Is Now the #1 Buying Criterion in Crushing and Drying",
  "lead": "Purchase price is paid once, while electricity and fuel bills arrive every month. Serious buyers now compare crushing and drying lines on kWh per tonne produced.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Picking the Right Wear-Part & Spare-Part Kit for a VSI Sand Maker",
- "description": "How to choose the right VSI sand maker wear-part and spare-part kit for granite or silica sand: tungsten carbide rotor tips, cavity liners, bearings and critical spares.",
+ "description": "How to choose the right VSI sand maker wear-part and spare-part kit for granite or silica sand: tungsten carbide rotor tips, cavity liners.",
  "h1": "How to pick the right wear-part and spare-part kit when ordering a VSI sand maker",
  "lead": "A VSI rotor spinning at 1,500+ RPM turns abrasive stone into M-Sand or silica sand fast, and eats tips just as quickly if you buy the wrong spare-part kit with the machine.",
  "hero": {

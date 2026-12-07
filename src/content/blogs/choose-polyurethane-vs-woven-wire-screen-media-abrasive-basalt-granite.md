@@ -1,7 +1,7 @@
 ---
 {
  "title": "Polyurethane vs. Woven Wire Screen Media for Basalt & Granite",
- "description": "Compare polyurethane screen panels and woven wire mesh on abrasive basalt and granite: wear life, open area, blinding, noise, deck tensioning and cost per tonne.",
+ "description": "Compare polyurethane screen panels and woven wire mesh on abrasive basalt and granite: wear life, open area, blinding, noise.",
  "h1": "How to Choose Polyurethane vs. Woven Wire Screen Media for Abrasive Basalt and Granite",
  "lead": "Screening hard granite or abrasive basalt punishes wire mesh fast, yet switching blindly to polyurethane can choke screen capacity by 25 percent. Here is how quarry managers choose the right media for each deck.",
  "hero": {

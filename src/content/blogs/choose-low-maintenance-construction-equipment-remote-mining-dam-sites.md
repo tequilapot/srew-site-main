@@ -1,7 +1,7 @@
 ---
 {
  "title": "Low-Maintenance Equipment for Remote Mining & Dam Sites",
- "description": "Specify stone crushers, conveyors and control panels for remote mining and dam sites: simpler lubrication, standardized wear parts, rugged switchgear and spares.",
+ "description": "Specify stone crushers, conveyors and control panels for remote mining and dam sites: simpler lubrication, standardized wear parts.",
  "h1": "How to Choose Low-Maintenance Construction Equipment for Remote Mining and Dam Sites",
  "lead": "A minor seal failure two hours from a highway city is a morning inconvenience. On a remote dam or mining lease, waiting four days for a proprietary sensor halts an entire concreting package.",
  "hero": {

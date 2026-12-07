@@ -53,6 +53,10 @@ const year = new Date().getFullYear();
           <li><Icon name="mail" size={16} /> <span><a href={`mailto:${SITE.email}`}>{SITE.email}</a><a href={`mailto:${SITE.email2}`}>{SITE.email2}</a></span></li>
           <li><Icon name="clock" size={16} /> {SITE.hours}</li>
         </ul>
+        <ul class="ftr__local">
+          <li><a href="/stone-crusher-manufacturer-hyderabad">Stone crusher manufacturer in Hyderabad</a></li>
+          <li><a href="/stone-crusher-plant-telangana">Stone crusher plants in Telangana</a></li>
+        </ul>
       </div>
     </div>
     <div class="ftr__brand">
@@ -72,7 +76,7 @@ const year = new Date().getFullYear();
         </div>
       </div>
       <ul class="ftr__social">
-        <li><a href={SITE.social.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener"><Icon name="linkedin" size={18} /></a></li>
+        {SITE.social.linkedin && <li><a href={SITE.social.linkedin} aria-label="LinkedIn" target="_blank" rel="noopener"><Icon name="linkedin" size={18} /></a></li>}
         <li><a href={SITE.social.youtube} aria-label="YouTube" target="_blank" rel="noopener"><Icon name="youtube" size={18} /></a></li>
         <li><a href={SITE.social.facebook} aria-label="Facebook" target="_blank" rel="noopener"><Icon name="facebook" size={18} /></a></li>
         <li><a href={SITE.social.instagram} aria-label="Instagram" target="_blank" rel="noopener"><Icon name="instagram" size={18} /></a></li>

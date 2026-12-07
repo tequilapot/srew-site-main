@@ -1,7 +1,7 @@
 ---
 {
  "title": "Loan vs Lease vs Outright Purchase for a New Crushing Unit",
- "description": "Compare an equipment loan, a lease and outright purchase for a new crushing or processing unit: cash flow, cost of money, ownership, risks and a decision table.",
+ "description": "Compare an equipment loan, a lease and outright purchase for a new crushing or processing unit: cash flow, cost of money, ownership.",
  "h1": "Equipment loan, lease or outright purchase for a new crushing or processing unit",
  "lead": "The best financing is the one your plant can service in a bad month. Owning matters less than surviving the first year.",
  "hero": {

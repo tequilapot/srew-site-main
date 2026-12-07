@@ -1,7 +1,7 @@
 ---
 {
- "title": "VSI Crusher for M-Sand | Vertical Shaft Impactor | SREW Projects",
- "description": "VSI sand-making machine for cubical manufactured sand and concrete aggregates. Low operating cost, easy maintenance. Specs & quote from SREW Projects.",
+ "title": "VSI Crusher for M-Sand, from ₹12 Lakh | SREW Projects",
+ "description": "VSI crusher (vertical shaft impactor) for cubical M-Sand and concrete aggregates, 30 to 250 TPH, from ₹12 lakh + GST. Specs and quote from SREW Projects.",
  "h1": "VSI Crusher (Vertical Shaft Impactor)",
  "lead": "High performance sand making machine for superior shape & consistent quality.",
  "hero": {

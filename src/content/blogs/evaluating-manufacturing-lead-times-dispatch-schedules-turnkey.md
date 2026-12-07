@@ -1,7 +1,7 @@
 ---
 {
  "title": "Manufacturing Lead Times & Dispatch for Turnkey Crushing Plants",
- "description": "How to evaluate crushing plant manufacturing lead times, realistic dispatch schedules, civil overlap, pre-dispatch milestones and liquidated delay risks for turnkey plants.",
+ "description": "How to evaluate crushing plant manufacturing lead times, realistic dispatch schedules, civil overlap.",
  "h1": "Evaluating Manufacturing Lead Times and Dispatch Schedules for Turnkey Crushing Plants",
  "lead": "An unrealistic delivery promise costs more than a slightly longer lead time that is actually met. Here is how to audit a crushing plant vendor's dispatch schedule from purchase order to first rock crushed.",
  "hero": {

@@ -1,8 +1,8 @@
 ---
 {
- "title": "Sand Dryer Manufacturer | SREW Projects",
- "description": "High performance sand dryer for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Sand Dryer",
+ "title": "Sand Dryer Machine Manufacturer | SREW Projects",
+ "description": "Sand dryer machines, 5 to 20 TPH, ₹13 lakh + GST, ex-works Hyderabad, for producing dry sand. Built by SREW Projects.",
+ "h1": "Sand Dryer Machine",
  "lead": "High performance sand dryer for commercial aggregate and mining industries.",
  "hero": {
   "src": "/images/Products/srew-sand-dryer.webp",

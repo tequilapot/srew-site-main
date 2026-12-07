@@ -1,7 +1,7 @@
 ---
 {
  "title": "Visit Running Customer Sites Before Ordering a Plant",
- "description": "How to plan a reference site visit before ordering a crushing or RMC plant: what to ask the owner, what to inspect, how to compare output and how to read what you see.",
+ "description": "How to plan a reference site visit before ordering a crushing or RMC plant: what to ask the owner, what to inspect.",
  "h1": "Visiting running customer sites before you finalise an RMC or crushing plant order",
  "lead": "A site visit is the cheapest due diligence you can do. Ask the right questions and look at the right things, and one afternoon can answer what a brochure cannot.",
  "hero": {

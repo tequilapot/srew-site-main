@@ -1,7 +1,7 @@
 ---
 {
- "title": "Roots Blowers and Pneumatic Conveying for Fly Ash, GGBS, Silica",
- "description": "How pneumatic conveying with roots blowers moves fly ash, GGBS and micro-silica into silos: dilute and dense phase, blower sizing factors, silo venting and maintenance.",
+ "title": "Roots Blowers & Pneumatic Conveying for Fly Ash, GGBS, Silica",
+ "description": "How pneumatic conveying with roots blowers moves fly ash, GGBS and micro-silica into silos: dilute and dense phase, blower sizing factors.",
  "h1": "Using roots blowers and pneumatic conveying for fly ash, GGBS and micro-silica handling",
  "lead": "Supplementary cementitious materials arrive as fine powders in bulk tankers and must reach silos without dust or blockages. Pneumatic conveying does that job.",
  "hero": {

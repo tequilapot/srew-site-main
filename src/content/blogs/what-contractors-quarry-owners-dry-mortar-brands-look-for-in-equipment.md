@@ -1,7 +1,7 @@
 ---
 {
  "title": "What Contractors and Quarry Owners Look For in Equipment",
- "description": "The criteria that contractors, quarry owners and dry-mortar makers use when choosing crushing, M-Sand and sand drying equipment, and the questions to ask any supplier.",
+ "description": "The criteria that contractors, quarry owners and dry-mortar makers use when choosing crushing, M-Sand and sand drying equipment.",
  "h1": "What contractors, quarry owners and dry-mortar brands look for in crushing and drying equipment",
  "lead": "Different buyers want different things from the same supplier. Here is what each group usually checks, and how to prepare so a purchase goes smoothly.",
  "hero": {

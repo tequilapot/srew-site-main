@@ -1,7 +1,7 @@
 ---
 {
- "title": "Raise M-Sand Output with a VSI and Hydrocyclone: Worked Example",
- "description": "A worked example of how adding a VSI crusher and hydrocyclone fines recovery to a quarry raises sellable M-Sand tonnage, with the mass balance and the checks to run first.",
+ "title": "Raise M-Sand Output with a VSI & Hydrocyclone: Worked Example",
+ "description": "A worked example of how adding a VSI crusher and hydrocyclone fines recovery to a quarry raises sellable M-Sand tonnage.",
  "h1": "How a VSI and hydrocyclone line raises sellable M-Sand output: a worked example",
  "lead": "Quarry owners often ask how much more sand they will sell after adding a VSI and a cyclone. The honest answer depends on your rock and your current circuit, but the method for working it out is the same everywhere.",
  "hero": {

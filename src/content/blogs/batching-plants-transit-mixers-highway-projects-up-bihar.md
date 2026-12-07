@@ -1,7 +1,7 @@
 ---
 {
- "title": "Batching Plants and Transit Mixers for UP and Bihar Highway Jobs",
- "description": "How highway contractors in Uttar Pradesh and Bihar can choose batching plant size, mobility, transit mixer fleet and support, plus the silos, aggregates and sand to plan.",
+ "title": "Batching Plants & Transit Mixers for UP and Bihar Highway Jobs",
+ "description": "How highway contractors in Uttar Pradesh and Bihar can choose batching plant size, mobility, transit mixer fleet and support, plus the silos.",
  "h1": "Choosing concrete batching plants and transit mixers for highway projects in Uttar Pradesh and Bihar",
  "lead": "Highway packages in the Gangetic plains move fast, stretch long and face monsoon floods. The concrete plant and fleet must be chosen for that reality.",
  "hero": {

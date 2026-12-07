@@ -1,7 +1,7 @@
 ---
 {
  "title": "RMC Plant Breakdown Protocol: Concrete Stuck in the Mixer",
- "description": "Step-by-step emergency protocol for when an RMC plant stops with concrete in the mixer: safety, time limits, manual discharge, washout, cleaning and a root-cause log.",
+ "description": "Step-by-step emergency protocol for when an RMC plant stops with concrete in the mixer: safety, time limits, manual discharge, washout.",
  "h1": "Emergency breakdown protocol: what to do when an RMC plant stops with concrete inside the mixer",
  "lead": "When power fails or a motor trips with a full mixer, the clock starts. Cement does not wait for the electrician. A written protocol turns panic into a sequence.",
  "hero": {

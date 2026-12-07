@@ -1,7 +1,7 @@
 ---
 {
  "title": "Negotiating a Turnkey Crusher Plant Price Without Cutting Quality",
- "description": "How to negotiate a turnkey crusher plant price by fixing scope, steel thickness, motor and bearing makes first, then trading payment terms, volume and schedule.",
+ "description": "How to negotiate a turnkey crusher plant price by fixing scope, steel thickness, motor and bearing makes first, then trading payment terms.",
  "h1": "How to negotiate the best turnkey plant price without compromising steel thickness or motor brand",
  "lead": "The easiest way to get a lower price is to quietly accept thinner steel. The best way is to fix the specification first and negotiate everything around it.",
  "hero": {

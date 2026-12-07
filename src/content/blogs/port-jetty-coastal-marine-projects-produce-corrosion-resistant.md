@@ -1,7 +1,7 @@
 ---
 {
  "title": "Coastal Marine Concrete: How RMC Plants Prevent Rebar Corrosion",
- "description": "How port, jetty and coastal marine contractors batch corrosion-resistant concrete: low w/c ratio, GGBS and silica fume silos, fresh-washed M-Sand and PLC batching.",
+ "description": "How port, jetty and coastal marine contractors batch corrosion-resistant concrete: low w/c ratio, GGBS and silica fume silos.",
  "h1": "How port, jetty, and coastal marine projects produce corrosion-resistant concrete with RMC plants",
  "lead": "Salt spray, tidal wetting and chloride ions destroy ordinary M25 concrete inside a decade. Producing durable marine concrete takes strict binder dosing, multi-silo storage and low-chloride washed sand.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Stone Crusher Plant Setup Cost in India (2026 Guide) | SREW Projects",
- "description": "What a stone crusher plant costs in India: machinery prices by capacity from 30 to 250 TPH, plus land, civil, power, approvals and working capital. Published SREW prices.",
+ "description": "What a stone crusher plant costs in India: machinery prices by capacity from 30 to 250 TPH, plus land, civil, power, approvals and working capital.",
  "h1": "Stone crusher plant setup cost in India: a complete 2026 breakdown",
  "lead": "Machinery is only one part of the bill. This guide breaks a crusher plant budget into its real components, using our published ex-works prices for the equipment.",
  "category": "Commercial Guides",

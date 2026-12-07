@@ -1,7 +1,7 @@
 ---
 {
  "title": "On-Site Batching Operator & Maintenance Crew Training Guide",
- "description": "What on-site operator and maintenance crew training should cover during plant commissioning, how to structure it in your purchase order, and how SREW briefs crews on site.",
+ "description": "What on-site operator and maintenance crew training should cover during plant commissioning, how to structure it in your purchase order.",
  "h1": "On-site batching operator and maintenance crew training included with every plant setup",
  "lead": "A brand-new plant rarely fails because of steel or motors. Most early breakdowns trace back to untrained operators bypassing interlocks, missing lubrication points or misreading panel alarms.",
  "hero": {

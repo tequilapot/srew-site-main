@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Regional RMC Producers Compete Using Automation and GPS",
- "description": "How independent regional RMC plants win commercial concrete orders against national brands by automating material handling, sand consistency, batching records and GPS fleets.",
+ "description": "How independent regional RMC plants win commercial concrete orders against national brands by automating material handling, sand consistency.",
  "h1": "How Regional Entrepreneurs Compete with Corporate RMC Giants Using Automated Plants and GPS Fleets",
  "lead": "National ready-mix brands win contracts on consistency and delivery tracking, not magic. Regional producers can match both with disciplined automation and reliable aggregate supply.",
  "hero": {

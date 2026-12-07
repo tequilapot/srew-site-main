@@ -1,7 +1,7 @@
 ---
 {
  "title": "Scaling from 1 to 4 RMC Plants in 3 Years: A Worked Example",
- "description": "A worked example, not a real client, of a regional supplier growing from one RMC plant to four: funding, aggregates, fleet, quality systems and the checks at each stage.",
+ "description": "A worked example, not a real client, of a regional supplier growing from one RMC plant to four: funding, aggregates, fleet.",
  "h1": "How a regional building material supplier can scale from one to four RMC plants in three years: a worked example",
  "lead": "Scaling a concrete business is mostly a logistics and quality problem. This worked example walks through three years and the decisions at each step.",
  "hero": {

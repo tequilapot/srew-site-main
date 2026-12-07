@@ -4,7 +4,7 @@ interface Props { title: string; lead?: string; eyebrow?: string; crumbs: { name
 const { title, lead, eyebrow, crumbs, image } = Astro.props;
 ---
 <section class={`phero ${image ? 'phero--img' : ''}`}>
-  {image && <img class="phero__bg" src={image.src} srcset={image.srcset || undefined} sizes="100vw" alt="" fetchpriority="high" decoding="async" />}
+  {image && <img class="phero__bg" src={image.src} srcset={image.srcset || undefined} sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async" />}
   <div class="wrap phero__in">
     <Breadcrumbs items={crumbs} light />
     {eyebrow && <p class="eyebrow eyebrow--light">{eyebrow}</p>}

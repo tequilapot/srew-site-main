@@ -1,7 +1,7 @@
 ---
 {
  "title": "Ready-Stock 30/45 cu.m/hr RMC Plants vs Custom 120 cu.m/hr Plants",
- "description": "A buyer's comparison of off-the-shelf small RMC plants and custom 120 cu.m/hr plants: lead time, cost drivers, upgrade path, foundations, support and when each makes sense.",
+ "description": "A buyer's comparison of off-the-shelf small RMC plants and custom 120 cu.m/hr plants: lead time, cost drivers, upgrade path, foundations.",
  "h1": "Ready-stock standard 30 and 45 cu.m/hr RMC plants vs custom-engineered 120 cu.m/hr plants",
  "lead": "Small plants can be on site in weeks; large plants are engineered and take months. The right choice depends on your orders, not on your ambition.",
  "hero": {

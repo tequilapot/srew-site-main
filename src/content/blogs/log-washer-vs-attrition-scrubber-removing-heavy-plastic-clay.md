@@ -1,7 +1,7 @@
 ---
 {
  "title": "Log Washer vs Attrition Scrubber for Heavy Clay in Aggregates",
- "description": "Compare log washers and attrition scrubbers for stripping heavy plastic clay from gravel, crushed stone and sand, plus downstream bucket-wheel washing and fines recovery.",
+ "description": "Compare log washers and attrition scrubbers for stripping heavy plastic clay from gravel, crushed stone and sand.",
  "h1": "Log Washer vs. Attrition Scrubber for Removing Heavy Plastic Clay from Aggregates",
  "lead": "Standard spray bars and bucket-wheel washers bounce right off sticky plastic clay balls. Choosing between a log washer and an attrition scrubber depends on stone size, clay plasticity and downstream sand recovery.",
  "hero": {

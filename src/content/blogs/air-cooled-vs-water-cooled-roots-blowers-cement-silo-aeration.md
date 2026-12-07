@@ -1,7 +1,7 @@
 ---
 {
  "title": "Air-Cooled vs Water-Cooled Roots Blowers for Cement Silos",
- "description": "Compare air-cooled and water-cooled roots blowers for cement silo aeration and pneumatic conveying: pressure limits, Indian ambient heat, oil seals, noise and maintenance.",
+ "description": "Compare air-cooled and water-cooled roots blowers for cement silo aeration and pneumatic conveying: pressure limits, Indian ambient heat, oil seals.",
  "h1": "Air-cooled vs. water-cooled roots blowers for cement silo aeration and pneumatic conveying",
  "lead": "Silo aeration and bulk cement transfer run reliably only when the roots blower matches your discharge pressure and site climate. Here is how to pick between air-cooled and water-cooled units.",
  "hero": {

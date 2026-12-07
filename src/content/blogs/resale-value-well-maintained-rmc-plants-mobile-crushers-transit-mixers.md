@@ -1,7 +1,7 @@
 ---
 {
- "title": "5-Year Resale Value of RMC Plants, Mobile Crushers and Transit Mixers",
- "description": "What determines the 5-year resale value of RMC batching plants, mobile stone crushers and transit mixers in India: chassis condition, records, dismantling and demand.",
+ "title": "5-Year Resale Value of RMC Plants, Mobile Crushers & Transit Mixers",
+ "description": "What determines the 5-year resale value of RMC batching plants, mobile stone crushers and transit mixers in India: chassis condition, records.",
  "h1": "Resale value of well-maintained RMC plants, mobile crushers and transit mixers after 5 years",
  "lead": "Capital recovery at year five can turn a tight five-year contract into a profitable one. Yet two machines bought in the same year can fetch very different resale prices depending on design, documentation and maintenance discipline.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "GPS-Tracked Fleets for Serving Several Builders from One RMC Plant",
- "description": "How an RMC plant serves many builders at once with GPS tracking: dispatch planning, truck allocation, wait times, wash-out, customer updates and the monthly numbers to review.",
+ "description": "How an RMC plant serves many builders at once with GPS tracking: dispatch planning, truck allocation, wait times, wash-out.",
  "h1": "How commercial RMC entrepreneurs serve multiple builders at once with GPS-tracked fleets",
  "lead": "When five builders ask for concrete at nine in the morning, the plant that wins is the one that knows where every truck is. Tracking turns guesses into a schedule.",
  "hero": {

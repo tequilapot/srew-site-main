@@ -1,7 +1,7 @@
 ---
 {
- "title": "Express Dispatch for Urgent Screw Conveyors, Blowers and Screen Motors",
- "description": "How to get urgent screw conveyors, roots blowers and vibrating screen motors dispatched fast: what to send the supplier, spares to stock and a breakdown order checklist.",
+ "title": "Express Dispatch for Urgent Screw Conveyors, Blowers & Screen Motors",
+ "description": "How to get urgent screw conveyors, roots blowers and vibrating screen motors dispatched fast: what to send the supplier.",
  "h1": "Express dispatch for urgent screw conveyors, roots blowers and vibrating screen motors",
  "lead": "When a plant is down, the first hour is spent on information. The supplier that gets the right details fastest dispatches fastest.",
  "hero": {

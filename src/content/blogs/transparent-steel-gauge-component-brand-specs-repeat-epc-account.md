@@ -1,7 +1,7 @@
 ---
 {
  "title": "Transparent Steel and Component Specs: A Worked EPC Example",
- "description": "A worked example, not a named client, of how listing plate thickness, steel grade and component brands in a quotation helps an equipment maker keep repeat EPC orders.",
+ "description": "A worked example, not a named client, of how listing plate thickness, steel grade and component brands in a quotation helps an equipment maker keep repeat.",
  "h1": "Why transparent steel gauge and component brand specifications win repeat EPC accounts",
  "lead": "EPC buyers compare many quotations that look similar and differ in steel and bought-out parts. Putting those details in writing is how a fabricator earns a second order.",
  "hero": {

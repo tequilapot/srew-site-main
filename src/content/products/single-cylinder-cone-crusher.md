@@ -1,7 +1,7 @@
 ---
 {
  "title": "Single-Cylinder Cone Crusher Manufacturer | SREW Projects",
- "description": "High performance single-cylinder cone crusher for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
+ "description": "Single-cylinder cone crushers, 50 to 100 TPH, ₹16.5 lakh + GST, for secondary crushing in aggregate plants. Built by SREW Projects, Hyderabad.",
  "h1": "Single-Cylinder Cone Crusher",
  "lead": "High performance single-cylinder cone crusher for commercial aggregate and mining industries.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Worked Example: Recovering Sand From Quarry Wash Water",
- "description": "An illustrative mass balance showing how a hydrocyclone and dewatering screen can recover fine sand from quarry wash water, with the assumptions, checks and risks.",
+ "description": "An illustrative mass balance showing how a hydrocyclone and dewatering screen can recover fine sand from quarry wash water, with the assumptions.",
  "h1": "Worked example: recovering sellable sand from quarry wash water with a hydrocyclone line",
  "lead": "Fine sand disappears into settling ponds every day at many quarries. A hydrocyclone and dewatering screen can catch part of it, if the numbers support it.",
  "hero": {

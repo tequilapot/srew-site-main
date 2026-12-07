@@ -1,7 +1,7 @@
 ---
 {
- "title": "ODC Trailer Freight Cost and Transit Time for Plant Deliveries",
- "description": "How to compare over-dimensional cargo trailer freight for crusher, mixer and silo deliveries in India: cost drivers, permits, transit times and how to avoid delays.",
+ "title": "ODC Trailer Freight Cost & Transit Time for Plant Deliveries",
+ "description": "How to compare over-dimensional cargo trailer freight for crusher, mixer and silo deliveries in India: cost drivers, permits.",
  "h1": "Comparing ODC trailer freight costs and transit times for plant deliveries to major Indian mining and infra hubs",
  "lead": "Freight for a crusher plant or a silo is rarely a single number. Dimensions, route permits and unloading decide the bill, and you can compare quotes much more clearly with the checklist below.",
  "hero": {

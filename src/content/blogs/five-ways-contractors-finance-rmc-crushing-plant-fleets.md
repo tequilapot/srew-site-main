@@ -1,7 +1,7 @@
 ---
 {
  "title": "5 Ways Contractors Finance New RMC and Crushing Plants",
- "description": "Five practical ways to finance an RMC or crushing plant: term loans, equipment finance, leasing, used or phased purchase and customer-backed advances, with trade-offs.",
+ "description": "Five practical ways to finance an RMC or crushing plant: term loans, equipment finance, leasing, used or phased purchase and customer-backed advances.",
  "h1": "Five smart ways infrastructure contractors finance new RMC and crushing plant fleets",
  "lead": "A plant is a big cheque, and the way it is funded decides how much risk you carry in the first two years. Here are five routes contractors actually use, with the questions to ask each lender.",
  "hero": {

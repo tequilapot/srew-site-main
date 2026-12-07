@@ -1,7 +1,7 @@
 ---
 {
  "title": "Inside a Tri-Lobe Roots Blower: Airflow Mechanics Explained",
- "description": "How a tri-lobe roots blower moves air by positive displacement: rotor timing, lobe clearance, pulsation damping, slip and sizing for silo aeration and conveying.",
+ "description": "How a tri-lobe roots blower moves air by positive displacement: rotor timing, lobe clearance, pulsation damping.",
  "h1": "Inside a Tri-Lobe Roots Blower: Positive Displacement Airflow Mechanics Explained",
  "lead": "A roots blower does not squeeze air inside the casing like a screw compressor. It traps fixed pockets of air and pushes them against line back-pressure.",
  "hero": {

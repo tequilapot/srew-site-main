@@ -1,7 +1,7 @@
 ---
 {
  "title": "Procurement Roadmap: Greenfield RMC & M-Sand Complex",
- "description": "Procurement roadmap for a greenfield RMC and M-Sand complex in India: land, permits, rock testing, crusher and washing package, silos, batching plant and launch.",
+ "description": "Procurement roadmap for a greenfield RMC and M-Sand complex in India: land, permits, rock testing, crusher and washing package, silos.",
  "h1": "Complete Procurement Roadmap for Setting Up a Greenfield RMC and M-Sand Complex",
  "lead": "Building an integrated RMC and M-Sand complex means coordinating two separate equipment worlds, civil works and utility approvals so they finish in the same month. Here is the end-to-end procurement sequence.",
  "hero": {

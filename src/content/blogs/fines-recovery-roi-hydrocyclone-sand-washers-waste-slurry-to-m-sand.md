@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fines Recovery ROI: Hydrocyclone Sand Washing Pays Back",
- "description": "Work out whether a hydrocyclone pays for itself: a fines-recovery ROI method, the cost items, the recovery assumptions and the maintenance that keeps it earning.",
+ "description": "Work out whether a hydrocyclone pays for itself: a fines-recovery ROI method, the cost items.",
  "h1": "Fines recovery ROI: how hydrocyclone sand washers turn waste slurry into sellable M-Sand",
  "lead": "The overflow from a sand washer looks like dirty water. To a plant owner it is sand, leaving the plant, tonne after tonne, into a pond.",
  "hero": {

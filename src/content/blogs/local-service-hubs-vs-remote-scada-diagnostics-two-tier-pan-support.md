@@ -1,7 +1,7 @@
 ---
 {
  "title": "Local Service Hubs vs Remote SCADA Diagnostics: Two-Tier Support",
- "description": "Compare local field service hubs with remote PLC and SCADA diagnostics for crushing and material handling plants across India, and learn how a two-tier model cuts downtime.",
+ "description": "Compare local field service hubs with remote PLC and SCADA diagnostics for crushing and material handling plants across India.",
  "h1": "Local service hubs vs remote SCADA diagnostics: a two-tier pan-India support model",
  "lead": "Waiting two days for a service engineer to travel for a tripped sensor wastes lakhs in lost output. Pairing instant remote diagnostics with dispatched field support closes that gap.",
  "hero": {

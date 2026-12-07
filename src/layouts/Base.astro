@@ -33,7 +33,10 @@ const org = {
   email: SITE.email,
   telephone: SITE.phone,
   address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.locality, addressRegion: SITE.address.region, postalCode: SITE.address.postalCode, addressCountry: SITE.address.country },
-  contactPoint: [{ '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales', email: SITE.email, areaServed: ['IN', 'MG', 'KE', 'UG'], availableLanguage: ['English', 'Hindi', 'Telugu'] }],
+  contactPoint: [
+    { '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales', email: SITE.email, areaServed: ['IN', 'MG', 'KE', 'UG'], availableLanguage: ['English', 'Hindi', 'Telugu'] },
+    { '@type': 'ContactPoint', telephone: SITE.phone2, contactType: 'customer service', email: SITE.email, areaServed: 'IN', availableLanguage: ['English', 'Hindi', 'Telugu'] },
+  ],
   areaServed: [{ '@type': 'Country', name: 'India' }, ...SITE.exportCountries.map((c) => ({ '@type': 'Country', name: c }))],
   sameAs: SITE.sameAs,
 };
@@ -45,7 +48,18 @@ const breadcrumb = crumbs.length
     }
   : null;
 const graph = { '@context': 'https://schema.org', '@graph': [org, website, ...(breadcrumb ? [breadcrumb] : []), ...jsonld] };
-const fullTitle = title.includes('SREW') ? title : `${title} | SREW Projects`;
+// Add the brand suffix only when the full title still fits about 60 characters.
+const fullTitle = title.includes('SREW') || title.length + 16 > 60 ? title : `${title} | SREW Projects`;
+// Keep meta descriptions under about 158 characters: cut at the last sentence end, else the last word.
+const clamp = (s: string, max = 158) => {
+  const t = (s || '').replace(/\s+/g, ' ').trim();
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max);
+  const end = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('? '));
+  if (end > 80) return cut.slice(0, end + 1);
+  return cut.slice(0, cut.lastIndexOf(' ')).replace(/[,;:]$/, '') + '.';
+};
+const metaDescription = clamp(description);
 ---
 <!doctype html>
 <html lang="en-IN">
@@ -53,7 +67,7 @@ const fullTitle = title.includes('SREW') ? title : `${title} | SREW Projects`;
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>{fullTitle}</title>
-  <meta name="description" content={description} />
+  <meta name="description" content={metaDescription} />
   <link rel="canonical" href={canonical} />
   {noindex && <meta name="robots" content="noindex, follow" />}
   <meta name="theme-color" content="#0B1F3A" />
@@ -68,11 +82,11 @@ const fullTitle = title.includes('SREW') ? title : `${title} | SREW Projects`;
   <meta property="og:locale" content="en_IN" />
   <meta property="og:url" content={canonical} />
   <meta property="og:title" content={fullTitle} />
-  <meta property="og:description" content={description} />
+  <meta property="og:description" content={metaDescription} />
   <meta property="og:image" content={og} />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content={fullTitle} />
-  <meta name="twitter:description" content={description} />
+  <meta name="twitter:description" content={metaDescription} />
   <meta name="twitter:image" content={og} />
   <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt" />
   <script type="application/ld+json" set:html={JSON.stringify(graph)} />

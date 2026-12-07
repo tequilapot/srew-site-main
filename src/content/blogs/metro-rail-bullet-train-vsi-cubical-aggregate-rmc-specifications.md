@@ -1,7 +1,7 @@
 ---
 {
- "title": "Metro Rail & High-Speed Rail: Cubical Aggregate and RMC Specs",
- "description": "What metro rail and high-speed rail projects ask of aggregates and ready mix: cubical shape, flakiness limits, grading control, durability and how a VSI line helps meet them.",
+ "title": "Metro Rail & High-Speed Rail: Cubical Aggregate & RMC Specs",
+ "description": "What metro rail and high-speed rail projects ask of aggregates and ready mix: cubical shape, flakiness limits, grading control.",
  "h1": "How metro rail and high-speed rail projects specify cubical aggregates and ready mix",
  "lead": "Rail megaprojects use very high-grade concrete, placed in large volumes, to tight tolerances. Aggregate shape is where compliance often starts or fails.",
  "hero": {

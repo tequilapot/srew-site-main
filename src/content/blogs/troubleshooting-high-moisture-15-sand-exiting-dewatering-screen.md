@@ -1,7 +1,7 @@
 ---
 {
  "title": "Troubleshooting High Moisture (>15%) on a Dewatering Screen",
- "description": "Why washed sand exits a dewatering screen above 15% moisture and how to fix PU deck blinding, fines load, slope, G-force and when a rotary sand dryer is needed.",
+ "description": "Why washed sand exits a dewatering screen above 15% moisture and how to fix PU deck blinding, fines load, slope.",
  "h1": "Troubleshooting high moisture (>15%) in sand exiting the dewatering screen",
  "lead": "A healthy dewatering screen drops washed sand moisture to 12-15% so trucks can load right away. When puddles form under the stockpile, one of five mechanical or slurry issues is trapping water in the bed.",
  "hero": {

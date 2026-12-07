@@ -1,7 +1,7 @@
 ---
 {
- "title": "Extend Twin-Shaft Mixer Liner and Paddle Life: Practical Guide",
- "description": "Practical ways to extend twin-shaft concrete mixer liner and paddle life: gap control, rotation, washout, loading sequence, aggregate quality and wear part selection.",
+ "title": "Extend Twin-Shaft Mixer Liner & Paddle Life: Practical Guide",
+ "description": "Practical ways to extend twin-shaft concrete mixer liner and paddle life: gap control, rotation, washout, loading sequence.",
  "h1": "How to extend twin-shaft concrete mixer liner and paddle life",
  "lead": "Liners and paddles are the biggest recurring cost inside a concrete mixer. Most of their life is decided by how the mixer is run and cleaned, not by the parts themselves.",
  "hero": {

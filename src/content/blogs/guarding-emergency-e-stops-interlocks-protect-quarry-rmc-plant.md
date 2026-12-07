@@ -1,6 +1,6 @@
 ---
 {
- "title": "Guarding, E-Stops & Interlocks for Quarry and RMC Plant Safety",
+ "title": "Guarding, E-Stops & Interlocks for Quarry & RMC Plant Safety",
  "description": "Practical safety engineering for Indian stone crushers and RMC plants: nip-point conveyor guarding, pull-cord E-stops, LOTO isolators and MCC interlocks.",
  "h1": "How Guarding, Emergency E-Stops, and Interlocks Protect Quarry and RMC Plant Operators",
  "lead": "Most severe accidents in stone crushers and batching yards happen at unguarded conveyor tail pulleys, open V-belt drives or during clearing jams without lockout. Built-in guarding, E-stops and electrical interlocks prevent them.",

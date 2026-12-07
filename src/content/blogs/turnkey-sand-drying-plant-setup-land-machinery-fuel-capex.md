@@ -1,7 +1,7 @@
 ---
 {
- "title": "Turnkey Sand Drying Plant Setup: Land, Machinery, Fuel and CapEx",
- "description": "What a turnkey sand drying plant needs: land and shed, rotary dryer, burner and fuel choice, conveyors, silos, dust control and power, with SREW published prices.",
+ "title": "Turnkey Sand Drying Plant Setup: Land, Machinery, Fuel & CapEx",
+ "description": "What a turnkey sand drying plant needs: land and shed, rotary dryer, burner and fuel choice, conveyors, silos, dust control and power.",
  "h1": "Turnkey sand drying plant setup: land, machinery, burner fuel and capex explained",
  "lead": "Dry sand sells into dry mix mortar, tile adhesive, wall putty, glass and foundry markets. Setting up a drying plant is more than buying a drum.",
  "hero": {

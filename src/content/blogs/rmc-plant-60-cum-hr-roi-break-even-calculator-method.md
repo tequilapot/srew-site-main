@@ -1,7 +1,7 @@
 ---
 {
- "title": "ROI and Break-Even for a 60 cu.m/hr RMC Plant: How to Calculate",
- "description": "A step-by-step method to calculate ROI and break-even volume for a 60 cu.m/hr RMC plant, with formulas, inputs to gather, sensitivity tests and common mistakes.",
+ "title": "ROI & Break-Even for a 60 cu.m/hr RMC Plant: How to Calculate",
+ "description": "A step-by-step method to calculate ROI and break-even volume for a 60 cu.m/hr RMC plant, with formulas, inputs to gather.",
  "h1": "How to calculate ROI and break-even for a 60 cu.m/hr RMC plant",
  "lead": "ROI is a simple ratio. The hard part is the honest inputs. This is the method, step by step, without invented numbers.",
  "hero": {

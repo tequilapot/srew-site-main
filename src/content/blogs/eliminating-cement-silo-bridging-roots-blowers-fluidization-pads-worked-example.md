@@ -1,7 +1,7 @@
 ---
 {
  "title": "Fixing Cement Silo Bridging with Roots Blowers and Air Pads",
- "description": "A worked example, not a real client, of curing cement silo bridging and rat-holing with fluidisation pads and a roots blower: diagnosis, sizing logic and commissioning steps.",
+ "description": "A worked example, not a real client, of curing cement silo bridging and rat-holing with fluidisation pads and a roots blower: diagnosis.",
  "h1": "Eliminating cement silo bridging with tri-lobe roots blowers and fluidisation pads: a worked example",
  "lead": "Cement that will not leave the silo is a design problem, not bad luck. This worked example shows how a plant diagnosed bridging and fixed it with aeration.",
  "hero": {

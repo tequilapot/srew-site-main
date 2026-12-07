@@ -1,7 +1,7 @@
 ---
 {
  "title": "Control Cabin Ventilation, Dust Pressurisation and Cooling",
- "description": "How to design a plant control cabin that keeps operators healthy and instruments accurate: sealing, pressurisation, filtration, air conditioning, noise and layout.",
+ "description": "How to design a plant control cabin that keeps operators healthy and instruments accurate: sealing, pressurisation, filtration, air conditioning.",
  "h1": "Control cabin ventilation, dust pressurisation and cooling for operator health and accuracy",
  "lead": "The operator in the cabin controls the whole plant. If the cabin is hot, loud and full of dust, mistakes follow. A good cabin pays for itself in accuracy and retention of skilled staff.",
  "hero": {

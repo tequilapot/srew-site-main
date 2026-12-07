@@ -1,7 +1,7 @@
 ---
 {
  "title": "How Telemetry Apps Count RMC Cubic Metres and Crusher TPH",
- "description": "The engineering behind daily cu.m and TPH figures on a mobile app: belt scale integration, batch records, data buffering and reconciling the app with weighbridge and invoices.",
+ "description": "The engineering behind daily cu.m and TPH figures on a mobile app: belt scale integration, batch records.",
  "h1": "How cloud telemetry and mobile apps count daily RMC cubic metres and crusher TPH, and how to trust the numbers",
  "lead": "A dashboard number is the end of a long chain: a sensor, a calculation, a network link and a database. Each link can add error. This guide follows the chain.",
  "hero": {

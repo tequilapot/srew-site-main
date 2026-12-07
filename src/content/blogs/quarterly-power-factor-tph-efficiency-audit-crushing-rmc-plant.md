@@ -1,6 +1,6 @@
 ---
 {
- "title": "Quarterly Audit of Power Factor and TPH Efficiency for Your Plant",
+ "title": "Quarterly Audit of Power Factor & TPH Efficiency for Your Plant",
  "description": "A quarterly audit routine for crushing and RMC plants: measure power factor, kWh per tonne, true TPH, idle time and fix the biggest energy and output losses.",
  "h1": "How to audit your crushing and RMC plant's power factor and TPH efficiency every quarter",
  "lead": "Two numbers tell you whether a plant is healthy: how well it uses electricity and how much it really produces per running hour.",

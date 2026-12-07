@@ -9,7 +9,7 @@ const groups = CATEGORY_ORDER.map((k) => ({ key: k, ...CATEGORIES[k], items: pro
 const crumbs = [{ name: 'Products' }];
 const ld = { '@type': 'CollectionPage', name: 'SREW Projects products', mainEntity: { '@type': 'ItemList', numberOfItems: products.length, itemListElement: products.map((p, i) => ({ '@type': 'ListItem', position: i + 1, name: p.data.name, url: abs(`/${p.id}`) })) } };
 ---
-<Base title="Crushers, Screens & Sand Plants: Full Product Range | SREW Projects" description={`Explore ${products.length} SREW products: stone crusher plants, mobile crushers, jaw, cone, VSI and impact crushers, vibrating screens, sand washers, conveyors and control panels.`} crumbs={crumbs} jsonld={[ld]}>
+<Base title="Crushers, Screens & Sand Plants | SREW Projects" description={`Explore ${products.length} SREW products: stone crusher plants, mobile crushers, jaw, cone, VSI and impact crushers, vibrating screens, sand washers, conveyors and control panels.`} crumbs={crumbs} jsonld={[ld]}>
   <PageHero title="Crushing, screening and sand processing equipment" lead="Machines and complete plants for mining, construction, recycling and sand. Share your material and target output for a project-specific configuration." eyebrow={`${products.length} products`} crumbs={crumbs} />
   <section class="sec sec--tight">
     <div class="wrap">

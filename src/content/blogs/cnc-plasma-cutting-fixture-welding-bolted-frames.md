@@ -1,7 +1,7 @@
 ---
 {
- "title": "CNC Plasma Cutting and Fixture Welding for Bolted Plant Frames",
- "description": "How CNC plasma profiling and welding fixtures keep bolted frames for silos, conveyors and crusher structures square so bolt holes match on site without reaming.",
+ "title": "CNC Plasma Cutting & Fixture Welding for Bolted Plant Frames",
+ "description": "How CNC plasma profiling and welding fixtures keep bolted frames for silos, conveyors and crusher structures square so bolt holes match on site without.",
  "h1": "CNC plasma cutting and fixture welding: why they matter for bolted plant frames",
  "lead": "A bolted plant frame is only as good as its bolt holes. When parts are cut by hand, the site team pays for the error with drifts, reamers and delays.",
  "hero": {

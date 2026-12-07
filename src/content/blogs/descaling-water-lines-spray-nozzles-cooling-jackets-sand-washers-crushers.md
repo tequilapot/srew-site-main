@@ -1,7 +1,7 @@
 ---
 {
- "title": "Descaling Water Lines and Nozzles in Sand Washers and Crushers",
- "description": "How to remove scale and silt from water lines, spray nozzles and cooling jackets at sand washing and crushing plants, with a schedule, safe cleaning methods and prevention.",
+ "title": "Descaling Water Lines & Nozzles in Sand Washers and Crushers",
+ "description": "How to remove scale and silt from water lines, spray nozzles and cooling jackets at sand washing and crushing plants, with a schedule.",
  "h1": "Descaling water lines, spray nozzles and cooling jackets in sand washers and crushers",
  "lead": "Scale and silt narrow pipes slowly, so nobody notices until the washer runs short of water or a bearing runs hot. A simple descaling schedule prevents both.",
  "hero": {

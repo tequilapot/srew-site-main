@@ -1,7 +1,7 @@
 ---
 {
  "title": "Reduce Silt in M-Sand: Bucket Wheel Washer + Dewatering Screen",
- "description": "How a bucket wheel sand washer and dewatering screen reduce silt in M-Sand, the process settings that matter, how to test silt content and what results to expect.",
+ "description": "How a bucket wheel sand washer and dewatering screen reduce silt in M-Sand, the process settings that matter.",
  "h1": "How to cut silt in M-Sand from around 14% to under 2.5% with a bucket wheel washer and dewatering screen",
  "lead": "High silt is the most common reason buyers reject M-Sand. Washing fixes it, but only when the washer, water and dewatering screen are set up correctly.",
  "hero": {

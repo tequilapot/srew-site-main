@@ -1,7 +1,7 @@
 ---
 {
  "title": "Power, Water & Air Requirements for RMC and Washing Plants",
- "description": "How to plan the transformer, DG set, water storage and compressed air for RMC batching plants and sand washing plants, with the questions to ask before ordering.",
+ "description": "How to plan the transformer, DG set, water storage and compressed air for RMC batching plants and sand washing plants.",
  "h1": "Transformer, water tank and compressed air requirements for RMC and sand washing plants",
  "lead": "Utilities are often planned last and fixed expensively. Here is how to estimate power, water and compressed air for concrete and sand washing plants before the equipment arrives.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "On-Site Concrete Plants for Developers: Where the Saving Comes From",
- "description": "How real estate developers can decide on a dedicated on-site concrete plant: volume threshold, cost components, aggregate and sand supply, approvals and a test of the saving.",
+ "description": "How real estate developers can decide on a dedicated on-site concrete plant: volume threshold, cost components, aggregate and sand supply.",
  "h1": "How real estate developers evaluate an on-site concrete plant and where the cost saving really comes from",
  "lead": "A developer with large projects may save money by making concrete on site, but only if volume, space and supply line up. Here is how to test it.",
  "hero": {

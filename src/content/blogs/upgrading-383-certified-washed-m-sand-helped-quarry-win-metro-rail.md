@@ -1,7 +1,7 @@
 ---
 {
  "title": "IS 383 Washed M-Sand Upgrade for Metro Rail Supply: Example",
- "description": "A worked example showing how adding a VSI crusher, bucket wheel sand washer, hydrocyclone and dewatering screen helps a quarry produce Zone II IS 383 M-Sand for metro tenders.",
+ "description": "A worked example showing how adding a VSI crusher, bucket wheel sand washer, hydrocyclone and dewatering screen helps a quarry produce Zone II IS 383 M-Sand.",
  "h1": "Upgrading to IS 383 washed M-Sand to qualify for metro rail supply: a worked example",
  "lead": "Unwashed crusher dust fails metro rail concrete audits on silt, flakiness and erratic grading. This worked example outlines the crushing, shaping and washing upgrades a quarry adds to meet IS 383 Zone II specifications.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Shortlist Top 3 RMC & Sand Washing Suppliers on IndiaMART",
- "description": "Practical filter to shortlist genuine RMC plant and sand washing manufacturers on IndiaMART: spot brokers, check factory capacity, verify prices and audit references.",
+ "description": "Practical filter to shortlist genuine RMC plant and sand washing manufacturers on IndiaMART: spot brokers, check factory capacity.",
  "h1": "How to Shortlist the Top 3 RMC Plant and Sand Washing Manufacturers on IndiaMART",
  "lead": "Posting one inquiry on IndiaMART brings twenty phone calls within an hour, many from traders using stock catalog photos. Here is a four-step filter to narrow that list to three real manufacturers.",
  "hero": {

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Safe Concrete Mixer Washout: Protecting Load Cells & Seals",
- "description": "Step-by-step concrete mixer washout SOP that protects weigh load cells, hydraulic gate sensors, shaft seals and electrical enclosures from high-pressure water.",
+ "description": "Step-by-step concrete mixer washout SOP that protects weigh load cells, hydraulic gate sensors.",
  "h1": "How to Wash Out a Concrete Mixer Without Damaging Load Cells, Gate Sensors, or Shaft Seals",
  "lead": "Most mixer sensor and seal failures are not caused by concrete. They are caused by pointing a 150-bar pressure washer straight at load cells, limit switches and bearing housings during end-of-shift cleaning.",
  "hero": {

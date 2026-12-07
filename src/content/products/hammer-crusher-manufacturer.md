@@ -1,8 +1,8 @@
 ---
 {
  "title": "Hammer Crusher Manufacturer | SREW Projects",
- "description": "High performance hammer crusher for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
- "h1": "Hammer Crusher",
+ "description": "Hammer crushers for aggregate and mining plants, built by SREW Projects in Hyderabad. Price on request; share your material and output for a quote.",
+ "h1": "Hammer Crusher Manufacturer",
  "lead": "High performance hammer crusher for commercial aggregate and mining industries.",
  "hero": {
   "src": "/images/real/glass-crusher-hammer-crusher-srew-projects.webp",

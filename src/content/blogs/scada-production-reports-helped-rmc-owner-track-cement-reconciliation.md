@@ -1,7 +1,7 @@
 ---
 {
  "title": "SCADA Production Reports for RMC Cement Reconciliation",
- "description": "A worked example showing how PLC and SCADA batch logs, silo load cells and screw conveyor interlocks help an RMC plant reconcile cement stock and cut unexplained variance.",
+ "description": "A worked example showing how PLC and SCADA batch logs, silo load cells and screw conveyor interlocks help an RMC plant reconcile cement stock and cut.",
  "h1": "Using SCADA production reports to tighten RMC cement reconciliation: a worked example",
  "lead": "Cement is the single costliest consumable in an RMC plant, yet many yards only notice a stock gap at month-end. This worked example shows how automated SCADA reports and silo weighing bring variance down toward 0.2 percent.",
  "hero": {

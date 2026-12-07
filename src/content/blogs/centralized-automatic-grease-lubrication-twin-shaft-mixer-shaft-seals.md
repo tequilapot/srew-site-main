@@ -1,7 +1,7 @@
 ---
 {
  "title": "Automatic Grease Lubrication for Twin-Shaft Mixer Shaft Seals",
- "description": "How centralised automatic lubrication keeps twin-shaft mixer shaft seals and bearings protected: pump, metering, lines, alarms, grease choice and inspection routines.",
+ "description": "How centralised automatic lubrication keeps twin-shaft mixer shaft seals and bearings protected: pump, metering, lines, alarms.",
  "h1": "How centralized automatic grease lubrication protects twin-shaft mixer shaft seals",
  "lead": "A mixer shaft seal fails when grease stops reaching it. Automation makes sure it never depends on someone remembering.",
  "hero": {

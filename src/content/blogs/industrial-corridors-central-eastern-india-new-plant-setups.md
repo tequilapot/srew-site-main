@@ -1,7 +1,7 @@
 ---
 {
- "title": "Industrial Corridors in Central and Eastern India: Plant Demand",
- "description": "Why new industrial corridors in Central and Eastern India raise demand for crushing, M-Sand and RMC plants, and what buyers should plan for in site and logistics.",
+ "title": "Industrial Corridors in Central & Eastern India: Plant Demand",
+ "description": "Why new industrial corridors in Central and Eastern India raise demand for crushing, M-Sand and RMC plants.",
  "h1": "How emerging industrial corridors in Central and Eastern India are driving new plant setups",
  "lead": "Roads, rail freight lines, industrial parks and housing arrive together. Each needs aggregate and sand, and each needs it close to the site.",
  "hero": {

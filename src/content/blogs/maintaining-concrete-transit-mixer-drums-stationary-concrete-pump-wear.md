@@ -1,7 +1,7 @@
 ---
 {
  "title": "Maintaining Concrete Transit Mixer Drums & Pump Wear Plates",
- "description": "Practical maintenance checklist for concrete transit mixer drums, blades, rollers and stationary concrete pump wear plates, plus how consistent sand and silos cut wear.",
+ "description": "Practical maintenance checklist for concrete transit mixer drums, blades, rollers and stationary concrete pump wear plates.",
  "h1": "Maintaining concrete transit mixer drums and stationary concrete pump wear plates",
  "lead": "A transit mixer loses payload and mix quality silently as concrete builds up inside the drum, while a worn concrete pump wear plate turns a routine slab pour into a costly site stoppage.",
  "hero": {

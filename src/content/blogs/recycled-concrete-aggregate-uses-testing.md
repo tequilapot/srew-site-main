@@ -1,44 +1,44 @@
 ---
 {
-  "title": "Recycled Concrete Aggregate in India | Uses, Tests and Buying",
-  "h1": "How to buy recycled concrete aggregate for roads, pavers and concrete",
-  "description": "Compare recycled concrete aggregate with mixed recycled aggregate. Learn what to sample, which tests to request and how to compare delivered costs in India.",
-  "lead": "Two piles marked 20 mm can perform differently. Ask what came into the crusher, how the batches were separated and which tests represent the material on the truck.",
-  "category": "Engineering Deep-Dives",
-  "keyword": "recycled concrete aggregate",
-  "hero": {
-    "src": "/images/insights/recycled-aggregate.webp",
-    "alt": "Illustration of graded concrete, brick fragments and finished paving blocks"
+ "title": "Recycled Concrete Aggregate in India | Uses, Tests & Buying",
+ "h1": "How to buy recycled concrete aggregate for roads, pavers and concrete",
+ "description": "Compare recycled concrete aggregate with mixed recycled aggregate. Learn what to sample, which tests to request and how to compare delivered costs in India.",
+ "lead": "Two piles marked 20 mm can perform differently. Ask what came into the crusher, how the batches were separated and which tests represent the material on the truck.",
+ "category": "Engineering Deep-Dives",
+ "keyword": "recycled concrete aggregate",
+ "hero": {
+  "src": "/images/insights/recycled-aggregate.webp",
+  "alt": "Illustration of graded concrete, brick fragments and finished paving blocks"
+ },
+ "published": "2026-12-04",
+ "tags": [
+  "cd"
+ ],
+ "relatedProducts": [
+  "cd-recycling-plant",
+  "vibrating-screen-manufacturer"
+ ],
+ "relatedProjects": [
+  "project-100-tph-cd-recycling"
+ ],
+ "answer": "Recycled concrete aggregate (RCA) comes from processed concrete. Mixed recycled aggregate can also contain masonry. The intended use determines the grading, contamination limits, tests and approval route. For concrete, obtain a compliant trial mix and written acceptance for the proposed replacement level.",
+ "takeaways": [
+  "Keep a concrete-only stream traceable to its source.",
+  "Attached mortar can increase absorption and change the water available to a concrete mix.",
+  "Compare delivered cost at the approved yield, including testing and handling."
+ ],
+ "faqs": [
+  {
+   "q": "Can recycled aggregate replace all natural aggregate?",
+   "a": "There is no universal replacement percentage. The applicable specification, type of aggregate, exposure, concrete grade and approved mix govern the permitted proportion."
   },
-  "published": "2026-12-04",
-  "tags": [
-    "cd"
-  ],
-  "relatedProducts": [
-    "cd-recycling-plant",
-    "vibrating-screen-manufacturer"
-  ],
-  "relatedProjects": [
-    "project-100-tph-cd-recycling"
-  ],
-  "answer": "Recycled concrete aggregate (RCA) comes from processed concrete. Mixed recycled aggregate can also contain masonry. The intended use determines the grading, contamination limits, tests and approval route. For concrete, obtain a compliant trial mix and written acceptance for the proposed replacement level.",
-  "takeaways": [
-    "Keep a concrete-only stream traceable to its source.",
-    "Attached mortar can increase absorption and change the water available to a concrete mix.",
-    "Compare delivered cost at the approved yield, including testing and handling."
-  ],
-  "faqs": [
-    {
-      "q": "Can recycled aggregate replace all natural aggregate?",
-      "a": "There is no universal replacement percentage. The applicable specification, type of aggregate, exposure, concrete grade and approved mix govern the permitted proportion."
-    },
-    {
-      "q": "Can I use crushed brick as RCA?",
-      "a": "Keep mixed masonry separately identified. Ask the buyer whether the proposed mixed aggregate meets their specification for the intended layer or product."
-    }
-  ],
-  "topicNo": 532,
-  "family": "cd"
+  {
+   "q": "Can I use crushed brick as RCA?",
+   "a": "Keep mixed masonry separately identified. Ask the buyer whether the proposed mixed aggregate meets their specification for the intended layer or product."
+  }
+ ],
+ "topicNo": 532,
+ "family": "cd"
 }
 ---
 

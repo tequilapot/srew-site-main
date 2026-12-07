@@ -1,7 +1,7 @@
 ---
 {
  "title": "What Decides the Price of a Crushing, Screening & Washing Line",
- "description": "What moves the price of a complete crushing, screening and washing line: capacity, stages, wear parts, washing circuit, structure, power and site work, with SREW prices.",
+ "description": "What moves the price of a complete crushing, screening and washing line: capacity, stages, wear parts, washing circuit, structure, power and site work.",
  "h1": "What decides the price of a complete crushing, screening and washing line",
  "lead": "Two lines with the same tonnage can differ by a large margin in price. The difference is almost always in the scope, not the brand.",
  "hero": {

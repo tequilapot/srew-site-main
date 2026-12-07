@@ -1,7 +1,7 @@
 ---
 {
  "title": "How SCADA Batching Controls Water-Cement Ratio & Admixtures",
- "description": "How SCADA batching systems weigh cement, correct for sand moisture, meter water and dose admixtures to hold the water-cement ratio, with the sensors and checks involved.",
+ "description": "How SCADA batching systems weigh cement, correct for sand moisture, meter water and dose admixtures to hold the water-cement ratio.",
  "h1": "How SCADA batching systems control water-cement ratio and admixture dosing",
  "lead": "The water-cement ratio decides concrete strength more than any other single number. Automated batching exists mainly to hold it steady.",
  "hero": {

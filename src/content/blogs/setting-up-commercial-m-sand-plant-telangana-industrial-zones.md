@@ -1,7 +1,7 @@
 ---
 {
  "title": "Setting Up a Commercial M-Sand Plant in Telangana",
- "description": "Practical steps to set up a commercial M-Sand plant in Telangana: site, rock source, plant sizing, water, power, consents, equipment, costs to budget and a timeline.",
+ "description": "Practical steps to set up a commercial M-Sand plant in Telangana: site, rock source, plant sizing, water, power, consents, equipment.",
  "h1": "A practical guide to setting up a commercial M-Sand plant in Telangana industrial and mining zones",
  "lead": "A good plant on a bad site fails. The order of decisions in Telangana is site first, rock second, equipment third.",
  "hero": {

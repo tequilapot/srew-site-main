@@ -1,7 +1,7 @@
 ---
 {
- "title": "Glass Crusher Machines & Recycling Lines | SREW Projects",
- "description": "Compare standalone glass crushers for bottles and cullet, built in Hyderabad. Request a quote for crushing, screening and optional washing.",
+ "title": "Glass Crusher Machine, from ₹1.85 Lakh | SREW Projects",
+ "description": "Glass crusher machines for bottles and cullet, 1 to 3 TPH, from ₹1.85 lakh + GST, built in Hyderabad. Quote for crushing, screening and optional washing.",
  "h1": "Glass Crusher Machines and Bottle Recycling Lines",
  "lead": "Reduce glass bottles or sheet glass to cullet. Choose a standalone hammer crusher or request a configured line with feeding, conveying, screening and optional washing. The listed prices cover standalone machines; configured lines are quoted separately.",
  "hero": {
@@ -13,7 +13,7 @@
  "faqs": [
   {
    "q": "What output size do the standalone glass crushers produce?",
-   "a": "The published machines are specified for 0–10 mm output. Share your required grading so SREW can confirm suitable screens and the circuit for your glass."
+   "a": "The published machines are specified for 0 to 10 mm output. Share your required grading so SREW can confirm suitable screens and the circuit for your glass."
   },
   {
    "q": "What is the price of a glass crusher machine?",

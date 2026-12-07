@@ -1,7 +1,7 @@
 ---
 {
  "title": "Monsoon vs Summer Demand: Plant Pricing and Lead Times",
- "description": "Why crusher and sand plant lead times stretch before peak construction season, how monsoon affects dispatch and erection, and when to order to save time and money.",
+ "description": "Why crusher and sand plant lead times stretch before peak construction season, how monsoon affects dispatch and erection.",
  "h1": "How monsoon and peak summer demand affect plant pricing and delivery lead times",
  "lead": "Crushing and sand plants are not bought on a steady calendar. Orders bunch up before the dry season, and that changes how fast you can get a plant and how firm the price stays.",
  "hero": {

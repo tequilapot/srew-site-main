@@ -1,48 +1,48 @@
 ---
 {
-  "title": "C&D Waste Recycling Plant Setup in India | Permits and Subsidy",
-  "h1": "How to set up a C&D waste recycling plant in India",
-  "description": "Plan a construction and demolition waste recycling plant in India. Check sites, clearances, recycling markets and subsidy eligibility, with Telangana links.",
-  "lead": "Before you commit to land or machinery, establish who will deliver the rubble, who will pay for processing and who will buy each recovered material.",
-  "category": "Buyer Guides",
-  "keyword": "construction and demolition waste recycling plant",
-  "hero": {
-    "src": "/images/insights/cd-plant-setup.webp",
-    "alt": "Illustration of a recycling plant sorting concrete and brick near an Indian city"
+ "title": "C&D Waste Recycling Plant Setup in India | Permits & Subsidy",
+ "h1": "How to set up a C&D waste recycling plant in India",
+ "description": "Plan a construction and demolition waste recycling plant in India. Check sites, clearances, recycling markets and subsidy eligibility, with Telangana links.",
+ "lead": "Before you commit to land or machinery, establish who will deliver the rubble, who will pay for processing and who will buy each recovered material.",
+ "category": "Buyer Guides",
+ "keyword": "construction and demolition waste recycling plant",
+ "hero": {
+  "src": "/images/insights/cd-plant-setup.webp",
+  "alt": "Illustration of a recycling plant sorting concrete and brick near an Indian city"
+ },
+ "published": "2026-12-04",
+ "tags": [
+  "cd"
+ ],
+ "relatedProducts": [
+  "cd-recycling-plant",
+  "vibrating-screen-manufacturer"
+ ],
+ "relatedProjects": [
+  "project-100-tph-cd-recycling"
+ ],
+ "answer": "A construction and demolition (C&D) plant separates recoverable materials from building debris, crushes the mineral fraction and grades it for reuse. Start with a waste survey and buyer trials. Check land use, pollution consents and recycler registration before operating. Budget zero subsidy until you have written sanction.",
+ "takeaways": [
+  "Size the line using accepted tonnes per operating hour. Allow space for separate stockpiles, truck queues and rejects.",
+  "The national rules took effect on 1 April 2026. Local siting conditions and state consents still matter.",
+  "An existing eligible micro or small enterprise can investigate MSE SPICE. A new standalone plant needs a different funding plan."
+ ],
+ "faqs": [
+  {
+   "q": "How much land does a C&D plant need?",
+   "a": "Prepare a scaled layout with vehicle turning paths, buffer distances, drainage, processing equipment and days of stock. Ask the planning authority and pollution board to review the plot before signing a lease."
   },
-  "published": "2026-12-04",
-  "tags": [
-    "cd"
-  ],
-  "relatedProducts": [
-    "cd-recycling-plant",
-    "vibrating-screen-manufacturer"
-  ],
-  "relatedProjects": [
-    "project-100-tph-cd-recycling"
-  ],
-  "answer": "A construction and demolition (C&D) plant separates recoverable materials from building debris, crushes the mineral fraction and grades it for reuse. Start with a waste survey and buyer trials. Check land use, pollution consents and recycler registration before operating. Budget zero subsidy until you have written sanction.",
-  "takeaways": [
-    "Size the line using accepted tonnes per operating hour. Allow space for separate stockpiles, truck queues and rejects.",
-    "The national rules took effect on 1 April 2026. Local siting conditions and state consents still matter.",
-    "An existing eligible micro or small enterprise can investigate MSE SPICE. A new standalone plant needs a different funding plan."
-  ],
-  "faqs": [
-    {
-      "q": "How much land does a C&D plant need?",
-      "a": "Prepare a scaled layout with vehicle turning paths, buffer distances, drainage, processing equipment and days of stock. Ask the planning authority and pollution board to review the plot before signing a lease."
-    },
-    {
-      "q": "Is a C&D recycling plant subsidy guaranteed?",
-      "a": "No. Eligibility depends on the applicant, project and funding window. A municipal sanction benefits a private operator only through the agreed contract."
-    },
-    {
-      "q": "Can one machine process all demolition waste?",
-      "a": "Mixed rubble needs sorting. Timber, metal, gypsum and hazardous material require separate routes. Choose crushing and separation equipment after a representative feed trial."
-    }
-  ],
-  "topicNo": 534,
-  "family": "cd"
+  {
+   "q": "Is a C&D recycling plant subsidy guaranteed?",
+   "a": "No. Eligibility depends on the applicant, project and funding window. A municipal sanction benefits a private operator only through the agreed contract."
+  },
+  {
+   "q": "Can one machine process all demolition waste?",
+   "a": "Mixed rubble needs sorting. Timber, metal, gypsum and hazardous material require separate routes. Choose crushing and separation equipment after a representative feed trial."
+  }
+ ],
+ "topicNo": 534,
+ "family": "cd"
 }
 ---
 

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Trommel Screens & Log Washers in Riverbed Sand and Gravel",
- "description": "How trommel screens and log washers clean riverbed sand and gravel: scrubbing clay, removing oversize, grading products, and which SREW washers and screens suit the same job.",
+ "description": "How trommel screens and log washers clean riverbed sand and gravel: scrubbing clay, removing oversize, grading products.",
  "h1": "Trommel screens and log washers in riverbed sand and gravel beneficiation",
  "lead": "Riverbed material arrives mixed with clay, roots and boulders. Two machines do most of the cleaning before it becomes sand and gravel products.",
  "hero": {

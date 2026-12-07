@@ -1,7 +1,7 @@
 ---
 {
  "title": "European Type Jaw Crusher Manufacturer | SREW Projects",
- "description": "High performance European type jaw crusher for commercial aggregate and mining industries. By SREW Projects, Hyderabad. Get a quote.",
+ "description": "European type jaw crushers, 50 to 150 TPH, from ₹13.5 lakh + GST, for primary crushing in quarries and mining. Built by SREW Projects, Hyderabad.",
  "h1": "European Type Jaw Crusher",
  "lead": "High performance european type jaw crusher for commercial aggregate and mining industries.",
  "hero": {

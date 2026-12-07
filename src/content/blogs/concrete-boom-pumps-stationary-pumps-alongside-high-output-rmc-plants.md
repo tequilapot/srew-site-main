@@ -1,7 +1,7 @@
 ---
 {
  "title": "Boom Pumps and Stationary Pumps with High-Output RMC Plants",
- "description": "Where boom pumps and stationary pumps fit beside a high-output RMC plant: matching pump rate to plant output, mix design, line layout and supply of sand and aggregate.",
+ "description": "Where boom pumps and stationary pumps fit beside a high-output RMC plant: matching pump rate to plant output, mix design.",
  "h1": "Applications of concrete boom pumps and stationary pumps alongside high-output RMC plants",
  "lead": "An RMC plant that batches 90 cubic metres an hour is wasted if the pump at the site can only place half of that. Match the two and the whole chain speeds up.",
  "hero": {

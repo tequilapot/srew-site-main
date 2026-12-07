@@ -1,7 +1,7 @@
 ---
 {
  "title": "Turnkey Crushing + Washing + RMC Plant vs Buying Aggregates",
- "description": "Should an RMC owner build an own crushing and washing line or buy aggregates? A decision framework with a cost per tonne method, risk table and published SREW plant prices.",
+ "description": "Should an RMC owner build an own crushing and washing line or buy aggregates? A decision framework with a cost per tonne method.",
  "h1": "Buying a turnkey crushing, washing and RMC plant versus outsourcing aggregates",
  "lead": "Aggregates are the largest material by weight in concrete. Who controls that supply decides your margin, your quality and your bad days.",
  "hero": {

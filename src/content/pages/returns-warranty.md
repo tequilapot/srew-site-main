@@ -1,7 +1,7 @@
 ---
 {
  "title": "Returns & Warranty Policy | SREW Projects",
- "description": "Returns and warranty policy of SREW Projects, Hyderabad: made-to-order machines, no returns or refunds after dispatch, manufacturing defects repaired or replaced under warranty.",
+ "description": "Returns and warranty policy of SREW Projects: made-to-order machines, no returns after dispatch, manufacturing defects repaired or replaced under warranty.",
  "ogImage": "/images/about-company.jpg",
  "legacyLinks": [],
  "h1": "Returns & Warranty Policy"

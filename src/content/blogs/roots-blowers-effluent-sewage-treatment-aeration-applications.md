@@ -1,7 +1,7 @@
 ---
 {
- "title": "Roots Blowers in ETP and STP Aeration: Applications and Sizing",
- "description": "How roots blowers aerate effluent and sewage tanks: diffuser depth and pressure, airflow sizing, noise and heat issues, and choosing tanks and piping around them.",
+ "title": "Roots Blowers in ETP & STP Aeration: Applications and Sizing",
+ "description": "How roots blowers aerate effluent and sewage tanks: diffuser depth and pressure, airflow sizing, noise and heat issues.",
  "h1": "Applications of roots blowers in effluent (ETP) and sewage (STP) treatment",
  "lead": "Biological treatment runs on air. Roots blowers supply most of it in small and mid-sized plants. This guide explains where they fit and what decides their size.",
  "hero": {

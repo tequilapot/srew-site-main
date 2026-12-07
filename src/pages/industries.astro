@@ -5,7 +5,7 @@ import PageHero from '../components/PageHero.astro';
 const inds = (await getCollection('industries')).sort((a, b) => a.data.name.localeCompare(b.data.name));
 const crumbs = [{ name: 'Industries' }];
 ---
-<Base title="Industries We Serve: Mining, Construction, Recycling & Sand | SREW Projects" description="Crushing, screening and sand processing solutions from SREW Projects for mining, construction and aggregates, C&D waste recycling and sand manufacturing." crumbs={crumbs}>
+<Base title="Crushing Solutions by Industry | SREW Projects" description="Crushing, screening and sand processing solutions from SREW Projects for mining, construction and aggregates, C&D waste recycling and sand manufacturing." crumbs={crumbs}>
   <PageHero title="Industries we serve" lead="Each application needs a different crushing flow. Choose your sector to see the equipment, projects and guides that apply." eyebrow="Industries" crumbs={crumbs} />
   <section class="sec sec--tight"><div class="wrap"><div class="grid g2">
     {inds.map((i) => (

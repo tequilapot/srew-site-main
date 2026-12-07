@@ -1,7 +1,7 @@
 ---
 {
  "title": "Skip Hoist vs Belt Conveyor RMC Plant: Which Is Better?",
- "description": "Skip hoist and belt conveyor RMC plants compared on footprint, cycle time, output, maintenance and cost, with guidance on which feeding method suits your site and volumes.",
+ "description": "Skip hoist and belt conveyor RMC plants compared on footprint, cycle time, output, maintenance and cost.",
  "h1": "Skip hoist RMC plant vs belt conveyor RMC plant: footprint, cycle time and cost compared",
  "lead": "The way aggregates travel from the weigh hopper to the mixer shapes the whole plant: its footprint, its speed and how much maintenance it needs.",
  "hero": {

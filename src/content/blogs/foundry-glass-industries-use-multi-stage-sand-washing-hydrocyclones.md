@@ -1,7 +1,7 @@
 ---
 {
  "title": "Multi-Stage Sand Washing, Hydrocyclones & Dryers for Foundry & Glass",
- "description": "How foundry and glass silica sand plants combine multi-stage sand washing, hydrocyclones, dewatering screens and rotary sand dryers to hit strict purity and sub-0.5% moisture.",
+ "description": "How foundry and glass silica sand plants combine multi-stage sand washing, hydrocyclones, dewatering screens and rotary sand dryers to hit strict purity and.",
  "h1": "How foundry and glass industries use multi-stage sand washing, hydrocyclones, and sand dryers",
  "lead": "Concrete sand only needs to be clean and well graded. Foundry moulding sand and glass-grade silica demand tight chemical purity, narrow grain bands and bone-dry dispatch below 0.5% moisture.",
  "hero": {

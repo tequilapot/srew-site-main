@@ -1,7 +1,7 @@
 ---
 {
  "title": "Land Area, Ramp & Foundation Guide for a 60 cu.m/hr RMC Plant",
- "description": "Land area, aggregate bin ramp, silo foundation, transit mixer turning radius and washout pit requirements before buying a 60 cu.m/hr ready mix concrete plant in India.",
+ "description": "Land area, aggregate bin ramp, silo foundation, transit mixer turning radius and washout pit requirements before buying a 60 cu.m/hr ready mix concrete.",
  "h1": "Land area, ramp, and foundation requirements before buying a 60 cu.m/hr RMC plant",
  "lead": "Buying the machinery is only half of launching a 60 cu.m/hr RMC plant. Plot geometry, ramp gradient, silo footings and truck traffic loops decide whether the yard actually works.",
  "hero": {

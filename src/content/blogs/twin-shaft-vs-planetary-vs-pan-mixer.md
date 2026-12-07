@@ -1,7 +1,7 @@
 ---
 {
  "title": "Twin-Shaft vs Planetary vs Pan Mixer: Which Suits Your Plant?",
- "description": "Twin-shaft, planetary and pan concrete mixers compared on batch size, cycle time, mix quality, wear and best use, so you can choose the right mixer for RMC or precast.",
+ "description": "Twin-shaft, planetary and pan concrete mixers compared on batch size, cycle time, mix quality, wear and best use.",
  "h1": "Twin-shaft vs planetary vs pan mixer for RMC plants: which should you buy?",
  "lead": "All three mixers make good concrete when they are used for the right job. The difference is batch size, speed, the type of concrete and how much wear you can live with.",
  "hero": {

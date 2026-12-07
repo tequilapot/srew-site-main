@@ -1,7 +1,7 @@
 ---
 {
- "title": "Closed Side Setting and Gradation Control in Cone and VSI Crushers",
- "description": "How closed side setting, feed gradation and rotor speed shape the product curve of cone and VSI crushers, and how to tune them for 20 mm, 10 mm and M-Sand products.",
+ "title": "Closed Side Setting & Gradation Control in Cone and VSI Crushers",
+ "description": "How closed side setting, feed gradation and rotor speed shape the product curve of cone and VSI crushers, and how to tune them for 20 mm.",
  "h1": "Understanding CSS (closed side setting) and gradation curve control in cone and VSI crushers",
  "lead": "The crusher setting is the single biggest lever on your product curve. This guide explains what it really controls in a cone, why a VSI works differently and how to tune each one.",
  "hero": {

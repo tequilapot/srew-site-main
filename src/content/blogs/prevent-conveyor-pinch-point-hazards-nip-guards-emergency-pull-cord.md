@@ -1,7 +1,7 @@
 ---
 {
  "title": "Conveyor Pinch-Point Safety: Nip Guards & Pull-Cord Switches",
- "description": "Where conveyor nip points occur on stone crusher and batching plants, how to fit guards and emergency pull-cord switches, and what daily checks prevent entanglement.",
+ "description": "Where conveyor nip points occur on stone crusher and batching plants, how to fit guards and emergency pull-cord switches.",
  "h1": "How to Prevent Conveyor Pinch-Point Hazards with Nip Guards and Emergency Pull-Cord Switches",
  "lead": "Belt conveyors move hundreds of tonnes quietly between crushers, screens, and bins, making it easy for workers to underestimate how fast a pinch point can pull in a sleeve, glove, or scraper bar.",
  "hero": {
