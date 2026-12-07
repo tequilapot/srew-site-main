@@ -1,0 +1,523 @@
+{
+ "gstRate": 0.18,
+ "basis": "Prices are in INR, plus GST, ex-works Hyderabad, as published on the linked SREW product pages.",
+ "items": [
+  {
+   "id": "sp-20",
+   "group": "plant-stationary",
+   "name": "20 TPH stone crusher plant",
+   "tph": [
+    20,
+    20
+   ],
+   "capacity": "20 TPH",
+   "price": 2300000,
+   "config": "Jaw 24x15 + screen + conveyor",
+   "source": "crusher-plant-capacity"
+  },
+  {
+   "id": "sp-30",
+   "group": "plant-stationary",
+   "name": "30 TPH stone crusher plant",
+   "tph": [
+    30,
+    30
+   ],
+   "capacity": "30 TPH",
+   "price": 3800000,
+   "config": "Jaw 24x15 + 3-deck screen + conveyors",
+   "source": "stone-crusher-plant"
+  },
+  {
+   "id": "sp-50",
+   "group": "plant-stationary",
+   "name": "50 TPH stone crusher plant",
+   "tph": [
+    50,
+    50
+   ],
+   "capacity": "50 TPH",
+   "price": 6500000,
+   "config": "Jaw 30x18 + HSI + screen",
+   "source": "stone-crusher-plant"
+  },
+  {
+   "id": "sp-75",
+   "group": "plant-stationary",
+   "name": "75 TPH stone crusher plant",
+   "tph": [
+    75,
+    75
+   ],
+   "capacity": "75 TPH",
+   "price": 8500000,
+   "config": "Jaw 30x20 + HSI or cone + screen",
+   "source": "crusher-plant-capacity"
+  },
+  {
+   "id": "sp-100",
+   "group": "plant-stationary",
+   "name": "100 TPH stone crusher plant",
+   "tph": [
+    100,
+    100
+   ],
+   "capacity": "100 TPH",
+   "price": 11500000,
+   "config": "Jaw 36x24 + cone + screen",
+   "source": "stone-crusher-plant"
+  },
+  {
+   "id": "sp-150",
+   "group": "plant-stationary",
+   "name": "150 TPH stone crusher plant",
+   "tph": [
+    150,
+    150
+   ],
+   "capacity": "150 TPH",
+   "price": 20000000,
+   "config": "Jaw + HSI or cone + VSI + screens",
+   "source": "stone-crusher-plant"
+  },
+  {
+   "id": "sp-200",
+   "group": "plant-stationary",
+   "name": "200 TPH crushing plant with VSI",
+   "tph": [
+    200,
+    200
+   ],
+   "capacity": "200 TPH",
+   "price": 31000000,
+   "config": "Jaw + cone + VSI + 3-deck screens",
+   "source": "stone-crusher-plant"
+  },
+  {
+   "id": "sp-250",
+   "group": "plant-stationary",
+   "name": "250 TPH 3-stage stone crusher plant",
+   "tph": [
+    250,
+    250
+   ],
+   "capacity": "250 TPH",
+   "price": 32500000,
+   "config": "Jaw 42x30 + cone + VSI + 2 screens",
+   "source": "stone-crusher-plant"
+  },
+  {
+   "id": "mp-cone",
+   "group": "plant-mobile",
+   "name": "Mobile cone crusher plant (secondary stage only)",
+   "tph": [
+    50,
+    150
+   ],
+   "capacity": "50 to 150 TPH",
+   "price": 3850000,
+   "config": "Cone + screen, for secondary crushing; not a primary jaw plant",
+   "source": "mobile-stone-crusher-plant"
+  },
+  {
+   "id": "mp-50",
+   "group": "plant-mobile",
+   "name": "50 TPH mobile crusher plant, wheel mounted",
+   "tph": [
+    50,
+    50
+   ],
+   "capacity": "50 TPH",
+   "price": 5600000,
+   "config": "Jaw (opening 500 x 300 mm) + screen, wheel chassis",
+   "source": "mobile-stone-crusher-plant"
+  },
+  {
+   "id": "mp-tyre",
+   "group": "plant-mobile",
+   "name": "Tyre mounted mobile crusher plant",
+   "tph": [
+    50,
+    100
+   ],
+   "capacity": "50 to 100 TPH",
+   "price": 6000000,
+   "config": "Jaw + 2-3 deck screen",
+   "source": "mobile-stone-crusher-plant"
+  },
+  {
+   "id": "mp-100",
+   "group": "plant-mobile",
+   "name": "Mobile jaw crusher plant, 100 TPH",
+   "tph": [
+    100,
+    100
+   ],
+   "capacity": "100 TPH",
+   "price": 6500000,
+   "config": "Jaw 30x18 + screen",
+   "source": "mobile-stone-crusher-plant"
+  },
+  {
+   "id": "mp-200",
+   "group": "plant-mobile",
+   "name": "Mobile stone crusher plant, 200 TPH",
+   "tph": [
+    200,
+    200
+   ],
+   "capacity": "200 TPH",
+   "price": 12000000,
+   "config": "Jaw + cone + 3-deck screen",
+   "source": "mobile-stone-crusher-plant"
+  },
+  {
+   "id": "mp-250",
+   "group": "plant-mobile",
+   "name": "Mobile crushing plant, 250 TPH",
+   "tph": [
+    250,
+    250
+   ],
+   "capacity": "250 TPH",
+   "price": 13000000,
+   "config": "Jaw + cone + screen on 2 chassis",
+   "source": "mobile-stone-crusher-plant"
+  },
+  {
+   "id": "mp-mod",
+   "group": "plant-mobile",
+   "name": "Modular mobile crushing plant",
+   "tph": [
+    150,
+    250
+   ],
+   "capacity": "150 to 250 TPH",
+   "price": 13500000,
+   "config": "Jaw + cone or VSI + screens on skids",
+   "source": "mobile-stone-crusher-plant"
+  },
+  {
+   "id": "mini-2",
+   "group": "plant-mini",
+   "name": "2 TPH mini mobile plant",
+   "tph": [
+    2,
+    2
+   ],
+   "capacity": "2 TPH",
+   "price": 520000,
+   "config": "Mini jaw 10x6 + single-deck screen",
+   "source": "mini-stone-crusher-plant"
+  },
+  {
+   "id": "mini-5",
+   "group": "plant-mini",
+   "name": "5 TPH mini mobile plant",
+   "tph": [
+    5,
+    5
+   ],
+   "capacity": "5 TPH",
+   "price": 600000,
+   "config": "Jaw 16x10 + vibrating screen on mobile chassis",
+   "source": "mini-stone-crusher-plant"
+  },
+  {
+   "id": "mini-10",
+   "group": "plant-mini",
+   "name": "10 TPH mini mobile plant",
+   "tph": [
+    10,
+    10
+   ],
+   "capacity": "10 TPH",
+   "price": 1845000,
+   "config": "Wheel-mounted jaw and screen",
+   "source": "mini-stone-crusher-plant"
+  },
+  {
+   "id": "jaw-20x10",
+   "group": "Crushers",
+   "name": "Stone jaw crusher 20x10",
+   "capacity": "Capacity on request",
+   "price": 756000,
+   "source": "jaw-crusher-manufacturer"
+  },
+  {
+   "id": "jaw-grease-24x15",
+   "group": "Crushers",
+   "name": "Grease type jaw crusher 24x15",
+   "capacity": "20 to 60 TPH",
+   "price": 850000,
+   "source": "grease-jaw-crusher"
+  },
+  {
+   "id": "jaw-30x20",
+   "group": "Crushers",
+   "name": "Jaw crusher 30x20",
+   "capacity": "Capacity on request",
+   "price": 1250000,
+   "source": "jaw-crusher-manufacturer"
+  },
+  {
+   "id": "jaw-eu-30x18",
+   "group": "Crushers",
+   "name": "European type jaw crusher 30x18",
+   "capacity": "50 to 100 TPH",
+   "price": 1350000,
+   "source": "european-type-jaw-crusher"
+  },
+  {
+   "id": "jaw-eu-36x24",
+   "group": "Crushers",
+   "name": "European type jaw crusher 36x24",
+   "capacity": "100 to 150 TPH",
+   "price": 1650000,
+   "source": "european-type-jaw-crusher"
+  },
+  {
+   "id": "jaw-double-toggle",
+   "group": "Crushers",
+   "name": "Double toggle jaw crusher 36x24 or 42x30",
+   "capacity": "Capacity on request",
+   "price": 3500000,
+   "source": "jaw-crusher-manufacturer"
+  },
+  {
+   "id": "cone-single",
+   "group": "Crushers",
+   "name": "Single cylinder hydraulic cone crusher",
+   "capacity": "50 to 100 TPH",
+   "price": 1650000,
+   "source": "single-cylinder-cone-crusher"
+  },
+  {
+   "id": "cone-multi",
+   "group": "Crushers",
+   "name": "Multi-cylinder hydraulic cone crusher",
+   "capacity": "50 to 150 TPH",
+   "price": 4855000,
+   "source": "multi-cylinder-hydraulic-cone-crusher"
+  },
+  {
+   "id": "hsi-hydraulic",
+   "group": "Crushers",
+   "name": "Hydraulic impact crusher",
+   "capacity": "50 to 75 TPH",
+   "price": 1050000,
+   "source": "hydraulic-impact-crusher"
+  },
+  {
+   "id": "hsi-75-120",
+   "group": "Crushers",
+   "name": "HSI impact crusher",
+   "capacity": "75 to 120 TPH",
+   "price": 1850000,
+   "source": "hsi-crusher-manufacturer"
+  },
+  {
+   "id": "hsi-150",
+   "group": "Crushers",
+   "name": "HSI crusher for a 150 TPH plant, rotor 1400 x 1400 mm",
+   "capacity": "Plant of 100 to 150 TPH",
+   "price": 2400000,
+   "source": "hsi-crusher-manufacturer"
+  },
+  {
+   "id": "vsi-30-90",
+   "group": "Crushers",
+   "name": "VSI crusher / sand making machine",
+   "capacity": "30 to 90 TPH",
+   "price": 1200000,
+   "source": "vsi-crusher-m-sand"
+  },
+  {
+   "id": "roller-20",
+   "group": "Crushers",
+   "name": "Double roll crusher, 400 mm rolls",
+   "capacity": "20 TPH",
+   "price": 1350000,
+   "source": "roller-crusher-manufacturer"
+  },
+  {
+   "id": "glass-1-3",
+   "group": "Recycling and pulverizing",
+   "name": "Glass crusher machine",
+   "capacity": "1 to 3 TPH",
+   "price": 185000,
+   "source": "glass-crusher-machine"
+  },
+  {
+   "id": "glass-500",
+   "group": "Recycling and pulverizing",
+   "name": "Glass bottle crusher, 500 kg",
+   "capacity": "200 to 500 kg/hr",
+   "price": 210000,
+   "source": "glass-crusher-machine"
+  },
+  {
+   "id": "pulverizer-1-5",
+   "group": "Recycling and pulverizing",
+   "name": "MS pulverizing plant (starting price)",
+   "capacity": "1 to 5 TPH",
+   "price": 750000,
+   "source": "pulverizer-machine",
+   "from": true
+  },
+  {
+   "id": "screen-3deck",
+   "group": "Screening and sand processing",
+   "name": "High frequency vibrating screen, 3 deck",
+   "capacity": "100 to 200 TPH",
+   "price": 700000,
+   "source": "vibrating-screen-3-deck"
+  },
+  {
+   "id": "dws-1230",
+   "group": "Screening and sand processing",
+   "name": "Dewatering screen DWS-1230",
+   "capacity": "30 to 50 TPH",
+   "price": 375000,
+   "source": "dewatering-screen"
+  },
+  {
+   "id": "dws-1536",
+   "group": "Screening and sand processing",
+   "name": "Dewatering screen DWS-1536",
+   "capacity": "80 to 150 TPH",
+   "price": 550000,
+   "source": "dewatering-screen"
+  },
+  {
+   "id": "dws-1842",
+   "group": "Screening and sand processing",
+   "name": "Dewatering screen DWS-1842",
+   "capacity": "150 to 200 TPH",
+   "price": 700000,
+   "source": "dewatering-screen"
+  },
+  {
+   "id": "sand-spiral",
+   "group": "Screening and sand processing",
+   "name": "Spiral sand washing machine",
+   "capacity": "10 TPH",
+   "price": 250000,
+   "source": "sand-washing-machine"
+  },
+  {
+   "id": "sand-bucket",
+   "group": "Screening and sand processing",
+   "name": "Bucket wheel sand washer",
+   "capacity": "100 TPH",
+   "price": 1700000,
+   "source": "sand-washing-machine"
+  },
+  {
+   "id": "sand-plant",
+   "group": "Screening and sand processing",
+   "name": "Sand washing plant with dewatering screen",
+   "capacity": "100 to 250 TPH",
+   "price": 3500000,
+   "source": "sand-washing-machine"
+  },
+  {
+   "id": "sand-pump",
+   "group": "Screening and sand processing",
+   "name": "Slurry pump for sand washing plant",
+   "capacity": "Hydrocyclone feed",
+   "price": 8500,
+   "source": "sand-washing-machine"
+  },
+  {
+   "id": "sand-dryer",
+   "group": "Screening and sand processing",
+   "name": "Rotary drum sand dryer",
+   "capacity": "5 to 20 TPH",
+   "price": 1300000,
+   "source": "sand-dryer-manufacturer"
+  },
+  {
+   "id": "grizzly-50-150",
+   "group": "Feeding, handling and storage",
+   "name": "Vibrating grizzly feeder",
+   "capacity": "50 to 150 TPH",
+   "price": 500000,
+   "source": "grizzly-feeder-manufacturer"
+  },
+  {
+   "id": "grizzly-150-250",
+   "group": "Feeding, handling and storage",
+   "name": "Grizzly feeder",
+   "capacity": "150 to 250 TPH",
+   "price": 850000,
+   "source": "grizzly-feeder-manufacturer"
+  },
+  {
+   "id": "hopper",
+   "group": "Feeding, handling and storage",
+   "name": "Surge hopper for crusher plant",
+   "capacity": "20 to 100 t storage",
+   "price": 250000,
+   "source": "loading-hopper-manufacturer"
+  },
+  {
+   "id": "silo",
+   "group": "Feeding, handling and storage",
+   "name": "Industrial storage silo",
+   "capacity": "10 to 100 t storage",
+   "price": 800000,
+   "source": "silo-storage-systems"
+  },
+  {
+   "id": "belt-conveyor",
+   "group": "Feeding, handling and storage",
+   "name": "Belt conveyor, complete (650 or 800 mm), per metre",
+   "capacity": "Belt width 650 or 800 mm",
+   "price": 28000,
+   "source": "belt-conveyor-manufacturer",
+   "unit": "per metre"
+  },
+  {
+   "id": "screw-conveyor",
+   "group": "Feeding, handling and storage",
+   "name": "Screw conveyor, 10 ft unit (starting price)",
+   "capacity": "200 to 600 mm diameter",
+   "price": 75000,
+   "source": "belt-conveyor-manufacturer",
+   "from": true
+  }
+ ],
+ "quoteOnly": [
+  {
+   "id": "q-hammer",
+   "name": "Hammer crusher",
+   "source": "hammer-crusher-manufacturer"
+  },
+  {
+   "id": "q-damping",
+   "name": "Damping vibrating screen",
+   "source": "damping-vibrating-screen"
+  },
+  {
+   "id": "q-triple",
+   "name": "Triple shaft vibrating screen",
+   "source": "triple-shaft-vibrating-screen"
+  },
+  {
+   "id": "q-fine",
+   "name": "Fine sand recycling machine",
+   "source": "fine-sand-recycling-machine"
+  },
+  {
+   "id": "q-cd",
+   "name": "C&D recycling plant",
+   "source": "cd-recycling-plant"
+  },
+  {
+   "id": "q-panel",
+   "name": "Control panel and PLC automation",
+   "source": "control-panel-automation"
+  }
+ ]
+}

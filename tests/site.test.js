@@ -70,6 +70,54 @@ test('new program articles: FAQPage, Article, BreadcrumbList, takeaways, CTA, no
 test('blog hub paginates and every article is in the sitemap', { skip: !has }, () => {
   const n = fs.readdirSync('src/content/blogs').length;
   const sm = read('sitemap-blogs.xml');
-  for (const f of fs.readdirSync('src/content/blogs')) assert.ok(sm.includes(`/blogs/${f.replace(/\.md$/, '')}<`), `${f} not in sitemap`);
+  for (const f of fs.readdirSync('src/content/blogs')) {
+    const id = f.replace(/\.md$/, '');
+    if (/"noindex": true/.test(fs.readFileSync('src/content/blogs/' + f, 'utf8'))) { assert.ok(!sm.includes(`/blogs/${id}<`), `${f} is noindex and must not be in the sitemap`); continue; }
+    assert.ok(sm.includes(`/blogs/${id}<`), `${f} not in sitemap`);
+  }
   if (n > 24) assert.ok(fs.existsSync('dist/blogs/page/2.html'), 'page 2 exists');
+});
+
+test('glossary page: DefinedTermSet with every term, anchors, one h1, in sitemap and HTML sitemap', { skip: !has }, () => {
+  const terms = JSON.parse(fs.readFileSync('src/data/glossary.json', 'utf8'));
+  const html = read('glossary.html');
+  const set = ld(html).find((n) => n['@type'] === 'DefinedTermSet');
+  assert.ok(set, 'DefinedTermSet');
+  assert.equal(set.hasDefinedTerm.length, terms.length);
+  for (const t of terms) {
+    assert.ok(html.includes(`id="${t.id}"`), t.id + ' anchor');
+    assert.ok(set.hasDefinedTerm.some((d) => d.url.endsWith('#' + t.id) && d.description === t.definition), t.id + ' DefinedTerm');
+  }
+  assert.equal((html.match(/<h1[\s>]/g) || []).length, 1);
+  assert.match(html, /<link rel="canonical" href="https:\/\/www\.srewprojects\.com\/glossary"/);
+  assert.match(read('sitemap-pages.xml'), /\/glossary</);
+  assert.match(read('sitemap.html'), /href="\/glossary"/);
+  assert.match(read('index.html'), /href="\/glossary"/);
+  assert.match(read('stone-crusher-plant.html'), /href="\/glossary#/, 'product page links back to the glossary');
+  assert.match(read('blogs/closed-circuit-crushing-vs-open-circuit-crushing-yield-oversize.html'), /href="\/glossary#closed-circuit-crushing"/);
+});
+
+test('crusher price calculator: WebApplication + FAQPage, disclaimer, WhatsApp CTA, in sitemaps, no unpublished prices', { skip: !has }, () => {
+  const html = read('crusher-price-calculator.html');
+  const t = types(html);
+  for (const need of ['WebApplication', 'FAQPage', 'BreadcrumbList']) assert.ok(t.includes(need), need);
+  assert.equal((html.match(/<h1[\s>]/g) || []).length, 1);
+  assert.match(html, /ex-works Hyderabad, GST extra/);
+  assert.match(html, /wa\.me\/918790759460/);
+  assert.match(read('sitemap-pages.xml'), /\/crusher-price-calculator</);
+  assert.match(read('sitemap.html'), /href="\/crusher-price-calculator"/);
+  const list = JSON.parse(fs.readFileSync('src/data/price-list.json', 'utf8'));
+  for (const q of list.quoteOnly) assert.ok(!new RegExp(q.name + '[^<]{0,40}\\u20B9').test(html), q.name + ' must not show a price');
+});
+
+test('RSS feed lists real posts, head links to it, internal posts are noindex and excluded', { skip: !has }, () => {
+  const rss = read('rss.xml');
+  assert.match(rss, /<rss version="2\.0"/);
+  assert.ok((rss.match(/<item>/g) || []).length >= 20);
+  assert.match(read('index.html'), /<link rel="alternate" type="application\/rss\+xml"[^>]+href="\/rss\.xml"/);
+  for (const id of ['53-day-content-execution-blueprint-publishing-10-articles-daily-this', 'b2b-buyers-research-technical-specs-plant-videos-online-calling']) {
+    const html = read(`blogs/${id}.html`);
+    assert.match(html, /<meta name="robots" content="noindex, follow"/);
+    for (const f of ['rss.xml', 'sitemap-blogs.xml', 'llms.txt', 'sitemap.html', 'blogs.html']) assert.ok(!read(f).includes(id), `${id} listed in ${f}`);
+  }
 });

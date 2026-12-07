@@ -1,0 +1,107 @@
+---
+// Glossary of crushing, screening, sand, mining and fabrication terms. Data: src/data/glossary.json.
+import lastmod from '../data/lastmod.json';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { GLOSSARY, termById } from '../lib/glossary';
+import { SITE, abs } from '../lib/site';
+import Icon from '../components/Icon.astro';
+
+const crumbs = [{ name: 'Glossary' }];
+const path = '/glossary';
+const letterOf = (t: string) => t.replace(/[^A-Za-z0-9]/g, '')[0].toUpperCase();
+const letters = [...new Set(GLOSSARY.map((t) => letterOf(t.term)))];
+const byLetter = letters.map((l) => ({ l, items: GLOSSARY.filter((t) => letterOf(t.term) === l) }));
+const cats = [...new Set(GLOSSARY.map((t) => t.category))];
+const setId = abs(path) + '#termset';
+const ld = [
+  {
+    '@type': 'DefinedTermSet', '@id': setId, name: 'SREW Projects glossary of crushing, screening and sand processing terms', url: abs(path), inLanguage: 'en-IN',
+    publisher: { '@id': SITE.url + '/#organization' },
+    hasDefinedTerm: GLOSSARY.map((t) => ({
+      '@type': 'DefinedTerm', '@id': abs(path) + '#' + t.id, name: t.term, description: t.definition, termCode: t.id, url: abs(path) + '#' + t.id, inDefinedTermSet: { '@id': setId },
+      ...(t.alsoKnownAs ? { alternateName: t.alsoKnownAs } : {}),
+    })),
+  },
+  { '@type': 'CollectionPage', '@id': abs(path) + '#webpage', url: abs(path), name: 'Crushing and screening glossary', dateModified: (lastmod as any)['page/glossary'], isPartOf: { '@id': SITE.url + '/#website' }, mainEntity: { '@id': setId } },
+];
+---
+<Base title="Crushing & Screening Glossary | SREW Projects" description={`${GLOSSARY.length} plain-English definitions of crushing, screening, sand washing, mining and fabrication terms, with links to the equipment and guides that explain them.`} ogImage="/images/seo/150-tph-stone-crusher-plant-full-view.webp" crumbs={crumbs} jsonld={ld} updated={(lastmod as any)['page/glossary']}>
+  <PageHero title="Crushing and screening glossary" lead={`${GLOSSARY.length} terms used when buying, running and maintaining crushing, screening, sand washing and fabrication plant, defined in plain English by the SREW Projects engineering team.`} eyebrow="Glossary" crumbs={crumbs} />
+  <section class="sec sec--tight">
+    <div class="wrap gl">
+      <div class="gl__bar">
+        <nav class="gl__az" aria-label="Jump to letter"><ul>{letters.map((l) => <li><a href={`#letter-${l}`}>{l}</a></li>)}</ul></nav>
+        <label class="gl__find"><span>Filter terms</span><input type="search" id="gl-find" placeholder="Try CSS, VSI or silo" autocomplete="off" aria-controls="gl-list" /></label>
+      </div>
+      <p class="gl__count" id="gl-count" role="status" aria-live="polite">Showing all {GLOSSARY.length} terms</p>
+      <div id="gl-list">
+        {byLetter.map(({ l, items }) => (
+          <section class="gl__sec" id={`letter-${l}`} data-letter>
+            <h2 class="gl__l">{l}</h2>
+            {items.map((t) => (
+              <article class="gl__t" id={t.id} data-term data-text={(t.term + ' ' + (t.alsoKnownAs || []).join(' ') + ' ' + t.definition).toLowerCase()}>
+                <div class="gl__h"><h3>{t.term}</h3><span class="gl__cat">{t.category}</span></div>
+                <p>{t.definition}</p>
+                {t.alsoKnownAs && <p class="gl__aka">Also called: {t.alsoKnownAs.join(', ')}</p>}
+                <p class="gl__links"><strong>Learn more:</strong> {t.links.map((x, i) => <><a href={x.href}>{x.label}</a>{i < t.links.length - 1 ? ' · ' : ''}</>)}</p>
+                {t.related.length > 0 && <p class="gl__rel"><strong>See also:</strong> {t.related.map((r, i) => <><a href={`#${r}`}>{termById.get(r)!.term}</a>{i < t.related.length - 1 ? ', ' : ''}</>)}</p>}
+              </article>
+            ))}
+          </section>
+        ))}
+      </div>
+      <p class="gl__none" id="gl-none" hidden>No term matches that filter. Clear it to see all terms, or ask the engineering team.</p>
+      <aside class="gl__cta">
+        <div><h2>Need a term explained for your plant?</h2><p>Share your rock, capacity and product sizes and our engineers will size the equipment. Prices published on this site are collected in the <a href="/crusher-price-calculator">crusher price calculator</a>.</p></div>
+        <div class="gl__btns">
+          <a class="btn btn--accent" href="/contact">Request a quote <Icon name="arrow" size={18} /></a>
+          <a class="btn btn--ink" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>
+        </div>
+      </aside>
+    </div>
+  </section>
+</Base>
+<script>
+  const input = document.getElementById('gl-find') as HTMLInputElement | null;
+  if (input) {
+    const terms = [...document.querySelectorAll<HTMLElement>('[data-term]')];
+    const secs = [...document.querySelectorAll<HTMLElement>('[data-letter]')];
+    const count = document.getElementById('gl-count')!, none = document.getElementById('gl-none')!;
+    input.addEventListener('input', () => {
+      const q = input.value.trim().toLowerCase();
+      let n = 0;
+      terms.forEach((t) => { const show = !q || (t.dataset.text || '').includes(q); t.hidden = !show; if (show) n++; });
+      secs.forEach((s) => { s.hidden = !s.querySelector('[data-term]:not([hidden])'); });
+      count.textContent = q ? 'Showing ' + n + ' of ' + terms.length + ' terms' : 'Showing all ' + terms.length + ' terms';
+      none.hidden = n > 0;
+    });
+  }
+</script>
+<style>
+  .gl__bar { display: flex; flex-wrap: wrap; gap: 1rem 2rem; justify-content: space-between; align-items: flex-end; padding-bottom: 1rem; border-bottom: 1px solid var(--line); position: sticky; top: var(--hdr); background: #fff; z-index: 5; padding-top: .75rem; }
+  .gl__az ul { list-style: none; display: flex; flex-wrap: wrap; gap: .25rem; margin: 0; padding: 0; }
+  .gl__az a { display: grid; place-items: center; min-width: 44px; min-height: 44px; border: 1px solid var(--line); border-radius: var(--r); text-decoration: none; font-weight: 700; color: var(--ink); }
+  .gl__az a:hover, .gl__az a:focus-visible { border-color: var(--blue); background: #edf4fb; }
+  .gl__find { display: grid; gap: .3rem; font-weight: 650; font-size: .85rem; color: var(--ink); min-width: min(100%, 280px); }
+  .gl__find input { min-height: 46px; border: 1px solid #c8d1dc; border-radius: var(--r); padding: .5rem .75rem; font: inherit; font-size: 16px; }
+  .gl__count { color: var(--muted); font-size: .9rem; margin: 1rem 0 0; }
+  .gl__sec { padding-top: 1.5rem; scroll-margin-top: calc(var(--hdr) + 120px); }
+  .gl__l { font-size: 2.4rem; border-bottom: 3px solid var(--accent); display: inline-block; padding-right: 1.5rem; margin-bottom: .75rem; }
+  .gl__t { padding: 1.25rem 0; border-top: 1px solid var(--line); max-width: 78ch; scroll-margin-top: calc(var(--hdr) + 120px); }
+  .gl__t:target { background: #fff8e1; margin-inline: -1rem; padding-inline: 1rem; border-radius: var(--r); }
+  .gl__h { display: flex; flex-wrap: wrap; gap: .4rem 1rem; align-items: baseline; justify-content: space-between; }
+  .gl__h h3 { margin: 0 0 .35rem; }
+  .gl__cat { font-size: .75rem; font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--muted); }
+  .gl__t p { margin: 0 0 .6rem; }
+  .gl__aka, .gl__links, .gl__rel { font-size: .92rem; color: var(--text); }
+  .gl__links a, .gl__rel a { overflow-wrap: anywhere; }
+  .gl__none { padding: 2rem 0; color: var(--muted); }
+  .gl__cta { display: flex; flex-wrap: wrap; gap: 1.5rem; justify-content: space-between; align-items: center; margin-top: 3rem; padding: 1.75rem; background: var(--ink); color: #d7e1ef; border-radius: var(--r-lg); }
+  .gl__cta h2 { color: #fff; font-size: 1.5rem; }
+  .gl__cta p { margin: 0; max-width: 60ch; }
+  .gl__cta a:not(.btn) { color: #fff; }
+  .gl__btns { display: flex; flex-wrap: wrap; gap: .6rem; }
+  [hidden] { display: none !important; }
+  @media (max-width: 760px) { .gl__bar { position: static; } }
+</style>

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "53-Day Content Execution Blueprint: 530-Topic Industrial Guide",
  "description": "How industrial equipment teams publish 10+ technical B2B articles daily over 53 days using a 530-topic bank, real plant specs.",
  "h1": "Your 53-Day Content Execution Blueprint: Publishing 10+ Articles Daily from This 530-Topic Bank",

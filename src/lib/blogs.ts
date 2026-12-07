@@ -4,7 +4,7 @@ export const PER_PAGE = 24;
 const byDate = (a: Blog, b: Blog) =>
   (b.data.published || '').localeCompare(a.data.published || '') || (b.data.topicNo ?? 0) - (a.data.topicNo ?? 0) || a.id.localeCompare(b.id);
 export async function sortedBlogs() {
-  return (await getCollection('blogs')).sort(byDate);
+  return (await getCollection('blogs', (b) => !b.data.noindex)).sort(byDate);
 }
 export function pages(n: number) {
   return Math.max(1, Math.ceil(n / PER_PAGE));

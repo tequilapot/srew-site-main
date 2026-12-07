@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Why B2B Buyers Verify Specs & Videos Online Before Calling",
  "description": "How quarry and construction buyers shortlist stone crusher, M-Sand and RMC plant suppliers using technical specs.",
  "h1": "Why B2B Buyers Research Technical Specs and Plant Videos Online Before Calling on IndiaMART",

@@ -13,7 +13,7 @@ async function load() {
   const [products, projects, blogs, industries, pages] = await Promise.all([
     getCollection('products'),
     getCollection('projects'),
-    getCollection('blogs'),
+    getCollection('blogs', (b) => !b.data.noindex),
     getCollection('industries'),
     getCollection('pages'),
   ]);
