@@ -1,0 +1,81 @@
+---
+// Crusher price calculator. Built only from prices published on SREW product pages (src/data/price-list.json).
+import lastmod from '../data/lastmod.json';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import PriceCalc from '../components/PriceCalc.astro';
+import Answer from '../components/Answer.astro';
+import Faq from '../components/Faq.astro';
+import data from '../data/price-list.json';
+import { SITE, abs } from '../lib/site';
+import { rupees, inr, type PriceItem } from '../lib/pricing';
+
+const items = data.items as PriceItem[];
+const plants = items.filter((i) => i.group.startsWith('plant'));
+const lowest = plants.reduce((a, b) => (b.price < a.price ? b : a));
+const highest = plants.reduce((a, b) => (b.price > a.price ? b : a));
+const groups = [
+  ['plant-stationary', 'Stationary crusher plants'], ['plant-mobile', 'Mobile and modular crusher plants'], ['plant-mini', 'Mini mobile crusher plants'],
+  ...[...new Set(items.filter((i) => !i.group.startsWith('plant')).map((i) => i.group))].map((g) => [g, g]),
+];
+const incl = (n: number) => Math.round(n * (1 + data.gstRate));
+const crumbs = [{ name: 'Crusher price calculator' }];
+const path = '/crusher-price-calculator';
+const answer = `SREW Projects publishes crusher plant prices from ${rupees(lowest.price)} + GST for a ${lowest.tph![0]} TPH mini mobile plant to ${rupees(highest.price)} + GST for a ${highest.tph![0]} TPH stationary plant, ex-works Hyderabad. Pick a plant size or machines below for an indicative range. It is a budget guide, not a quotation.`;
+const faqs = [
+  { q: 'Which prices does the crusher price calculator use?', a: 'Only prices already published on SREW Projects product pages, such as the stone crusher plant, mobile stone crusher plant, mini stone crusher plant, jaw, cone, HSI and VSI crusher, sand washing, dewatering screen, feeder, hopper, silo and conveyor pages. Every line below the calculator names its source page.' },
+  { q: 'Are the prices ex-works and do they include GST?', a: 'Prices are ex-works Hyderabad and exclude GST. The calculator can also show the amount including 18 percent GST, as the product pages do. Freight, erection, civil foundations and power connection are not part of an ex-works price unless your written quotation says so.' },
+  { q: 'What if my capacity is between two published plant sizes?', a: 'The calculator shows the range between the published plant just below and the published plant just above your capacity. It does not estimate an in-between price. The exact configuration and price are confirmed in a quotation.' },
+  { q: 'Why is there no price for a hammer crusher, damping screen or C&D recycling plant?', a: 'SREW does not publish a price for these items, so the calculator does not invent one. Tick them under quote on request and they are included in your WhatsApp or quote enquiry.' },
+  { q: 'Is the calculator result a quotation?', a: 'No. It is an indicative budget range from published prices. The final price depends on rock type, feed size, product sizes, scope and options. Contact SREW Projects on ' + SITE.phoneDisplay + ' or WhatsApp for a written quotation.' },
+];
+const ld = [
+  {
+    '@type': 'WebApplication', '@id': abs(path) + '#app', name: 'Crusher price calculator', url: abs(path),
+    description: 'Indicative ex-works price range for SREW Projects crusher plants and machines, built only from prices published on the SREW website.',
+    applicationCategory: 'BusinessApplication', operatingSystem: 'Any', browserRequirements: 'Requires JavaScript', inLanguage: 'en-IN',
+    isAccessibleForFree: true, offers: { '@type': 'Offer', price: 0, priceCurrency: 'INR' },
+    provider: { '@id': SITE.url + '/#organization' }, publisher: { '@id': SITE.url + '/#organization' },
+    featureList: ['Stationary, mobile and mini mobile crusher plants by TPH', 'Individual crushers, screens, sand washing and handling equipment', 'Amounts ex-works, plus GST or including 18% GST', 'Quote on request items with no published price'],
+  },
+  { '@type': 'WebPage', '@id': abs(path) + '#webpage', url: abs(path), name: 'Crusher price calculator', dateModified: (lastmod as any)['page/crusher-price-calculator'], isPartOf: { '@id': SITE.url + '/#website' }, mainEntity: { '@id': abs(path) + '#app' }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } },
+  { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const ogImage = '/images/seo/150-tph-stone-crusher-plant-full-view.webp';
+---
+<Base title="Crusher Price Calculator | SREW Projects" description="Indicative ex-works price range for stone crusher plants and machines, from prices published by SREW Projects. GST extra. Quote on request." ogImage={ogImage} crumbs={crumbs} jsonld={ld} updated={(lastmod as any)['page/crusher-price-calculator']}>
+  <PageHero title="Crusher price calculator" lead="An indicative budget range for crusher plants, crushers, screens and sand equipment, built only from prices published on this website." eyebrow="Tools" crumbs={crumbs} image={{ src: ogImage, alt: '' }} />
+  <section class="sec sec--tight">
+    <div class="wrap">
+      <Answer text={answer} label="Quick answer" />
+      <PriceCalc />
+    </div>
+  </section>
+  <section class="sec sec--mist" id="price-list">
+    <div class="wrap prose pc-tables">
+      <h2>Every price used by the calculator</h2>
+      <p>Prices are in rupees, plus GST, ex-works Hyderabad. The GST-inclusive figure is at 18 percent, as shown on each product page. Indicative only; confirm scope and price in a written quotation. See also <a href="/crusher-plant-capacity">crusher plant capacity and prices</a> and the <a href="/glossary">glossary of crushing terms</a>.</p>
+      {groups.map(([g, label]) => (
+        <>
+          <h3>{label}</h3>
+          <table>
+            <thead><tr><th scope="col">Item</th><th scope="col">Capacity</th><th scope="col">Price + GST</th><th scope="col">Incl. 18% GST</th><th scope="col">Source</th></tr></thead>
+            <tbody>
+              {items.filter((i) => i.group === g).map((i) => (
+                <tr><th scope="row">{i.name}{i.config && <small> ({i.config})</small>}</th><td>{i.capacity}</td><td>{i.from ? 'From ' : ''}{rupees(i.price)}{i.unit === 'per metre' ? ' per metre' : ''}</td><td>{i.from ? 'From ' : ''}{'\u20B9' + inr(incl(i.price))}{i.unit === 'per metre' ? ' per metre' : ''}</td><td><a href={'/' + i.source}>{i.source.replace(/-/g, ' ')}</a></td></tr>
+              ))}
+            </tbody>
+          </table>
+        </>
+      ))}
+      <h3>Quote on request</h3>
+      <p>No price is published for: {data.quoteOnly.map((q, i) => <><a href={'/' + q.source}>{q.name}</a>{i < data.quoteOnly.length - 1 ? ', ' : '.'}</>)} Plants above 250 TPH, below 2 TPH or with a custom layout are quoted per project.</p>
+    </div>
+  </section>
+  <section class="sec sec--tight"><div class="wrap prose"><Faq faqs={faqs} heading="Crusher price calculator FAQ" /></div></section>
+</Base>
+<style is:global>
+  .pc-tables table { font-size: .9rem; }
+  .pc-tables th small { display: block; font-weight: 450; color: var(--muted); }
+  .pc-tables tbody th { width: auto; }
+</style>

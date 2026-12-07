@@ -64,6 +64,8 @@ const blogs = defineCollection({
     relatedProducts: z.array(z.string()).optional().default([]),
     relatedProjects: z.array(z.string()).optional().default([]),
     isNew: z.boolean().optional().default(false),
+    // Internal posts: still built (direct URL works) but noindex and left out of sitemaps, listings, feeds and llms.txt.
+    noindex: z.boolean().optional().default(false),
     takeaways: z.array(z.string()).optional().default([]),
     secondaryKeywords: z.array(z.string()).optional().default([]),
     fit: z.enum(['core', 'partial', 'outside']).optional(),

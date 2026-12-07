@@ -81,7 +81,7 @@ p { margin: 0 0 1em; }
 .hdr__logo img { width: 118px; height: auto; }
 .nav { flex: 1; }
 .nav__list { list-style: none; display: flex; gap: .25rem; margin: 0; padding: 0; }
-.nav__link { display: inline-flex; align-items: center; gap: .25rem; height: var(--hdr); padding: 0 .8rem; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; background: none; border: 0; cursor: pointer; font-family: inherit; position: relative; }
+.nav__link { white-space: nowrap; display: inline-flex; align-items: center; gap: .25rem; height: var(--hdr); padding: 0 .8rem; color: var(--ink); text-decoration: none; font-weight: 600; font-size: .95rem; background: none; border: 0; cursor: pointer; font-family: inherit; position: relative; }
 .nav__link::after { content: ''; position: absolute; left: .8rem; right: .8rem; bottom: 0; height: 3px; background: var(--accent); transform: scaleX(0); transition: transform .2s; transform-origin: left; }
 .nav__link:hover::after, .nav__link.is-active::after, .is-open > .nav__link::after { transform: scaleX(1); }
 .nav__link .icon { transition: transform .2s; }

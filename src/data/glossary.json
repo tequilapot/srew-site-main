@@ -1,0 +1,1338 @@
+[
+ {
+  "id": "apron-feeder",
+  "term": "Apron feeder",
+  "category": "Screening and feeding",
+  "definition": "A feeder made of overlapping steel pans fixed to two chains and driven by a geared motor. It moves rock slowly and steadily and carries very large, heavy boulders and loader impact, but it has no scalping action and costs more to maintain than a vibrating grizzly feeder.",
+  "links": [
+   {
+    "label": "Grizzly feeder vs apron feeder",
+    "href": "/blogs/grizzly-vibrating-feeder-vs-apron-feeder-run-of-mine-boulders"
+   },
+   {
+    "label": "Grizzly feeders",
+    "href": "/grizzly-feeder-manufacturer"
+   }
+  ],
+  "related": [
+   "grizzly-feeder",
+   "run-of-mine"
+  ]
+ },
+ {
+  "id": "belt-conveyor",
+  "term": "Belt conveyor",
+  "category": "Plant, handling and fabrication",
+  "definition": "A continuous belt on a structure with drive, idlers and pulleys that carries crushed material between machines and to stockpiles. SREW publishes a complete 650 mm or 800 mm belt conveyor (structure, drive, idlers and pulleys) per metre.",
+  "links": [
+   {
+    "label": "Belt conveyors",
+    "href": "/belt-conveyor-manufacturer"
+   },
+   {
+    "label": "Conveyor failures and fixes",
+    "href": "/blogs/conveyor-failures"
+   }
+  ],
+  "related": [
+   "screw-conveyor",
+   "stone-crusher-plant"
+  ]
+ },
+ {
+  "id": "blinding",
+  "term": "Blinding",
+  "category": "Screening and feeding",
+  "definition": "Screen blinding is when fines and clay coat the mesh or fill its openings so material can no longer pass. It lowers screening efficiency and is usually fixed with the right screen media, drier feed and regular cleaning.",
+  "links": [
+   {
+    "label": "Choking, pegging and blinding fixes",
+    "href": "/blogs/crushing-screening-problems-choking-pegging-blinding-fixes"
+   },
+   {
+    "label": "Vibrating screens",
+    "href": "/vibrating-screen-manufacturer"
+   }
+  ],
+  "related": [
+   "pegging",
+   "screen-media",
+   "vibrating-screen"
+  ]
+ },
+ {
+  "id": "bucket-wheel-sand-washer",
+  "term": "Bucket wheel sand washer",
+  "category": "Sand and washing",
+  "definition": "A sand washer in which a slowly turning bucket wheel lifts washed sand out of a water tank while fines and silt overflow. Compared with a spiral washer it loses fewer fines and uses less power. SREW publishes a 100 TPH, 30 HP bucket wheel washer.",
+  "links": [
+   {
+    "label": "Series sand washer",
+    "href": "/series-sand-washer"
+   },
+   {
+    "label": "Bucket wheel vs spiral sand washer",
+    "href": "/blogs/bucket-wheel-vs-spiral-sand-washer-fines-water-compared"
+   },
+   {
+    "label": "Sand washing machines",
+    "href": "/sand-washing-machine"
+   }
+  ],
+  "related": [
+   "spiral-sand-washer",
+   "hydrocyclone",
+   "m-sand"
+  ]
+ },
+ {
+  "id": "c-and-d-waste",
+  "term": "C&D waste",
+  "category": "Recycling and size reduction",
+  "definition": "Construction and demolition waste: concrete rubble, bricks, tiles and mixed debris from buildings and roads. Processed in a recycling plant, clean rubble can become recycled aggregate and sand, while metal is recovered and contaminants are removed.",
+  "links": [
+   {
+    "label": "C&D recycling plant",
+    "href": "/cd-recycling-plant"
+   },
+   {
+    "label": "C&D waste recycling plant guide",
+    "href": "/blogs/c-and-d-waste-recycling-plant"
+   },
+   {
+    "label": "Construction waste management rules in India",
+    "href": "/blogs/construction-waste-management-rules-india"
+   }
+  ],
+  "related": [
+   "magnetic-separator",
+   "trommel"
+  ]
+ },
+ {
+  "id": "ce-marking",
+  "term": "CE marking",
+  "category": "Standards and commercial terms",
+  "definition": "A European conformity mark for machinery placed on the European market. It matters when equipment is exported to Europe or a buyer asks for it, not for a sale within India.",
+  "links": [
+   {
+    "label": "IS 383, IS 4926 and CE explained",
+    "href": "/blogs/is-383-is-4926-m-sand-zone-ii-ce-compliance"
+   },
+   {
+    "label": "Export pricing terms",
+    "href": "/blogs/export-pricing-ex-works-fob-cif-crushing-equipment-rmc-plants"
+   }
+  ],
+  "related": [
+   "is-383"
+  ]
+ },
+ {
+  "id": "choke-feeding",
+  "term": "Choke feeding",
+  "category": "Crushing",
+  "definition": "Keeping the crushing cavity of a cone crusher full of material at all times so that rock is crushed against rock as well as against the liners. It gives better product shape and steadier output, and it is paired with a controlled, graded feed.",
+  "links": [
+   {
+    "label": "CSS and gradation control",
+    "href": "/blogs/css-closed-side-setting-gradation-curve-control-cone-vsi-crushers"
+   },
+   {
+    "label": "Cone crushers",
+    "href": "/cone-crusher-manufacturer"
+   }
+  ],
+  "related": [
+   "cone-crusher",
+   "closed-side-setting"
+  ]
+ },
+ {
+  "id": "cif",
+  "term": "CIF (cost, insurance and freight)",
+  "category": "Standards and commercial terms",
+  "definition": "An export price term. The seller also pays sea freight and minimum insurance to the destination port, although risk still passes to the buyer once the goods are on the ship. Compare quotations on the same term.",
+  "links": [
+   {
+    "label": "Export pricing: EXW, FOB and CIF",
+    "href": "/blogs/export-pricing-ex-works-fob-cif-crushing-equipment-rmc-plants"
+   }
+  ],
+  "related": [
+   "ex-works",
+   "fob"
+  ]
+ },
+ {
+  "id": "closed-circuit-crushing",
+  "term": "Closed-circuit crushing",
+  "category": "Crushing",
+  "definition": "A flowsheet in which screen oversize returns by a recirculation conveyor to the secondary cone or tertiary VSI crusher until all material passes the target top-deck opening. It raises saleable yield of 20 mm, 10 mm and M-Sand and gives strict top-size control, at the cost of more conveyors.",
+  "links": [
+   {
+    "label": "Closed-circuit vs open-circuit crushing",
+    "href": "/blogs/closed-circuit-crushing-vs-open-circuit-crushing-yield-oversize"
+   },
+   {
+    "label": "Closed-circuit crushing and screening synchronisation",
+    "href": "/blogs/closed-circuit-crushing-screening-synchronisation-zero-oversize"
+   }
+  ],
+  "related": [
+   "open-circuit-crushing",
+   "tertiary-crushing"
+  ]
+ },
+ {
+  "id": "closed-side-setting",
+  "term": "Closed side setting (CSS)",
+  "category": "Crushing",
+  "definition": "The smallest gap between the mantle and the concave at the bottom of the crushing cycle in a cone crusher. Product top size is roughly the CSS multiplied by 1.2 to 1.5, so a smaller CSS gives a finer, steeper curve with more fines, lower capacity and faster wear. Jaw crushers use the same term for the discharge gap.",
+  "links": [
+   {
+    "label": "CSS and gradation curve control",
+    "href": "/blogs/css-closed-side-setting-gradation-curve-control-cone-vsi-crushers"
+   },
+   {
+    "label": "Hydraulic vs spring cone crusher",
+    "href": "/blogs/hydraulic-cone-crusher-vs-spring-cone-crusher-automation-css"
+   },
+   {
+    "label": "Cone crushers",
+    "href": "/cone-crusher-manufacturer"
+   }
+  ],
+  "related": [
+   "cone-crusher",
+   "gradation"
+  ],
+  "alsoKnownAs": [
+   "CSS"
+  ]
+ },
+ {
+  "id": "cone-crusher",
+  "term": "Cone crusher",
+  "category": "Crushing",
+  "definition": "A crusher in which a mantle gyrates inside a concave bowl, driven by an eccentric sleeve. Material is compressed repeatedly as it moves down the chamber, which gives good product shape. It is used for secondary and tertiary crushing, and SREW builds single-cylinder and multi-cylinder hydraulic models.",
+  "links": [
+   {
+    "label": "Cone crushers",
+    "href": "/cone-crusher-manufacturer"
+   },
+   {
+    "label": "Single cylinder cone crusher",
+    "href": "/single-cylinder-cone-crusher"
+   },
+   {
+    "label": "Multi-cylinder hydraulic cone crusher",
+    "href": "/multi-cylinder-hydraulic-cone-crusher"
+   },
+   {
+    "label": "Jaw crusher vs cone crusher",
+    "href": "/blogs/jaw-crusher-vs-cone-crusher"
+   }
+  ],
+  "related": [
+   "closed-side-setting",
+   "secondary-crushing",
+   "tramp-iron"
+  ]
+ },
+ {
+  "id": "control-panel",
+  "term": "Control panel and PLC automation",
+  "category": "Plant, handling and fabrication",
+  "definition": "The electrical board that starts, interlocks and protects the motors of a crushing plant in sequence. A PLC (programmable logic controller) adds automation such as sequenced start and stop, fault alarms and load monitoring.",
+  "links": [
+   {
+    "label": "Control panel and automation",
+    "href": "/control-panel-automation"
+   },
+   {
+    "label": "Electrical troubleshooting for crushers",
+    "href": "/blogs/electrical-troubleshooting-vfd-overcurrent-trips-soft-starter-faults-crushers"
+   }
+  ],
+  "related": [
+   "vfd"
+  ]
+ },
+ {
+  "id": "cubical-aggregate",
+  "term": "Cubical aggregate",
+  "category": "Crushing",
+  "definition": "Aggregate whose particles are blocky and roughly equal in length, width and thickness. Cubical particles pack tightly, need less cement paste and finish better, which is why impact crushing in a VSI and closed-circuit cone crushing are used to make it.",
+  "links": [
+   {
+    "label": "Flakiness, elongation and cubical shape",
+    "href": "/blogs/aggregate-flakiness-elongation-index-cubical-shape-vsi-crushers"
+   },
+   {
+    "label": "VSI crusher for M-Sand",
+    "href": "/vsi-crusher-m-sand"
+   }
+  ],
+  "related": [
+   "flakiness-index",
+   "elongation-index",
+   "vsi-crusher"
+  ]
+ },
+ {
+  "id": "dewatering-screen",
+  "term": "Dewatering screen",
+  "category": "Screening and feeding",
+  "definition": "A vibrating screen with a polyurethane deck that drains water from washed sand so it can be stockpiled and sold. SREW dewatering screens typically reach 12 to 15 percent moisture on washed M-sand, depending on gradation.",
+  "links": [
+   {
+    "label": "Dewatering screens",
+    "href": "/dewatering-screen"
+   },
+   {
+    "label": "Linear motion dewatering screens",
+    "href": "/blogs/linear-motion-dewatering-screens-sand-moisture-below-12-percent"
+   },
+   {
+    "label": "Sand washing machines",
+    "href": "/sand-washing-machine"
+   }
+  ],
+  "related": [
+   "vibrating-screen",
+   "hydrocyclone",
+   "m-sand"
+  ]
+ },
+ {
+  "id": "eccentric-throw",
+  "term": "Eccentric throw",
+  "category": "Crushing",
+  "definition": "In a jaw crusher, the distance the moving jaw travels at the discharge end with each turn of the eccentric shaft. More throw gives more capacity but a coarser, less uniform product.",
+  "links": [
+   {
+    "label": "Eccentric throw, RPM and nip angle",
+    "href": "/blogs/jaw-crusher-eccentric-throw-rpm-nip-angle"
+   },
+   {
+    "label": "Jaw crushers",
+    "href": "/jaw-crusher-manufacturer"
+   }
+  ],
+  "related": [
+   "jaw-crusher",
+   "nip-angle"
+  ]
+ },
+ {
+  "id": "elongation-index",
+  "term": "Elongation index",
+  "category": "Crushing",
+  "definition": "The share of aggregate particles that are long and narrow, measured with a length gauge under IS 2386 Part 1. A particle counts as elongated when its length is more than about 1.8 times its mean size.",
+  "links": [
+   {
+    "label": "Flakiness and elongation index",
+    "href": "/blogs/aggregate-flakiness-elongation-index-cubical-shape-vsi-crushers"
+   }
+  ],
+  "related": [
+   "flakiness-index",
+   "cubical-aggregate"
+  ]
+ },
+ {
+  "id": "ex-works",
+  "term": "Ex-works (EXW)",
+  "category": "Standards and commercial terms",
+  "definition": "A price term in which the seller prepares the goods at the factory and the buyer arranges everything else from that point, including loading, freight, insurance and clearance. SREW publishes prices ex-works Hyderabad, plus GST.",
+  "links": [
+   {
+    "label": "Export pricing: EXW, FOB and CIF",
+    "href": "/blogs/export-pricing-ex-works-fob-cif-crushing-equipment-rmc-plants"
+   },
+   {
+    "label": "Crusher plant prices",
+    "href": "/crusher-plant-capacity"
+   },
+   {
+    "label": "Crusher price calculator",
+    "href": "/crusher-price-calculator"
+   }
+  ],
+  "related": [
+   "gst",
+   "indicative-price",
+   "fob"
+  ],
+  "alsoKnownAs": [
+   "EXW"
+  ]
+ },
+ {
+  "id": "flakiness-index",
+  "term": "Flakiness index",
+  "category": "Crushing",
+  "definition": "The share of aggregate particles that are thin and flat, measured with a thickness gauge under IS 2386 Part 1. A particle is flaky when its least dimension is less than about 0.6 times its mean size. Many specifications cap it.",
+  "links": [
+   {
+    "label": "Flakiness and elongation index",
+    "href": "/blogs/aggregate-flakiness-elongation-index-cubical-shape-vsi-crushers"
+   }
+  ],
+  "related": [
+   "elongation-index",
+   "cubical-aggregate"
+  ]
+ },
+ {
+  "id": "fob",
+  "term": "FOB (free on board)",
+  "category": "Standards and commercial terms",
+  "definition": "An export price term in which the seller delivers the goods to a named port, clears them for export and loads them on the ship. The buyer pays sea freight and insurance, and risk passes to the buyer once the goods are on the ship.",
+  "links": [
+   {
+    "label": "Export pricing: EXW, FOB and CIF",
+    "href": "/blogs/export-pricing-ex-works-fob-cif-crushing-equipment-rmc-plants"
+   }
+  ],
+  "related": [
+   "ex-works",
+   "cif"
+  ]
+ },
+ {
+  "id": "gradation",
+  "term": "Gradation",
+  "category": "Crushing",
+  "definition": "The distribution of particle sizes in a crushed product, usually shown as a curve of the percentage passing each sieve size. It is controlled by crusher settings, screen openings and whether the circuit is open or closed.",
+  "links": [
+   {
+    "label": "CSS and gradation curve control",
+    "href": "/blogs/css-closed-side-setting-gradation-curve-control-cone-vsi-crushers"
+   },
+   {
+    "label": "Closed-circuit vs open-circuit crushing",
+    "href": "/blogs/closed-circuit-crushing-vs-open-circuit-crushing-yield-oversize"
+   }
+  ],
+  "related": [
+   "closed-side-setting",
+   "m-sand",
+   "is-383"
+  ],
+  "alsoKnownAs": [
+   "grading"
+  ]
+ },
+ {
+  "id": "grizzly-feeder",
+  "term": "Grizzly feeder",
+  "category": "Screening and feeding",
+  "definition": "A heavy vibrating pan feeder with grizzly bars at its discharge end. It feeds the primary crusher at a steady rate and lets fines smaller than the bar gap drop through to a bypass, which saves crusher capacity and wear. SREW publishes models of 50 to 250 TPH.",
+  "links": [
+   {
+    "label": "Grizzly feeders",
+    "href": "/grizzly-feeder-manufacturer"
+   },
+   {
+    "label": "Grizzly feeder vs apron feeder",
+    "href": "/blogs/grizzly-vibrating-feeder-vs-apron-feeder-run-of-mine-boulders"
+   }
+  ],
+  "related": [
+   "apron-feeder",
+   "scalping",
+   "run-of-mine"
+  ],
+  "alsoKnownAs": [
+   "vibrating grizzly feeder",
+   "VGF"
+  ]
+ },
+ {
+  "id": "gst",
+  "term": "GST",
+  "category": "Standards and commercial terms",
+  "definition": "Goods and services tax. SREW prices on this website are shown plus GST, and the product pages state the amount including 18 percent GST for convenience. The applicable rate is confirmed in your written quotation.",
+  "links": [
+   {
+    "label": "Crusher plant prices",
+    "href": "/crusher-plant-capacity"
+   },
+   {
+    "label": "Crusher price calculator",
+    "href": "/crusher-price-calculator"
+   }
+  ],
+  "related": [
+   "ex-works",
+   "indicative-price"
+  ]
+ },
+ {
+  "id": "hammer-crusher",
+  "term": "Hammer crusher",
+  "category": "Crushing",
+  "definition": "An impact crusher in which hammers fixed to a fast-spinning rotor strike the material and throw it against breaker plates. It is typically used for softer, less abrasive materials. SREW prepares the specification for each application on request.",
+  "links": [
+   {
+    "label": "Hammer crushers",
+    "href": "/hammer-crusher-manufacturer"
+   }
+  ],
+  "related": [
+   "hsi-crusher",
+   "roller-crusher"
+  ]
+ },
+ {
+  "id": "hsi-crusher",
+  "term": "HSI crusher",
+  "category": "Crushing",
+  "definition": "A horizontal shaft impactor. A rotor with blow bars throws material against impact plates, breaking it by impact. It is used for secondary crushing of less abrasive rock and gives good shape. SREW lists HSI models from 50 to 230 TPH.",
+  "links": [
+   {
+    "label": "HSI crushers",
+    "href": "/hsi-crusher-manufacturer"
+   },
+   {
+    "label": "Hydraulic impact crusher",
+    "href": "/hydraulic-impact-crusher"
+   },
+   {
+    "label": "VSI vs HSI crusher",
+    "href": "/blogs/vsi-vs-hsi-crusher"
+   },
+   {
+    "label": "Cone crusher vs HSI",
+    "href": "/blogs/cone-crusher-vs-hsi-secondary-aggregate-crushing"
+   }
+  ],
+  "related": [
+   "secondary-crushing",
+   "vsi-crusher",
+   "wear-parts"
+  ],
+  "alsoKnownAs": [
+   "horizontal shaft impactor"
+  ]
+ },
+ {
+  "id": "hydrocyclone",
+  "term": "Hydrocyclone",
+  "category": "Sand and washing",
+  "definition": "A cone-shaped separator that uses centrifugal force to separate sand from water and ultra-fine slurry. In sand washing plants it recovers fine sand that would otherwise be lost, and it is fed by a slurry pump.",
+  "links": [
+   {
+    "label": "Hydrocyclone fines recovery",
+    "href": "/blogs/fines-recovery-roi-hydrocyclone-sand-washers-waste-slurry-to-m-sand"
+   },
+   {
+    "label": "Bucket wheel washer vs hydrocyclone",
+    "href": "/blogs/bucket-wheel-washer-vs-hydrocyclone-sand-washing-fines-recovery"
+   },
+   {
+    "label": "Sand washing machines",
+    "href": "/sand-washing-machine"
+   }
+  ],
+  "related": [
+   "dewatering-screen",
+   "bucket-wheel-sand-washer",
+   "m-sand"
+  ]
+ },
+ {
+  "id": "indicative-price",
+  "term": "Indicative price",
+  "category": "Standards and commercial terms",
+  "definition": "A published starting or reference price used for budgeting. SREW states indicative prices plus GST, ex-works Hyderabad. The final price depends on rock type, feed size, product sizes, scope and options, and is confirmed in a written quotation.",
+  "links": [
+   {
+    "label": "Crusher plant prices",
+    "href": "/crusher-plant-capacity"
+   },
+   {
+    "label": "Crusher price calculator",
+    "href": "/crusher-price-calculator"
+   },
+   {
+    "label": "Contact and quote",
+    "href": "/contact"
+   }
+  ],
+  "related": [
+   "ex-works",
+   "gst"
+  ]
+ },
+ {
+  "id": "is-383",
+  "term": "IS 383:2016",
+  "category": "Standards and commercial terms",
+  "definition": "The Indian standard for coarse and fine aggregate for concrete. It sets grading and cleanliness limits, so it decides what an M-Sand plant must produce, such as Zone II grading and a limit of 15 percent finer than 75 microns for crushed stone sand.",
+  "links": [
+   {
+    "label": "IS 383, IS 4926 and CE explained",
+    "href": "/blogs/is-383-is-4926-m-sand-zone-ii-ce-compliance"
+   },
+   {
+    "label": "M-Sand plant price guide",
+    "href": "/blogs/m-sand-plant-price-guide"
+   }
+  ],
+  "related": [
+   "m-sand",
+   "gradation"
+  ]
+ },
+ {
+  "id": "iso-9001",
+  "term": "ISO 9001:2015",
+  "category": "Standards and commercial terms",
+  "definition": "An international standard for quality management systems. SREW Projects is an ISO 9001:2015 certified manufacturer in Hyderabad.",
+  "links": [
+   {
+    "label": "About SREW Projects",
+    "href": "/about"
+   }
+  ],
+  "related": []
+ },
+ {
+  "id": "jaw-crusher",
+  "term": "Jaw crusher",
+  "category": "Crushing",
+  "definition": "A primary crusher with one fixed and one moving jaw plate in a V-shaped chamber. A flywheel-driven eccentric shaft swings the moving jaw, so rock is squeezed, split and drops through the discharge opening. SREW builds jaw crushers from 20 to 150 TPH with manganese jaw plates.",
+  "links": [
+   {
+    "label": "Jaw crushers",
+    "href": "/jaw-crusher-manufacturer"
+   },
+   {
+    "label": "European type jaw crusher",
+    "href": "/european-type-jaw-crusher"
+   },
+   {
+    "label": "Grease jaw crusher",
+    "href": "/grease-jaw-crusher"
+   },
+   {
+    "label": "Jaw crusher vs cone crusher",
+    "href": "/blogs/jaw-crusher-vs-cone-crusher"
+   }
+  ],
+  "related": [
+   "primary-crushing",
+   "nip-angle",
+   "eccentric-throw",
+   "manganese-steel"
+  ]
+ },
+ {
+  "id": "loading-hopper",
+  "term": "Loading hopper",
+  "category": "Plant, handling and fabrication",
+  "definition": "A steel hopper that receives material from a loader or tipper and meters it onto a feeder or conveyor. A surge hopper smooths the flow between machines so that a crusher is not starved or overloaded.",
+  "links": [
+   {
+    "label": "Loading hoppers",
+    "href": "/loading-hopper-manufacturer"
+   }
+  ],
+  "related": [
+   "grizzly-feeder",
+   "belt-conveyor"
+  ],
+  "alsoKnownAs": [
+   "surge hopper"
+  ]
+ },
+ {
+  "id": "magnetic-separator",
+  "term": "Magnetic separator",
+  "category": "Recycling and size reduction",
+  "definition": "A magnet placed over a conveyor that pulls out reinforcing steel and other ferrous metal from crushed demolition waste before it reaches the screens or downstream crushers.",
+  "links": [
+   {
+    "label": "C&D recycling plant",
+    "href": "/cd-recycling-plant"
+   }
+  ],
+  "related": [
+   "c-and-d-waste",
+   "trommel"
+  ]
+ },
+ {
+  "id": "manganese-steel",
+  "term": "Manganese steel",
+  "category": "Crushing",
+  "definition": "A tough alloy steel that work-hardens under impact, so its surface becomes harder as it is used. It is the usual material for jaw plates, cone liners and similar wear parts in crushers.",
+  "links": [
+   {
+    "label": "Jaw crushers",
+    "href": "/jaw-crusher-manufacturer"
+   },
+   {
+    "label": "Hardfacing vs replacing manganese parts",
+    "href": "/blogs/hardface-worn-crusher-parts-vs-replacing-new-manganese-high-chrome"
+   },
+   {
+    "label": "Spare parts",
+    "href": "/spare-parts"
+   }
+  ],
+  "related": [
+   "wear-parts",
+   "jaw-crusher"
+  ]
+ },
+ {
+  "id": "mobile-crusher",
+  "term": "Mobile crusher plant",
+  "category": "Plant, handling and fabrication",
+  "definition": "A crushing plant built on a wheeled or tyre-mounted chassis, or on skids in the modular type, so it can be moved between sites. SREW lists mini mobile plants of 2 to 10 TPH and mobile and modular plants of 20 to 250 TPH.",
+  "links": [
+   {
+    "label": "Mobile stone crusher plant",
+    "href": "/mobile-stone-crusher-plant"
+   },
+   {
+    "label": "Mini stone crusher plant",
+    "href": "/mini-stone-crusher-plant"
+   },
+   {
+    "label": "Tyre mobile crusher",
+    "href": "/tire-mobile-crusher"
+   },
+   {
+    "label": "Modular mobile crusher",
+    "href": "/modular-mobile-crusher"
+   },
+   {
+    "label": "Mobile crusher price in India",
+    "href": "/blogs/mobile-crusher-price-india"
+   }
+  ],
+  "related": [
+   "stone-crusher-plant",
+   "tph"
+  ]
+ },
+ {
+  "id": "m-sand",
+  "term": "M-Sand (manufactured sand)",
+  "category": "Sand and washing",
+  "definition": "Sand made by crushing rock, usually in a VSI crusher, then screening and washing it to a controlled grading. It is the crushed stone sand recognised by IS 383 and is used in concrete and mortar as an alternative to river sand.",
+  "links": [
+   {
+    "label": "VSI crusher for M-Sand",
+    "href": "/vsi-crusher-m-sand"
+   },
+   {
+    "label": "Sand washing machines",
+    "href": "/sand-washing-machine"
+   },
+   {
+    "label": "Sand industry solutions",
+    "href": "/industry-sand"
+   },
+   {
+    "label": "M-Sand plant price guide",
+    "href": "/blogs/m-sand-plant-price-guide"
+   }
+  ],
+  "related": [
+   "vsi-crusher",
+   "is-383",
+   "zone-ii",
+   "dewatering-screen"
+  ],
+  "alsoKnownAs": [
+   "manufactured sand",
+   "crushed stone sand"
+  ]
+ },
+ {
+  "id": "nip-angle",
+  "term": "Nip angle",
+  "category": "Crushing",
+  "definition": "In a jaw crusher, the angle between the fixed and the moving jaw plate. If it is too large, rock is squeezed upwards instead of being gripped and crushed, so it must stay within the designed limit.",
+  "links": [
+   {
+    "label": "Eccentric throw, RPM and nip angle",
+    "href": "/blogs/jaw-crusher-eccentric-throw-rpm-nip-angle"
+   },
+   {
+    "label": "Jaw crushers",
+    "href": "/jaw-crusher-manufacturer"
+   }
+  ],
+  "related": [
+   "jaw-crusher",
+   "eccentric-throw"
+  ]
+ },
+ {
+  "id": "open-circuit-crushing",
+  "term": "Open-circuit crushing",
+  "category": "Crushing",
+  "definition": "A flowsheet in which rock passes through each crusher and screen once. Oversize above the top deck is stockpiled separately instead of being returned. It needs fewer conveyors and a lower capital cost, but leaves oversize waste and weaker control of particle shape.",
+  "links": [
+   {
+    "label": "Closed-circuit vs open-circuit crushing",
+    "href": "/blogs/closed-circuit-crushing-vs-open-circuit-crushing-yield-oversize"
+   }
+  ],
+  "related": [
+   "closed-circuit-crushing"
+  ]
+ },
+ {
+  "id": "pegging",
+  "term": "Pegging",
+  "category": "Screening and feeding",
+  "definition": "Screen pegging is when near-size particles wedge in the screen openings and jam them. It reduces open area and screening efficiency, and is reduced by the right screen media, correct settings and regular checks.",
+  "links": [
+   {
+    "label": "Choking, pegging and blinding fixes",
+    "href": "/blogs/crushing-screening-problems-choking-pegging-blinding-fixes"
+   },
+   {
+    "label": "Polyurethane vs woven wire screen media",
+    "href": "/blogs/choose-polyurethane-vs-woven-wire-screen-media-abrasive-basalt-granite"
+   }
+  ],
+  "related": [
+   "blinding",
+   "screen-media"
+  ]
+ },
+ {
+  "id": "primary-crushing",
+  "term": "Primary crushing",
+  "category": "Crushing",
+  "definition": "The first crushing stage. Blasted run-of-mine rock is reduced to a size that the secondary crusher can accept. A jaw crusher is the usual primary crusher, fed by a grizzly feeder.",
+  "links": [
+   {
+    "label": "Jaw crushers",
+    "href": "/jaw-crusher-manufacturer"
+   },
+   {
+    "label": "3-stage crushing plant: roles of jaw, cone and VSI",
+    "href": "/blogs/3-stage-stone-crushing-plant-jaw-cone-vsi-roles"
+   }
+  ],
+  "related": [
+   "jaw-crusher",
+   "secondary-crushing",
+   "run-of-mine"
+  ]
+ },
+ {
+  "id": "pulverizer",
+  "term": "Pulverizer",
+  "category": "Recycling and size reduction",
+  "definition": "A mill that grinds material to a fine powder. SREW publishes a complete 1 to 5 TPH pulverizing plant with a 30 to 60 HP mill, cyclone and bag filter, producing 100 to 325 mesh.",
+  "links": [
+   {
+    "label": "Pulverizer machines",
+    "href": "/pulverizer-machine"
+   },
+   {
+    "label": "Pulverizer project",
+    "href": "/project-glass-pulverizer"
+   }
+  ],
+  "related": [
+   "hammer-crusher"
+  ]
+ },
+ {
+  "id": "rock-on-rock",
+  "term": "Rock-on-rock crushing",
+  "category": "Crushing",
+  "definition": "A VSI mode in which the rotor throws rock into a bed of rock that builds up in the chamber, so rocks break against rocks. It reduces metal wear and gives cubical, natural-shaped particles, but needs more material in circulation. Rock-on-anvil mode throws rock at a steel anvil ring instead.",
+  "links": [
+   {
+    "label": "Rock-on-rock vs rock-on-anvil",
+    "href": "/blogs/physics-rock-on-rock-vs-rock-on-anvil-vsi-sand-makers"
+   },
+   {
+    "label": "VSI crusher for M-Sand",
+    "href": "/vsi-crusher-m-sand"
+   }
+  ],
+  "related": [
+   "vsi-crusher",
+   "cubical-aggregate"
+  ],
+  "alsoKnownAs": [
+   "autogenous crushing"
+  ]
+ },
+ {
+  "id": "roller-crusher",
+  "term": "Roller crusher",
+  "category": "Crushing",
+  "definition": "A crusher in which material is drawn between two rolls and crushed by compression. SREW lists a double roll crusher with 400 mm rolls, rated 20 TPH, for coal and limestone.",
+  "links": [
+   {
+    "label": "Roller crushers",
+    "href": "/roller-crusher-manufacturer"
+   }
+  ],
+  "related": [
+   "hammer-crusher",
+   "secondary-crushing"
+  ]
+ },
+ {
+  "id": "rotary-sand-dryer",
+  "term": "Rotary sand dryer",
+  "category": "Sand and washing",
+  "definition": "A rotating drum through which hot air dries sand to a low moisture content for dry-mix mortar and similar uses. SREW publishes a single-drum rotary sand dryer for 5 to 20 TPH.",
+  "links": [
+   {
+    "label": "Sand dryers",
+    "href": "/sand-dryer-manufacturer"
+   },
+   {
+    "label": "Concurrent vs counter-current airflow",
+    "href": "/blogs/concurrent-vs-counter-current-airflow-rotary-drum-sand-dryer"
+   }
+  ],
+  "related": [
+   "m-sand",
+   "dewatering-screen"
+  ]
+ },
+ {
+  "id": "run-of-mine",
+  "term": "Run-of-mine (ROM)",
+  "category": "Crushing",
+  "definition": "Rock as it comes from the blast or the mine face, before any crushing or sizing. It contains boulders and fines, which is why a feeder with scalping bars usually sits ahead of the primary crusher.",
+  "links": [
+   {
+    "label": "Grizzly feeder vs apron feeder for run-of-mine rock",
+    "href": "/blogs/grizzly-vibrating-feeder-vs-apron-feeder-run-of-mine-boulders"
+   },
+   {
+    "label": "Mining industry solutions",
+    "href": "/industry-mining"
+   }
+  ],
+  "related": [
+   "grizzly-feeder",
+   "primary-crushing"
+  ],
+  "alsoKnownAs": [
+   "ROM"
+  ]
+ },
+ {
+  "id": "scalping",
+  "term": "Scalping",
+  "category": "Screening and feeding",
+  "definition": "Removing fines or oversize ahead of a crusher or a later stage. Scalping the fines out of the feed protects crusher capacity, reduces wear and helps avoid choking.",
+  "links": [
+   {
+    "label": "Grizzly feeders",
+    "href": "/grizzly-feeder-manufacturer"
+   },
+   {
+    "label": "Choking, pegging and blinding fixes",
+    "href": "/blogs/crushing-screening-problems-choking-pegging-blinding-fixes"
+   }
+  ],
+  "related": [
+   "grizzly-feeder",
+   "vibrating-screen"
+  ]
+ },
+ {
+  "id": "screen-media",
+  "term": "Screen media",
+  "category": "Screening and feeding",
+  "definition": "The perforated or woven surface of a screen deck that decides which particles pass. The usual choices are woven wire and polyurethane panels. The right choice depends on how abrasive the rock is and on moisture and clay in the feed.",
+  "links": [
+   {
+    "label": "Polyurethane vs woven wire screen media",
+    "href": "/blogs/choose-polyurethane-vs-woven-wire-screen-media-abrasive-basalt-granite"
+   },
+   {
+    "label": "Vibrating screens",
+    "href": "/vibrating-screen-manufacturer"
+   }
+  ],
+  "related": [
+   "vibrating-screen",
+   "pegging",
+   "blinding"
+  ],
+  "alsoKnownAs": [
+   "screen mesh",
+   "screen panel"
+  ]
+ },
+ {
+  "id": "screw-conveyor",
+  "term": "Screw conveyor",
+  "category": "Plant, handling and fabrication",
+  "definition": "A conveyor in which a rotating helical screw moves material along a trough or tube. It is used for sand, cement and minerals. SREW screw conveyors are 200 to 600 mm in diameter, published from a 10 ft unit.",
+  "links": [
+   {
+    "label": "Screw conveyors",
+    "href": "/belt-conveyor-manufacturer"
+   }
+  ],
+  "related": [
+   "belt-conveyor",
+   "storage-silo"
+  ]
+ },
+ {
+  "id": "secondary-crushing",
+  "term": "Secondary crushing",
+  "category": "Crushing",
+  "definition": "The second crushing stage, which reduces primary crusher product further. Cone crushers and HSI crushers are the usual secondary machines.",
+  "links": [
+   {
+    "label": "Cone crushers",
+    "href": "/cone-crusher-manufacturer"
+   },
+   {
+    "label": "HSI crushers",
+    "href": "/hsi-crusher-manufacturer"
+   },
+   {
+    "label": "Cone crusher vs HSI",
+    "href": "/blogs/cone-crusher-vs-hsi-secondary-aggregate-crushing"
+   }
+  ],
+  "related": [
+   "primary-crushing",
+   "tertiary-crushing",
+   "cone-crusher",
+   "hsi-crusher"
+  ]
+ },
+ {
+  "id": "spiral-sand-washer",
+  "term": "Spiral sand washer",
+  "category": "Sand and washing",
+  "definition": "A sand washer in which a screw turns inside an inclined tank to scrub and lift sand while clay and silt overflow with the water. It gives stronger scrubbing for clayey sand than a bucket wheel washer. SREW publishes a 10 TPH, 5 HP spiral washing machine.",
+  "links": [
+   {
+    "label": "Sand washing machines",
+    "href": "/sand-washing-machine"
+   },
+   {
+    "label": "Bucket wheel vs spiral sand washer",
+    "href": "/blogs/bucket-wheel-vs-spiral-sand-washer-fines-water-compared"
+   }
+  ],
+  "related": [
+   "bucket-wheel-sand-washer",
+   "m-sand"
+  ]
+ },
+ {
+  "id": "ss-304",
+  "term": "SS 304",
+  "category": "Plant, handling and fabrication",
+  "definition": "A common austenitic stainless steel grade, widely used for food and chemical equipment because it resists corrosion and is easy to clean. SREW fabricates SS 304 tanks, tables and kitchen equipment.",
+  "links": [
+   {
+    "label": "SS and structural fabrication",
+    "href": "/ss-fabrication"
+   }
+  ],
+  "related": [
+   "fabrication"
+  ]
+ },
+ {
+  "id": "stone-crusher-plant",
+  "term": "Stone crusher plant",
+  "category": "Plant, handling and fabrication",
+  "definition": "A complete crushing plant: grizzly feeder, primary jaw crusher, secondary cone or HSI crusher, an optional VSI for M-Sand, vibrating screens, conveyors and a control panel. SREW designs the flowsheet for the rock, product sizes and site, and builds standard plants of 20 to 250 TPH.",
+  "links": [
+   {
+    "label": "Stone crusher plant",
+    "href": "/stone-crusher-plant"
+   },
+   {
+    "label": "Crusher plant capacity and prices",
+    "href": "/crusher-plant-capacity"
+   },
+   {
+    "label": "Stone crusher plant setup cost",
+    "href": "/blogs/stone-crusher-plant-setup-cost"
+   },
+   {
+    "label": "Crusher price calculator",
+    "href": "/crusher-price-calculator"
+   }
+  ],
+  "related": [
+   "primary-crushing",
+   "secondary-crushing",
+   "tertiary-crushing",
+   "tph"
+  ]
+ },
+ {
+  "id": "storage-silo",
+  "term": "Storage silo",
+  "category": "Plant, handling and fabrication",
+  "definition": "A steel silo for storing sand, aggregate or bulk material, with a hopper bottom for controlled discharge. SREW publishes an industrial storage silo of 10 to 100 t in IS 1079 mild steel with a galvanised finish.",
+  "links": [
+   {
+    "label": "Silo storage systems",
+    "href": "/silo-storage-systems"
+   }
+  ],
+  "related": [
+   "loading-hopper",
+   "screw-conveyor"
+  ],
+  "alsoKnownAs": [
+   "silo"
+  ]
+ },
+ {
+  "id": "fabrication",
+  "term": "Structural and SS fabrication",
+  "category": "Plant, handling and fabrication",
+  "definition": "Cutting, forming and welding steel into finished equipment and structures. SREW fabricates plant structures, sheds, and stainless steel (SS 304) tanks and kitchen equipment at its Hyderabad works.",
+  "links": [
+   {
+    "label": "SS and structural fabrication",
+    "href": "/ss-fabrication"
+   }
+  ],
+  "related": [
+   "ss-304"
+  ]
+ },
+ {
+  "id": "tertiary-crushing",
+  "term": "Tertiary crushing",
+  "category": "Crushing",
+  "definition": "The final crushing stage, used to shape the product and make fine aggregate. A VSI or cone crusher is typical, and a VSI is used when the plant makes M-Sand.",
+  "links": [
+   {
+    "label": "VSI crusher for M-Sand",
+    "href": "/vsi-crusher-m-sand"
+   },
+   {
+    "label": "3-stage crushing plant: roles of jaw, cone and VSI",
+    "href": "/blogs/3-stage-stone-crushing-plant-jaw-cone-vsi-roles"
+   }
+  ],
+  "related": [
+   "secondary-crushing",
+   "vsi-crusher",
+   "closed-circuit-crushing"
+  ]
+ },
+ {
+  "id": "tph",
+  "term": "TPH (tonnes per hour)",
+  "category": "Crushing",
+  "definition": "The throughput rating of a crusher, screen or plant. Real output depends on the rock, feed size, setting and how well the plant is fed, so a published TPH is a rated figure for sizing, not a guarantee.",
+  "links": [
+   {
+    "label": "Crusher plant capacity and prices",
+    "href": "/crusher-plant-capacity"
+   },
+   {
+    "label": "100 TPH vs 200 TPH plant sizing",
+    "href": "/blogs/100-tph-vs-200-tph-stone-crushing-plant-equipment-sizing-break-even"
+   }
+  ],
+  "related": [
+   "stone-crusher-plant",
+   "gradation"
+  ],
+  "alsoKnownAs": [
+   "tonnes per hour"
+  ]
+ },
+ {
+  "id": "tramp-iron",
+  "term": "Tramp iron",
+  "category": "Crushing",
+  "definition": "Uncrushable metal, such as a bucket tooth, that gets into a crusher with the feed. Hydraulic cone crushers protect themselves by releasing the cavity and then clearing it, which avoids damage and long stoppages.",
+  "links": [
+   {
+    "label": "Hydraulic tramp iron release in cone crushers",
+    "href": "/blogs/hydraulic-tramp-iron-release-cavity-clearing-work-modern-cone-crushers"
+   },
+   {
+    "label": "Cone crushers",
+    "href": "/cone-crusher-manufacturer"
+   }
+  ],
+  "related": [
+   "cone-crusher"
+  ]
+ },
+ {
+  "id": "trommel",
+  "term": "Trommel",
+  "category": "Recycling and size reduction",
+  "definition": "A rotating cylindrical screen used for pre-screening and classifying material by size. In C&D recycling it separates soil and fines from rubble ahead of crushing.",
+  "links": [
+   {
+    "label": "C&D recycling plant",
+    "href": "/cd-recycling-plant"
+   }
+  ],
+  "related": [
+   "c-and-d-waste",
+   "magnetic-separator"
+  ]
+ },
+ {
+  "id": "turnkey-plant",
+  "term": "Turnkey plant",
+  "category": "Plant, handling and fabrication",
+  "definition": "A plant supplied as a complete package, from design and fabrication to erection and commissioning, by a single vendor. The scope and what is excluded must be stated in the quotation so that offers can be compared like for like.",
+  "links": [
+   {
+    "label": "Turnkey crushing and washing quotes compared",
+    "href": "/blogs/evaluate-turnkey-crushing-washing-quotes-apples-apples-indiamart"
+   },
+   {
+    "label": "Stone crusher plant",
+    "href": "/stone-crusher-plant"
+   }
+  ],
+  "related": [
+   "stone-crusher-plant",
+   "indicative-price"
+  ]
+ },
+ {
+  "id": "vfd",
+  "term": "VFD (variable frequency drive)",
+  "category": "Plant, handling and fabrication",
+  "definition": "An electronic drive that varies the speed of a motor by changing the frequency of its supply. In plants it is used on feeders and some conveyors, and overcurrent trips are a common fault to troubleshoot.",
+  "links": [
+   {
+    "label": "VFD overcurrent trips and soft starter faults",
+    "href": "/blogs/electrical-troubleshooting-vfd-overcurrent-trips-soft-starter-faults-crushers"
+   },
+   {
+    "label": "Control panel and automation",
+    "href": "/control-panel-automation"
+   }
+  ],
+  "related": [
+   "control-panel"
+  ]
+ },
+ {
+  "id": "vibrating-screen",
+  "term": "Vibrating screen",
+  "category": "Screening and feeding",
+  "definition": "A machine that separates crushed material by size. A vibrating deck carries material along an inclined mesh, smaller particles pass through the apertures and oversize continues to the discharge end. SREW lists circular-motion screens and a 3-deck high frequency screen.",
+  "links": [
+   {
+    "label": "Vibrating screens",
+    "href": "/vibrating-screen-manufacturer"
+   },
+   {
+    "label": "3-deck vibrating screen",
+    "href": "/vibrating-screen-3-deck"
+   },
+   {
+    "label": "Damping vibrating screen",
+    "href": "/damping-vibrating-screen"
+   },
+   {
+    "label": "Triple shaft vibrating screen",
+    "href": "/triple-shaft-vibrating-screen"
+   }
+  ],
+  "related": [
+   "screen-media",
+   "scalping",
+   "pegging",
+   "blinding"
+  ],
+  "alsoKnownAs": [
+   "screen"
+  ]
+ },
+ {
+  "id": "vsi-crusher",
+  "term": "VSI crusher",
+  "category": "Crushing",
+  "definition": "A vertical shaft impactor. Material is fed into the centre of a high-speed rotor and thrown against an anvil ring or a bed of rock, so it breaks by impact and attrition. It is used in the final stage to make cubical aggregate and M-Sand. SREW lists VSI models of 30 to 250 TPH.",
+  "links": [
+   {
+    "label": "VSI crusher for M-Sand",
+    "href": "/vsi-crusher-m-sand"
+   },
+   {
+    "label": "VSI vs HSI crusher",
+    "href": "/blogs/vsi-vs-hsi-crusher"
+   },
+   {
+    "label": "Rock-on-rock vs rock-on-anvil",
+    "href": "/blogs/physics-rock-on-rock-vs-rock-on-anvil-vsi-sand-makers"
+   }
+  ],
+  "related": [
+   "rock-on-rock",
+   "m-sand",
+   "tertiary-crushing",
+   "cubical-aggregate"
+  ],
+  "alsoKnownAs": [
+   "vertical shaft impactor"
+  ]
+ },
+ {
+  "id": "wear-parts",
+  "term": "Wear parts",
+  "category": "Crushing",
+  "definition": "Components that are worn away by the rock and are replaced on a schedule, such as jaw plates, cone liners, blow bars, VSI tips and screen media. Their cost per tonne is a major running cost of a crushing plant.",
+  "links": [
+   {
+    "label": "Spare parts",
+    "href": "/spare-parts"
+   },
+   {
+    "label": "Wear parts cost per 100,000 tonnes",
+    "href": "/blogs/crusher-wear-parts-cost-per-100000-tonnes-jaw-blow-bars-vsi-tips-screen-mesh"
+   }
+  ],
+  "related": [
+   "manganese-steel",
+   "screen-media"
+  ]
+ },
+ {
+  "id": "zone-ii",
+  "term": "Zone II sand",
+  "category": "Sand and washing",
+  "definition": "A sand grading zone in IS 383, the standard for aggregate for concrete. M-Sand plants are often asked to deliver Zone II grading for concrete, and the standard limits the share finer than 75 microns for crushed stone sand.",
+  "links": [
+   {
+    "label": "IS 383, Zone II and CE explained",
+    "href": "/blogs/is-383-is-4926-m-sand-zone-ii-ce-compliance"
+   }
+  ],
+  "related": [
+   "m-sand",
+   "is-383",
+   "gradation"
+  ]
+ }
+]

@@ -5,7 +5,7 @@ import { priceOf, capacityOf } from '../lib/graph';
 export const GET: APIRoute = async () => {
   const products = await getCollection('products');
   const projects = await getCollection('projects');
-  const blogs = await getCollection('blogs');
+  const blogs = await getCollection('blogs', (b) => !b.data.noindex);
   const line = (t: string, u: string, d?: string) => `- [${t}](${SITE.url}${u})${d ? ': ' + d : ''}`;
   const out = [
     `# ${SITE.name} (${SITE.legalName})`,
@@ -36,6 +36,8 @@ export const GET: APIRoute = async () => {
     line('Plant videos', '/videos'),
     line('Contact and quote', '/contact'),
     line('FAQ', '/faq'),
+    line('Glossary of crushing and screening terms', '/glossary'),
+    line('Crusher price calculator (indicative ex-works range from published prices)', '/crusher-price-calculator'),
     line('HTML sitemap', '/sitemap'),
     `- [Google Business Profile](${SITE.gbpUrl})`,
     line('Warranty and returns', '/returns-warranty'),

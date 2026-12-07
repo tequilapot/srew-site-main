@@ -14,7 +14,7 @@ const [products, projects, industries, pages, blogs] = await Promise.all([
 const crumbs = [{ name: 'Sitemap' }];
 const main = [
   ['Home', '/'], ['Products', '/products'], ['Projects', '/projects'], ['Industries', '/industries'], ['Insights', '/blogs'],
-  ['Videos', '/videos'], ['FAQ', '/faq'], ['Contact and quote', '/contact'],
+  ['Videos', '/videos'], ['FAQ', '/faq'], ['Glossary', '/glossary'], ['Crusher price calculator', '/crusher-price-calculator'], ['Contact and quote', '/contact'],
   ...localPages.map((p) => [p.crumb, '/' + p.slug]),
   ...pages.map((p) => [p.data.h1, '/' + p.id]),
 ];

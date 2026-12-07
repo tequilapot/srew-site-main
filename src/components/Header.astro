@@ -67,6 +67,7 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
         <li class="nav__item"><a class={`nav__link ${active('/projects')}`} href="/projects">Projects</a></li>
         <li class="nav__item"><a class={`nav__link nav__link--video ${active('/videos')}`} href="/videos"><Icon name="youtube" size={19} /> Videos</a></li>
         <li class="nav__item"><a class={`nav__link ${active('/blogs')}`} href="/blogs">Insights</a></li>
+        <li class="nav__item"><a class={`nav__link ${active('/crusher-price-calculator')}`} href="/crusher-price-calculator" aria-label="Crusher price calculator">Prices</a></li>
         <li class="nav__item"><a class={`nav__link ${active('/spare-parts')}`} href="/spare-parts">Spare Parts</a></li>
         <li class="nav__item"><a class={`nav__link ${active('/about')}`} href="/about">About</a></li>
       </ul>
@@ -103,6 +104,8 @@ const active = (p: string) => (path === p || path.startsWith(p + '/') ? 'is-acti
     <a class="mnav__link" href="/projects">Projects</a>
     <a class="mnav__link mnav__link--video" href="/videos"><Icon name="youtube" size={20} /> Watch plant videos</a>
     <a class="mnav__link" href="/blogs">Insights & guides</a>
+    <a class="mnav__link" href="/crusher-price-calculator">Crusher price calculator</a>
+    <a class="mnav__link" href="/glossary">Glossary</a>
     <a class="mnav__link" href="/spare-parts">Spare parts</a>
     <a class="mnav__link" href="/faq">FAQ</a>
     <a class="mnav__link" href="/about">About SREW</a>

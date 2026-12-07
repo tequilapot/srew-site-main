@@ -98,6 +98,7 @@ const metaDescription = clamp(description);
   <meta name="twitter:description" content={metaDescription} />
   <meta name="twitter:image" content={og} />
   <link rel="alternate" type="text/plain" title="LLM summary" href="/llms.txt" />
+  <link rel="alternate" type="application/rss+xml" title="SREW Projects Insights (RSS)" href="/rss.xml" />
   <script type="application/ld+json" set:html={JSON.stringify(graph)} />
   <slot name="head" />
 </head>

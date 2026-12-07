@@ -1,0 +1,16 @@
+---
+import { termsFor, type Term } from '../lib/glossary';
+interface Props { product?: string; blog?: string; products?: string[] }
+const terms: Term[] = termsFor(Astro.props);
+---
+{terms.length > 0 && (
+  <div class="relbox">
+    <p>Glossary terms</p>
+    <ul>{terms.map((t) => <li><a href={`/glossary#${t.id}`}>{t.term}</a></li>)}</ul>
+    <p class="relbox__more"><a href="/glossary">Full glossary</a></p>
+  </div>
+)}
+<style>
+  .relbox__more { margin: .8rem 0 0; font-size: .9rem; text-transform: none; letter-spacing: 0; }
+  .relbox__more a { display: inline; color: var(--blue); text-decoration: underline; font-weight: 600; }
+</style>

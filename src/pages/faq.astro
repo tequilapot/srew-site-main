@@ -11,7 +11,7 @@ const crumbs = [{ name: 'FAQ' }];
 const ld = { '@type': 'FAQPage', mainEntity: company.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
 <Base title="FAQ: Crusher Plants, Prices & Service | SREW Projects" description="Answers about SREW Projects: what we manufacture, turnkey plant scope, industries served, location, warranty and how to get a quote." crumbs={crumbs} jsonld={[ld]} updated={lastmod['page/faq']}>
-  <PageHero title="Frequently asked questions" lead="Company questions below. Every product page also has its own FAQ with capacity, price and material answers." eyebrow="FAQ" crumbs={crumbs} />
+  <PageHero title="Frequently asked questions" lead="Company questions below. Every product page also has its own FAQ with capacity, price and material answers. See also the glossary and the crusher price calculator." eyebrow="FAQ" crumbs={crumbs} />
   <section class="sec sec--tight"><div class="wrap layout">
     <div><Faq faqs={company} heading="About SREW Projects" /></div>
     <aside class="relbox"><p>Product FAQs</p><ul>{products.map((p) => <li><a href={`/${p.id}#faq`}>{p.data.name}</a></li>)}</ul></aside>

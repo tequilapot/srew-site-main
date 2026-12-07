@@ -29,6 +29,8 @@ export async function sitemapSets(): Promise<Record<string, SmUrl[]>> {
     { loc: '/contact', lastmod: lm['page/contact'] },
     { loc: '/videos', lastmod: lm['page/videos'] },
     { loc: '/faq', lastmod: lm['page/faq'] },
+    { loc: '/glossary', lastmod: lm['page/glossary'] },
+    { loc: '/crusher-price-calculator', lastmod: lm['page/crusher-price-calculator'] },
     { loc: '/sitemap', lastmod: lm['page/index'] },
     ...localPages.map((p) => ({ loc: `/${p.slug}`, lastmod: lm['page/local'] })),
     ...coll('industries', industries),

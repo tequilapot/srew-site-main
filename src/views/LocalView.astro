@@ -19,7 +19,7 @@ import lastmod from '../data/lastmod.json';
 
 interface Props { slug: string }
 const pg = pagesData.find((p) => p.slug === Astro.props.slug)!;
-const [products, projects, blogs] = await Promise.all([getCollection('products'), getCollection('projects'), getCollection('blogs')]);
+const [products, projects, blogs] = await Promise.all([getCollection('products'), getCollection('projects'), getCollection('blogs', (b) => !b.data.noindex)]);
 const pick = <T extends { id: string }>(ids: string[], list: T[]) => ids.map((id) => list.find((x) => x.id === id)).filter(Boolean) as T[];
 const prods = pick(pg.products, products);
 const projs = pick(pg.projects, projects);

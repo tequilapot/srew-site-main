@@ -1,0 +1,169 @@
+---
+// Interactive calculator. All amounts come from src/data/price-list.json (published product-page prices only).
+import Icon from './Icon.astro';
+import data from '../data/price-list.json';
+import { SITE } from '../lib/site';
+import { rupees, type PriceItem } from '../lib/pricing';
+const items = data.items as PriceItem[];
+const kinds = [
+  ['plant-stationary', 'Stationary plant', '20 to 250 TPH'],
+  ['plant-mobile', 'Mobile or modular plant', '50 to 250 TPH'],
+  ['plant-mini', 'Mini mobile plant', '2 to 10 TPH'],
+  ['none', 'No complete plant', 'Machines only'],
+];
+const groups = [...new Set(items.filter((i) => !i.group.startsWith('plant')).map((i) => i.group))];
+const uid = 'pc';
+---
+<div class="pc layout">
+  <form class="pc__form" id="pc-form" data-wa={SITE.whatsapp} autocomplete="off" novalidate>
+    <script type="application/json" id="pc-data" set:html={JSON.stringify({ items, gst: data.gstRate })} />
+    <a class="pc__jump btn btn--ghost btn--sm" href="#pc-out">Jump to indicative price</a>
+    <fieldset class="pc__set">
+      <legend>1. Complete crusher plant</legend>
+      <div class="pc__kinds" role="radiogroup">
+        {kinds.map(([v, label, sub], i) => (
+          <label class="pc__kind"><input type="radio" name="plant" value={v} checked={i === 0} /><span><strong>{label}</strong><small>{sub}</small></span></label>
+        ))}
+      </div>
+      <label class="pc__tph" for={uid + '-tph'}><span>Target capacity (TPH)</span>
+        <input id={uid + '-tph'} name="tph" type="number" inputmode="numeric" min="1" max="1000" step="1" value="100" aria-describedby="pc-tph-help" />
+      </label>
+      <p class="pc__help" id="pc-tph-help">Plants are priced per published size. Between two published sizes the range spans both prices.</p>
+    </fieldset>
+    <fieldset class="pc__set">
+      <legend>2. Individual machines and extras (priced separately)</legend>
+      <p class="pc__help">Tick what you want to add or buy on its own. Check the plant configuration in step 1 so you do not count a machine twice.</p>
+      {groups.map((g) => (
+        <details class="pc__grp" open={g === groups[0]}>
+          <summary>{g}</summary>
+          <ul>
+            {items.filter((i) => i.group === g).map((i) => (
+              <li class="pc__row">
+                <label><input type="checkbox" data-id={i.id} /><span class="pc__nm">{i.name}<small>{i.capacity}</small></span></label>
+                <span class="pc__pr">{i.from ? 'From ' : ''}{rupees(i.price)}{i.unit === 'per metre' ? ' / m' : ''}</span>
+                <label class="pc__qty"><span class="sr-only">{i.unit === 'per metre' ? 'Metres' : 'Quantity'} for {i.name}</span><input type="number" min="1" max="999" value="1" data-qty={i.id} disabled inputmode="numeric" /><small>{i.unit === 'per metre' ? 'm' : 'qty'}</small></label>
+              </li>
+            ))}
+          </ul>
+        </details>
+      ))}
+    </fieldset>
+    <fieldset class="pc__set">
+      <legend>3. Quote on request (no published price)</legend>
+      <p class="pc__help">SREW does not publish prices for these, so none are shown. Tick them to include them in your quote request.</p>
+      <ul class="pc__q">
+        {data.quoteOnly.map((q) => <li><label><input type="checkbox" name="q" value={q.name} /><span>{q.name}</span></label> <a href={'/' + q.source}>Details</a></li>)}
+      </ul>
+    </fieldset>
+    <label class="pc__gst"><input type="checkbox" id="pc-gst" /><span>Also show amounts including 18% GST</span></label>
+    <button type="reset" class="btn btn--ghost btn--sm" id="pc-reset">Reset</button>
+  </form>
+  <aside class="pc__out aside-sticky" id="pc-out" aria-live="polite" aria-label="Indicative price">
+    <p class="pc__k">Indicative ex-works price</p>
+    <p class="pc__big" id="pc-big">Choose a plant size or a machine</p>
+    <p class="pc__gstline" id="pc-gstline" hidden></p>
+    <p class="pc__note" id="pc-note"></p>
+    <ul class="pc__lines" id="pc-lines"></ul>
+    <p class="pc__quote" id="pc-quote" hidden></p>
+    <p class="pc__disc"><strong>Indicative, ex-works Hyderabad, GST extra.</strong> Built only from prices published on SREW product pages. Final price depends on rock type, feed size, product sizes and scope, and is confirmed in a written quotation.</p>
+    <div class="pc__cta">
+      <a class="btn btn--accent btn--block" id="pc-wa" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> Send this on WhatsApp</a>
+      <a class="btn btn--ink btn--block" href="/contact">Request a quote</a>
+      <a class="btn btn--ghost btn--block" href={SITE.phoneHref}><Icon name="phone" size={18} /> Call {SITE.phoneDisplay}</a>
+    </div>
+  </aside>
+</div>
+<script>
+  import { plantRange, rupees, words, type PriceItem, type PlantKind } from '../lib/pricing';
+  const $ = <T extends HTMLElement>(s: string) => document.querySelector(s) as T;
+  const form = $<HTMLFormElement>('#pc-form');
+  if (form) {
+    const { items, gst } = JSON.parse($('#pc-data').textContent || '{}') as { items: PriceItem[]; gst: number };
+    const byId = new Map(items.map((i) => [i.id, i]));
+    const el = (id: string) => document.getElementById(id) as HTMLElement;
+    const money = (n: number) => rupees(n) + (words(n) ? ' (' + words(n) + ')' : '');
+    const range = (lo: number, hi: number, f = money) => (lo === hi ? f(lo) : f(lo) + ' to ' + f(hi));
+    const render = () => {
+      const fd = new FormData(form);
+      const kind = String(fd.get('plant'));
+      const tph = Math.floor(Number(fd.get('tph')));
+      let lo = 0, hi = 0;
+      const lines: string[] = [], wa: string[] = [];
+      let note = '', hasPrice = false, planQuote = false;
+      if (kind !== 'none') {
+        if (!(tph >= 1)) note = 'Enter a target capacity in TPH.';
+        else {
+          const r = plantRange(items, kind as PlantKind, tph);
+          note = r.note;
+          if (r.status !== 'quote') { lo += r.low; hi += r.high; hasPrice = true; }
+          planQuote = r.status === 'quote';
+          lines.push(...r.items.map((i) => '<li' + (planQuote ? ' class="pc__ref"' : '') + '><span>' + i.name + '<small>' + (planQuote ? 'Nearest published size, not included in the total' : i.config || '') + '</small></span><b>' + rupees(i.price) + '</b></li>'));
+          wa.push(tph + ' TPH plant' + (r.status === 'quote' ? ' (quote requested)' : ''));
+        }
+      }
+      form.querySelectorAll<HTMLInputElement>('input[data-id]').forEach((c) => {
+        const q = form.querySelector<HTMLInputElement>('input[data-qty="' + c.dataset.id + '"]')!;
+        q.disabled = !c.checked;
+        if (!c.checked) return;
+        const i = byId.get(c.dataset.id!)!, n = Math.max(1, Math.min(999, Math.floor(Number(q.value)) || 1));
+        lo += i.price * n; hi += i.price * n; hasPrice = true;
+        lines.push('<li><span>' + i.name + (n > 1 || i.unit ? '<small>' + n + (i.unit ? ' m' : ' nos') + ' x ' + rupees(i.price) + '</small>' : '') + '</span><b>' + rupees(i.price * n) + '</b></li>');
+        wa.push(n + (i.unit ? ' m ' : ' x ') + i.name);
+      });
+      const qs = [...form.querySelectorAll<HTMLInputElement>('input[name="q"]:checked')].map((c) => c.value);
+      qs.forEach((n) => wa.push(n + ' (quote)'));
+      el('pc-big').textContent = hasPrice ? range(lo, hi) + ' + GST' + (planQuote ? ' (plant excluded)' : '') : planQuote || qs.length ? 'Quote on request' : 'Choose a plant size or a machine';
+      const g = el('pc-gstline'); g.hidden = !(hasPrice && (el('pc-gst') as HTMLInputElement).checked);
+      g.textContent = hasPrice ? 'Including 18% GST: ' + range(Math.round(lo * (1 + gst)), Math.round(hi * (1 + gst)), rupees) : '';
+      el('pc-note').textContent = note;
+      el('pc-lines').innerHTML = lines.join('');
+      const qe = el('pc-quote'); qe.hidden = qs.length === 0; qe.textContent = qs.length ? 'Quote on request: ' + qs.join(', ') + '.' : '';
+      const text = 'Hello SREW Projects, I used the crusher price calculator on your website.\n' + (wa.length ? wa.join('\n') + '\n' : '') + (hasPrice ? 'Indicative ex-works range shown: ' + range(lo, hi, rupees) + ' + GST.\n' : '') + 'Please send me a quotation.';
+      (el('pc-wa') as HTMLAnchorElement).href = form.dataset.wa + '?text=' + encodeURIComponent(text);
+    };
+    form.addEventListener('input', render);
+    form.addEventListener('change', render);
+    form.addEventListener('reset', () => setTimeout(render));
+    form.addEventListener('submit', (e) => e.preventDefault());
+    render();
+  }
+</script>
+<style>
+  .pc { align-items: start; }
+  .pc__jump { display: none; margin-bottom: 1rem; }
+  .pc__set { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 1.25rem; margin: 0 0 1.25rem; min-width: 0; }
+  .pc__set legend { font-weight: 750; color: var(--ink); padding: 0 .5rem; font-size: 1.05rem; }
+  .pc__help { color: var(--muted); font-size: .9rem; margin: .5rem 0 .75rem; }
+  .pc__kinds { display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: .6rem; }
+  .pc__kind { display: flex; gap: .6rem; align-items: flex-start; border: 1px solid #c8d1dc; border-radius: var(--r); padding: .75rem .85rem; cursor: pointer; min-height: 56px; }
+  .pc__kind:has(input:checked) { border-color: var(--ink); background: var(--mist); box-shadow: inset 3px 0 0 var(--accent); }
+  .pc__kind input, .pc__row input[type='checkbox'], .pc__q input, .pc__gst input { width: 20px; height: 20px; margin: .15rem 0 0; accent-color: var(--ink); flex: none; }
+  .pc__kind span, .pc__nm { display: grid; gap: .1rem; }
+  .pc__kind small, .pc__nm small { color: var(--muted); font-size: .82rem; }
+  .pc__tph { display: grid; gap: .3rem; margin-top: 1rem; max-width: 260px; font-weight: 650; color: var(--ink); font-size: .9rem; }
+  .pc input[type='number'] { min-height: 46px; border: 1px solid #c8d1dc; border-radius: var(--r); padding: .5rem .7rem; font: inherit; font-size: 16px; width: 100%; background: #fff; }
+  .pc__grp { border-top: 1px solid var(--line); }
+  .pc__grp summary { cursor: pointer; font-weight: 700; color: var(--ink); padding: .85rem 0; min-height: 44px; }
+  .pc__grp ul, .pc__q { list-style: none; margin: 0 0 .5rem; padding: 0; }
+  .pc__row { display: grid; grid-template-columns: minmax(0, 1fr) auto 84px; gap: .6rem 1rem; align-items: center; padding: .55rem 0; border-top: 1px dashed var(--line); }
+  .pc__row > label:first-child, .pc__q label { display: flex; gap: .65rem; align-items: flex-start; cursor: pointer; min-height: 44px; }
+  .pc__pr { font-weight: 700; color: var(--ink); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .pc__qty { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: .3rem; }
+  .pc__qty small { color: var(--muted); }
+  .pc__q li { display: flex; justify-content: space-between; gap: 1rem; align-items: center; border-top: 1px dashed var(--line); padding: .4rem 0; }
+  .pc__gst { display: flex; gap: .65rem; align-items: center; margin: 0 0 1rem; cursor: pointer; min-height: 44px; }
+  .pc__out { border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: var(--r-lg); background: #fff; padding: 1.25rem; box-shadow: var(--shadow); }
+  .pc__k { text-transform: uppercase; letter-spacing: .1em; font-size: .75rem; font-weight: 750; color: var(--blue); margin: 0 0 .4rem; }
+  .pc__big { font-size: clamp(1.3rem, 2.2vw, 1.7rem); font-weight: 780; color: var(--ink); line-height: 1.2; margin: 0 0 .5rem; overflow-wrap: anywhere; letter-spacing: -.02em; }
+  .pc__gstline, .pc__note, .pc__quote { font-size: .92rem; color: var(--text); margin: 0 0 .6rem; }
+  .pc__lines { list-style: none; padding: 0; margin: 0 0 .9rem; display: grid; gap: .1rem; }
+  .pc__lines li { display: flex; justify-content: space-between; gap: .8rem; border-top: 1px solid var(--line); padding: .5rem 0; font-size: .9rem; }
+  .pc__lines small { display: block; color: var(--muted); }
+  .pc__ref { opacity: .65; font-style: italic; }
+  .pc__lines b { white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .pc__disc { background: #fff8e1; border: 1px solid #f5d77a; border-radius: var(--r); padding: .75rem .9rem; font-size: .88rem; margin: 0 0 1rem; }
+  .pc__cta { display: grid; gap: .6rem; }
+  .sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  @media (max-width: 900px) { .pc__out { position: static; } .pc__jump { display: inline-flex; } }
+  @media (max-width: 520px) { .pc__row { grid-template-columns: 1fr 84px; } .pc__pr { grid-column: 1; padding-left: 2rem; } .pc__qty { grid-column: 2; grid-row: 1 / span 2; } }
+</style>
