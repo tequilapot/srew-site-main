@@ -20,7 +20,7 @@
  ],
  "category": "Commercial Guides",
  "published": "2026-03-29",
- "updated": "2026-05-24",
+ "updated": "2026-12-08",
  "tags": [
   "cost",
   "plant",
@@ -40,13 +40,13 @@
 <li><strong>Screening Section:</strong> SREW Projects 4-Deck High Amplitude Vibrating Screen (VS-1548) separating 4 distinct commercial sizing output streams.</li>
 <li><strong>Conveyor Logistics:</strong> Heavy channel belt conveyor grid with a standard width of 800mm for high volume transport.</li></ul>
 <h3>2. 100 TPH Project CAPEX Breakdown Table</h3>
-<p>This table details typical machinery and setup costs for an SREW Projects 100 TPH crushing setup. Civil construction costs (concrete columns, control room building) and electrical power lines are estimated separately.</p>
+<p>SREW Projects publishes one price for the complete 100 TPH plant rather than a price for each machine in the line. The published price is <strong>₹1,15,00,000 + GST</strong> (₹1,35,70,000 including 18% GST), ex-works Hyderabad, for a plant with a jaw crusher 36x24, a cone crusher and a screen. The neighbouring published sizes are shown for comparison. These are indicative prices for budgeting; civil construction, electrical power lines, transport and erection are quoted separately.</p>
 <table><thead>
-<tr><th>Machinery Component</th> <th>Technical Specifications</th> <th>Estimated Cost (INR Lakhs)</th></tr></thead><tbody>
-<tr><td> <strong>Primary Hopper &amp; Feeder</strong> </td> <td> 6m³ reinforced hopper + GF-1000 x 3800 Grizzly </td> <td>₹8.80 L</td></tr>
-<tr><td><strong>SREW Projects Primary Jaw Crusher</strong></td> <td>Model JS-3015 (Feed opening 750x375mm)</td> <td>₹22.50 L</td></tr>
-<tr><td><strong>Secondary Cone Crusher</strong></td> <td>Model S-1200 (Hydraulic automation, 110 kW)</td> <td>₹38.00 L</td></tr>
-<tr><td><strong>SREW Projects Vibrating Screen</strong></td> <td>Model VS-1548 (4-Deck, 1.5m x 4.8m)</td> <td>₹12.20 L</td></tr>
-<tr><td> <strong>Conveyor Belt Grid (6 Lines)</strong> </td> <td>Width 800mm, heavy-duty channel frame</td> <td>₹8.40 L</td></tr>
-<tr><td> <strong>PLC Automation &amp; Cabling</strong> </td> <td> Intelligent PLC control center + copper cabling </td> <td>₹6.50 L</td></tr>
-<tr><td>Turnkey SREW Projects Machinery Cost</td> <td>EPC OEM Sizing</td> <td>₹96.40 Lakhs</td></tr></tbody></table>
+<tr><th>Plant</th> <th>Configuration</th> <th>Published price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
+<tr><td><a href="/crusher-plant-capacity">75 TPH stone crusher plant</a></td> <td>Jaw 30x20 + HSI or cone + screen</td> <td>₹85,00,000 + GST (₹1,00,30,000 incl. 18% GST)</td></tr>
+<tr><td><a href="/stone-crusher-plant"><strong>100 TPH stone crusher plant</strong></a></td> <td>Jaw 36x24 + cone + screen</td> <td><strong>₹1,15,00,000 + GST</strong> (₹1,35,70,000 incl. 18% GST)</td></tr>
+<tr><td><a href="/stone-crusher-plant">150 TPH stone crusher plant</a></td> <td>Jaw + HSI or cone + VSI + screens</td> <td>₹2,00,00,000 + GST (₹2,36,00,000 incl. 18% GST)</td></tr>
+</tbody></table>
+<p>To try other capacities or add machines, use the <a href="/crusher-price-calculator">crusher price calculator</a>. It uses only published prices: a capacity between two published sizes shows the range of the published plants either side, and anything outside the published sizes is offered as a quote request.</p>
+
+<p><strong>See also:</strong> <a href="/crusher-price-calculator">crusher price calculator</a> · <a href="/stone-crusher-plant">Stone crusher plant</a></p>

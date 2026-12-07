@@ -20,7 +20,7 @@
  ],
  "category": "Commercial Guides",
  "published": "2026-03-29",
- "updated": "2026-05-24",
+ "updated": "2026-12-08",
  "tags": [
   "plant",
   "cost"
@@ -40,10 +40,11 @@
 <p>This table outlines the standard financial investment model for a high-performing 100 TPH SREW Projects aggregate plant operating 10 hours daily over a 300-day working year.</p>
 <table><thead>
 <tr><th>Financial Factor</th> <th>Estimated Capex / Opex Details</th> <th>Value (INR Lakhs)</th></tr></thead><tbody>
-<tr><td> <strong>Plant &amp; Machinery CAPEX</strong> </td> <td> SREW Projects 100 TPH Turnkey Crushing &amp; Screening Suite </td> <td>₹96.40 L</td></tr>
+<tr><td> <strong>Plant &amp; Machinery CAPEX</strong> </td> <td> SREW Projects 100 TPH Turnkey Crushing &amp; Screening Suite </td> <td><a href="/stone-crusher-plant">₹1,15,00,000 + GST</a> (₹1,35,70,000 incl. 18% GST)</td></tr>
 <tr><td> <strong>Civil Foundation &amp; Structural CAPEX</strong> </td> <td> Concrete footings, conveyor trusses, steel frames </td> <td>₹15.00 L</td></tr>
 <tr><td> <strong>Electrical Transformer &amp; Cabling</strong> </td> <td>Connected power infrastructure (315 kVA)</td> <td>₹8.50 L</td></tr>
 <tr><td><strong>Quarry Raw Material OPEX</strong></td> <td> Royalty to government or local quarry feed cost </td> <td>₹140.00 / Ton</td></tr>
 <tr><td> <strong>Power &amp; Wear Parts OPEX</strong> </td> <td>Manganese jaws, mantles, electricity bills</td> <td>₹45.00 / Ton</td></tr>
 <tr><td><strong>Aggregate Selling Price</strong></td> <td> NHAI concrete aggregate average market price </td> <td>₹380.00 / Ton</td></tr>
 <tr><td>Projected Net Margin</td> <td> Daily Output Profit (1000 Tons Shift) </td> <td> ₹1.95 Lakhs / Day </td></tr></tbody></table>
+<p class="note">The plant and machinery figure is the price SREW Projects publishes for its 100 TPH stone crusher plant (jaw 36x24, cone crusher and screen), plus GST, ex-works Hyderabad. The civil and electrical figures are illustrative site costs and are not SREW published prices. The running-cost, selling-price and margin rows are an illustrative worked example. Try other capacities in the <a href="/crusher-price-calculator">crusher price calculator</a>.</p>

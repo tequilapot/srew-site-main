@@ -22,7 +22,7 @@
  ],
  "category": "Commercial Guides",
  "published": "2026-03-29",
- "updated": "2026-05-24",
+ "updated": "2026-12-08",
  "tags": [
   "msand",
   "vsi",
@@ -41,15 +41,16 @@
 <li><strong>Vibrating Screen:</strong> Separates concrete sand, plaster sand, and oversize recycle lines.</li>
 <li><strong>Wet Washing (Optional):</strong> SREW Projects Sand Washing Plant or Hydrocyclone Classifier (for removing excess micro-fines under 75 microns).</li></ul>
 <h2>2. Turnkey M-Sand Plant Setup Costs (50 TPH Sand Line)</h2>
-<p>This table outlines the machinery and configuration costs for a 50 TPH Manufactured Sand plant setup using SREW Projects dry/wet processing technology.</p>
+<p>SREW Projects does not publish a single price for a complete M-Sand line, so there is no total here. The table lists the published prices of the main M-Sand machines, each with its published capacity. A complete 50 TPH sand line, including the feed hopper, conveyors, screens, washing and control panel, is quoted to your feed and target sand grade. All prices are plus GST, ex-works Hyderabad.</p>
 <table><thead>
-<tr><th>Equipment Component</th> <th>Specifications / Sizing</th> <th>Estimated Cost (INR Lakhs)</th></tr></thead><tbody>
-<tr><td> <strong>Feed Hopper &amp; Conveyors</strong> </td> <td>5m³ Hopper + 650mm Feed Conveyors</td> <td>₹4.80 L</td></tr>
-<tr><td><strong>SREW Projects VSI Crusher</strong></td> <td>VSI-8000 (Rock-on-rock cavity, 75 kW)</td> <td>₹18.50 L</td></tr>
-<tr><td><strong>SREW Projects Gradation Screen</strong></td> <td> Model VS-1236 (3-Deck, high speed sand mesh) </td> <td>₹6.80 L</td></tr>
-<tr><td><strong>Hydrocyclone Sand Washer</strong></td> <td> SREW Projects Series Sand Washer (Micro-fine recovery) </td> <td>₹11.00 L</td></tr>
-<tr><td> <strong>PLC automated electrical panel</strong> </td> <td>Fully integrated motor control center (MCC)</td> <td>₹3.80 L</td></tr>
-<tr><td>Total Machinery Cost</td> <td>Turnkey 50 TPH Sand Line</td> <td>₹44.90 Lakhs</td></tr></tbody></table>
+<tr><th>Equipment</th> <th>Published capacity</th> <th>Published price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
+<tr><td><a href="/vsi-crusher-m-sand">VSI crusher / sand making machine</a></td> <td>30 to 90 TPH</td> <td>₹12,00,000 + GST (₹14,16,000 incl. 18% GST)</td></tr>
+<tr><td><a href="/vibrating-screen-3-deck">High frequency vibrating screen, 3 deck</a></td> <td>100 to 200 TPH</td> <td>₹7,00,000 + GST (₹8,26,000 incl. 18% GST)</td></tr>
+<tr><td><a href="/series-sand-washer">Bucket wheel sand washer</a></td> <td>100 TPH</td> <td>₹17,00,000 + GST (₹20,06,000 incl. 18% GST)</td></tr>
+<tr><td><a href="/sand-washing-machine">Sand washing plant with dewatering screen</a></td> <td>100 to 250 TPH</td> <td>₹35,00,000 + GST (₹41,30,000 incl. 18% GST)</td></tr>
+<tr><td><a href="/dewatering-screen">Dewatering screen DWS-1230</a></td> <td>30 to 50 TPH</td> <td>₹3,75,000 + GST (₹4,42,500 incl. 18% GST)</td></tr>
+</tbody></table>
+<p>You can add these machines in the <a href="/crusher-price-calculator">crusher price calculator</a> to see an indicative total. Anything without a published price is shown there as a quote request.</p>
 
 
-<p><strong>See also:</strong> <a href="/project-150-tph-crushing-plant">150 TPH washing plant</a> · <a href="/project-singareni">250 TPH Singareni plant</a></p>
+<p><strong>See also:</strong> <a href="/project-150-tph-crushing-plant">150 TPH washing plant</a> · <a href="/project-singareni">250 TPH Singareni plant</a> · <a href="/crusher-price-calculator">crusher price calculator</a> · <a href="/vsi-crusher-m-sand">VSI crusher for M-Sand</a></p>
