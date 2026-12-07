@@ -1,0 +1,11 @@
+---
+// Visible "last updated" line from the recorded content date (src/data/lastmod.json or frontmatter).
+interface Props { date?: string }
+const { date } = Astro.props;
+const fmt = (s: string) => new Date(s).toLocaleDateString('en-IN', { day: 'numeric', month: 'long', year: 'numeric' });
+---
+{date && <div class="wrap page-updated"><p>Last updated <time datetime={date.slice(0, 10)}>{fmt(date)}</time></p></div>}
+<style>
+  .page-updated { padding-block: 0 1.5rem; }
+  .page-updated p { margin: 0; font-size: .85rem; color: var(--muted); }
+</style>

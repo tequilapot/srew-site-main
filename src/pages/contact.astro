@@ -1,4 +1,6 @@
 ---
+import { localBusinessLd } from '../lib/localbiz';
+import lastmod from '../data/lastmod.json';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import QuoteForm from '../components/QuoteForm.astro';
@@ -8,7 +10,7 @@ import { SITE } from '../lib/site';
 const crumbs = [{ name: 'Contact' }];
 const ld = { '@type': 'ContactPage', name: 'Contact SREW Projects', about: { '@id': SITE.url + '/#organization' } };
 ---
-<Base title="Contact SREW Projects | Crusher Plant Quote, Hyderabad" description={`Call ${SITE.phoneDisplay} or send your material, capacity and site details for a crushing, screening or sand plant quote from SREW Projects, Dullapally, Hyderabad.`} crumbs={crumbs} jsonld={[ld]}>
+<Base title="Contact SREW Projects | Crusher Plant Quote, Hyderabad" description={`Call ${SITE.phoneDisplay} or send your material, capacity and site details for a crushing, screening or sand plant quote from SREW Projects, Dullapally, Hyderabad.`} crumbs={crumbs} jsonld={[ld, localBusinessLd()]} updated={lastmod['page/contact']}>
   <PageHero title="Get a quote or talk to an engineer" lead="Share your material, target output and site location. Our team replies with a recommended configuration and price." eyebrow="Contact" crumbs={crumbs} />
   <section class="sec sec--tight">
     <div class="wrap layout">

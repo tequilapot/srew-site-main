@@ -1,4 +1,6 @@
 ---
+import lastmod from '../data/lastmod.json';
+import { SITE } from '../lib/site';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Faq from '../components/Faq.astro';
@@ -11,8 +13,10 @@ const d = entry.data;
 const { Content } = await render(entry);
 const legal = ['cookies', 'privacy-policy', 'returns-warranty', 'shipping-policy', 'terms-and-conditions'].includes(entry.id);
 const crumbs = [{ name: d.h1 }];
+const ld: any[] = d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [];
+if (entry.id === 'about') ld.unshift({ '@type': 'AboutPage', '@id': SITE.url + '/about#webpage', url: SITE.url + '/about', name: d.title, about: { '@id': SITE.url + '/#organization' }, mainEntity: { '@id': SITE.url + '/#localbusiness' } });
 ---
-<Base title={d.title} description={d.description} ogImage={d.ogImage || d.hero?.src} crumbs={crumbs}>
+<Base title={d.title} description={d.description} ogImage={d.ogImage || d.hero?.src} crumbs={crumbs} jsonld={ld} updated={(lastmod as any)[`pages/${entry.id}`]}>
   <PageHero title={d.h1} lead={d.lead} crumbs={crumbs} image={legal ? undefined : d.hero} />
   <div class="wrap sec sec--tight">
     <div class={legal ? '' : 'layout'}>

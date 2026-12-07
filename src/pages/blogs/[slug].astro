@@ -27,6 +27,32 @@ const readMins = Math.max(3, Math.round(wordCount / 220));
 const { relProducts, relProjects, relBlogs } = await relatedForBlog(entry);
 const hero = blogHero(entry);
 const toc = headings.filter((h) => h.depth === 2);
+// Search title: keep the authored title when it fits about 60 characters, else the shorter of title/H1 cut at a natural separator.
+const seoTitle = (() => {
+  const fits = (s: string) => s.length <= 60;
+  if (fits(d.title)) return d.title;
+  if (fits(d.h1)) return d.h1;
+  for (const src of [d.title, d.h1]) {
+    for (const sep of [' | ', ' – ', ' — ', ': ', ' (', ', ']) {
+      const i = src.indexOf(sep);
+      if (i >= 28 && i <= 60) return src.slice(0, i).trim();
+    }
+  }
+  // Last resort: cut the shorter text at a word boundary, never ending on a connector word.
+  const base = d.h1.length < d.title.length ? d.h1 : d.title;
+  if (base.length <= 66) return base;
+  const words = base.split(/\s+/);
+  let out = '';
+  for (const w of words) { if ((out + ' ' + w).trim().length > 60) break; out = (out + ' ' + w).trim(); }
+  out = out.replace(/[\s,:;&|–—-]+$/, '');
+  while (/\s(and|or|for|to|the|of|in|on|with|a|an|vs\.?|&|at|by|from)$/i.test(out)) out = out.replace(/\s\S+$/, '');
+  return out.length >= 30 ? out : d.title;
+})();
+// HowTo markup only for how-to guides whose H2s are written as numbered steps.
+const stepHeads = toc.filter((h) => /^(step\s*\d+|\d+[.)])\s*/i.test(h.text));
+const howToLd = /^how to\b/i.test(d.h1) && stepHeads.length >= 3
+  ? [{ '@type': 'HowTo', '@id': abs(`/blogs/${entry.id}`) + '#howto', name: d.h1, description: d.description, image: abs(hero.src), step: stepHeads.map((h, i) => ({ '@type': 'HowToStep', position: i + 1, name: h.text.replace(/^(step\s*\d+\s*[:.)-]?|\d+[.)])\s*/i, ''), url: abs(`/blogs/${entry.id}`) + '#' + h.slug })) }]
+  : [];
 const crumbs = [{ name: 'Insights', href: '/blogs' }, { name: d.category, href: `/blogs/category/${catSlug(d.category)}` }, { name: d.h1 }];
 const date = d.published;
 const fmt = (s?: string) => (s ? new Date(s).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
@@ -38,7 +64,7 @@ const articleLd = {
   image: abs(hero.src),
   datePublished: d.published,
   dateModified: d.updated || d.published,
-  author: { '@type': 'Organization', name: d.author, url: SITE.url + '/about' },
+  author: { '@type': 'Organization', name: d.author, url: SITE.url + '/about', parentOrganization: { '@id': SITE.url + '/#organization' } },
   publisher: { '@id': SITE.url + '/#organization' },
   mainEntityOfPage: abs(`/blogs/${entry.id}`),
   about: relProducts.map((p) => ({ '@id': abs(`/${p.id}`) + '#product', name: p.data.name, url: abs(`/${p.id}`) })),
@@ -50,7 +76,7 @@ const articleLd = {
 };
 const faqLd = d.faqs.length ? [{ '@type': 'FAQPage', mainEntity: d.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) }] : [];
 ---
-<Base title={d.title} description={d.description} ogImage={hero.src} ogType="article" crumbs={crumbs} jsonld={[articleLd, ...faqLd]}>
+<Base title={seoTitle} description={d.description} ogImage={hero.src} ogType="article" crumbs={crumbs} jsonld={[articleLd, ...faqLd, ...howToLd]}>
   <section class="art-hero">
     <div class="wrap art-hero__in">
       <Breadcrumbs items={crumbs} light />

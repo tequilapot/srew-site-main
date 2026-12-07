@@ -21,7 +21,7 @@ export const GET: APIRoute = async () => {
     }),
     '## Projects',
     '',
-    ...projects.map((p) => line(p.data.name, `/${p.id}`, p.data.description)),
+    ...projects.filter((p) => !p.data.placeholder).map((p) => line(p.data.name, `/${p.id}`, p.data.description)),
     '',
     '## Guides',
     '',
@@ -36,6 +36,8 @@ export const GET: APIRoute = async () => {
     line('Plant videos', '/videos'),
     line('Contact and quote', '/contact'),
     line('FAQ', '/faq'),
+    line('HTML sitemap', '/sitemap'),
+    `- [Google Business Profile](${SITE.gbpUrl})`,
     line('Warranty and returns', '/returns-warranty'),
     '',
   ];
