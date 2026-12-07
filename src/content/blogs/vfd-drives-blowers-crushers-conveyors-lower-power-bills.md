@@ -5,7 +5,7 @@
  "h1": "How VFD drives on blowers, crushers and conveyors lower monthly power bills",
  "lead": "Electricity is one of the largest running costs in a plant. A variable frequency drive can lower it, but only on the right motors. This guide shows which ones.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Costs & ROI",
@@ -87,7 +87,7 @@ These figures hold for centrifugal loads. Positive displacement machines such as
 4. **[Belt conveyors](/belt-conveyor-manufacturer).** Variable speed saves little energy by itself, but soft starting under load protects gearboxes and belts.
 5. **Slurry and water pumps.** In a washing plant, pump speed can follow sump level, which also stops dry running.
 
-<figure><img src="/images/blog/panel2-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A control panel in a processing plant, where VFDs and starters are housed.</figcaption></figure>
+<figure><img src="/images/blog/electrical-control-panel-front-view-800.webp" alt="Electrical control panel for a processing plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>A control panel in a processing plant, where VFDs and starters are housed.</figcaption></figure>
 
 ## Where it does not pay
 

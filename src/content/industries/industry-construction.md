@@ -5,11 +5,11 @@
  "h1": "Construction & Infrastructure",
  "lead": "Precision-Graded Aggregate Production & Mobile Crushing Plants",
  "hero": {
-  "src": "/images/Industries/construction.webp",
-  "alt": "Construction &amp; Infrastructure",
+  "src": "/images/Industries/construction-aggregate-crushing-plant.webp",
+  "alt": "Construction & Infrastructure",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "industries",
   "mobile-stone-crusher-plant",

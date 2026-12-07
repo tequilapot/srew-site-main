@@ -5,7 +5,7 @@
  "h1": "V-belt drive vs direct-coupled gearmotor for screw conveyors and sand washers",
  "lead": "The drive is the part of a screw conveyor or spiral washer that most often stops the plant. Here is how the two common drive layouts compare in daily use.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects"
  },
  "category": "Buyer Guides",

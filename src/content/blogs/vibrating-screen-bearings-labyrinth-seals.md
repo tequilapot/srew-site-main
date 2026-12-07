@@ -5,8 +5,8 @@
  "h1": "Spherical roller bearings and labyrinth seals in vibrating screens: what they do and what to check",
  "lead": "A vibrating screen is only as reliable as the bearings in its exciter. Most screen downtime traces back to one small component: the bearing and its seal.",
  "hero": {
-  "src": "/images/blog/scr5-800.webp",
-  "alt": "Triple shaft vibrating screen by SREW Projects"
+  "src": "/images/blog/srew-triple-shaft-vibrating-screen-render-800.webp",
+  "alt": "Render of an SREW triple shaft vibrating screen"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "vibrating screen",

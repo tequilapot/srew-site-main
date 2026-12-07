@@ -5,7 +5,7 @@
  "h1": "Using dewatering screens and filter presses in zero-discharge stone quarry operations",
  "lead": "Open settling ponds eat up quarry land, lose water to evaporation and draw pollution board notices during monsoon overflow. Pairing hydrocyclones and dewatering screens with a filter press turns wash water into a closed loop.",
  "hero": {
-  "src": "/images/blog/dws2-800.webp",
+  "src": "/images/blog/dewatering-screen-m-sand-conveyors-800.webp",
   "alt": "Dewatering screen for M-Sand made by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",
@@ -88,7 +88,7 @@ Before any slurry reaches a thickener or filter press, the valuable fine sand mu
 | Silt thickening | Vertical thickener with flocculant | Below 0.075 mm | Thickened sludge + clear overflow |
 | Cake filtration | Recessed-plate filter press | Ultrafine clay and silt | Dry filter cake + recycled clear water |
 
-<figure><img src="/images/blog/pump1-800.webp" alt="Slurry pump used in an SREW Projects sand washing plant" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Slurry pump used in an SREW Projects sand washing plant to feed the hydrocyclone.</figcaption></figure>
+<figure><img src="/images/blog/slurry-pump-sand-washing-plant-800.webp" alt="Slurry pump used in an SREW Projects sand washing plant" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Slurry pump used in an SREW Projects sand washing plant to feed the hydrocyclone.</figcaption></figure>
 
 ## Stage 2: Thickening and filter press dewatering
 

@@ -5,7 +5,7 @@
  "h1": "How remote video commissioning and AR glasses speed up field service support",
  "lead": "Sending an engineer across the country takes days. A good video session can solve many problems in an hour. Here is how remote commissioning works, and where it stops.",
  "hero": {
-  "src": "/images/insights/remote.webp",
+  "src": "/images/insights/motor-inspection-smart-glasses-illustration.webp",
   "alt": "Illustration of a technician inspecting a motor with smart glasses"
  },
  "category": "Future Tech & Sustainability",
@@ -77,7 +77,7 @@ A site technician connects to a remote expert by live video. The technician poin
 6. **Load test.** With material, the expert watches current, vibration and flow, and advises on settings.
 7. **Sign-off.** The session is recorded, the checklist is signed and follow-ups are listed.
 
-<figure><img src="/images/blog/panel1-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW crusher plant control panel, the kind of equipment checked in a remote session.</figcaption></figure>
+<figure><img src="/images/blog/crusher-plant-control-panel-board-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>An SREW crusher plant control panel, the kind of equipment checked in a remote session.</figcaption></figure>
 
 ## Where it saves time
 

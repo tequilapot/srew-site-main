@@ -5,7 +5,7 @@
  "h1": "How to evaluate build quality and liner hardness in heavy-duty jaw and cone crushers",
  "lead": "Two crushers with identical feed openings can differ by tonnes of steel and months of liner life. Here is how to inspect mechanical build quality and liner metallurgy before buying.",
  "hero": {
-  "src": "/images/blog/jawplate-800.webp",
+  "src": "/images/blog/manganese-jaw-crusher-jaw-plate-800.webp",
   "alt": "Manganese steel jaw plates and wear liners for heavy-duty crushers at SREW Projects"
  },
  "category": "Buyer Guides",
@@ -81,7 +81,7 @@ A primary [jaw crusher](/jaw-crusher-manufacturer) takes brutal shock loads from
 
 The rotating heart of any crusher decides unplanned downtime. During a factory inspection, ask to see the disassembled shaft and bearing housings before assembly:
 
-<figure><img src="/images/blog/shaft-800.webp" alt="Crusher eccentric shaft machined for SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Precision-machined crusher eccentric shaft inspected for bearing seat finish and runout.</figcaption></figure>
+<figure><img src="/images/blog/crusher-cast-steel-component-800.webp" alt="Black cast steel crusher component with mounting holes, SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Cast steel crusher component with machined mounting holes.</figcaption></figure>
 
 - **Shaft forging and machining:** An eccentric shaft must be forged alloy steel, ultrasonically tested for internal flaws, with smooth fillet radii where diameters step down. Sharp shoulders initiate fatigue cracks.
 - **Bearing sizing and lubrication:** Heavy-duty jaw crushers rely on spherical roller bearings rated for shock load. Check how grease or circulating oil reaches the inner race and inspect the labyrinth and taconite seals that block fine stone dust.

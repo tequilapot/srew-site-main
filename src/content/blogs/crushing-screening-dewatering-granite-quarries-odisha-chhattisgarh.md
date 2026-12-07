@@ -97,7 +97,7 @@ SREW's SREW-VS164 3-deck screen (16 ft x 4 ft, 60 to 80 TPH) runs on 15 kW. Read
 
 Many quarries wash sand or wet screen through the monsoon. Without dewatering, wet fines either go to the pond or sit dripping in stockpiles. A dewatering screen drains the sand so it can be stacked and sold.
 
-<figure><img src="/images/blog/dws2-800.webp" alt="Dewatering screen for M-Sand made by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Dewatering screen for M-Sand made by SREW Projects, used to drain washed sand for stacking</figcaption></figure>
+<figure><img src="/images/blog/dewatering-screen-m-sand-conveyors-800.webp" alt="Dewatering screen for M-Sand made by SREW Projects in Hyderabad" width="800" height="450" loading="lazy" decoding="async" /><figcaption>Dewatering screen for M-Sand made by SREW Projects, used to drain washed sand for stacking</figcaption></figure>
 
 | SREW dewatering screen | Capacity | Price (+ GST, ex-works Hyderabad) |
 |---|---|---|

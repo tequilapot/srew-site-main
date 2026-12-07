@@ -5,8 +5,8 @@
  "h1": "How first-time quarry owners scale from a single jaw crusher to an integrated M-Sand and RMC hub",
  "lead": "Nobody should start with the whole hub. Start with the part that earns, and let each stage fund and test the next.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large stone crusher plant project by SREW Projects"
+  "src": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+  "alt": "Feed hopper tower and conveyor at a stone crusher plant by SREW Projects"
  },
  "category": "Industry Applications",
  "keyword": "rmc",

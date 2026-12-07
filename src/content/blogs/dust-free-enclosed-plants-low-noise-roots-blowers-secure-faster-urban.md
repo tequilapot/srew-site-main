@@ -5,8 +5,8 @@
  "h1": "How Dust-Free Enclosed Plants and Low-Noise Roots Blowers Secure Faster Urban Approvals",
  "lead": "Urban infrastructure sites need concrete, aggregates and stored binders right next to roads and homes. Designing dust enclosure and blower silencing into the layout from day one cuts inspection objections and speeds up clearances.",
  "hero": {
-  "src": "/images/insights/enclosure.webp",
-  "alt": "Illustration of an enclosed processing plant near housing"
+  "src": "/images/insights/enclosed-urban-plant-illustration.webp",
+  "alt": "Illustration of an enclosed plant building near apartments"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "roots blower",

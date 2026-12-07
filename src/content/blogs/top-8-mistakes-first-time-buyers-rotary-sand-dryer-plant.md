@@ -5,7 +5,7 @@
  "h1": "Top 8 mistakes first-time buyers make when ordering a rotary sand dryer plant",
  "lead": "Most dryer problems are decided before the machine is built. They start with the numbers the buyer gives the maker, or forgets to give.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Buyer Guides",

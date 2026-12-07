@@ -103,7 +103,7 @@ For mid-to-large regional contractors, pairing a 150 TPH three-stage crusher (SR
 
 If the RMC plant pours 350 to 400 cu.m on a strong day, it consumes roughly 600 to 750 tonnes of aggregate and M-Sand. In a single 8-hour shift, the 150 TPH crusher easily meets 100 percent of captive RMC demand while leaving 400+ tonnes for direct commercial aggregate and washed M-Sand sales.
 
-<figure><img src="/images/blog/vsi1-800.webp" alt="VSI crusher tower at an M-Sand plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>VSI crusher tower integrated into an M-Sand and aggregate production line by SREW Projects</figcaption></figure>
+<figure><img src="/images/blog/vsi-crusher-tower-m-sand-plant-800.webp" alt="VSI crusher tower at an M-Sand plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>VSI crusher tower integrated into an M-Sand and aggregate production line by SREW Projects</figcaption></figure>
 
 ## 4. Shared utilities, automation and silo layout
 

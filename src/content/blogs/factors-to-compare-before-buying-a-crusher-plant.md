@@ -4,7 +4,7 @@
  "description": "Essential B2B guide for quarry owners planning a crusher plant purchase. Covers rock abrasiveness, yield distribution, electrical grids, and maintenance.",
  "h1": "Critical Factors to Compare Before Buying a Crusher Plant",
  "lead": "Essential B2B guide for quarry owners planning a crusher plant purchase. Covers rock abrasiveness, yield distribution, electrical grids, and maintenance.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What is the typical lead time for custom plant engineering?",

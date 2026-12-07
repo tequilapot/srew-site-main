@@ -5,7 +5,7 @@
  "h1": "Commissioning Week: What Happens During Cold Trials, Load Cell Calibration, and Hot Concrete Runs?",
  "lead": "Mechanical erection is only half the job. What happens during commissioning week determines whether your plant runs accurately for years or trips every hour under full material load.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel for a processing plant by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

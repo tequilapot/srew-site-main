@@ -5,7 +5,7 @@
  "h1": "Diagnosing screw conveyor hanger bearing failures and shaft deflection",
  "lead": "A hanger bearing is small, hidden and cheap, which is why it is the part that stops a whole conveyor. Here is how to read the symptoms before it does.",
  "hero": {
-  "src": "/images/blog/screw3-800.webp",
+  "src": "/images/blog/screw-conveyor-trough-top-view-800.webp",
   "alt": "Top view of a screw conveyor trough and flight made by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

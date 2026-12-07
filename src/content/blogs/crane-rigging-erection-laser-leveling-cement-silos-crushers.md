@@ -5,7 +5,7 @@
  "h1": "Step-by-step guide to crane rigging, erection and laser levelling of cement silos and crushers",
  "lead": "Most damage to new crushers and silos happens in the last hundred metres: unloading, lifting and setting on the foundation. A planned lift avoids it.",
  "hero": {
-  "src": "/images/blog/erect2-800.webp",
+  "src": "/images/blog/crusher-plant-conveyors-vsi-tower-800.webp",
   "alt": "Crusher plant installation by SREW Projects at Singareni"
  },
  "category": "Site, Safety & Compliance",

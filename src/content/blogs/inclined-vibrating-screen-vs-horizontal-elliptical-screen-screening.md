@@ -5,8 +5,8 @@
  "h1": "Inclined Vibrating Screen vs. Horizontal Elliptical Screen: Screening Accuracy & Headroom",
  "lead": "Choosing between a standard inclined vibrating screen and a horizontal triple-shaft elliptical screen shapes your tower height, conveyor angles and product sizing accuracy on sticky rock.",
  "hero": {
-  "src": "/images/blog/scr5-800.webp",
-  "alt": "Triple shaft horizontal vibrating screen manufactured by SREW Projects"
+  "src": "/images/blog/srew-triple-shaft-vibrating-screen-render-800.webp",
+  "alt": "Render of an SREW triple shaft vibrating screen"
  },
  "category": "Comparisons",
  "keyword": "vibrating screen",
@@ -100,7 +100,7 @@ Many triple-shaft designs also let technicians tune the stroke angle and amplitu
 | Mechanical complexity | Simpler single-shaft bearing layout | Synchronized 3-shaft oil-bath gear drive |
 | Initial CapEx | Lower | Higher |
 
-<figure><img src="/images/blog/scr6-800.webp" alt="3-deck vibrating screen made by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Multi-deck vibrating screen built by SREW Projects for multi-fraction aggregate sizing</figcaption></figure>
+<figure><img src="/images/blog/srew-inclined-vibrating-screen-render-800.webp" alt="Render of an SREW inclined vibrating screen" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Multi-deck vibrating screen built by SREW Projects for multi-fraction aggregate sizing</figcaption></figure>
 
 ## Matching the screen to your plant layout
 

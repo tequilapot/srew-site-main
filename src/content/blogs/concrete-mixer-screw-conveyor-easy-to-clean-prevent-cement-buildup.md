@@ -5,7 +5,7 @@
  "h1": "What makes a concrete mixer and screw conveyor easy to clean and free of cement build-up",
  "lead": "Hardened cement costs more than any wear part. These are the design features to check before you buy, and the cleaning habits that make them work.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects"
  },
  "category": "Buyer Guides",

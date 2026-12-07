@@ -5,7 +5,7 @@
  "h1": "Managing 48 degree C summer ambient heat in continuous concrete batching: a worked example",
  "lead": "When summer daytime temperatures climb toward 48 degree C in central and northern India, sun-baked aggregates and hot silo cement push concrete past placement temperature limits. This worked example lays out how plants protect mix temperature and equipment uptime.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
+  "src": "/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp",
   "alt": "Belt conveyors at a material processing plant built by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",

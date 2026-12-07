@@ -4,7 +4,7 @@
  "description": "Troubleshooting guide for stone crusher plants. Discover reasons why TPH output drops, including feed moisture, wear profiles, and CSS calibration.",
  "h1": "Why Crusher Plant Output Drops & How to Restore Peak Sizing",
  "lead": "Troubleshooting guide for stone crusher plants. Discover reasons why TPH output drops, including feed moisture, wear profiles, and CSS calibration.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What is the impact of wear parts on crusher output?",

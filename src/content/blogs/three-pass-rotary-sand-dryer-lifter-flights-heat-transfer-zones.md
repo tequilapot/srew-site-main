@@ -5,7 +5,7 @@
  "h1": "Inside a three-pass rotary sand dryer: lifter flights and heat transfer zones",
  "lead": "A rotary dryer looks like a tilted drum. Inside, flights lift sand through a curtain of hot gas, and the drum design decides how much heat is wasted.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
+  "src": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
   "alt": "Rotary drum sand dryer shell under fabrication, showing the rolled steel shell where flights are fitted"
  },
  "category": "Engineering Deep-Dives",

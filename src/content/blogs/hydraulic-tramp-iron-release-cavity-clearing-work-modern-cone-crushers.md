@@ -82,7 +82,7 @@ Because hydraulic oil is virtually incompressible, a hydraulic cylinder by itsel
 3. **Instant gap opening:** The upper frame lifts (on a multi-cylinder machine) or the main shaft drops (on a single-cylinder machine), widening the chamber so the steel piece falls through.
 4. **Automatic reset:** As soon as the uncrushable object exits, compressed nitrogen pushes the oil smoothly back into the cylinders, returning the crusher to its exact previous CSS without stopping the conveyor line.
 
-<figure><img src="/images/blog/cone4-800.webp" alt="Cone crusher mantle, a key wear part, at SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Cone crusher mantle at SREW Projects; hydraulic tramp iron release protects the mantle, concave and main shaft when uncrushable steel enters the cavity.</figcaption></figure>
+<figure><img src="/images/blog/cone-crusher-mantle-wear-part-800.webp" alt="Cone crusher mantle, a key wear part, at SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Cone crusher mantle at SREW Projects; hydraulic tramp iron release protects the mantle, concave and main shaft when uncrushable steel enters the cavity.</figcaption></figure>
 
 ## Single-cylinder vs. multi-cylinder hydraulic mechanisms
 

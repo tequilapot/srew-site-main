@@ -5,7 +5,7 @@
  "h1": "How Transparent Plant Datasheets, GA Drawings, and Video Demos Win High-Ticket Turnkey Orders",
  "lead": "High-ticket turnkey buyers do not sign multi-crore orders on verbal assurances. Clear datasheets, site-ready GA drawings and real video demos de-risk the purchase early.",
  "hero": {
-  "src": "/images/insights/drawings.webp",
+  "src": "/images/insights/equipment-drawings-review-illustration.webp",
   "alt": "Illustration of an engineer reviewing equipment drawings"
  },
  "category": "Future Tech & Sustainability",

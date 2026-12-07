@@ -5,7 +5,7 @@
  "h1": "How Transit Mixer Drum Spiral Blades Maintain Concrete Slump During Long Hauls",
  "lead": "A transit mixer drum is more than a rotating steel barrel. Two welded helical blades act as an Archimedes screw that folds concrete gently forward on the road and lifts it out at the chute.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
+  "src": "/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp",
   "alt": "Belt conveyors supplying aggregate at a crushing plant built by SREW Projects"
  },
  "category": "Engineering Deep-Dives",

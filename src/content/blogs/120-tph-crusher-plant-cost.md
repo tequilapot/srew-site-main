@@ -4,7 +4,7 @@
  "description": "Review the cost factors, equipment scope and production assumptions for an indicative 120 TPH stone crusher plant.",
  "h1": "120 TPH Crusher Plant Setup Costs & Equipment Sizing",
  "lead": "Detailed B2B analysis of 120 TPH stone crusher plant costs, machinery blueprints, NHAI metal output configurations, and structural specifications.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What is the connected load and power grid transformer requirement?",

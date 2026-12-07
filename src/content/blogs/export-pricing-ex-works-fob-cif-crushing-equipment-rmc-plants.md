@@ -5,7 +5,7 @@
  "h1": "Export pricing explained: ex-works vs FOB vs CIF for crushing equipment and RMC plants",
  "lead": "The same machine can be quoted at three prices without any change to the steel. The difference is who pays for loading, freight and insurance, and who carries the risk on the way.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Costs & ROI",

@@ -5,8 +5,8 @@
  "h1": "Processing ultra-abrasive quartzite without frequent screen and chute failures: a worked example",
  "lead": "Quartzite behaves like sandpaper on steel. Here is how a plant crew can keep screens and chutes alive, and how to prove the changes pay.",
  "hero": {
-  "src": "/images/blog/scr4-800.webp",
-  "alt": "Modular press-fit screen panels used by SREW Projects"
+  "src": "/images/blog/polyurethane-modular-screen-panel-800.webp",
+  "alt": "Blue polyurethane modular screen panel for vibrating screen decks"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "vibrating screen manufacturer",

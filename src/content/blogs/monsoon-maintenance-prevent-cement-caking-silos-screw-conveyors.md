@@ -5,8 +5,8 @@
  "h1": "Monsoon maintenance guide: preventing cement caking in silos and screw conveyors",
  "lead": "Cement turns to rock when it meets moisture. The monsoon tests every seal, vent and cover on a silo and its conveyors.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "cement silo",

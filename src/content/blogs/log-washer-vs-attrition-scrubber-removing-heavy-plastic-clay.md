@@ -5,8 +5,8 @@
  "h1": "Log Washer vs. Attrition Scrubber for Removing Heavy Plastic Clay from Aggregates",
  "lead": "Standard spray bars and bucket-wheel washers bounce right off sticky plastic clay balls. Choosing between a log washer and an attrition scrubber depends on stone size, clay plasticity and downstream sand recovery.",
  "hero": {
-  "src": "/images/blog/wash2-800.webp",
-  "alt": "Spiral sand washing machine manufactured by SREW Projects in Hyderabad"
+  "src": "/images/blog/bucket-wheel-sand-washer-fabrication-800.webp",
+  "alt": "Bucket wheel sand washer under fabrication at the SREW Projects works"
  },
  "category": "Comparisons",
  "keyword": "log washer",
@@ -97,7 +97,7 @@ An attrition scrubber looks completely different: it is a series of vertical rub
 | Best clay problem | Sticky plastic clay balls & rock coatings | Stubborn surface clay films & silica stains |
 | Downstream partners | Rinsing screen + spiral/bucket washer | [Fine sand recycling](/fine-sand-recycling-machine) + dewatering screen |
 
-<figure><img src="/images/blog/wash1-800.webp" alt="Sand washing machine built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Sand washing circuit built by SREW Projects for downstream silt removal and clean grading</figcaption></figure>
+<figure><img src="/images/blog/bucket-wheel-sand-washer-works-800.webp" alt="Bucket wheel sand washer at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Sand washing circuit built by SREW Projects for downstream silt removal and clean grading</figcaption></figure>
 
 ## Downstream washing, recovery and dewatering
 

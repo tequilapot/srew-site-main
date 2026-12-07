@@ -5,7 +5,7 @@
  "h1": "Turnkey sand drying plant setup: land, machinery, burner fuel and capex explained",
  "lead": "Dry sand sells into dry mix mortar, tile adhesive, wall putty, glass and foundry markets. Setting up a drying plant is more than buying a drum.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Costs & ROI",

@@ -5,8 +5,8 @@
  "h1": "How to prevent roots blower lobe seizure and oil carryover into cement silos",
  "lead": "A seized roots blower halts bulker unloading, while oil mist carried into a cement silo silently ruins mortar strength and blinds filter bags. Both failures trace back to four simple checks.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel cement storage silo fabricated by SREW Projects for bulk powder storage"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "roots blower oil",

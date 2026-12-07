@@ -5,7 +5,7 @@
  "h1": "Mobile RMC and crushing plants at remote tunnel and infrastructure sites: how contractors plan them",
  "lead": "At a remote tunnel portal, the nearest commercial concrete plant can be hours away. Contractors solve it by bringing the supply chain to the site.",
  "hero": {
-  "src": "/images/blog/mob2-800.webp",
+  "src": "/images/blog/mobile-jaw-crusher-plant-works-shed-800.webp",
   "alt": "Mobile stone crusher plant by SREW Projects"
  },
  "category": "Industry Applications",

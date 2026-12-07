@@ -5,8 +5,8 @@
  "h1": "Understanding S-Type Load Cells, Moisture Sensors, and Level Probes in RMC Batching",
  "lead": "Concrete strength depends on accurate weighment and consistent water-cement ratio. Three compact field sensors inside an RMC plant keep every batch inside specification.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects for cement and fly ash handling"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "rmc",
@@ -84,7 +84,7 @@ An S-type load cell gets its name from its machined alloy-steel or stainless-ste
 - **Missing check rods or vibration damage:** Cement weigh hoppers carry pneumatic vibrators or air pads to clear bridged powder. Without proper anti-sway tie rods and shock mounts, high-frequency vibration fatigues strain gauges and loosens clevis pins.
 - **Junction box moisture:** All three or four load cells wire into a summing junction box. If dust and monsoon condensation enter an unsealed gland, resistance drifts across one leg of the bridge, causing erratic zero offsets on the batching screen.
 
-<figure><img src="/images/blog/panel1-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical control panel wiring built by SREW Projects. Stable power and clean signal termination keep field sensors and starters reliable.</figcaption></figure>
+<figure><img src="/images/blog/crusher-plant-control-panel-board-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Electrical control panel wiring built by SREW Projects. Stable power and clean signal termination keep field sensors and starters reliable.</figcaption></figure>
 
 ## 2. Moisture sensors: controlling water-cement ratio in real time
 

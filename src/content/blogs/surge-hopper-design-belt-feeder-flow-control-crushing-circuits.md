@@ -5,7 +5,7 @@
  "h1": "Understanding surge hopper design and belt feeder flow control in crushing circuits",
  "lead": "A crusher performs best when fed steadily. The hopper and feeder in front of it turn lumpy, uneven loader dumps into a controlled stream.",
  "hero": {
-  "src": "/images/blog/hopper1-800.webp",
+  "src": "/images/blog/surge-hopper-crusher-plant-tower-800.webp",
   "alt": "Surge hopper on a crusher plant tower by SREW Projects"
  },
  "category": "Engineering Deep-Dives",

@@ -5,7 +5,7 @@
  "h1": "Pneumatic butterfly valves vs. slide gates in cement silos and weigh hoppers",
  "lead": "A leaking valve under a 100-tonne cement silo or a sluggish gate on a weigh hopper ruins batch accuracy and buries the screw bay in cured dust. Choosing between a pneumatic butterfly valve and a slide gate depends on where the valve sits and what it controls.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects, connecting below a storage silo discharge flange and valve assembly"
  },
  "category": "Engineering Deep-Dives",
@@ -80,7 +80,7 @@ A **pneumatic butterfly valve** rotates a circular disc 90 degrees inside a moul
 
 A **slide gate** (flat plate or knife gate) pushes a metal plate straight across the material stream using a linear pneumatic cylinder, handwheel or rack-and-pinion shaft. When retracted, it leaves a completely unobstructed square or circular opening with no central disc sitting in the flow path.
 
-<figure><img src="/images/blog/hopper1-800.webp" alt="Surge hopper on a crusher plant tower by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Surge hopper on a crusher plant tower by SREW Projects; flange geometry and gate selection depend on material flowability and head pressure.</figcaption></figure>
+<figure><img src="/images/blog/surge-hopper-crusher-plant-tower-800.webp" alt="Surge hopper on a crusher plant tower by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Surge hopper on a crusher plant tower by SREW Projects; flange geometry and gate selection depend on material flowability and head pressure.</figcaption></figure>
 
 ## Side-by-side comparison: pneumatic butterfly valve vs. slide gate
 

@@ -5,8 +5,8 @@
  "h1": "Understanding Double-Deck vs. Triple-Deck Inclined Vibrating Screen Kinematics",
  "lead": "Adding a third deck splits one more aggregate size, but it also shifts centre of gravity, bed depth and bearing load. Kinematics decides whether a screen classifies cleanly or carries fines over.",
  "hero": {
-  "src": "/images/blog/scr6-800.webp",
-  "alt": "3-deck inclined vibrating screen manufactured by SREW Projects in Hyderabad"
+  "src": "/images/blog/srew-inclined-vibrating-screen-render-800.webp",
+  "alt": "Render of an SREW inclined vibrating screen"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "vibrating screen double deck",
@@ -78,7 +78,7 @@ Every rotation creates two critical actions:
 
 Acceleration is expressed in **G-force**, calculated from stroke and RPM. Too low a G-force lets stones pack into the mesh and blind the deck; excessive G-force bounces particles so high that they skip over apertures and fatigue side plates prematurely.
 
-<figure><img src="/images/blog/scr1-800.webp" alt="Vibrating screen installation by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Inclined vibrating screen installation working in an aggregate circuit built by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/vibrating-screen-installation-site-800.webp" alt="Vibrating screen installation by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Inclined vibrating screen installation working in an aggregate circuit built by SREW Projects.</figcaption></figure>
 
 ## Comparing double-deck vs. triple-deck dynamics
 

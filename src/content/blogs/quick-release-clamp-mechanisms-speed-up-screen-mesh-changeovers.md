@@ -5,7 +5,7 @@
  "h1": "How Quick-Release Clamp Mechanisms Speed Up Screen Mesh Changeovers in Vibrating Screens",
  "lead": "Changing a torn bottom-deck wire mesh with seized square-head bolts can eat an entire shift. Quick-release clamp rails and wedge-lock tensioners cut changeover time down to under an hour.",
  "hero": {
-  "src": "/images/blog/scr3-800.webp",
+  "src": "/images/blog/woven-wire-screen-mesh-800.webp",
   "alt": "Woven wire mesh installed on a vibrating screen deck by SREW Projects"
  },
  "category": "Engineering Deep-Dives",
@@ -76,7 +76,7 @@ Traditional side-tensioned **vibrating screen mesh** is held down along both sid
 2. **Uneven re-tensioning:** Tightening 12 separate nuts along a 16-foot deck by feel leaves slack zones in the middle panels and over-stressed hooks near the corners.
 3. **Retensioning delays:** New spring-steel woven wire stretches slightly during its first 4 to 8 hours of running. If re-tightening the bolts takes another two hours of shutdown, shifts skip the check and the loose mesh whips itself to pieces on the rubber crown bars.
 
-<figure><img src="/images/blog/scr4-800.webp" alt="Modular press-fit screen panels used by SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Modular press-fit screen panels used by SREW Projects, an alternative to side-tensioned wire cloth where rapid spot replacement is needed.</figcaption></figure>
+<figure><img src="/images/blog/polyurethane-modular-screen-panel-800.webp" alt="Blue polyurethane modular screen panel for vibrating screen decks" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Modular press-fit screen panels used by SREW Projects, an alternative to side-tensioned wire cloth where rapid spot replacement is needed.</figcaption></figure>
 
 ## How quick-release clamp mechanisms work
 
@@ -97,7 +97,7 @@ In Indian crushing plants, **wedge-pin clamps** remain a favourite because they 
 
 Even with a quick clamp, woven wire elongates slightly under heavy stone impact. Adding Belleville disc springs or coil springs behind the tension bracket maintains steady pull on the mesh edge even after 2 to 3 mm of wire stretch, keeping the cloth tight against the crowned rubber bucker-up strips across the deck stringers.
 
-<figure><img src="/images/blog/scr6-800.webp" alt="3-deck vibrating screen made by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A 3-deck vibrating screen built by SREW Projects. Accessible deck spacing and proper clamp tensioning cut screen downtime across all three product decks.</figcaption></figure>
+<figure><img src="/images/blog/srew-inclined-vibrating-screen-render-800.webp" alt="Render of an SREW inclined vibrating screen" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A 3-deck vibrating screen built by SREW Projects. Accessible deck spacing and proper clamp tensioning cut screen downtime across all three product decks.</figcaption></figure>
 
 ## Five checks to make every mesh changeover last longer
 

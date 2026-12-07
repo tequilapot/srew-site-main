@@ -5,7 +5,7 @@
  "h1": "Troubleshooting concrete slump variations and gradation drift in RMC and M-Sand plants",
  "lead": "When two transit mixers batched to the same M25 recipe arrive on site with totally different slumps, the problem usually sits in sand moisture or aggregate gradation before the mixer even starts.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
@@ -91,7 +91,7 @@ If your RMC yard buys or produces crushed M-Sand, gradation rarely stays constan
 
 ## Controlling moisture and powder side stability
 
-<figure><img src="/images/blog/vsi2-800.webp" alt="VSI crusher sand making machine by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>VSI crusher sand making machine by SREW Projects. Maintaining rotor tips and screen decks keeps M-Sand grading repeatable.</figcaption></figure>
+<figure><img src="/images/blog/srew-vsi-crusher-render-800.webp" alt="Render of an SREW VSI crusher sand making machine" width="800" height="600" loading="lazy" decoding="async" /><figcaption>VSI crusher sand making machine by SREW Projects. Maintaining rotor tips and screen decks keeps M-Sand grading repeatable.</figcaption></figure>
 
 Even perfectly graded sand produces erratic concrete if water accounting fails at the batching plant:
 

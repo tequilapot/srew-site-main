@@ -5,7 +5,7 @@
  "h1": "Keeping laminated wiring diagrams, spare part manuals and SOPs in the control room",
  "lead": "At 2 am, with a tripped panel and a waiting truck, nobody wants to search a phone for a PDF. Put the essentials on the wall where the electrician stands.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

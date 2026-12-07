@@ -5,8 +5,8 @@
  "h1": "Pre-Purchase Factory Inspection Checklist for Custom Bolted Cement Silos and Batching Plants",
  "lead": "Once steelwork arrives at your site, fixing misaligned bolt holes or thin cone plates delays commissioning by weeks. A structured two-hour factory inspection catches those defects before dispatch.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial steel storage silo fabricated by SREW Projects in Hyderabad"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Buyer Guides",
  "keyword": "cement batching plant",

@@ -5,8 +5,8 @@
  "h1": "How to test emergency stop pull cords, skip anti-fall locks and silo overfill alarms every week",
  "lead": "Safety devices only work if they are tested. This weekly routine takes about 40 minutes for a typical plant and gives you a record you can show an auditor.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "cement silo",

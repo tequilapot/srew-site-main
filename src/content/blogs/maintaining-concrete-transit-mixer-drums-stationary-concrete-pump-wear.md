@@ -5,8 +5,8 @@
  "h1": "Maintaining concrete transit mixer drums and stationary concrete pump wear plates",
  "lead": "A transit mixer loses payload and mix quality silently as concrete builds up inside the drum, while a worn concrete pump wear plate turns a routine slab pour into a costly site stoppage.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial steel storage silo fabricated by SREW Projects for concrete and aggregate plants"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Maintenance & Wear Parts",
  "keyword": "transit concrete mixer",

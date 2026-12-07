@@ -5,7 +5,7 @@
  "h1": "Using vibrating screens and magnetic separators in steel slag processing and recovery",
  "lead": "Steelmaking slag dumps hold up to 10 to 15 percent trapped metallic iron alongside dense, sharp mineral rock. Unlocking both streams safely requires multi-stage crushing, strong magnetic separation and heavy vibrating screens that survive hot, abrasive slag.",
  "hero": {
-  "src": "/images/blog/scr1-800.webp",
+  "src": "/images/blog/vibrating-screen-installation-site-800.webp",
   "alt": "Vibrating screen installation by SREW Projects"
  },
  "category": "Industry Applications",
@@ -87,7 +87,7 @@ A quarry operator moving into slag processing quickly discovers that slag behave
 | Secondary discharge | Drum magnetic separator | Recovers fine 5 to 25 mm iron prills for melt-shop reuse |
 | Product grading | [Triple shaft vibrating screen](/triple-shaft-vibrating-screen) or 3-deck screen | Produces clean 0 to 6 mm, 6 to 10 mm, 10 to 20 mm and 20 to 40 mm slag |
 
-<figure><img src="/images/blog/scr3-800.webp" alt="Woven wire mesh on a vibrating screen deck, SREW Projects" width="500" height="333" loading="lazy" decoding="async" /><figcaption>Woven wire mesh and heavy screen decks from SREW Projects for abrasive mineral classification.</figcaption></figure>
+<figure><img src="/images/blog/woven-wire-screen-mesh-800.webp" alt="Woven wire mesh on a vibrating screen deck, SREW Projects" width="500" height="333" loading="lazy" decoding="async" /><figcaption>Woven wire mesh and heavy screen decks from SREW Projects for abrasive mineral classification.</figcaption></figure>
 
 ## Selecting vibrating screens that survive steel slag
 

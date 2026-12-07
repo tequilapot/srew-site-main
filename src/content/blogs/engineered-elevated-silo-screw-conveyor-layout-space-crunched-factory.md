@@ -5,7 +5,7 @@
  "h1": "Engineering an elevated silo and screw conveyor layout for a space-crunched factory: a worked example",
  "lead": "Urban industrial plots rarely give you room to spread silos and bins out horizontally. This worked example shows how elevating the silo deck and matching screw conveyor angles frees truck space underneath.",
  "hero": {
-  "src": "/images/blog/screw2-800.webp",
+  "src": "/images/blog/screw-conveyor-flight-fabrication-800.webp",
   "alt": "Screw conveyor being manufactured at the SREW Projects works"
  },
  "category": "Case Studies & Worked Examples",
@@ -75,7 +75,7 @@ Assume an urban dry-mix or precast factory needs two 60 t binder silos (OPC and 
 - **Available strip:** Only a 5.5 metre wide lane separates the shed wall from the boundary road, and transit vehicles or forklifts must still pass through that lane.
 - **Process target:** Deliver binder at up to 25 to 30 tonnes per hour to an elevated weigh hopper sitting 8.5 metres above finished floor level inside the shed.
 
-<figure><img src="/images/blog/silo2-800.webp" alt="Steel storage silo built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Steel storage silo built by SREW Projects for bulk powder and mineral handling.</figcaption></figure>
+<figure><img src="/images/blog/steel-storage-silos-sunset-800.webp" alt="Steel storage silos and a crane at a plant site at sunset" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Steel storage silo built by SREW Projects for bulk powder and mineral handling.</figcaption></figure>
 
 ## Step 1: Elevate the silos on a drive-through portal frame
 

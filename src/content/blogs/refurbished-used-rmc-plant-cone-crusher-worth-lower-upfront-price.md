@@ -5,7 +5,7 @@
  "h1": "Is a Refurbished or Used RMC Plant or Cone Crusher Worth the Lower Upfront Price?",
  "lead": "A 30 to 40 percent discount on a used cone crusher or RMC plant looks tempting until the first gearbox, eccentric bushing or PLC failure. Here is how to price the real rebuild risk.",
  "hero": {
-  "src": "/images/blog/cone1-800.webp",
+  "src": "/images/blog/cone-crusher-assembly-site-800.webp",
   "alt": "Cone crusher installed at a customer site by SREW Projects"
  },
  "category": "Costs & ROI",
@@ -79,7 +79,7 @@ Before comparing a used offer against a new RMC plant price or new crusher quote
 2. **Destroyed consumables during teardown:** Armoured cables, pneumatic tubing, conveyor belts, dust-collector bags, silo gaskets and sensor wiring rarely survive dismantling intact.
 3. **Missing warranty and bank finance hurdles:** Banks offer lower loan-to-value ratios and shorter tenures on second-hand machinery, forcing higher equity upfront.
 
-<figure><img src="/images/blog/cone4-800.webp" alt="Cone crusher mantle, a key wear part, at SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Cone crusher mantle and liners: hidden wear on internal components often erases the upfront discount on a used machine.</figcaption></figure>
+<figure><img src="/images/blog/cone-crusher-mantle-wear-part-800.webp" alt="Cone crusher mantle, a key wear part, at SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Cone crusher mantle and liners: hidden wear on internal components often erases the upfront discount on a used machine.</figcaption></figure>
 
 ## The hidden rebuild bill on a used cone crusher
 

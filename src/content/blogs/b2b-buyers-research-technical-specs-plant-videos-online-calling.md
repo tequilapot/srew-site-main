@@ -5,8 +5,8 @@
  "h1": "Why B2B Buyers Research Technical Specs and Plant Videos Online Before Calling on IndiaMART",
  "lead": "Calling ten directory listings to beg for basic brochure specs wastes weeks. Serious machinery buyers now qualify manufacturers online long before making the first phone call.",
  "hero": {
-  "src": "/images/insights/video.webp",
-  "alt": "Illustration of a buyer watching a quarry equipment demonstration"
+  "src": "/images/insights/mobile-crusher-video-illustration.webp",
+  "alt": "Illustration of a phone showing a mobile crusher video"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "rmc plant",

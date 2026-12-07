@@ -5,7 +5,7 @@
  "h1": "Live material testing: test your quarry stone or wet sand on a pilot washer and dryer",
  "lead": "Guessing clay content or moisture percentage from a handful of sand leads to undersized washers, wet stockpiles, or high fuel bills. Testing representative samples before ordering locks in the right circuit.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad for drying washed sand"
  },
  "category": "Regional Guides",

@@ -5,8 +5,8 @@
  "h1": "Aggregate flakiness, elongation index and cubical shape: what VSI crushers can change",
  "lead": "Two aggregates can pass the same sieve and behave very differently in concrete. The difference is shape, and it can be measured.",
  "hero": {
-  "src": "/images/blog/vsi2-800.webp",
-  "alt": "VSI crusher sand making machine by SREW Projects"
+  "src": "/images/blog/srew-vsi-crusher-render-800.webp",
+  "alt": "Render of an SREW VSI crusher sand making machine"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "vsi crusher",

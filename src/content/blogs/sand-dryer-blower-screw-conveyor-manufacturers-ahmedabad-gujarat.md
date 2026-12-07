@@ -5,7 +5,7 @@
  "h1": "Choosing sand dryer, blower and screw conveyor suppliers for Ahmedabad and Gujarat",
  "lead": "Gujarat has one of India's busiest clusters of glass, ceramics, foundry and dry mortar plants, and they all need dry sand moved without dust. Here is how to choose suppliers.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
+  "src": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
   "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
  },
  "category": "Regional Guides",

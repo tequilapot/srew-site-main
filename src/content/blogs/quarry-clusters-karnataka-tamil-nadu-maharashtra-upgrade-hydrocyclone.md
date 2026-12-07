@@ -5,7 +5,7 @@
  "h1": "Why quarry clusters in Karnataka, Tamil Nadu, and Maharashtra upgrade to hydrocyclone washers",
  "lead": "Traditional bucket and spiral washers lose valuable 75 to 150 micron sand into settling ponds while sending wet material to stockpiles. Quarry belts across South and West India are closing that gap with hydrocyclones.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Regional Guides",

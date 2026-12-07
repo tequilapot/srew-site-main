@@ -5,8 +5,8 @@
  "h1": "ISO 9001, QCI RMC Plant Certification, and Mix-Design Audit Documentation Guide",
  "lead": "Commercial infrastructure buyers increasingly demand QCI RMC certification alongside ISO 9001 before awarding concrete orders. Passing the audit depends on clean, traceable daily records rather than last-minute paperwork.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "rmc plant",

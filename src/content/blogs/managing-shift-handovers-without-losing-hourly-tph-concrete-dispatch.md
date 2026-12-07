@@ -5,7 +5,7 @@
  "h1": "Managing Shift Handovers Without Losing Hourly TPH or Concrete Dispatch Momentum",
  "lead": "Many plants lose 30 to 45 minutes of production twice a day simply because the outgoing crew stops feeding early and the incoming crew spends half an hour figuring out what is full, empty, or tripped.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

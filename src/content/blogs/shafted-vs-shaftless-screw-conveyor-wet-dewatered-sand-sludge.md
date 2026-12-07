@@ -5,7 +5,7 @@
  "h1": "Shafted or shaftless screw conveyor for wet dewatered sand and sludge",
  "lead": "Wet sand and sludge cling to every surface. In that duty, the centre shaft of a screw conveyor can be the very part that causes trouble.",
  "hero": {
-  "src": "/images/blog/screw2-800.webp",
+  "src": "/images/blog/screw-conveyor-flight-fabrication-800.webp",
   "alt": "Screw conveyor being manufactured at the SREW Projects works"
  },
  "category": "Comparisons",

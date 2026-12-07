@@ -5,11 +5,11 @@
  "h1": "Shed fabrication",
  "lead": "Steel shed fabricated by S.R.Engineering Works over processing equipment.",
  "hero": {
-  "src": "/images/projects/shed/800.webp",
+  "src": "/images/projects/steel-shed-fabrication-platform-800.webp",
   "alt": "Steel shed with roof trusses, side screen and an access stair over processing equipment",
-  "srcset": "/images/projects/shed/480.webp 480w, /images/projects/shed/800.webp 800w, /images/projects/shed/1280.webp 1280w"
+  "srcset": "/images/projects/steel-shed-fabrication-platform-480.webp 480w, /images/projects/steel-shed-fabrication-platform-800.webp 800w, /images/projects/steel-shed-fabrication-platform-1280.webp 1280w"
  },
- "ogImage": "/images/projects/shed/800.webp",
+ "ogImage": "/images/projects/steel-shed-fabrication-platform-800.webp",
  "downloads": [
   {
    "name": "Download company profile",

@@ -5,7 +5,7 @@
  "h1": "Why Lower kWh-Per-Ton Energy Efficiency Is Now the #1 Buying Criterion in Crushing and Drying",
  "lead": "Purchase price is paid once, while electricity and fuel bills arrive every month. Serious buyers now compare crushing and drying lines on kWh per tonne produced.",
  "hero": {
-  "src": "/images/insights/power.webp",
+  "src": "/images/insights/industrial-motor-quarry-illustration.webp",
   "alt": "Illustration of an industrial motor at a quarry"
  },
  "category": "Future Tech & Sustainability",

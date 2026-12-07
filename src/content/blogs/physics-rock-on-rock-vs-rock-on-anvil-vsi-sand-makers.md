@@ -5,8 +5,8 @@
  "h1": "The physics of rock-on-rock vs rock-on-anvil crushing in VSI sand makers",
  "lead": "A VSI is one rotor but two crushing modes. The mode decides the shape of your sand, the wear bill and the power per tonne.",
  "hero": {
-  "src": "/images/blog/vsi2-800.webp",
-  "alt": "VSI crusher sand making machine by SREW Projects"
+  "src": "/images/blog/srew-vsi-crusher-render-800.webp",
+  "alt": "Render of an SREW VSI crusher sand making machine"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "vsi crusher",

@@ -80,7 +80,7 @@ Regulations under the Indian Factories Act and DGMS quarry safety guidelines bot
 3. **Vibrating screen flywheels and coil springs:** Unbalanced counterweight flywheels spinning at 900 to 1,000 RPM need heavy bolted steel housings around both shaft ends.
 4. **Crushers and silo screw inlets:** Primary jaw feed hoppers need safe catwalk railings for clearing rock bridges, while cement [screw conveyors](/belt-conveyor-manufacturer) must keep bolted inspection covers sealed and grate-guarded so nobody steps or reaches near rotating auger flights.
 
-<figure><img src="/images/blog/conv4-800.webp" alt="Conveyor tower at a stone crusher plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Conveyor tower and elevated walkways at a stone crusher plant built by SREW Projects. Handrails, toe boards and pulley guards keep elevated access safe.</figcaption></figure>
+<figure><img src="/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp" alt="Conveyor tower at a stone crusher plant by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Conveyor tower and elevated walkways at a stone crusher plant built by SREW Projects. Handrails, toe boards and pulley guards keep elevated access safe.</figcaption></figure>
 
 ## 2. Emergency E-stops and conveyor pull-cord switches
 
@@ -94,7 +94,7 @@ When someone is caught or equipment fouls violently, running 80 metres up stairs
 
 **Wiring discipline matters:** Wire emergency E-stops and pull-cord switches with positively opening NC contacts through a dual-channel safety relay or hardwired stop bus in the MCC, rather than letting a software PLC scan handle life-safety stops. And never allow an operator inside the cabin to bypass a field pull-cord trip; the fitter who walks out to clear the conveyor must reset the latch at the pull-cord box physically before the MCC allows a restart.
 
-<figure><img src="/images/blog/panel1-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Crusher plant MCC control panel board built by SREW Projects, integrating sequence interlocking, overload trips and emergency stop loops.</figcaption></figure>
+<figure><img src="/images/blog/crusher-plant-control-panel-board-800.webp" alt="Crusher plant control panel board built by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Crusher plant MCC control panel board built by SREW Projects, integrating sequence interlocking, overload trips and emergency stop loops.</figcaption></figure>
 
 ## 3. Electrical interlocks and Lockout-Tagout (LOTO)
 

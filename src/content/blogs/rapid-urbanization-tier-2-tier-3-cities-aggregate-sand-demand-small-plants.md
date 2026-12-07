@@ -5,8 +5,8 @@
  "h1": "How rapid urbanization in tier-2 and tier-3 cities is driving demand for aggregates, sand and small concrete plants",
  "lead": "When a town of a few lakh people builds roads, apartments and a new bypass, it needs thousands of tonnes of stone and sand within a short radius.",
  "hero": {
-  "src": "/images/insights/urban.webp",
-  "alt": "Illustration of aggregate stockpiles near a growing city"
+  "src": "/images/insights/aggregate-stockpiles-city-illustration.webp",
+  "alt": "Illustration of aggregate stockpiles near a city"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "m sand plant",

@@ -5,7 +5,7 @@
  "h1": "How to select the right motor HP for an inclined cement screw conveyor",
  "lead": "Too small a motor stalls when cement packs in the trough. Too large wastes power and stresses the shaft. Here is how to size it sensibly.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor fabricated by SREW Projects"
  },
  "category": "Buyer Guides",

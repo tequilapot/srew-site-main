@@ -4,7 +4,7 @@
  "description": "Compare jaw and cone crushers by feed size, crushing stage, wear parts and finished grades. See when a circuit needs both machines.",
  "h1": "Jaw Crusher vs Cone Crusher: Which Stage Needs Which?",
  "lead": "A jaw crusher is usually the first stage for large quarry feed; a cone crusher is typically the next stage for material that has already been reduced.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "Do I need both a jaw and a cone crusher?",

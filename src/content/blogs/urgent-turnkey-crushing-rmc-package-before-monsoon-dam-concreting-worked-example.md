@@ -92,7 +92,7 @@ The shape matters more than the exact weeks. Machines are fabricated while civil
 
 Fabricating a crusher takes time, but a foundation needs concrete to cure and power needs approvals. Both can run in parallel with fabrication only if they start on day one. The [pre-installation site checklist](/blogs/pre-installation-site-checklist-crusher-plant-delivery) lists what to prepare, from level ground to transformer capacity.
 
-<figure><img src="/images/blog/erect2-800.webp" alt="Crusher plant installation by SREW Projects at Singareni" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Erection of a plant at site. Foundations and power should be ready when the machine arrives.</figcaption></figure>
+<figure><img src="/images/blog/crusher-plant-conveyors-vsi-tower-800.webp" alt="Crusher plant installation by SREW Projects at Singareni" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Erection of a plant at site. Foundations and power should be ready when the machine arrives.</figcaption></figure>
 
 ## Choosing the crushing plant for speed
 

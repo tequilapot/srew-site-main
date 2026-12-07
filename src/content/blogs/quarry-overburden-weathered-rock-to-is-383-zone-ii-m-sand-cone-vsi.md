@@ -5,7 +5,7 @@
  "h1": "Using cone crushers and VSI sand makers to turn quarry overburden and rejects into IS 383 Zone II M-Sand",
  "lead": "Quarry owners sit on heaps of weathered rock and reject. Some of it can become good M-Sand, and some cannot. The difference is found in testing, not in hope.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
+  "src": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
   "alt": "VSI crusher tower at an M-Sand plant built by SREW Projects"
  },
  "category": "Industry Applications",
@@ -100,7 +100,7 @@ A grizzly feeder with a wide gap removes soil and clay before the crusher. A [gr
 
 A [cone crusher](/cone-crusher-manufacturer) takes the sound rock down to a feed of about 20 to 30 mm or less. This feed goes to a [VSI sand maker](/vsi-crusher-m-sand), which throws rock against rock or against an anvil ring and produces cubical, well graded particles. The VSI can make Zone II sand with the right feed gradation and rotor speed. See the [3 stage plant guide](/blogs/3-stage-stone-crushing-plant-jaw-cone-vsi-roles) for how the stages relate.
 
-<figure><img src="/images/blog/vsi2-800.webp" alt="VSI crusher sand making machine by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A VSI crusher sand making machine by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/srew-vsi-crusher-render-800.webp" alt="Render of an SREW VSI crusher sand making machine" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A VSI crusher sand making machine by SREW Projects.</figcaption></figure>
 
 SREW's VSI range runs from the SREW-V500 (30 to 40 TPH) through the V1000 (65 to 90 TPH) and V1200 (80 to 140 TPH) to the V2500 (180 to 250 TPH).
 

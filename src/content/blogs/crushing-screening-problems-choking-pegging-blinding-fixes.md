@@ -5,7 +5,7 @@
  "h1": "10 common crushing and screening problems (choking, pegging, blinding) and how to fix them",
  "lead": "Most lost hours in a crusher plant come from a short list of repeat problems. Here they are, with what causes each one and what operators can do about it.",
  "hero": {
-  "src": "/images/blog/scr3-800.webp",
+  "src": "/images/blog/woven-wire-screen-mesh-800.webp",
   "alt": "Woven wire mesh on a vibrating screen deck, SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

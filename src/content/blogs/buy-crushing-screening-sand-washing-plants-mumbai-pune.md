@@ -5,8 +5,8 @@
  "h1": "Where to buy crushing, screening and sand washing plants for Mumbai and Pune",
  "lead": "The Mumbai and Pune region runs largely on basalt aggregate and manufactured sand. Here is what buyers in Maharashtra should look for in crushing and washing equipment.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine by SREW Projects"
+  "src": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+  "alt": "Render of an SREW bucket wheel sand washing machine"
  },
  "category": "Regional Guides",
  "keyword": "stone crusher plant",

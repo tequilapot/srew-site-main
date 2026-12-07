@@ -5,7 +5,7 @@
  "h1": "Upskilling operators on touchscreen SCADA and VFD diagnostics at crushing plants",
  "lead": "A screen full of alarms is only useful to someone who knows which one matters. Training turns a display into a tool.",
  "hero": {
-  "src": "/images/insights/training.webp",
+  "src": "/images/insights/operator-scada-training-illustration.webp",
   "alt": "Illustration of operators using a plant control screen"
  },
  "category": "Future Tech & Sustainability",

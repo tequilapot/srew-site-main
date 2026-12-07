@@ -5,7 +5,7 @@
  "h1": "Why same-day spare part availability (blowers, conveyors, screens) protects your peak season",
  "lead": "During the March to May construction rush, a single failed roller, torn screen mesh or stalled silo blower can halt an entire plant earning lakhs a day.",
  "hero": {
-  "src": "/images/blog/conv2-800.webp",
+  "src": "/images/blog/conveyor-idler-rollers-stack-800.webp",
   "alt": "Conveyor idler rollers manufactured by SREW Projects"
  },
  "category": "Regional Guides",

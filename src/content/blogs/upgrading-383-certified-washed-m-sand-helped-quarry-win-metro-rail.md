@@ -5,7 +5,7 @@
  "h1": "Upgrading to IS 383 washed M-Sand to qualify for metro rail supply: a worked example",
  "lead": "Unwashed crusher dust fails metro rail concrete audits on silt, flakiness and erratic grading. This worked example outlines the crushing, shaping and washing upgrades a quarry adds to meet IS 383 Zone II specifications.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",
@@ -70,7 +70,7 @@ Many regional quarries run healthy sales to local block makers and small contrac
 
 This worked example walks through the plant additions a conventional aggregate quarry uses to move from unwashed dust to metro-grade washed M-Sand.
 
-<figure><img src="/images/blog/vsi1-800.webp" alt="VSI crusher tower at an M-Sand plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>VSI crusher tower at an M-Sand plant built by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/vsi-crusher-tower-m-sand-plant-800.webp" alt="VSI crusher tower at an M-Sand plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>VSI crusher tower at an M-Sand plant built by SREW Projects.</figcaption></figure>
 
 ## Why metro rail specs reject unwashed crusher dust
 

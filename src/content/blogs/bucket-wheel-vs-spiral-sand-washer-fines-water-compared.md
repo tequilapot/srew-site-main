@@ -5,8 +5,8 @@
  "h1": "Bucket wheel vs spiral screw sand washer: fines retention and water use compared",
  "lead": "Two machines wash sand in very different ways. The better one for you depends on how much fine sand you want to keep, and how much water you have.",
  "hero": {
-  "src": "/images/blog/wash3-800.webp",
-  "alt": "Bucket wheel sand washing machine by SREW Projects"
+  "src": "/images/blog/srew-bucket-wheel-sand-washer-render-800.webp",
+  "alt": "Render of an SREW bucket wheel sand washing machine"
  },
  "category": "Comparisons",
  "keyword": "sand washing machine",

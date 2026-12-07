@@ -5,8 +5,8 @@
  "h1": "Role of vibrating screens and crushers in railway ballast production to RDSO specifications",
  "lead": "Producing railway track ballast is not the same as crushing 20 mm concrete aggregate. Passing RDSO gradation, impact and abrasion checks depends on gentle stage reduction and accurate multi-deck vibrating screens.",
  "hero": {
-  "src": "/images/blog/scr6-800.webp",
-  "alt": "3-deck vibrating screen made by SREW Projects"
+  "src": "/images/blog/srew-inclined-vibrating-screen-render-800.webp",
+  "alt": "Render of an SREW inclined vibrating screen"
  },
  "category": "Industry Applications",
  "keyword": "vibrating screen",
@@ -86,7 +86,7 @@ Trying to make 20 to 65 mm ballast in a single primary jaw crusher set tight cre
 
 For reference budgeting, SREW publishes a 100 TPH 3-stage stone crusher plant (jaw, cone and vibrating screen) at ₹1,15,00,000 + GST, a 150 TPH plant at ₹2,00,00,000 + GST, and a 200 TPH plant at ₹3,10,00,000 + GST, ex-works Hyderabad.
 
-<figure><img src="/images/blog/scr5-800.webp" alt="Triple shaft vibrating screen by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Triple shaft vibrating screen by SREW Projects for heavy aggregate classification.</figcaption></figure>
+<figure><img src="/images/blog/srew-triple-shaft-vibrating-screen-render-800.webp" alt="Render of an SREW triple shaft vibrating screen" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Triple shaft vibrating screen by SREW Projects for heavy aggregate classification.</figcaption></figure>
 
 ## Why the vibrating screen decides pass or fail at inspection
 

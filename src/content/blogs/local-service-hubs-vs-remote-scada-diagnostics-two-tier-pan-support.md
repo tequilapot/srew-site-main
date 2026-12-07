@@ -5,7 +5,7 @@
  "h1": "Local service hubs vs remote SCADA diagnostics: a two-tier pan-India support model",
  "lead": "Waiting two days for a service engineer to travel for a tripped sensor wastes lakhs in lost output. Pairing instant remote diagnostics with dispatched field support closes that gap.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel for a processing plant by SREW Projects"
  },
  "category": "Regional Guides",

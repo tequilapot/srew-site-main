@@ -5,7 +5,7 @@
  "h1": "Understanding Hydrocyclone Cut-Point (D50) and Apex Valve Tuning for Silt Removal",
  "lead": "A hydrocyclone has no moving parts, yet tuning its feed pressure and rubber apex valve decides whether you recover clean concrete sand or dump good fines into the settling pond.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and sand washing plant built by SREW Projects"
  },
  "category": "Engineering Deep-Dives",
@@ -76,7 +76,7 @@ Inside the cyclone, two opposing spirals form:
 1. **Outer downward spiral:** High centrifugal force throws heavier, coarser sand grains against the polyurethane cone wall. As the cone narrows, sand slides down and exits through the bottom **apex** (spigot) directly onto a [dewatering screen](/dewatering-screen).
 2. **Inner upward vortex:** Lighter water, clay and sub-75-micron silt move inward toward the low-pressure core and exit upward through the central **vortex finder** pipe to the waste pond or water-clarification tank.
 
-<figure><img src="/images/blog/pump1-800.webp" alt="Slurry pump used in an SREW Projects sand washing plant" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Slurry pump unit used in an SREW Projects sand washing circuit to deliver steady pressure to the hydrocyclone feed inlet.</figcaption></figure>
+<figure><img src="/images/blog/slurry-pump-sand-washing-plant-800.webp" alt="Slurry pump used in an SREW Projects sand washing plant" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Slurry pump unit used in an SREW Projects sand washing circuit to deliver steady pressure to the hydrocyclone feed inlet.</figcaption></figure>
 
 ## Understanding D50 cut-point in practical terms
 
@@ -103,7 +103,7 @@ You do not need a laboratory particle sizer at the hopper to know whether a hydr
 - **Roping discharge (thick, slow, twisted stream):** The apex opening is too narrow for the incoming sand load, or the apex has plugged partially with a piece of screen wire or root fibre. Because sand cannot exit fast enough at the bottom, the air core collapses and good 150 to 300 micron sand is pushed upward out of the vortex finder into the settling pond.
 - **Flooding discharge (wide, watery splash):** The apex rubber sleeve has worn oversized or the cyclone is starved of sand solids. Too much dirty overflow water drops down through the apex, dragging clay and sub-75-micron silt back onto the dewatering screen and spoiling washed sand cleanliness.
 
-<figure><img src="/images/blog/dws1-800.webp" alt="Dewatering screen built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Dewatering screen built by SREW Projects. A properly tuned hydrocyclone underflow feeds steady high-density sand onto the PU deck for final moisture reduction.</figcaption></figure>
+<figure><img src="/images/blog/dewatering-screen-sand-washing-plant-800.webp" alt="Dewatering screen built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Dewatering screen built by SREW Projects. A properly tuned hydrocyclone underflow feeds steady high-density sand onto the PU deck for final moisture reduction.</figcaption></figure>
 
 ## Step-by-step apex valve tuning routine
 

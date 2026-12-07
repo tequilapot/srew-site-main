@@ -5,7 +5,7 @@
  "h1": "Exporting Indian RMC plants, crushers, and sand washers to the Middle East, Africa, and SAARC",
  "lead": "Indian aggregate and concrete machinery competes strongly across East and West Africa, the Gulf, Nepal, Bangladesh, and Sri Lanka. Successful export projects depend on container-friendly design, voltage matching, and smart spares packing.",
  "hero": {
-  "src": "/images/blog/delivery2-800.webp",
+  "src": "/images/blog/vibrating-screen-loading-on-trailer-800.webp",
   "alt": "Vibrating screen loaded for dispatch from the SREW Projects works in Hyderabad"
  },
  "category": "Regional Guides",

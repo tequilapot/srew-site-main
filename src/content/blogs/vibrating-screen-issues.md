@@ -4,7 +4,7 @@
  "description": "Tell screen pegging from blinding. Use a symptom checklist to check feed, screen media and machine condition before changing a deck.",
  "h1": "Vibrating Screen Troubleshooting: Blinding, Pegging & Wear",
  "lead": "A near-size stone wedged in an opening is pegging. A layer of damp fines covering openings is blinding. Identifying which one you have helps avoid the wrong screen media change.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What causes screen pegging?",

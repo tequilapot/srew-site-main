@@ -5,7 +5,7 @@
  "h1": "How to Wash Out a Concrete Mixer Without Damaging Load Cells, Gate Sensors, or Shaft Seals",
  "lead": "Most mixer sensor and seal failures are not caused by concrete. They are caused by pointing a 150-bar pressure washer straight at load cells, limit switches and bearing housings during end-of-shift cleaning.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel enclosure fabricated by SREW Projects for harsh plant environments"
  },
  "category": "Maintenance & Wear Parts",

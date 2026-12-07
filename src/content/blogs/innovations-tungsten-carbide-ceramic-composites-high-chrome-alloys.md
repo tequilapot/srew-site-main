@@ -5,7 +5,7 @@
  "h1": "Innovations in Tungsten Carbide, Ceramic Composites, and High-Chrome Alloys for Extreme Wear Life",
  "lead": "Standard manganese steel works hard under compression, yet high-silica granite and high-speed VSI rotors chew through conventional castings in days. Newer composite metallurgy changes the wear curve.",
  "hero": {
-  "src": "/images/insights/wear.webp",
+  "src": "/images/insights/bolted-wear-plates-illustration.webp",
   "alt": "Illustration of a close view of bolted wear plates"
  },
  "category": "Future Tech & Sustainability",
@@ -92,7 +92,7 @@ For decades, quarries faced a frustrating trade-off on horizontal impactors and 
 
 Ceramic-matrix composite castings bridge that gap. Foundries cast molten martensitic steel or 26-percent high-chrome iron around a pre-formed honeycomb or porous insert of sintered alumina or zirconia-toughened alumina (ZTA). The resulting composite part gains the extreme Vickers hardness of ceramic across the wear face while retaining metal toughness around bolt slots and backing ribs. On abrasive secondary feeds, ceramic-composite blow bars commonly outlast plain martensitic bars by two to four times, cutting crane stops and bolt-change labour.
 
-<figure><img src="/images/blog/liner1-800.webp" alt="Manganese steel crusher liner plates, SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Manganese steel crusher liner plates from SREW Projects, built for high-impact primary and secondary compression zones.</figcaption></figure>
+<figure><img src="/images/blog/manganese-crusher-liner-plates-800.webp" alt="Manganese steel crusher liner plates, SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Manganese steel crusher liner plates from SREW Projects, built for high-impact primary and secondary compression zones.</figcaption></figure>
 
 ## High-chrome irons and carbide overlays in handling lines
 

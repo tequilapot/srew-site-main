@@ -5,7 +5,7 @@
  "h1": "How a VSI and hydrocyclone line raises sellable M-Sand output: a worked example",
  "lead": "Quarry owners often ask how much more sand they will sell after adding a VSI and a cyclone. The honest answer depends on your rock and your current circuit, but the method for working it out is the same everywhere.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
+  "src": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
   "alt": "VSI crusher tower at an M-Sand plant built by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",

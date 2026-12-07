@@ -5,11 +5,11 @@
  "h1": "West Bengal project reference",
  "lead": "Project documentation",
  "hero": {
-  "src": "/images/projects/archive/project1.webp",
+  "src": "/images/projects/archive/crusher-plant-feed-hopper-conveyor.webp",
   "alt": "West Bengal project reference photograph",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "projects"
  ],

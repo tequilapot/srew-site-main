@@ -5,8 +5,8 @@
  "h1": "Replacing three outdated crushers with one cone and VSI closed-circuit line: a worked example",
  "lead": "This is a labelled worked example, not a client story. It shows how to reason through a crusher replacement and which numbers to collect before deciding.",
  "hero": {
-  "src": "/images/blog/cone5-800.webp",
-  "alt": "Multi-cylinder hydraulic cone crusher by SREW Projects"
+  "src": "/images/blog/srew-hydraulic-cone-crusher-render-800.webp",
+  "alt": "Render of an SREW multi-cylinder hydraulic cone crusher"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "vsi cone crusher",

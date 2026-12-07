@@ -5,7 +5,7 @@
  "h1": "How foundry and glass industries use multi-stage sand washing, hydrocyclones, and sand dryers",
  "lead": "Concrete sand only needs to be clean and well graded. Foundry moulding sand and glass-grade silica demand tight chemical purity, narrow grain bands and bone-dry dispatch below 0.5% moisture.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Industry Applications",

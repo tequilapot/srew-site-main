@@ -5,7 +5,7 @@
  "h1": "How pre-dispatch dry trials and load cell checks support Day-1 batching readiness: a worked example",
  "lead": "Discovering a swapped motor phase, sticking weigh gate or uncalibrated load cell after cranes leave site wastes precious commissioning days. This worked example outlines the shop-floor dry trials that catch snags before dispatch.",
  "hero": {
-  "src": "/images/blog/delivery2-800.webp",
+  "src": "/images/blog/vibrating-screen-loading-on-trailer-800.webp",
   "alt": "Vibrating screen dispatched from the SREW Projects works after pre-dispatch checks"
  },
  "category": "Case Studies & Worked Examples",

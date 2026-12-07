@@ -4,7 +4,7 @@
  "description": "Expert comparison between mobile and fixed stationary crushing plants. Covers setup speed, transport logistics, site flexibility, and ROI differences.",
  "h1": "Mobile Crusher vs Fixed Crusher Plant: Detailed B2B Comparison",
  "lead": "Expert comparison between mobile and fixed stationary crushing plants. Covers setup speed, transport logistics, site flexibility, and ROI differences.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What is the typical lifespan of stationary crushing structures?",

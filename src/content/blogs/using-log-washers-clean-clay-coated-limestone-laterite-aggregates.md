@@ -5,7 +5,7 @@
  "h1": "Using log washers to clean clay-coated limestone and laterite aggregates",
  "lead": "When limestone beds carry clay seams or laterite nodules sit in sticky red earth, spray bars on a screen only rinse the surface. Breaking apart tough clay balls takes high-shear attrition scrubbing before downstream screening and dewatering.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Industry Applications",
@@ -91,7 +91,7 @@ A common mistake when installing a log washer or drum scrubber is sending the re
 | Sand washing | [Series bucket wheel sand washer](/series-sand-washer) or spiral washer | 0 to 4.75 mm underflow | Removes suspended clay and delivers washed sand |
 | Moisture & fines recovery | [Fine sand recycling machine](/fine-sand-recycling-machine) + [dewatering screen](/dewatering-screen) | Overflow slurry (75 to 150 micron) | Captures fine sand at ~12 to 15% moisture; sends silt to thickener |
 
-<figure><img src="/images/blog/wash6-800.webp" alt="Rotary drum scrubber for sand washing fabricated by SREW Projects" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Rotary drum scrubber for sand and aggregate washing fabricated by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/cylindrical-drum-on-skid-works-800.webp" alt="Cylindrical steel drum on a skid frame at the SREW Projects works" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Cylindrical steel drum on a skid frame fabricated by SREW Projects.</figcaption></figure>
 
 ## Specifying wear parts and water balance for sticky rock
 

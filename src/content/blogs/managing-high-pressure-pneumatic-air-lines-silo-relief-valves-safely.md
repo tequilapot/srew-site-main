@@ -5,8 +5,8 @@
  "h1": "Managing High-Pressure Pneumatic Air Lines and Silo Relief Valves Safely",
  "lead": "Compressed air powers butterfly gates, pulse-jet filters, and silo aeration pads every minute of a shift. Neglecting hose clamps, moisture traps, or a seized relief valve turns routine air supply into a sudden plant hazard.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "pressure relief valve for cement silo",

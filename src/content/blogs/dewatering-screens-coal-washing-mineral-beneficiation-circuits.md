@@ -5,7 +5,7 @@
  "h1": "The role of dewatering screens in coal washing and mineral beneficiation circuits",
  "lead": "Washing leaves material wet. The dewatering screen is the step that turns a slurry into a product you can stack, load and sell.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Industry Applications",

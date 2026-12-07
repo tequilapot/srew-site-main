@@ -5,8 +5,8 @@
  "h1": "Vibrating screen or rotary trommel for wet, sticky and scalping duties",
  "lead": "Wet clay and sticky overburden blind a screen deck within minutes. Sometimes the answer is a better vibrating screen, and sometimes it is a trommel.",
  "hero": {
-  "src": "/images/blog/scr5-800.webp",
-  "alt": "Triple shaft vibrating screen by SREW Projects"
+  "src": "/images/blog/srew-triple-shaft-vibrating-screen-render-800.webp",
+  "alt": "Render of an SREW triple shaft vibrating screen"
  },
  "category": "Comparisons",
  "keyword": "vibrating screen",

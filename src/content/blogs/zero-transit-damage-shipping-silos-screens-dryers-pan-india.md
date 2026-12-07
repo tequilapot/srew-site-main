@@ -5,7 +5,7 @@
  "h1": "How to ensure zero transit damage when shipping silos, screens and dryers pan-India",
  "lead": "A plant that arrives bent or scratched starts its life with a dispute. Most damage is preventable if the loading, lashing and receiving steps are written down and followed.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Regional Guides",

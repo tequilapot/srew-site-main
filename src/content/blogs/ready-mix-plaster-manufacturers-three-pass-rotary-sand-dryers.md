@@ -5,7 +5,7 @@
  "h1": "Why ready-mix plaster manufacturers depend on three-pass rotary sand dryers",
  "lead": "Plaster mixed with damp sand clumps, cures unevenly and ruins a batch. Dry sand is the raw material that makes a ready-mix plaster plant work.",
  "hero": {
-  "src": "/images/blog/dryer2-800.webp",
+  "src": "/images/blog/rotary-dryer-shell-fabrication-800.webp",
   "alt": "Rotary drum sand dryer shell under fabrication at the SREW Projects works"
  },
  "category": "Industry Applications",

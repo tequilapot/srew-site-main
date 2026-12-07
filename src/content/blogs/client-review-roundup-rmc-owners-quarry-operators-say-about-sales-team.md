@@ -5,7 +5,7 @@
  "h1": "What RMC owners and quarry operators look for in an after-sales service team",
  "lead": "Machinery buyers rarely remember a smooth sales pitch once a plant starts running two shifts. Across quarries and concrete yards, owners judge a supplier by how fast their after-sales team keeps production moving.",
  "hero": {
-  "src": "/images/blog/erect2-800.webp",
+  "src": "/images/blog/crusher-plant-conveyors-vsi-tower-800.webp",
   "alt": "Crusher plant installation and commissioning by SREW Projects at Singareni"
  },
  "category": "Case Studies & Worked Examples",

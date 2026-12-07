@@ -5,7 +5,7 @@
  "h1": "How bulk ordering wear plates, screen meshes and bearings cuts your cost per ton",
  "lead": "Wear parts are bought in a hurry when a machine stops. A yearly plan, ordered in bulk, replaces emergency freight, idle plant hours and avoidable downtime.",
  "hero": {
-  "src": "/images/blog/liner1-800.webp",
+  "src": "/images/blog/manganese-crusher-liner-plates-800.webp",
   "alt": "Manganese steel crusher liner plates, SREW Projects"
  },
  "category": "Costs & ROI",

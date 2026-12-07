@@ -5,8 +5,8 @@
  "h1": "Understanding silo pressure relief valves (PRV) and dust filter top collectors",
  "lead": "A cement silo is a pressure vessel in disguise. It is filled by air, and two small items on the roof keep that air from splitting the shell or filling the neighbourhood with dust.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "cement silo",

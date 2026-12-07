@@ -5,7 +5,7 @@
  "h1": "How zero-speed switches, pull-cord switches and overload relays protect conveyor lines",
  "lead": "Most conveyor damage happens in the minutes after something goes wrong and before anyone notices. Protective devices shorten that gap to seconds.",
  "hero": {
-  "src": "/images/blog/conv4-800.webp",
+  "src": "/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp",
   "alt": "Conveyor tower at a stone crusher plant by SREW Projects"
  },
  "category": "Engineering Deep-Dives",

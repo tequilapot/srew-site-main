@@ -74,7 +74,7 @@ A traditional spring-release cone holds the upper bowl assembly down against the
 
 A hydraulic cone replaces or augments those mechanical adjustments with pressurized cylinders, nitrogen accumulators and an automated hydraulic power pack.
 
-<figure><img src="/images/blog/spring-800.webp" alt="Crusher coil springs supplied by SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Heavy-duty crusher coil springs used in mechanical spring-release assemblies.</figcaption></figure>
+<figure><img src="/images/blog/crusher-coil-springs-800.webp" alt="Crusher coil springs supplied by SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Heavy-duty crusher coil springs used in mechanical spring-release assemblies.</figcaption></figure>
 
 | Evaluation Criterion | Spring-Release Cone | Single-Cylinder Hydraulic Cone | Multi-Cylinder Hydraulic Cone |
 |---|---|---|---|

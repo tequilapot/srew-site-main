@@ -7,8 +7,8 @@
  "category": "Buyer Guides",
  "keyword": "construction and demolition waste recycling plant",
  "hero": {
-  "src": "/images/insights/cd-plant-setup.webp",
-  "alt": "Illustration of a recycling plant sorting concrete and brick near an Indian city"
+  "src": "/images/insights/cd-waste-recycling-plant-illustration.webp",
+  "alt": "Illustration of a construction and demolition waste recycling plant near a city"
  },
  "published": "2026-12-04",
  "tags": [

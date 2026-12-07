@@ -5,7 +5,7 @@
  "h1": "Applications of Bucket Elevators and Screw Conveyors in Vertical Dry-Mix Mortar Towers",
  "lead": "Vertical dry-mix mortar towers rely on gravity for clean, fast batching, which means every tonne of dried sand and cement must first be lifted to the top silos without segregation or moisture pickup.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement screw conveyor manufactured by SREW Projects for silo and mortar plant feeding"
  },
  "category": "Industry Applications",
@@ -104,7 +104,7 @@ Once raw materials sit inside the overhead [storage silos](/silo-storage-systems
 
 Screw pitch and inclination directly govern accuracy. For fine aerated cement, a variable-pitch or reduced-pitch inlet section prevents powder from flooding through the tube when the silo is full. Installing a flexible coupling and cleanout port at the discharge end lets operators calibrate weight cut-offs and clear compacted material quickly during grade changes.
 
-<figure><img src="/images/blog/screw2-800.webp" alt="Screw conveyor being manufactured at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Screw conveyor fabrication at SREW Projects works for enclosed cement and sand transfer</figcaption></figure>
+<figure><img src="/images/blog/screw-conveyor-flight-fabrication-800.webp" alt="Screw conveyor being manufactured at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Screw conveyor fabrication at SREW Projects works for enclosed cement and sand transfer</figcaption></figure>
 
 ## Common failure points and how to avoid them
 

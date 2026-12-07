@@ -5,7 +5,7 @@
  "h1": "Meeting Global Export Standards: CE, ISO, and GCC Specs for Indian Construction Equipment",
  "lead": "Export orders and multinational EPC tenders check compliance dossiers before they check price. Understanding CE, ISO and GCC rules saves months of customs and site delays.",
  "hero": {
-  "src": "/images/insights/exports.webp",
+  "src": "/images/insights/equipment-export-port-illustration.webp",
   "alt": "Illustration of a crane loading equipment at a port"
  },
  "category": "Future Tech & Sustainability",

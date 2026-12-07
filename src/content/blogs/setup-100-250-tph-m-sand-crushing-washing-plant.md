@@ -5,7 +5,7 @@
  "h1": "Step-by-step guide to setting up a 100 to 250 TPH M-Sand crushing and washing plant",
  "lead": "A mid to large M-Sand plant combines a crushing circuit, a VSI, a washing line and a water system. This is the order in which we plan them with customers.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Costs & ROI",

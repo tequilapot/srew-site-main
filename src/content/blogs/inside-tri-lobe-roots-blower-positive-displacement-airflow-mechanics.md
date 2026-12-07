@@ -5,8 +5,8 @@
  "h1": "Inside a Tri-Lobe Roots Blower: Positive Displacement Airflow Mechanics Explained",
  "lead": "A roots blower does not squeeze air inside the casing like a screw compressor. It traps fixed pockets of air and pushes them against line back-pressure.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo built by SREW Projects that uses dry air aeration for cement flow"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Engineering Deep-Dives",
  "keyword": "roots blower",

@@ -5,7 +5,7 @@
  "h1": "Cleaning and maintaining hydrocyclone liners and dewatering polyurethane panels",
  "lead": "When a sand washing plant suddenly dumps clean fine sand into the settling pond or discharges wet, sloppy M-Sand, the culprit is usually inside the hydrocyclone or on the dewatering deck.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects for M-Sand washing plants"
  },
  "category": "Maintenance & Wear Parts",
@@ -92,7 +92,7 @@ You do not need to unbolt the cyclone every day to monitor its health. Build the
 
 A [dewatering screen](/dewatering-screen) uses high-frequency linear vibration and slotted polyurethane (PU) panels to strip surface water from washed sand.
 
-<figure><img src="/images/blog/scr4-800.webp" alt="Modular press-fit screen panels used by SREW Projects" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Modular press-fit polyurethane screen panels used by SREW Projects. Clean slots keep drainage fast and sand moisture low.</figcaption></figure>
+<figure><img src="/images/blog/polyurethane-modular-screen-panel-800.webp" alt="Blue polyurethane modular screen panel for vibrating screen decks" width="500" height="500" loading="lazy" decoding="async" /><figcaption>Modular press-fit polyurethane screen panels used by SREW Projects. Clean slots keep drainage fast and sand moisture low.</figcaption></figure>
 
 Keep these habits to extend PU panel life and hold output moisture steady:
 

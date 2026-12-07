@@ -5,7 +5,7 @@
  "h1": "Single-vendor integrated plant vs a multi-vendor equipment mix for crushing, washing and RMC",
  "lead": "Buying everything from one supplier sounds simple. Buying each machine from the best specialist sounds smart. Both can work, if you manage the interfaces.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Comparisons",

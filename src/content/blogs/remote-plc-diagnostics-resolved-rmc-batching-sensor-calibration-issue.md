@@ -5,7 +5,7 @@
  "h1": "Worked example: resolving a batching sensor calibration drift via remote PLC diagnostics",
  "lead": "A sudden weight error on a batching hopper can halt transit mixers for an entire day while waiting for a service technician to travel. Remote PLC diagnostics cut fault isolation down to minutes when the underlying issue is configuration or signal drift.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher and processing plant PLC control panel board built by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",

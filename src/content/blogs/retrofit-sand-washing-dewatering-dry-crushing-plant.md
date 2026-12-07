@@ -5,7 +5,7 @@
  "h1": "Retrofitting a sand washing and dewatering unit onto an existing dry crushing plant",
  "lead": "Many dry crushing plants already make sand that is almost saleable. A washing retrofit removes the excess fines and clay that hold the price down, often without stopping aggregate production for long.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Industry Applications",

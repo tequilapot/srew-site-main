@@ -4,7 +4,7 @@
  "description": "Cost and setup guide for a 50 TPH stone crusher plant: jaw crusher, screens, conveyors, electrical load and investment payback explained.",
  "h1": "50 TPH Crusher Plant Setup Cost, Layout & ROI Guide",
  "lead": "Comprehensive B2B cost estimation and setup guide for a 50 TPH stone crusher plant. Detail analysis of primary jaw crushers, screens, conveyors, electrical loads, and investment payback.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What output sizes does a 50 TPH aggregate plant produce?",

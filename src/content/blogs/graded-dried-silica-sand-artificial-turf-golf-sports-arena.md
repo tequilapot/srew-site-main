@@ -5,8 +5,8 @@
  "h1": "How artificial turf, golf course and sports arena builders use graded, dried silica sand",
  "lead": "A pitch that drains well and plays true depends on sand, and the sand has to be dry, clean and consistent. Here is why builders are so strict about it and how it is produced.",
  "hero": {
-  "src": "/images/blog/dryer3-800.webp",
-  "alt": "SREW Projects sand dryer for drying washed sand"
+  "src": "/images/blog/rotary-sand-dryer-drum-dispatch-800.webp",
+  "alt": "Rotary sand dryer drum by SREW Projects, loaded for dispatch"
  },
  "category": "Industry Applications",
  "keyword": "silica sand turf",

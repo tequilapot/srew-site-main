@@ -5,7 +5,7 @@
  "h1": "How infrastructure contractors in Telangana and Andhra Pradesh choose a crushing and sand plant supplier",
  "lead": "Contractors who work on tight programmes judge suppliers by whether the plant arrives on time, runs, and gets fixed quickly. A shortlist should test each of those things.",
  "hero": {
-  "src": "/images/blog/erect2-800.webp",
+  "src": "/images/blog/crusher-plant-conveyors-vsi-tower-800.webp",
   "alt": "Crusher plant installation by SREW Projects at Singareni"
  },
  "category": "Regional Guides",

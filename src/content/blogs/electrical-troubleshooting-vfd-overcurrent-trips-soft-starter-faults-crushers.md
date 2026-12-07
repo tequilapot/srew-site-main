@@ -5,7 +5,7 @@
  "h1": "Electrical troubleshooting: fixing VFD overcurrent trips and soft starter faults on crushers",
  "lead": "When a drive trips on overcurrent, the first suspect is usually not the drive. It is whatever the motor is pushing against.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

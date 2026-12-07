@@ -5,8 +5,8 @@
  "h1": "Why modular bolt-on wear liners and standardised spares are the future of heavy equipment",
  "lead": "A wear liner that you can change in an hour beats one that takes a day. Modular and standardised parts turn big, slow repairs into small, fast ones.",
  "hero": {
-  "src": "/images/insights/liners.webp",
-  "alt": "Illustration of a chute with replaceable liners"
+  "src": "/images/insights/chute-wear-liners-illustration.webp",
+  "alt": "Illustration of bolted wear liners in a chute"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "crusher spare parts",
@@ -83,7 +83,7 @@ A modular liner is made of many small tiles or plates, each with bolt holes or a
 | Fit for repair at night | Poor | Good |
 | Material options | Limited | Many: steel, ceramic, rubber |
 
-<figure><img src="/images/blog/liner1-800.webp" alt="Manganese steel crusher liner plates, SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Manganese steel crusher liner plates from SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/manganese-crusher-liner-plates-800.webp" alt="Manganese steel crusher liner plates, SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Manganese steel crusher liner plates from SREW Projects.</figcaption></figure>
 
 ## Where modular liners work well
 

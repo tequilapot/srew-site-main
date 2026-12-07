@@ -5,7 +5,7 @@
  "h1": "Choosing silica sand washing and rotary dryer suppliers for glass and foundry users in Gujarat and Rajasthan",
  "lead": "Silica sand processors in western India sell to buyers who test every load for grade, iron and moisture. The washing and drying line decides whether those tests pass.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Regional Guides",
@@ -90,7 +90,7 @@ Then have the raw sand tested in a laboratory. Give every supplier the same samp
 
 A typical line runs: feed hopper, scrubbing or [sand washing machine](/sand-washing-machine), classification, [dewatering screen](/dewatering-screen), wet sand stockpile, [rotary sand dryer](/sand-dryer-manufacturer) with burner and dust collection, cooling, final screening and [silo storage](/silo-storage-systems). Ask each supplier to draw their full proposal, then compare line by line. A cheaper quote often omits dewatering, dust collection or the final screen.
 
-<figure><img src="/images/blog/wash2-800.webp" alt="Spiral sand washer manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Spiral sand washer made by SREW Projects, used to remove clay and fines before drying</figcaption></figure>
+<figure><img src="/images/blog/bucket-wheel-sand-washer-fabrication-800.webp" alt="Bucket wheel sand washer under fabrication at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Bucket wheel sand washer made by SREW Projects, used to remove clay and fines before drying</figcaption></figure>
 
 ## Step 3: look hard at the dryer
 

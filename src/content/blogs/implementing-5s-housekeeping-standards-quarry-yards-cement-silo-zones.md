@@ -5,8 +5,8 @@
  "h1": "Implementing 5S Housekeeping Standards in Quarry Yards, Cement Silo Zones, and Control Rooms",
  "lead": "Housekeeping in a crushing or concrete yard is not about sweeping for VIP visits. Spilled aggregate under return rollers, caked cement around silo boots, and dusty relay cabinets cause fires, belt tears, and unplanned shutdowns.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Site, Safety & Compliance",
  "keyword": "cement silo",

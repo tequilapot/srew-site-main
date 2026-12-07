@@ -5,7 +5,7 @@
  "h1": "Why global contractors source cost-effective crushing and batching equipment from India",
  "lead": "Contractors in Africa, South Asia and the Middle East increasingly look to India for plant and machinery. The reasons are practical, and so are the risks. This guide covers both.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Regional Guides",
@@ -84,7 +84,7 @@ A buyer should compare packages on scope rather than on headline price. A typica
 
 For concrete and sand operations the same logic applies. SREW does not make RMC batching plants, but it supplies the [silos](/silo-storage-systems), screw conveyors and [belt conveyors](/belt-conveyor-manufacturer) around them, plus M-Sand plants that produce the fine aggregate.
 
-<figure><img src="/images/blog/delivery2-800.webp" alt="Vibrating screen dispatched from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A vibrating screen loaded for delivery by SREW Projects.</figcaption></figure>
+<figure><img src="/images/blog/vibrating-screen-loading-on-trailer-800.webp" alt="Vibrating screen dispatched from the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A vibrating screen loaded for delivery by SREW Projects.</figcaption></figure>
 
 ## Questions to ask before you sign
 

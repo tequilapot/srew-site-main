@@ -5,11 +5,11 @@
  "h1": "60 TPH mobile crusher",
  "lead": "60 TPH mobile crusher built by S.R.Engineering Works, photographed during manufacture.",
  "hero": {
-  "src": "/images/projects/m60f/800.webp",
+  "src": "/images/projects/60-tph-mobile-crusher-frame-works-yard-800.webp",
   "alt": "60 TPH mobile crushing plant built by S.R.Engineering Works",
-  "srcset": "/images/projects/m60f/480.webp 480w, /images/projects/m60f/800.webp 800w, /images/projects/m60f/1280.webp 1280w"
+  "srcset": "/images/projects/60-tph-mobile-crusher-frame-works-yard-480.webp 480w, /images/projects/60-tph-mobile-crusher-frame-works-yard-800.webp 800w, /images/projects/60-tph-mobile-crusher-frame-works-yard-1280.webp 1280w"
  },
- "ogImage": "/images/projects/m60f/800.webp",
+ "ogImage": "/images/projects/60-tph-mobile-crusher-frame-works-yard-800.webp",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -37,6 +37,6 @@
 <p>These photographs show a 60 TPH mobile crusher during manufacture at the works.</p>
 <p>This is a different machine from the 30 TPH mobile plant and from the published 40 TPH Odisha case study.</p>
 
-<div class="fig-grid"><figure><img alt="60 TPH mobile crusher during manufacture, hopper frame in the works yard" decoding="async" height="3468" loading="lazy" src="/images/projects/m60a/800.webp" srcset="/images/projects/m60a/480.webp 480w, /images/projects/m60a/800.webp 800w, /images/projects/m60a/1280.webp 1280w" width="4624"/><figcaption>60 TPH mobile crusher during manufacture, hopper frame in the works yard</figcaption></figure>
-<figure><img alt="Crusher setup for the 60 TPH mobile crusher during manufacture" decoding="async" height="4624" loading="lazy" src="/images/projects/m60b/800.webp" srcset="/images/projects/m60b/480.webp 480w, /images/projects/m60b/800.webp 800w, /images/projects/m60b/1280.webp 1280w" width="2136"/><figcaption>Crusher setup for the 60 TPH mobile crusher during manufacture</figcaption></figure>
-<figure><img alt="Side view of the 60 TPH mobile crusher during manufacture" decoding="async" height="3468" loading="lazy" src="/images/projects/m60d/800.webp" srcset="/images/projects/m60d/480.webp 480w, /images/projects/m60d/800.webp 800w, /images/projects/m60d/1280.webp 1280w" width="4624"/><figcaption>Side view of the 60 TPH mobile crusher during manufacture</figcaption></figure></div>
+<div class="fig-grid"><figure><img alt="60 TPH mobile crusher during manufacture, hopper frame in the works yard" decoding="async" height="3468" loading="lazy" src="/images/projects/60-tph-mobile-crusher-hopper-frame-800.webp" srcset="/images/projects/60-tph-mobile-crusher-hopper-frame-480.webp 480w, /images/projects/60-tph-mobile-crusher-hopper-frame-800.webp 800w, /images/projects/60-tph-mobile-crusher-hopper-frame-1280.webp 1280w" width="4624"/><figcaption>60 TPH mobile crusher during manufacture, hopper frame in the works yard</figcaption></figure>
+<figure><img alt="Crusher setup for the 60 TPH mobile crusher during manufacture" decoding="async" height="4624" loading="lazy" src="/images/projects/60-tph-mobile-crusher-jaw-setup-800.webp" srcset="/images/projects/60-tph-mobile-crusher-jaw-setup-480.webp 480w, /images/projects/60-tph-mobile-crusher-jaw-setup-800.webp 800w, /images/projects/60-tph-mobile-crusher-jaw-setup-1280.webp 1280w" width="2136"/><figcaption>Crusher setup for the 60 TPH mobile crusher during manufacture</figcaption></figure>
+<figure><img alt="Side view of the 60 TPH mobile crusher during manufacture" decoding="async" height="3468" loading="lazy" src="/images/projects/60-tph-mobile-crusher-side-view-800.webp" srcset="/images/projects/60-tph-mobile-crusher-side-view-480.webp 480w, /images/projects/60-tph-mobile-crusher-side-view-800.webp 800w, /images/projects/60-tph-mobile-crusher-side-view-1280.webp 1280w" width="4624"/><figcaption>Side view of the 60 TPH mobile crusher during manufacture</figcaption></figure></div>

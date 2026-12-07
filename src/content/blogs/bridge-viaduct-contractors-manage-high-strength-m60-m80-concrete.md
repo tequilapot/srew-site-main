@@ -5,8 +5,8 @@
  "h1": "How Bridge and Viaduct Contractors Manage High-Strength M60-M80 Concrete Batching",
  "lead": "Pier caps, precast girders and balanced cantilever spans leave zero room for rejected transit mixer loads. Producing M60 to M80 concrete consistently starts well before the twin-shaft mixer.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial cement and binder storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Industry Applications",
  "keyword": "concrete batching plant",
@@ -112,7 +112,7 @@ Equally vital is [control panel and automation](/control-panel-automation) disci
 - Coarse and fine cut-off gates operate in two-stage fast/dribble mode to stay inside tight 1 percent binder tolerances.
 - Every batch ticket automatically archives target vs. actual weights, moisture compensation values and mixing time for third-party lab audits.
 
-<figure><img src="/images/blog/conv1-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Conveyor-fed aggregate handling layout typical of high-volume infrastructure material yards</figcaption></figure>
+<figure><img src="/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Conveyor-fed aggregate handling layout typical of high-volume infrastructure material yards</figcaption></figure>
 
 ## 5. Redundancy for uninterrupted pours
 

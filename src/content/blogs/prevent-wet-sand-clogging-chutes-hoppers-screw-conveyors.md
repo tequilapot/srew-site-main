@@ -5,7 +5,7 @@
  "h1": "How to prevent wet sand clogging in chutes, hoppers, and screw conveyors",
  "lead": "Wet sand and crusher fines turn gentle slopes and narrow hopper throats into solid plugs within minutes. Stopping hang-ups requires fixing moisture, geometry, and liner friction together.",
  "hero": {
-  "src": "/images/blog/screw1-800.webp",
+  "src": "/images/blog/cement-screw-conveyor-installation-800.webp",
   "alt": "Cement and sand screw conveyor fabricated by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
@@ -83,7 +83,7 @@ Transfer chutes between screens, crushers, and conveyors are the first place to 
 
 On a [loading or surge hopper](/loading-hopper-manufacturer) or a damp-sand bin, bridging happens at the transition from vertical wall to cone and at the outlet throat.
 
-<figure><img src="/images/blog/hopper1-800.webp" alt="Surge hopper on a crusher plant tower by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Surge hopper mounted on a crusher tower by SREW Projects. Steep cone angles and clear outlets keep material moving.</figcaption></figure>
+<figure><img src="/images/blog/surge-hopper-crusher-plant-tower-800.webp" alt="Surge hopper on a crusher plant tower by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Surge hopper mounted on a crusher tower by SREW Projects. Steep cone angles and clear outlets keep material moving.</figcaption></figure>
 
 - **Widen the outlet throat.** Narrow rectangular slots bridge across the short dimension. Enlarge the throat and use a slide gate or belt feeder underneath so material draws across the whole opening rather than rat-holing down the middle.
 - **Check cone angles and fillets.** Sharp 90-degree corners between flat cone plates trap stagnant sand. Welding curved fillet plates inside the corners removes the dead pocket.

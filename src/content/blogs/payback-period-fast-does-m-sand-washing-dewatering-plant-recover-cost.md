@@ -5,7 +5,7 @@
  "h1": "Payback Period Guide: How Fast Does an M-Sand Washing and Dewatering Plant Recover Its Cost?",
  "lead": "Unwashed crusher dust sells at a discount and sits unsold during monsoon. Adding a sand washer, hydrocyclone and dewatering screen turns that waste into specification-grade M-Sand, often paying back faster than buyers expect.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Costs & ROI",

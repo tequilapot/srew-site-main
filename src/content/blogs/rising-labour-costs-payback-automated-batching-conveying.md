@@ -5,8 +5,8 @@
  "h1": "How rising labour costs shorten payback on automated batching and conveying",
  "lead": "When wages rise every year, the same machine that looked expensive last year looks cheaper this year. This guide shows how to test it with your own numbers.",
  "hero": {
-  "src": "/images/insights/batching.webp",
-  "alt": "Illustration of a conveyor feeding aggregate bins"
+  "src": "/images/insights/aggregate-batching-conveyor-illustration.webp",
+  "alt": "Illustration of aggregate bins and a batching conveyor"
  },
  "category": "Future Tech & Sustainability",
  "keyword": "batching plant operator",

@@ -5,7 +5,7 @@
  "h1": "How to run a monthly mechanical, electrical and structural safety audit on your plant",
  "lead": "Most plant accidents have an early warning that someone could have seen. A monthly audit turns those warnings into a routine that takes half a day.",
  "hero": {
-  "src": "/images/blog/conv4-800.webp",
+  "src": "/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp",
   "alt": "Conveyor tower at a stone crusher plant by SREW Projects"
  },
  "category": "Site, Safety & Compliance",
@@ -99,7 +99,7 @@ SREW builds [control panels](/control-panel-automation) with emergency stop circ
 
 ## Pass 3: Structural
 
-<figure><img src="/images/blog/conv1-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Belt conveyors at a crusher plant. Guards, pull cords and walkways are checked in the mechanical pass.</figcaption></figure>
+<figure><img src="/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Belt conveyors at a crusher plant. Guards, pull cords and walkways are checked in the mechanical pass.</figcaption></figure>
 
 - Welds on frames, tower, hoppers and chutes: look for cracks and rust staining.
 - Bolts: marks, loose or missing nuts on screen frames, crusher mounts and structure joints.

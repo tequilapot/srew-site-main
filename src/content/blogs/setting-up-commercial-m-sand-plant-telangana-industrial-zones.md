@@ -5,7 +5,7 @@
  "h1": "A practical guide to setting up a commercial M-Sand plant in Telangana industrial and mining zones",
  "lead": "A good plant on a bad site fails. The order of decisions in Telangana is site first, rock second, equipment third.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Regional Guides",

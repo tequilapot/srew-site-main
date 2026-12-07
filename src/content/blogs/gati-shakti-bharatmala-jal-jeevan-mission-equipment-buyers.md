@@ -5,7 +5,7 @@
  "h1": "What PM Gati Shakti, Bharatmala and Jal Jeevan Mission mean for aggregate equipment buyers",
  "lead": "Big public programmes do not buy crushers directly. They buy roads, pipelines and tanks, which consume aggregate and sand by the million tonnes.",
  "hero": {
-  "src": "/images/insights/roads.webp",
+  "src": "/images/insights/highway-interchange-illustration.webp",
   "alt": "Illustration of a highway interchange under construction"
  },
  "category": "Future Tech & Sustainability",

@@ -5,7 +5,7 @@
  "h1": "How UHMW-PE anti-friction liners prevent wet sand bridging in feed hoppers",
  "lead": "Wet sand sticks to steel walls, arches over the outlet and starves the machine below. A slippery lining often solves it better than a vibrator or a hammer.",
  "hero": {
-  "src": "/images/blog/hopper1-800.webp",
+  "src": "/images/blog/surge-hopper-crusher-plant-tower-800.webp",
   "alt": "Surge hopper on a crusher plant tower by SREW Projects"
  },
  "category": "Engineering Deep-Dives",

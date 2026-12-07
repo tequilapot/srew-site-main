@@ -5,8 +5,8 @@
  "h1": "Complete spec matrix: comparing 30, 45, 60, 90, and 120 cu.m/hr RMC plant models",
  "lead": "Rated cubic metres per hour only tells part of the story. Comparing mixer batch size, feeding method, silo count, power load, and daily aggregate demand shows which RMC plant size fits your real site.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial cement storage silo built by SREW Projects for RMC and bulk material operations"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Comparisons",
  "keyword": "rmc plant",

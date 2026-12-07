@@ -5,7 +5,7 @@
  "h1": "Process Water Quality, pH Control, and Flocculant Dosing Standards in Sand Washing Plants",
  "lead": "Dirty wash water ruins sand gradation, blinds dewatering screens, and forces plants to pump twice as much fresh borewell water. Managing pH, suspended solids, and flocculant dosing keeps a closed water loop running cleanly.",
  "hero": {
-  "src": "/images/blog/washplant-800.webp",
+  "src": "/images/blog/crushing-screening-washing-plant-site-800.webp",
   "alt": "150 TPH crushing, screening and washing plant built by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

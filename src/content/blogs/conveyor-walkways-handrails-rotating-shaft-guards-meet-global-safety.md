@@ -5,7 +5,7 @@
  "h1": "How Conveyor Walkways, Handrails, and Rotating Shaft Guards Meet Global Safety Norms",
  "lead": "Most serious quarry injuries happen around moving conveyors during routine cleaning or greasing. Proper walkways, handrails, and nip-point guards turn a hazardous flight into a maintainable asset.",
  "hero": {
-  "src": "/images/blog/conv4-800.webp",
+  "src": "/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp",
   "alt": "Conveyor tower and walkways at a stone crusher plant built by SREW Projects"
  },
  "category": "Site, Safety & Compliance",

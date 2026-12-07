@@ -5,7 +5,7 @@
  "h1": "How to safely replace jaw crusher toggle plates, cheek plates, and VSI rotor tips",
  "lead": "Changing crusher wear parts is routine work, yet it is where most serious workshop and quarry injuries happen. Disciplined rigging, blocking, and balance checks make the job predictable and safe.",
  "hero": {
-  "src": "/images/blog/vsi1-800.webp",
+  "src": "/images/blog/vsi-crusher-tower-m-sand-plant-800.webp",
   "alt": "VSI crusher tower at an M-Sand plant built by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",
@@ -99,7 +99,7 @@ Cheek plates protect the lower side walls of the crushing chamber from rock abra
 
 A [VSI crusher for M-Sand](/vsi-crusher-m-sand) spins its rotor at high peripheral speed, so tiny assembly mistakes turn into destructive vibration within minutes.
 
-<figure><img src="/images/blog/jawplate-800.webp" alt="Manganese steel jaw plates for a stone crusher, SREW Projects" width="500" height="377" loading="lazy" decoding="async" /><figcaption>Manganese steel jaw plates for a stone crusher by SREW Projects. Proper rigging and torque checks keep wear changes safe.</figcaption></figure>
+<figure><img src="/images/blog/manganese-jaw-crusher-jaw-plate-800.webp" alt="Manganese steel jaw plates for a stone crusher, SREW Projects" width="500" height="377" loading="lazy" decoding="async" /><figcaption>Manganese steel jaw plates for a stone crusher by SREW Projects. Proper rigging and torque checks keep wear changes safe.</figcaption></figure>
 
 1. **Open and lock the lid safely.** Use the hydraulic or mechanical lid-lifting arm and engage the mechanical locking pin before swinging the top cover clear. Do not work under an unsupported lid.
 2. **Block the rotor from turning.** Engage the rotor locking pin or chock the rotor safely so it cannot rotate unexpectedly while you torque bolts inside the chamber.

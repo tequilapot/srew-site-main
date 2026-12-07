@@ -95,7 +95,7 @@ Loose belts slip under heavy crusher surge loads, glazing the rubber and burning
 
 A belt will never track straight if the drum pulleys themselves are skewed. Before blaming idlers, verify pulley squareness to the conveyor stringer frame:
 
-<figure><img src="/images/blog/conv1-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Belt conveyors at a crusher plant built by SREW Projects. Square pulleys and clean return idlers keep belts centred.</figcaption></figure>
+<figure><img src="/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp" alt="Belt conveyors at a crusher plant built by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>Belt conveyors at a crusher plant built by SREW Projects. Square pulleys and clean return idlers keep belts centred.</figcaption></figure>
 
 - Mark two points along the main conveyor frame at equal distance upstream of the head pulley, one on the left channel and one on the right channel.
 - Measure diagonally from each frame mark to the opposite end of the head pulley shaft. Both diagonals should match within a couple of millimetres.

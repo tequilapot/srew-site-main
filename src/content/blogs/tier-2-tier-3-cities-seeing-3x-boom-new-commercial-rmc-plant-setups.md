@@ -5,8 +5,8 @@
  "h1": "How tier-2 and tier-3 cities are seeing a 3x boom in new commercial RMC plant setups",
  "lead": "Ready mix concrete is no longer limited to metros. District headquarters, industrial corridors and smart city towns are rapidly replacing roadside mixers with commercial RMC setups.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Regional Guides",
  "keyword": "rmc plant",

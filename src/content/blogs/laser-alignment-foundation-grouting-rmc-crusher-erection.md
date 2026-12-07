@@ -5,7 +5,7 @@
  "h1": "The role of laser alignment and foundation grouting during RMC and crusher erection",
  "lead": "Most early bearing failures and belt tracking problems trace back to the first week of erection. Aligning and grouting are small tasks that carry big consequences.",
  "hero": {
-  "src": "/images/blog/erect2-800.webp",
+  "src": "/images/blog/crusher-plant-conveyors-vsi-tower-800.webp",
   "alt": "Crusher plant installation by SREW Projects at Singareni"
  },
  "category": "Engineering Deep-Dives",

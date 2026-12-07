@@ -5,7 +5,7 @@
  "h1": "How containerized knock-down design reduces export shipping costs for plants",
  "lead": "Sea freight is sold by the box. A plant designed to fit standard containers can save more on shipping than any discount on the machine.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Costs & ROI",

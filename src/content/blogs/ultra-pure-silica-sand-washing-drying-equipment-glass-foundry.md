@@ -5,7 +5,7 @@
  "h1": "Selecting washing and drying equipment for ultra-pure silica sand: glass and foundry grades",
  "lead": "Glass and foundry buyers reject sand for tiny amounts of iron, clay or moisture. The equipment you choose has to remove those and not add new ones.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Buyer Guides",
@@ -84,7 +84,7 @@ Raw sand has clay films on the grains. A [bucket wheel](/series-sand-washer) or 
 
 If the clay is tight, add an attrition scrubber or rotary drum scrubber ahead of the washer. The sand needs enough residence time in water, not only a rinse.
 
-<figure><img src="/images/blog/wash2-800.webp" alt="Spiral sand washer manufactured by SREW Projects" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A spiral sand washer built by SREW Projects: scrubbing and washing remove clay films before drying</figcaption></figure>
+<figure><img src="/images/blog/bucket-wheel-sand-washer-fabrication-800.webp" alt="Bucket wheel sand washer under fabrication at the SREW Projects works" width="800" height="600" loading="lazy" decoding="async" /><figcaption>A bucket wheel sand washer under fabrication at SREW Projects: washing removes clay films before drying</figcaption></figure>
 
 ## Step 3: classify and dewater
 

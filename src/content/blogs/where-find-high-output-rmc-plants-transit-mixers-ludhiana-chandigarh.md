@@ -5,7 +5,7 @@
  "h1": "Where to find high-output RMC plants and transit mixers in Ludhiana, Chandigarh, and Punjab",
  "lead": "Infrastructure, logistics parks, and residential towers around Ludhiana, Mohali, and Chandigarh demand uninterrupted concrete pours. Sourcing the batching plant, transit mixers, and aggregate supply chain together prevents costly delays.",
  "hero": {
-  "src": "/images/blog/conv4-800.webp",
+  "src": "/images/blog/inclined-conveyor-tower-stone-crusher-plant-800.webp",
   "alt": "Conveyor tower and aggregate handling system fabricated by SREW Projects"
  },
  "category": "Regional Guides",

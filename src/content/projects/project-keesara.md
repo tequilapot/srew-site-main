@@ -5,11 +5,11 @@
  "h1": "Keesara project reference",
  "lead": "Project documentation",
  "hero": {
-  "src": "/images/projects/archive/project4.webp",
+  "src": "/images/projects/archive/jaw-crusher-hopper-station.webp",
   "alt": "Keesara project reference photograph",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "projects"
  ],

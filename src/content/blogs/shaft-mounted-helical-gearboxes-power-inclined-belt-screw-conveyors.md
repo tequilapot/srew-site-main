@@ -5,7 +5,7 @@
  "h1": "How Shaft-Mounted Helical Gearboxes Power Inclined Belt and Screw Conveyors",
  "lead": "Steep quarry conveyors and inclined cement screws stall or roll backwards if the drive is undersized. Shaft-mounted helical gearboxes solve alignment, torque multiplication and anti-rollback in one compact unit.",
  "hero": {
-  "src": "/images/blog/conv1-800.webp",
+  "src": "/images/blog/belt-conveyors-stockpiles-crusher-plant-800.webp",
   "alt": "Belt conveyors operating at a stone crusher plant built by SREW Projects"
  },
  "category": "Engineering Deep-Dives",
@@ -78,7 +78,7 @@ A shaft-mounted helical gearbox turns the problem around:
 2. **Floating mount:** The gearbox moves with the shaft if the frame deflects slightly.
 3. **Motor bracket + V-belts:** On standard SMR packages, the motor sits on an adjustable cradle bolted to the gearbox or head frame and drives the input shaft through V-belts. Tensioning the belts takes minutes and protects the gears from sudden jam shocks.
 
-<figure><img src="/images/blog/screw1-800.webp" alt="Cement screw conveyor fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Cement screw conveyor fabricated by SREW Projects showing compact drive end assembly for silo discharge.</figcaption></figure>
+<figure><img src="/images/blog/cement-screw-conveyor-installation-800.webp" alt="Cement screw conveyor fabricated by SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Cement screw conveyor fabricated by SREW Projects showing compact drive end assembly for silo discharge.</figcaption></figure>
 
 ## How helical gears and V-belts work together
 

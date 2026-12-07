@@ -5,7 +5,7 @@
  "h1": "Fire safety, fuel tank bunding and burner interlocks around rotary sand dryers",
  "lead": "A sand dryer has a flame, hot gas, fuel and sometimes combustible dust. Each hazard is manageable, if the controls are in place.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Site, Safety & Compliance",

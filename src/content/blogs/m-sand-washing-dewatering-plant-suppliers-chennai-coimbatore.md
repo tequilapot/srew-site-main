@@ -5,7 +5,7 @@
  "h1": "Choosing M-Sand washing and dewatering plant suppliers in Chennai and Coimbatore",
  "lead": "Tamil Nadu has one of India's most mature M-Sand markets. Buyers around Chennai and Coimbatore are demanding about washed sand, so the plant supplier matters.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Regional Guides",

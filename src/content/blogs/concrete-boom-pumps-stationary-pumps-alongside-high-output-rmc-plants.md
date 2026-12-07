@@ -5,8 +5,8 @@
  "h1": "Applications of concrete boom pumps and stationary pumps alongside high-output RMC plants",
  "lead": "An RMC plant that batches 90 cubic metres an hour is wasted if the pump at the site can only place half of that. Match the two and the whole chain speeds up.",
  "hero": {
-  "src": "/images/blog/silo2-800.webp",
-  "alt": "Steel storage silo built by SREW Projects"
+  "src": "/images/blog/steel-storage-silos-sunset-800.webp",
+  "alt": "Steel storage silos and a crane at a plant site at sunset"
  },
  "category": "Industry Applications",
  "keyword": "concrete mixer pump",

@@ -5,7 +5,7 @@
  "h1": "Diagnosing unusual vibration and bearing noise in vibrating and dewatering screens",
  "lead": "Screens talk to you before they fail. Learning what each sound and movement means saves bearings, decks and unplanned stops.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Maintenance & Wear Parts",

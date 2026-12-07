@@ -5,8 +5,8 @@
  "h1": "Air-cooled vs. water-cooled roots blowers for cement silo aeration and pneumatic conveying",
  "lead": "Silo aeration and bulk cement transfer run reliably only when the roots blower matches your discharge pressure and site climate. Here is how to pick between air-cooled and water-cooled units.",
  "hero": {
-  "src": "/images/blog/silo1-800.webp",
-  "alt": "Industrial steel cement storage silo fabricated by SREW Projects"
+  "src": "/images/blog/cement-storage-silos-crane-erection-800.webp",
+  "alt": "Cement storage silos during crane erection at a plant site"
  },
  "category": "Buyer Guides",
  "keyword": "roots blower",

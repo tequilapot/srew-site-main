@@ -5,11 +5,11 @@
  "h1": "Mining Industry Solutions",
  "lead": "Extreme-Throughput Crushing &Tougest Sizing Systems",
  "hero": {
-  "src": "/images/Industries/mining.webp",
+  "src": "/images/Industries/mining-crushing-plant-conveyors.webp",
   "alt": "Mining Industry Solutions",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "cone-crusher-plant",
   "industries",

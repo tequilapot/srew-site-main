@@ -5,8 +5,8 @@
  "h1": "Heavy-duty quarry duty vs light-duty contractor grade equipment: what is the real difference?",
  "lead": "Two crushers can look the same on a brochure and last very different lives. Duty rating is the missing line in many quotations.",
  "hero": {
-  "src": "/images/blog/plant8-800.webp",
-  "alt": "Large stone crusher plant project by SREW Projects"
+  "src": "/images/blog/feed-hopper-conveyor-stone-crusher-plant-800.webp",
+  "alt": "Feed hopper tower and conveyor at a stone crusher plant by SREW Projects"
  },
  "category": "Buyer Guides",
  "keyword": "stone quarry",

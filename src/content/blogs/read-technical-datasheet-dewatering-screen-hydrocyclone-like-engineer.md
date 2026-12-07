@@ -5,7 +5,7 @@
  "h1": "How to read a technical datasheet for a dewatering screen and hydrocyclone like an engineer",
  "lead": "Two washing datasheets can claim 150 TPH while leaving your stockpile dripping wet or flushing 15 percent of fine sand to the pond. Learn which datasheet numbers actually govern performance.",
  "hero": {
-  "src": "/images/blog/dws2-800.webp",
+  "src": "/images/blog/dewatering-screen-m-sand-conveyors-800.webp",
   "alt": "High-frequency dewatering screen for M-Sand manufactured by SREW Projects in Hyderabad"
  },
  "category": "Buyer Guides",

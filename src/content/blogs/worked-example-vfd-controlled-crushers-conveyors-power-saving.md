@@ -5,7 +5,7 @@
  "h1": "Worked example: how VFDs on conveyors and feeders can cut crushing plant power use",
  "lead": "A variable frequency drive does not make a crusher more powerful. It stops motors running flat out when the plant does not need it.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Crusher plant control panel board built by SREW Projects"
  },
  "category": "Case Studies & Worked Examples",

@@ -5,7 +5,7 @@
  "h1": "How optimizing batch size and mixer fill ratio cuts power cost per cubic meter of concrete",
  "lead": "Running a 1.5 cu.m twin-shaft mixer to produce 0.5 cu.m part-loads wastes far more than time. Under-filled batches multiply fixed no-load motor draw, gate cycles and screw start-ups per cubic metre dispatched.",
  "hero": {
-  "src": "/images/blog/panel2-800.webp",
+  "src": "/images/blog/electrical-control-panel-front-view-800.webp",
   "alt": "Electrical control panel for a processing plant built by SREW Projects, managing motor sequencing and load efficiency"
  },
  "category": "Costs & ROI",

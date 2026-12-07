@@ -8,7 +8,7 @@
   "alt": "Manganese Steel Jaw Plates for Rock Crushing",
   "srcset": ""
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "Can SREW Projects supply parts for other manufacturers equipment?",

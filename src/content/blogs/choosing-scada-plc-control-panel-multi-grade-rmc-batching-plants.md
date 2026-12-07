@@ -5,7 +5,7 @@
  "h1": "Choosing the best SCADA and PLC control panel for multi-grade RMC batching plants",
  "lead": "Multi-grade RMC plants switch between M15 blinding, M40 pumpable mixes and fibre-reinforced grades all day. The right SCADA and PLC panel keeps every batch accurate and traceable.",
  "hero": {
-  "src": "/images/blog/panel1-800.webp",
+  "src": "/images/blog/crusher-plant-control-panel-board-800.webp",
   "alt": "Industrial PLC control panel board built by SREW Projects in Hyderabad"
  },
  "category": "Buyer Guides",

@@ -5,7 +5,7 @@
  "h1": "Safe lifting lug inspection and tandem crane operations for 100-ton bolted cement silos",
  "lead": "Lifting a silo is one of the riskiest hours on a project. Most of the safety is decided on paper, in the lift plan, long before the crane arrives.",
  "hero": {
-  "src": "/images/blog/erect1-800.webp",
+  "src": "/images/blog/surge-hopper-crane-erection-800.webp",
   "alt": "Crane erection of a surge hopper at an SREW Projects site"
  },
  "category": "Site, Safety & Compliance",

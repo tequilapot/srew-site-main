@@ -5,7 +5,7 @@
  "h1": "Buying direct from an OEM plant manufacturer versus local traders for construction equipment",
  "lead": "Both can sell you a plant. Only one built it. That difference shows up in the drawing, the warranty and the day something breaks.",
  "hero": {
-  "src": "/images/blog/delivery2-800.webp",
+  "src": "/images/blog/vibrating-screen-loading-on-trailer-800.webp",
   "alt": "Vibrating screen dispatched from the SREW Projects works"
  },
  "category": "Buyer Guides",

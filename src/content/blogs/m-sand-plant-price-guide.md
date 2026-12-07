@@ -4,7 +4,7 @@
  "description": "Comprehensive B2B guide to M-sand plant setup costs, vertical shaft impactor (VSI) selection, sand washing plants, and ROI payback analysis.",
  "h1": "Manufactured Sand (M-Sand) Plant Setup Cost & Price Guide",
  "lead": "Comprehensive B2B guide to M-sand plant setup costs, vertical shaft impactor (VSI) selection, sand washing plants, and ROI payback analysis.",
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
    "q": "What is dry vs. wet M-Sand processing?",

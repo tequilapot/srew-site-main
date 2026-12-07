@@ -5,11 +5,11 @@
  "h1": "200 TPH stone crusher plant",
  "lead": "200 TPH stone crusher plant equipment built by S.R.Engineering Works, photographed loaded for transport.",
  "hero": {
-  "src": "/images/projects/s200/800.webp",
+  "src": "/images/projects/200-tph-stone-crusher-equipment-on-trailer-800.webp",
   "alt": "200 TPH stone crusher plant equipment loaded for transport, with S.R.Engineering Works painted on the machine",
-  "srcset": "/images/projects/s200/480.webp 480w, /images/projects/s200/800.webp 800w, /images/projects/s200/1280.webp 1280w"
+  "srcset": "/images/projects/200-tph-stone-crusher-equipment-on-trailer-480.webp 480w, /images/projects/200-tph-stone-crusher-equipment-on-trailer-800.webp 800w, /images/projects/200-tph-stone-crusher-equipment-on-trailer-1280.webp 1280w"
  },
- "ogImage": "/images/projects/s200/800.webp",
+ "ogImage": "/images/projects/200-tph-stone-crusher-equipment-on-trailer-800.webp",
  "downloads": [
   {
    "name": "Specification sheet",

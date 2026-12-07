@@ -5,7 +5,7 @@
  "h1": "Burner fuel cost comparison for sand dryers: diesel, furnace oil, natural gas and biomass",
  "lead": "Fuel is the biggest running cost of a sand dryer, and the cheapest fuel per litre is not always the cheapest per tonne of dry sand. Here is the maths you can run with today's local prices.",
  "hero": {
-  "src": "/images/blog/dryer1-800.webp",
+  "src": "/images/blog/rotary-sand-dryer-drum-800.webp",
   "alt": "Rotary drum sand dryer manufactured by SREW Projects in Hyderabad"
  },
  "category": "Costs & ROI",

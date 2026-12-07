@@ -5,8 +5,8 @@
  "h1": "How to cut silt in M-Sand from around 14% to under 2.5% with a bucket wheel washer and dewatering screen",
  "lead": "High silt is the most common reason buyers reject M-Sand. Washing fixes it, but only when the washer, water and dewatering screen are set up correctly.",
  "hero": {
-  "src": "/images/blog/wash4-800.webp",
-  "alt": "Series bucket wheel sand washer made by SREW Projects"
+  "src": "/images/blog/srew-spiral-sand-washer-render-800.webp",
+  "alt": "Render of an SREW spiral sand washer on its frame"
  },
  "category": "Case Studies & Worked Examples",
  "keyword": "sand washing machine",

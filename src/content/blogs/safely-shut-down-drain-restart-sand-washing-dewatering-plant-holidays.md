@@ -5,7 +5,7 @@
  "h1": "How to Safely Shut Down, Drain, and Restart a Sand Washing and Dewatering Plant After Holidays",
  "lead": "Stopping a wet sand plant with slurry still sitting in pipes and tubs turns fine silt into concrete-hard sediment over a three-day holiday. Fifteen minutes of flushing saves hours of digging.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "High-frequency dewatering screen built by SREW Projects in Hyderabad"
  },
  "category": "Maintenance & Wear Parts",
@@ -80,7 +80,7 @@ Always shut down a wet plant from the feed end forward, giving water time to cle
 6. **Grease bearings immediately:** Pump fresh grease into bucket wheel submerged/side bearings, pump bearing frames and screen vibrating motor bearings to expel any trapped moisture before the machine sits idle.
 7. **Lockout and inspect wear parts:** Isolate the main control panel, lock out breakers and use the clean tub to measure bucket wear lips, cyclone apex liner wear and PU screen panel thickness so spares can be ordered before reopening.
 
-<figure><img src="/images/blog/pump1-800.webp" alt="Slurry pump used in an SREW Projects sand washing plant" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Slurry pump used in an SREW Projects sand washing and hydrocyclone recovery circuit.</figcaption></figure>
+<figure><img src="/images/blog/slurry-pump-sand-washing-plant-800.webp" alt="Slurry pump used in an SREW Projects sand washing plant" width="800" height="370" loading="lazy" decoding="async" /><figcaption>Slurry pump used in an SREW Projects sand washing and hydrocyclone recovery circuit.</figcaption></figure>
 
 ## Shutdown vs. restart quick-reference table
 

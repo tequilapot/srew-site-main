@@ -5,7 +5,7 @@
  "h1": "How Make in India heavy fabrication is helping Indian crushers and processing plants find export buyers",
  "lead": "Indian workshops have built crushing and screening equipment for decades. Better systems, documentation and fabrication quality are now carrying it to overseas buyers.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Future Tech & Sustainability",

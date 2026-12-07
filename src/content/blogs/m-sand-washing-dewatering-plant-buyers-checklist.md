@@ -5,7 +5,7 @@
  "h1": "The buyer's checklist for turnkey M-Sand washing and dewatering plants",
  "lead": "A sand washing plant looks simple: a washer, a pump, a screen. The difference between a plant that sells every tonne and one that fills a pond with lost sand is in the details below.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Buyer Guides",

@@ -5,8 +5,8 @@
  "h1": "Pneumatic slide gate vs rotary valve for controlling sand discharge from dryers",
  "lead": "Dried sand is hot, abrasive and free flowing. The device at the dryer outlet must let it out at a steady rate without letting air in or out.",
  "hero": {
-  "src": "/images/blog/dryer3-800.webp",
-  "alt": "SREW Projects sand dryer for drying washed sand"
+  "src": "/images/blog/rotary-sand-dryer-drum-dispatch-800.webp",
+  "alt": "Rotary sand dryer drum by SREW Projects, loaded for dispatch"
  },
  "category": "Comparisons",
  "keyword": "rotary dryer",

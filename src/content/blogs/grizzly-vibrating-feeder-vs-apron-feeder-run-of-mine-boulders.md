@@ -5,7 +5,7 @@
  "h1": "Grizzly vibrating feeder vs apron feeder for large run-of-mine quarry boulders",
  "lead": "The feeder under your hopper decides how smoothly the primary crusher runs. For big boulders and mixed fines, the two main choices behave very differently.",
  "hero": {
-  "src": "/images/blog/feed1-800.webp",
+  "src": "/images/blog/vibrating-grizzly-feeder-fabrication-800.webp",
   "alt": "Vibrating grizzly feeder manufactured by SREW Projects"
  },
  "category": "Comparisons",

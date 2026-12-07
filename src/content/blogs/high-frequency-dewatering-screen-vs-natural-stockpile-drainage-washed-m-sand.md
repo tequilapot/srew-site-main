@@ -5,7 +5,7 @@
  "h1": "High-frequency dewatering screen vs natural stockpile drainage for washed M-Sand",
  "lead": "Washed sand leaves the washer soaking wet. You can let it drain for days or take the water out in seconds. The right choice depends on your space, output and customer.",
  "hero": {
-  "src": "/images/blog/dws1-800.webp",
+  "src": "/images/blog/dewatering-screen-sand-washing-plant-800.webp",
   "alt": "Dewatering screen built by SREW Projects"
  },
  "category": "Comparisons",

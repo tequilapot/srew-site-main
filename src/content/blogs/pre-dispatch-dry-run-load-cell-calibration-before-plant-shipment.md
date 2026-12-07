@@ -5,7 +5,7 @@
  "h1": "How a pre-dispatch dry run and load cell calibration are done before plant shipment",
  "lead": "A fault found in the works costs an afternoon. The same fault found on site costs a week. A pre-dispatch dry run is the cheapest insurance a buyer can ask for.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Engineering Deep-Dives",

@@ -7,11 +7,11 @@
  "location": "Singareni, Telangana",
  "deliveryYear": 2020,
  "hero": {
-  "src": "/images/projects/s250a/800.webp",
+  "src": "/images/projects/250-tph-stone-crusher-plant-feed-tower-800.webp",
   "alt": "250 TPH stone crusher plant with feed bin, ladder and conveyor",
-  "srcset": "/images/projects/s250a/480.webp 480w, /images/projects/s250a/800.webp 800w, /images/projects/s250a/1280.webp 1280w"
+  "srcset": "/images/projects/250-tph-stone-crusher-plant-feed-tower-480.webp 480w, /images/projects/250-tph-stone-crusher-plant-feed-tower-800.webp 800w, /images/projects/250-tph-stone-crusher-plant-feed-tower-1280.webp 1280w"
  },
- "ogImage": "/images/hero-background.jpg",
+ "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "legacyLinks": [
   "projects"
  ],
@@ -39,7 +39,7 @@
 <h3>Project Performance &amp; Outcome</h3>
 <p>Achieved consistent and reliable daily yields even under harsh monsoon operations. The integration of dual screens and an independent bypass channel avoided mud choking, establishing SREW Projects as an elite heavy-engineering provider.</p>
 
-<figure><img alt="Side view of the 250 TPH stone crusher plant" decoding="async" height="4624" loading="lazy" src="/images/projects/s250b/800.webp" srcset="/images/projects/s250b/480.webp 480w, /images/projects/s250b/800.webp 800w, /images/projects/s250b/1280.webp 1280w" width="3468"/></figure>
+<figure><img alt="Side view of the 250 TPH stone crusher plant" decoding="async" height="4624" loading="lazy" src="/images/projects/250-tph-stone-crusher-plant-side-view-800.webp" srcset="/images/projects/250-tph-stone-crusher-plant-side-view-480.webp 480w, /images/projects/250-tph-stone-crusher-plant-side-view-800.webp 800w, /images/projects/250-tph-stone-crusher-plant-side-view-1280.webp 1280w" width="3468"/></figure>
 <table><tbody>
 <tr><th>Plant Capacity</th><td>250 TPH (Tonnes Per Hour)</td></tr>
 <tr><th>Primary Crusher</th><td>Dual SREW Projects Heavy-Duty Toggle Jaw Crushers</td></tr>

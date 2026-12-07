@@ -94,7 +94,7 @@ Take a simple example with illustrative numbers.
 
 Order the next plates when the forecast shows around 12 days of life or when the lead time says so, whichever is earlier. Repeat the measurement every few thousand tonnes because wear speeds up as the plate profile changes. Jaw plates are often reversed or rotated to extend life, so record that too. The [jaw plate fitting guide](/blogs/jaw-crusher-eccentric-throw-rpm-nip-angle) explains how setting affects wear.
 
-<figure><img src="/images/blog/liner1-800.webp" alt="Manganese steel crusher liner plates, SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Manganese steel crusher liner plates whose thickness is measured and recorded.</figcaption></figure>
+<figure><img src="/images/blog/manganese-crusher-liner-plates-800.webp" alt="Manganese steel crusher liner plates, SREW Projects" width="800" height="1067" loading="lazy" decoding="async" /><figcaption>Manganese steel crusher liner plates whose thickness is measured and recorded.</figcaption></figure>
 
 ## Tracking bearings
 

@@ -5,7 +5,7 @@
  "h1": "Comparing ODC trailer freight costs and transit times for plant deliveries to major Indian mining and infra hubs",
  "lead": "Freight for a crusher plant or a silo is rarely a single number. Dimensions, route permits and unloading decide the bill, and you can compare quotes much more clearly with the checklist below.",
  "hero": {
-  "src": "/images/blog/delivery1-800.webp",
+  "src": "/images/blog/impact-crusher-loading-for-dispatch-800.webp",
   "alt": "HSI crusher loaded for delivery from the SREW Projects works"
  },
  "category": "Regional Guides",
