@@ -1,4 +1,5 @@
 ---
+import lastmod from '../data/lastmod.json';
 import Base from '../layouts/Base.astro';
 import PageHero from '../components/PageHero.astro';
 import Videos from '../components/Videos.astro';
@@ -7,7 +8,7 @@ const crumbs = [{ name: 'Videos' }];
 const toIso = (d?: string) => { if (!d) return undefined; const [m, s] = d.split(':').map(Number); return `PT${m}M${s}S`; };
 const ld = videos.map((v) => ({ '@type': 'VideoObject', name: v.title, description: v.desc || v.title, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, duration: toIso(v.duration), uploadDate: '2026-04-05', publisher: { '@id': 'https://www.srewprojects.com/#organization' } }));
 ---
-<Base title="Crusher Plant Videos: SREW Projects at Work" description="Watch SREW crushing, screening, M-Sand, mobile crusher and recycling plants running on customer sites across India." crumbs={crumbs} jsonld={ld}>
+<Base title="Crusher Plant Videos: SREW Projects at Work" description="Watch SREW crushing, screening, M-Sand, mobile crusher and recycling plants running on customer sites across India." crumbs={crumbs} jsonld={ld} updated={lastmod['page/videos']}>
   <PageHero title="Our plants on video" lead="Crushing, screening, washing and mobile plants running on customer sites." eyebrow="Videos" crumbs={crumbs} />
   <section class="sec sec--tight"><div class="wrap"><Videos videos={videos} heading={`${videos.length} videos`} /></div></section>
 </Base>

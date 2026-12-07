@@ -1,4 +1,5 @@
 ---
+import { localBusinessLd } from '../lib/localbiz';
 import { getCollection } from 'astro:content';
 import Base from '../layouts/Base.astro';
 import '../styles/home.css';
@@ -43,29 +44,7 @@ const clients = [
   ['SSREC-logo.png', 'SSREC'], ['glindco-logo.png', 'Glindco'], ['magnatech-logo.png', 'Magnatech'], ['markolines-registered-logo.png', 'Markolines'], ['versan-logo.png', 'Versan'],
 ];
 const faqs = companyFaqs;
-const lb = {
-  '@type': ['LocalBusiness', 'Manufacturer'],
-  '@id': SITE.url + '/#localbusiness',
-  name: SITE.name,
-  legalName: SITE.legalName,
-  image: abs(SITE.defaultOg),
-  logo: abs(SITE.logo),
-  url: SITE.url,
-  telephone: SITE.phone,
-  contactPoint: [
-    { '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales' },
-    { '@type': 'ContactPoint', telephone: SITE.phone2, contactType: 'customer service' },
-  ],
-  email: SITE.email,
-  priceRange: '₹₹₹',
-  address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.locality, addressRegion: SITE.address.region, postalCode: SITE.address.postalCode, addressCountry: SITE.address.country },
-  geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
-  hasMap: SITE.mapUrl,
-  openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '18:00' }],
-  areaServed: SITE.areaServed.map((a) => ({ '@type': 'State', name: a })).concat([{ '@type': 'Country', name: 'India' } as any], SITE.exportCountries.map((c) => ({ '@type': 'Country', name: c }) as any)),
-  parentOrganization: { '@id': SITE.url + '/#organization' },
-  hasOfferCatalog: { '@type': 'OfferCatalog', name: 'Crushing, screening and sand processing equipment', itemListElement: CATEGORY_ORDER.map((k) => ({ '@type': 'OfferCatalog', name: CATEGORIES[k].label, url: abs(`/products#${k}`) })) },
-};
+const lb = localBusinessLd();
 const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 ---
 <Base title="Stone Crusher Plant Manufacturer, Hyderabad | SREW Projects" description="Stone crusher plant manufacturer in Hyderabad, Telangana: 20 to 250 TPH crusher plants, mobile crushers, jaw, cone and VSI crushers, screens and sand washers." path="" jsonld={[lb, faqLd]} preloadImage={{ src: '/images/home/hero-tire-mobile-crusher-1100.webp', srcset: '/images/home/hero-tire-mobile-crusher-640.webp 640w, /images/home/hero-tire-mobile-crusher-1100.webp 1100w', sizes: '(max-width: 760px) 92vw, 52vw' }}>

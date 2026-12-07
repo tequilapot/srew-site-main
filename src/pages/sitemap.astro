@@ -1,0 +1,48 @@
+---
+// HTML sitemap: every indexable page, grouped, generated from the same sets as the XML sitemaps.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import { CATEGORIES, CATEGORY_ORDER } from '../lib/site';
+import { catList, sortedBlogs } from '../lib/blogs';
+import { catSlug } from '../lib/cats';
+import localPages from '../data/local-pages.json';
+
+const [products, projects, industries, pages, blogs] = await Promise.all([
+  getCollection('products'), getCollection('projects'), getCollection('industries'), getCollection('pages'), sortedBlogs(),
+]);
+const crumbs = [{ name: 'Sitemap' }];
+const main = [
+  ['Home', '/'], ['Products', '/products'], ['Projects', '/projects'], ['Industries', '/industries'], ['Insights', '/blogs'],
+  ['Videos', '/videos'], ['FAQ', '/faq'], ['Contact and quote', '/contact'],
+  ...localPages.map((p) => [p.crumb, '/' + p.slug]),
+  ...pages.map((p) => [p.data.h1, '/' + p.id]),
+];
+---
+<Base title="Sitemap: All Pages | SREW Projects" description="Every page on the SREW Projects website: crushing plant and equipment pages, delivered projects, industries, local pages and all engineering guides." crumbs={crumbs}>
+  <PageHero title="Sitemap" lead="Every page on this site, grouped by section." crumbs={crumbs} />
+  <div class="wrap sec sec--tight prose hsm">
+    <h2>Company and contact</h2>
+    <ul>{main.map(([t, u]) => <li><a href={u}>{t}</a></li>)}</ul>
+    <h2>Products</h2>
+    {CATEGORY_ORDER.map((k) => {
+      const items = products.filter((p) => p.data.category === k);
+      return items.length > 0 && (<><h3>{CATEGORIES[k].label}</h3><ul>{items.map((p) => <li><a href={'/' + p.id}>{p.data.name}</a></li>)}</ul></>);
+    })}
+    <h2>Projects</h2>
+    <ul>{projects.filter((p) => !p.data.placeholder).map((p) => <li><a href={'/' + p.id}>{p.data.name}</a></li>)}</ul>
+    <h2>Industries</h2>
+    <ul>{industries.map((i) => <li><a href={'/' + i.id}>{i.data.name}</a></li>)}</ul>
+    <h2>Engineering guides</h2>
+    {catList(blogs).map((c) => (
+      <>
+        <h3><a href={'/blogs/category/' + catSlug(c.name)}>{c.name}</a></h3>
+        <ul>{blogs.filter((b) => b.data.category === c.name).map((b) => <li><a href={'/blogs/' + b.id}>{b.data.h1}</a></li>)}</ul>
+      </>
+    ))}
+  </div>
+</Base>
+<style>
+  .hsm ul { columns: 2 280px; column-gap: 2rem; padding-left: 1.1rem; }
+  .hsm li { break-inside: avoid; margin-bottom: .35rem; }
+</style>

@@ -18,7 +18,7 @@ export async function sitemapSets(): Promise<Record<string, SmUrl[]>> {
   ]);
   const coll = (c: string, list: { id: string }[]) => list.map((e) => ({ loc: `/${e.id}`, lastmod: lm[`${c}/${e.id}`] }));
   const productUrls = coll('products', products);
-  const projectUrls = coll('projects', projects);
+  const projectUrls = coll('projects', projects.filter((p) => !p.data.placeholder));
   const blogUrls = blogs.map((b) => ({ loc: `/blogs/${b.id}`, lastmod: blogDate(b) }));
   const latest = (u: SmUrl[]) => maxDate(u.map((x) => x.lastmod));
   const pageUrls: SmUrl[] = [
@@ -29,6 +29,7 @@ export async function sitemapSets(): Promise<Record<string, SmUrl[]>> {
     { loc: '/contact', lastmod: lm['page/contact'] },
     { loc: '/videos', lastmod: lm['page/videos'] },
     { loc: '/faq', lastmod: lm['page/faq'] },
+    { loc: '/sitemap', lastmod: lm['page/index'] },
     ...localPages.map((p) => ({ loc: `/${p.slug}`, lastmod: lm['page/local'] })),
     ...coll('industries', industries),
     ...coll('pages', pages),

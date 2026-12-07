@@ -14,6 +14,8 @@ import MapEmbed from '../components/MapEmbed.astro';
 import Icon from '../components/Icon.astro';
 import { SITE, abs } from '../lib/site';
 import pagesData from '../data/local-pages.json';
+import { localBusinessLd } from '../lib/localbiz';
+import lastmod from '../data/lastmod.json';
 
 interface Props { slug: string }
 const pg = pagesData.find((p) => p.slug === Astro.props.slug)!;
@@ -26,10 +28,11 @@ const crumbs = [{ name: pg.crumb }];
 const url = abs('/' + pg.slug);
 const ld = [
   { '@type': 'WebPage', '@id': url + '#webpage', url, name: pg.title, description: pg.description, about: { '@id': SITE.url + '/#localbusiness' }, publisher: { '@id': SITE.url + '/#organization' }, inLanguage: 'en-IN' },
+  localBusinessLd(),
   { '@type': 'FAQPage', mainEntity: pg.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={pg.title} description={pg.description} crumbs={crumbs} jsonld={ld} ogImage={pg.hero.src}>
+<Base title={pg.title} description={pg.description} crumbs={crumbs} jsonld={ld} ogImage={pg.hero.src} updated={(lastmod as any)['page/local']}>
   <PageHero title={pg.h1} lead={pg.lead} eyebrow={pg.eyebrow} crumbs={crumbs} image={pg.hero}>
     <p class="phero__btns"><a class="btn btn--accent" href="/contact">Get a quote <Icon name="arrow" size={18} /></a> <a class="btn btn--ghost-light" href={SITE.phoneHref}><Icon name="phone" size={18} /> {SITE.phoneDisplay}</a></p>
   </PageHero>

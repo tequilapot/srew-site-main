@@ -26,6 +26,9 @@ export const SITE = {
   addressLine: 'Sy.No.155/A, Ayyappa Temple Road, Dullapally, Medchal-Malkajgiri, Hyderabad, Telangana 500100',
   geo: { lat: 17.5403008, lng: 78.4641043 },
   mapUrl: 'https://maps.app.goo.gl/GwgbQJfisK2ouZcz8',
+  // Google Business Profile share link (owner listing).
+  gbpUrl: 'https://share.google/hDqCzUIV3UuE8WGLg',
+  gst: '36BEIPR4767N1ZL',
   hours: 'Mon to Sat, 9:00 to 18:00 IST',
   // Google Maps embed for the works pin (no API key needed).
   mapEmbed: 'https://maps.google.com/maps?q=17.5403008,78.4641043&z=15&output=embed',

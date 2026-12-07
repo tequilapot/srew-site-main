@@ -1,4 +1,5 @@
 ---
+import lastmod from '../data/lastmod.json';
 import Base from '../layouts/Base.astro';
 import Breadcrumbs from '../components/Breadcrumbs.astro';
 import Icon from '../components/Icon.astro';
@@ -53,7 +54,7 @@ if (priceNum > 0) {
 // Google requires offers, review or rating on Product. Without a published price, describe the item as a plain Thing.
 if (!(priceNum > 0)) { productLd['@type'] = 'Thing'; delete productLd.brand; delete productLd.manufacturer; delete productLd.category; delete productLd.additionalProperty; }
 const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
-const webpageLd = { '@type': 'WebPage', url: abs(`/${entry.id}`), name: d.title, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } };
+const webpageLd = { '@type': 'WebPage', url: abs(`/${entry.id}`), name: d.title, dateModified: (lastmod as any)[`products/${entry.id}`], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } };
 const videoLd = d.videos.map((v) => ({ '@type': 'VideoObject', name: v.title, description: v.desc || v.title, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, uploadDate: '2026-04-05' }));
 if (d.heroVideo && !d.videos.some((v) => v.id === hv.id)) videoLd.unshift({ '@type': 'VideoObject', name: hv.title, description: hv.desc, thumbnailUrl: [abs(`${hv.poster}-720.jpg`), `https://i.ytimg.com/vi/${hv.id}/oar2.jpg`], embedUrl: `https://www.youtube.com/embed/${hv.id}`, contentUrl: hv.url, uploadDate: '2026-04-05' });
 const sections = [
@@ -66,7 +67,7 @@ const sections = [
   relBlogs.length ? ['guides', 'Guides'] : null,
 ].filter(Boolean) as string[][];
 ---
-<Base title={d.title} description={d.description} ogImage={d.ogImage || hero?.src} crumbs={crumbs.map((c) => ({ name: c.name, href: c.href }))} jsonld={[productLd, faqLd, webpageLd, ...videoLd]} preloadImage={hero && !d.heroVideo ? { src: hero.src, srcset: hero.srcset, sizes: '(max-width: 760px) 100vw, 640px' } : undefined}>
+<Base title={d.title} description={d.description} ogImage={d.ogImage || hero?.src} crumbs={crumbs.map((c) => ({ name: c.name, href: c.href }))} jsonld={[productLd, faqLd, webpageLd, ...videoLd]} updated={(lastmod as any)[`products/${entry.id}`]} preloadImage={hero && !d.heroVideo ? { src: hero.src, srcset: hero.srcset, sizes: '(max-width: 760px) 100vw, 640px' } : undefined}>
   <section class="pd-hero">
     <div class="wrap pd-hero__in">
       <div>
