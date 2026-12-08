@@ -15,6 +15,16 @@ test('core files exist', { skip: !has }, () => {
   for (const f of ['index.html', 'products.html', 'projects.html', 'blogs.html', 'contact.html', 'sitemap.xml', 'robots.txt', 'llms.txt', '404.html']) assert.ok(fs.existsSync(`dist/${f}`), f);
 });
 
+test('Google Maps links open in the current tab on home, contact and local pages', { skip: !has }, () => {
+  for (const [file, minimum] of [['index.html', 4], ['contact.html', 5], ['stone-crusher-manufacturer-hyderabad.html', 5]]) {
+    const maps = [...read(file).matchAll(/<a\b[^>]*\bhref="https:\/\/www\.google\.com\/maps\/(?:search|dir)\/\?[^"]+"[^>]*>/g)];
+    assert.ok(maps.length >= minimum, `${file}: missing Google map actions`);
+    for (const [anchor] of maps) {
+      assert.doesNotMatch(anchor, /\btarget\s*=/i, `${file}: ${anchor} must navigate in the current tab`);
+    }
+  }
+});
+
 test('every product page has Product or Thing, FAQPage and BreadcrumbList JSON-LD and one h1', { skip: !has }, () => {
   const ids = fs.readdirSync('src/content/products').map((f) => f.replace(/\.md$/, ''));
   assert.ok(ids.length >= 30);
