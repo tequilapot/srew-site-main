@@ -57,7 +57,7 @@
   }
  ],
  "published": "2026-12-01",
- "updated": "2026-12-02",
+ "updated": "2026-12-08",
  "isNew": true,
  "fit": "partial",
  "topicNo": 362,
@@ -88,9 +88,22 @@ Look at the [jaw crusher](/jaw-crusher-manufacturer) and [cone crusher](/cone-cr
 
 Seeing a plant running tells you more than a brochure. Visit a customer's site with a similar rock and capacity. Watch the feed, check dust control, listen to the crushers and speak to the operator, not only the owner. Ask the operator how often parts are changed and how quickly the supplier responds.
 
+## Compare delivered scope for an Andhra Pradesh site
+
+SREW Projects manufactures in Hyderabad, Telangana, and serves projects in Andhra Pradesh from those works. Confirm freight and site support for your exact Andhra Pradesh location rather than assuming there is a local factory or spares depot. Use the same delivery point and scope for every manufacturer's quote.
+
+| Before issuing the order | Ask the supplier to confirm in writing |
+|---|---|
+| Transport and unloading | Dispatch point, module dimensions and weights, who arranges unloading, and which freight or insurance charges are included |
+| Civil and electrical interfaces | Foundation loads, drawings and delivery dates, incoming power, and who supplies field cabling or utilities |
+| Commissioning and handover | Start-up team, trial feed, target grades and the agreed throughput test, handover training, and responsibility for extra visits |
+| Spares after handover | First set of wear parts, dispatch location, expected replenishment times, and a service contact |
+
+Send the site district, feed stone and maximum size, target tonnes per hour, and required saleable grades when you ask for quotations. The [plant setup cost guide](/blogs/stone-crusher-plant-setup-cost) helps compare machine-only and installed offers separately.
+
 ## The value of a local manufacturer
 
-A Hyderabad-based manufacturer can load a plant within days and deliver it across the two states in a short drive. Factory inspections take an afternoon. Spare parts can be dispatched by road the same day. Compare this with a supplier whose works are in another part of the country or who relies on importers and agents.
+With a Hyderabad-based manufacturer, ask for actual dispatch dates, factory visit availability and a parts response commitment for your project. Compare this with a supplier whose works are in another part of the country or who relies on importers and agents.
 
 ## Published numbers help comparison
 
