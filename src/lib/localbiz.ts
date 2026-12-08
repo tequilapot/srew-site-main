@@ -20,7 +20,7 @@ export function localBusinessLd() {
     priceRange: '₹₹₹',
     address: postalAddress(),
     geo: { '@type': 'GeoCoordinates', latitude: SITE.geo.lat, longitude: SITE.geo.lng },
-    hasMap: SITE.mapUrl,
+    hasMap: SITE.gbpUrl,
     openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '18:00' }],
     contactPoint: [
       { '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales' },

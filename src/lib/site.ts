@@ -1,4 +1,8 @@
 // Single source of truth for company facts (NAP). Values copied from the live site as of Dec 2026.
+const mapPlaceId = 'ChIJs3C2VBWPyzsREI55RtCBdeI';
+const mapPlaceQuery = 'SREW+Projects+Hyderabad';
+const gbpUrl = `https://www.google.com/maps/search/?api=1&query=${mapPlaceQuery}&query_place_id=${mapPlaceId}`;
+
 export const SITE = {
   url: 'https://www.srewprojects.com',
   name: 'SREW Projects',
@@ -25,9 +29,8 @@ export const SITE = {
   },
   addressLine: 'Sy.No.155/A, Ayyappa Temple Road, Dullapally, Medchal-Malkajgiri, Hyderabad, Telangana 500100',
   geo: { lat: 17.5403008, lng: 78.4641043 },
-  mapUrl: 'https://maps.app.goo.gl/GwgbQJfisK2ouZcz8',
-  // Google Business Profile share link (owner listing).
-  gbpUrl: 'https://share.google/hDqCzUIV3UuE8WGLg',
+  mapUrl: `https://www.google.com/maps/dir/?api=1&destination=${mapPlaceQuery}&destination_place_id=${mapPlaceId}`,
+  gbpUrl,
   gst: '36BEIPR4767N1ZL',
   hours: 'Mon to Sat, 9:00 to 18:00 IST',
   // Google Maps embed for the works pin (no API key needed).
@@ -43,7 +46,7 @@ export const SITE = {
     'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
     'https://www.instagram.com/srenggworks/',
     'https://www.indiamart.com/srengineeringworks-266746886/',
-    'https://share.google/hDqCzUIV3UuE8WGLg',
+    gbpUrl,
   ],
   social: {
     linkedin: '',
