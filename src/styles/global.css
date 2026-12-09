@@ -877,3 +877,17 @@ figure.block { margin-left: 0; margin-right: 0; }
 .mapbox__map iframe { display: block; width: 100%; max-width: 100%; height: 100%; border: 0; }
 @media (max-width: 760px) { .mapbox { grid-template-columns: minmax(0, 1fr); } }
 .ftr__local { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; gap: .45rem; }
+
+/* Keep the full mobile plant, including both conveyors, inside project frames. */
+.pfig img[src*="hero-tire-mobile-crusher"],
+.prcard__img img[src*="hero-tire-mobile-crusher"] {
+  object-fit: contain;
+  object-position: center;
+  height: auto;
+  padding: 5%;
+  background: #f6f8fa;
+}
+.prcard__img img[src*="hero-tire-mobile-crusher"] {
+  height: 100%;
+  padding: 2.5rem 6% 6%;
+}

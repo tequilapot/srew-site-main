@@ -1,15 +1,15 @@
 ---
 {
  "title": "60 TPH mobile crusher | SREW Projects",
- "description": "60 TPH mobile crusher built by S.R.Engineering Works, photographed during manufacture.",
+ "description": "S.R. Engineering Works built this mobile crushing plant for a capacity of 60 tonnes per hour. The gallery shows the machine during fabrication.",
  "h1": "60 TPH mobile crusher",
- "lead": "60 TPH mobile crusher built by S.R.Engineering Works, photographed during manufacture.",
+ "lead": "S.R. Engineering Works built this mobile crushing plant for a capacity of 60 tonnes per hour. The gallery shows the machine during fabrication.",
  "hero": {
-  "src": "/images/projects/60-tph-mobile-crusher-frame-works-yard-800.webp",
-  "alt": "60 TPH mobile crushing plant built by S.R.Engineering Works",
-  "srcset": "/images/projects/60-tph-mobile-crusher-frame-works-yard-480.webp 480w, /images/projects/60-tph-mobile-crusher-frame-works-yard-800.webp 800w, /images/projects/60-tph-mobile-crusher-frame-works-yard-1280.webp 1280w"
+  "src": "/images/home/hero-tire-mobile-crusher-1100.webp",
+  "alt": "Illustrative render of a complete SREW mobile crushing plant. The project configuration may differ.",
+  "srcset": "/images/home/hero-tire-mobile-crusher-640.webp 640w, /images/home/hero-tire-mobile-crusher-1100.webp 1100w"
  },
- "ogImage": "/images/projects/60-tph-mobile-crusher-frame-works-yard-800.webp",
+ "ogImage": "/images/home/hero-tire-mobile-crusher-1100.webp",
  "downloads": [
   {
    "name": "Specification sheet",
