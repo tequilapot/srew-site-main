@@ -68,7 +68,8 @@ const articleLd = {
   author: { '@type': 'Organization', name: d.author, url: SITE.url + '/about', parentOrganization: { '@id': SITE.url + '/#organization' } },
   publisher: { '@id': SITE.url + '/#organization' },
   mainEntityOfPage: abs(`/blogs/${entry.id}`),
-  about: relProducts.map((p) => ({ '@id': abs(`/${p.id}`) + '#product', name: p.data.name, url: abs(`/${p.id}`) })),
+  // Reference canonical product pages without declaring Product items on articles.
+  mentions: relProducts.map((p) => ({ '@id': abs(`/${p.id}`) })),
   keywords: [d.keyword, ...d.secondaryKeywords].filter(Boolean).join(', '),
   articleSection: d.category,
   wordCount: wordCount,

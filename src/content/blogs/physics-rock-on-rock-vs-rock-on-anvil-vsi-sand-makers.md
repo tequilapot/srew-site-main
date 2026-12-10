@@ -56,7 +56,7 @@
   }
  ],
  "published": "2026-12-01",
- "updated": "2026-12-01",
+ "updated": "2026-12-08",
  "isNew": true,
  "fit": "core",
  "topicNo": 165,
@@ -132,3 +132,13 @@ Our [VSI crusher](/vsi-crusher-m-sand) range runs from the V500 to the V2500 wit
 After the VSI, sand typically passes through a [sand washing machine](/sand-washing-machine) and a [dewatering screen](/dewatering-screen) to remove silt and to reach a usable moisture. The crusher mode influences how much fine dust there is to wash out.
 
 Send SREW Projects your rock type and target sand grading, and we can recommend the VSI size and set-up.
+
+## What to check when comparing Hyderabad VSI crusher manufacturers
+
+A vertical shaft impact (VSI) crusher quote should state whether the machine is for aggregate shaping or sand production. If it is for M-Sand, ask the manufacturer how the VSI fits with the screen and, where required, the classification or washing stage. A machine's feed rate alone does not tell you how much saleable sand the circuit will make.
+
+- **Send a representative feed sample:** Give the rock type, feed size distribution, moisture and fines. Ask whether rock-on-rock or anvil operation is appropriate, and ask for the basis of the recommendation.
+- **Agree what success means:** Specify the required grading and tonnage of finished sand. Ask how feed, recirculating material, and final product will be measured separately during the trial.
+- **Check maintenance access:** Ask how the rotor and tips are inspected, which wear parts are included, and whether quotations include a drive, support structure or complete circuit.
+
+SREW Projects manufactures equipment in Hyderabad. See its [VSI crusher range](/vsi-crusher-m-sand) and [request a quote](/contact) with the expected feed and target sand grade.

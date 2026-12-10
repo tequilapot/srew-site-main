@@ -61,7 +61,7 @@
   }
  ],
  "published": "2026-12-02",
- "updated": "2026-12-02",
+ "updated": "2026-12-08",
  "isNew": true,
  "fit": "core",
  "topicNo": 316,
@@ -113,3 +113,13 @@ Spring cones offer no live hydraulic pressure signal to feed back into an automa
 Spring cones carry lower purchase prices and familiar mechanical maintenance, making them workable on softer stone where CSS rarely changes. However, for continuous multi-shift granite or basalt operations, the reduced downtime from hydraulic cavity clearing, sharper CSS control and longer manganese liner utilization quickly outweigh the CapEx gap.
 
 SREW Projects builds SREW-C100, C150 and C200 cones alongside single-cylinder and multi-cylinder hydraulic cone crushers and full PLC panels from Hyderabad. See our [200 TPH stone crusher plant](/project-200-tph-stone-crusher), [Keesara reference](/project-keesara) and [250 TPH Singareni plant](/project-singareni) to compare real plant configurations.
+
+## What to check when comparing Hyderabad cone crusher manufacturers
+
+When comparing suppliers in Hyderabad, ask each manufacturer to recommend a chamber and liner for the same feed sample, then put their capacity basis in the quote. A nominal TPH figure is not the same as saleable tonnes per hour after the screen returns oversize.
+
+- **Feed and circuit:** Send rock type, top feed size and gradation, and the screen apertures. Ask what capacity is expected at the proposed closed-side setting, and whether the figure includes recirculating load.
+- **Factory inspection:** Ask to see the lubrication skid, hydraulic controls and electrical interlocks where available. Request a model-specific commissioning checklist and an explanation of how the supplier measures the setting after a liner change.
+- **Running cost and support:** Compare the mantle and concave part numbers, what is included in the spares kit, replacement lead times, and who handles start-up and troubleshooting.
+
+SREW Projects is based in Dullapally, Hyderabad. Compare its [cone crusher range](/cone-crusher-manufacturer) against the duty above or [contact the Hyderabad works](/contact) to discuss your feed and required grades.
