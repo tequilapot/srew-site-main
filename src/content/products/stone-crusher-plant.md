@@ -1,6 +1,6 @@
 ---
 {
- "title": "Stone Crusher Plant 20-250 TPH, from ₹38 Lakh | SREW",
+ "title": "Stone Crusher Plant 20-250 TPH, ₹38 Lakh+ | SREW Projects",
  "description": "Stone crusher plant maker in Hyderabad: standard plants of 20 to 250 TPH. Published 30 TPH price ₹38 lakh + GST, ex-works. Mini 2-10 TPH plants listed apart.",
  "h1": "Stone Crusher Plant Manufacturer in Hyderabad: Standard Plants 20-250 TPH",
  "lead": "A stone crusher plant from SREW Projects is a complete crushing plant: grizzly feeder, primary jaw crusher, secondary cone or HSI crusher, optional VSI for M-sand, vibrating screens, conveyors and control panel. We design the flow sheet for your rock, product sizes and site, then fabricate, install and commission it.",

@@ -1,6 +1,6 @@
 ---
 {
- "title": "Mobile Crusher Plant 20-250 TPH, from ₹38.5 Lakh | SREW",
+ "title": "Mobile Crusher Plant 20-250 TPH, ₹38.5L+ | SREW Projects",
  "description": "Mobile crusher plants from 20 to 250 TPH, from ₹38.5 lakh + GST. Compare wheel-mounted and modular setups, site access, relocation and output.",
  "h1": "Mobile Stone Crusher Plants: Standard Range 20-250 TPH",
  "lead": "SREW Projects supplies wheel-mounted and modular crushing and screening configurations for quarry and project sites. The standard plant category covers 20-250 TPH; the models listed below start at 50 TPH. Plant selection, foundations, transport and commissioning requirements are confirmed for each site.",

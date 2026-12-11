@@ -50,12 +50,14 @@
   color: #fff;
 }
 .hero .hero__btns .btn--accent {
-  background: var(--ink);
-  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: var(--ink);
 }
 .hero .hero__btns .btn--accent:is(:hover, :focus-visible) {
-  background: var(--ink-2);
-  border-color: var(--ink-2);
+  background: var(--accent-d);
+  border-color: var(--accent-d);
+  color: var(--ink);
 }
 .hero__art-wrap { padding-block: clamp(1rem, 2.5vw, 2rem) clamp(.8rem, 1.8vw, 1.4rem); }
 .hero__art img { width: 100%; height: auto; filter: drop-shadow(0 14px 14px #0b1f3a21); }

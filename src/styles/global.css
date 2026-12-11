@@ -721,9 +721,7 @@ figure.block { margin-left: 0; margin-right: 0; }
     background: #fff;
     box-shadow: 0 8px 24px rgb(12 30 48 / .12);
   }
-  .hdr :is(.nav__link, .hdr__phone, .hdr__cta .btn) { color: #000; }
-  .hdr .hdr__cta .btn { background: #fff; border: 1px solid #000; }
-  .hdr .hdr__cta .btn:is(:hover, :focus-visible) { background: #edf4f8; color: #000; }
+  .hdr :is(.nav__link, .hdr__phone) { color: #000; }
 }
 
 /* Tablet and desktop homepage: keep both header rows over the film until it clears them. */
@@ -747,18 +745,10 @@ figure.block { margin-left: 0; margin-right: 0; }
   }
   body:has(.hero > .hero__film:not([hidden])) > .topbar:has(+ .hdr:not(.is-stuck)),
   body:has(.hero > .hero__film:not([hidden])) > .topbar:has(+ .hdr:not(.is-stuck)) :is(a, .icon),
-  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) :is(.nav__link, .hdr__phone, .hdr__cta .btn) { color: #fff; }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) .hdr__cta .btn:is(:hover, :focus-visible) {
-    background: #174c73;
-    border-color: #90b5cf;
-  }
+  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) :is(.nav__link, .hdr__phone) { color: #fff; }
   body:has(.hero > .hero__film:not([hidden])) .hdr__logo { background: transparent; padding: 0; }
   body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) .hdr__logo img {
     filter: brightness(0) invert(1);
-  }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr:not(.is-stuck) .hdr__cta .btn:not(:hover):not(:focus-visible) {
-    background: rgb(9 23 35 / .28);
-    border-color: rgb(255 255 255 / .62);
   }
   html:has(.hero > .hero__film:not([hidden])) {
     scroll-padding-top: calc(var(--utility-bar-height) + var(--hdr) + 34px);
@@ -851,12 +841,7 @@ figure.block { margin-left: 0; margin-right: 0; }
 
 @media (min-width: 1025px) {
   body:has(.hero > .hero__film:not([hidden])) .hdr__in { height: calc(var(--hdr) + 18px); }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck :is(.nav__link, .hdr__phone, .hdr__cta .btn) { color: #000; }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck .hdr__cta .btn {
-    background: #fff;
-    border-color: #000;
-  }
-  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck .hdr__cta .btn:is(:hover, :focus-visible) { background: #edf4f8; }
+  body:has(.hero > .hero__film:not([hidden])) > .hdr.is-stuck :is(.nav__link, .hdr__phone) { color: #000; }
   .hero > .hero__film:not([hidden]) { height: 100svh; aspect-ratio: auto; object-fit: fill; }
   .hero:has(> .hero__film:not([hidden]))::before {
     background: linear-gradient(180deg, rgb(8 16 25 / .75) 0%, rgb(8 16 25 / .20) 28%, rgb(8 16 25 / .16) 55%, rgb(8 16 25 / .78) 100%);

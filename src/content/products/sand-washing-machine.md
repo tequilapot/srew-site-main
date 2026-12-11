@@ -1,6 +1,6 @@
 ---
 {
- "title": "Sand Washing Machine & Plant, from ₹2.5 Lakh | SREW",
+ "title": "Sand Washing Machine & Plant from ₹2.5 Lakh | SREW Projects",
  "description": "Sand washing machines and plants for M-Sand and natural sand, 10 to 250 TPH, from ₹2.5 lakh + GST. Share clay content and output for a configuration review.",
  "h1": "Sand Washing Machine and Sand Washing Plant Manufacturer",
  "lead": "SREW Projects manufactures spiral (screw) and bucket-wheel sand washing machines, slurry pumps and dewatering screens, and integrates them into complete M-sand and river-sand washing plants. Washing removes silt, clay and micro-fines so manufactured sand meets construction specifications.",

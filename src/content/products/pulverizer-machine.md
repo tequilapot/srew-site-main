@@ -1,6 +1,6 @@
 ---
 {
- "title": "Pulverizer Machine Manufacturer, ₹7.5 Lakh | SREW",
+ "title": "Pulverizer Machine Manufacturer, ₹7.5 Lakh | SREW Projects",
  "description": "Pulverizer machines and pulverizing plants, 1 to 5 TPH, ₹7.5 lakh + GST. Share the material, target fineness and throughput for a quotation.",
  "h1": "Pulverizer Machine and Pulverizing Plant Manufacturer",
  "lead": "SREW Projects pulverizing plants grind limestone, dolomite, calcite, quartz and other minerals into fine powder. A plant includes feed hopper, pulverizer mill, cyclone, bag filter dust collector and electrical panel, fabricated in MS at our Hyderabad works.",

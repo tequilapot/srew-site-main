@@ -1,6 +1,6 @@
 ---
 {
- "title": "Silo Storage System Manufacturer, Hyderabad | SREW",
+ "title": "Silo Storage System Manufacturer, Hyderabad | SREW Projects",
  "description": "Silo storage systems for sand and aggregate plants, ₹8 lakh + GST, ex-works Hyderabad. Built by SREW Projects. Get specifications and a quote.",
  "h1": "Silo Storage System",
  "lead": "High performance silo storage system for commercial aggregate and mining industries.",

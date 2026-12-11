@@ -1,6 +1,6 @@
 ---
 {
- "title": "Crusher Control Panel Manufacturer, Hyderabad | SREW",
+ "title": "Crusher Control Panel Manufacturer | SREW Projects",
  "description": "Control panel boards and PLC automation for crushing and screening plants, built in-house at the SREW Projects works in Hyderabad. Price on request.",
  "h1": "Crusher Control Panel Board",
  "lead": "High performance control panel board for commercial aggregate and mining industries.",
