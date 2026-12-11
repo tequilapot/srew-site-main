@@ -37,7 +37,6 @@ const org = {
   address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.locality, addressRegion: SITE.address.region, postalCode: SITE.address.postalCode, addressCountry: SITE.address.country },
   contactPoint: [
     { '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales', email: SITE.email, areaServed: ['IN', 'MG', 'KE', 'UG'], availableLanguage: ['English', 'Hindi', 'Telugu'] },
-    { '@type': 'ContactPoint', telephone: SITE.phone2, contactType: 'customer service', email: SITE.email, areaServed: 'IN', availableLanguage: ['English', 'Hindi', 'Telugu'] },
   ],
   areaServed: [{ '@type': 'Country', name: 'India' }, ...SITE.exportCountries.map((c) => ({ '@type': 'Country', name: c }))],
   sameAs: SITE.sameAs,

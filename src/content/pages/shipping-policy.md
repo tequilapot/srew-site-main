@@ -23,4 +23,4 @@
 <h3>6. Installation and commissioning</h3>
 <p>On-site installation and commissioning are available at an additional charge, as quoted.</p>
 <h3>7. Contact us</h3>
-<p>SREW Projects, a unit of S.R.Engineering Works<br/> Sy.No.155/A, Ayyappa Temple Road, Dullapally<br/> Hyderabad, Medchal-Malkajgiri, Telangana 500100<br/> India<br/> GSTIN: 36BEIPR4767N1ZL<br/> Email: <a href="mailto:contact@srewprojects.com">contact@srewprojects.com</a> / <a href="mailto:srenggworks2016@gmail.com">srenggworks2016@gmail.com</a><br/> Phone: <a href="tel:+918790759460">+91 8790759460</a> / <a href="tel:+916281665454">+91 6281665454</a></p>
+<p>SREW Projects, a unit of S.R.Engineering Works<br/> Sy.No.155/A, Ayyappa Temple Road, Dullapally<br/> Hyderabad, Medchal-Malkajgiri, Telangana 500100<br/> India<br/> GSTIN: 36BEIPR4767N1ZL<br/> Email: <a href="mailto:contact@srewprojects.com">contact@srewprojects.com</a> / <a href="mailto:srenggworks2016@gmail.com">srenggworks2016@gmail.com</a><br/> Phone: <a href="tel:+918790759460">+91 8790759460</a></p>

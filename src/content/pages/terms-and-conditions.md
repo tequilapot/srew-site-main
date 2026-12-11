@@ -40,4 +40,4 @@
 <p>We reserve the right to make changes to these Terms and Conditions at any time and for any reason. We will alert you about any changes by updating the "Last updated" date of these Terms and Conditions, and you waive any right to receive specific notice of each such change.</p>
 <h3>12. Contact Us</h3>
 <p>In order to resolve a complaint regarding the Site or to receive further information regarding use of the Site, please contact us at:</p>
-<p>SREW Projects (S.R.Engineering Works)<br/> Sy.No.155/A, Ayyappa Temple Road, Dullapally<br/> Hyderabad, Medchal-Malkajgiri, Telangana 500100<br/> India<br/> GSTIN: 36BEIPR4767N1ZL<br/> Email: contact@srewprojects.com / srenggworks2016@gmail.com<br/> Phone: +91 8790759460 / +91 6281665454</p>
+<p>SREW Projects (S.R.Engineering Works)<br/> Sy.No.155/A, Ayyappa Temple Road, Dullapally<br/> Hyderabad, Medchal-Malkajgiri, Telangana 500100<br/> India<br/> GSTIN: 36BEIPR4767N1ZL<br/> Email: contact@srewprojects.com / srenggworks2016@gmail.com<br/> Phone: +91 8790759460</p>

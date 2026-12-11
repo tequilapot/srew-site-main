@@ -12,7 +12,7 @@ export const GET: APIRoute = async () => {
     '',
     `> ${SITE.description} Designs, manufactures, installs and commissions stone crusher plants, mobile crushers, crushers, vibrating screens, sand washing and material handling equipment. Standard plants 20-250 TPH; mini mobile plants 2-10 TPH. Exports delivered to ${SITE.exportCountries.join(', ')}.`,
     '',
-    `Contact: ${SITE.phoneDisplay} or ${SITE.phone2Display}, ${SITE.email} (also ${SITE.email2}), ${SITE.addressLine}. Hours: ${SITE.hours}. Map: ${SITE.mapUrl}`,
+    `Contact: ${SITE.phoneDisplay}, ${SITE.email} (also ${SITE.email2}), ${SITE.addressLine}. Hours: ${SITE.hours}. Map: ${SITE.mapUrl}`,
     '',
     ...CATEGORY_ORDER.flatMap((k) => {
       const items = products.filter((p) => p.data.category === k);

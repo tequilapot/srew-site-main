@@ -141,7 +141,7 @@
 <h2>Contact Information</h2>
 <ul>
 <li>Sy.No.155/A, Ayyappa Temple Road, Dullapally, Hyderabad, Medchal-Malkajgiri, Telangana 500100</li>
-<li><a href="tel:+918790759460">+91 8790759460</a> / <a href="tel:+916281665454">+91 6281665454</a></li>
+<li><a href="tel:+918790759460">+91 8790759460</a></li>
 <li><a href="mailto:srenggworks2016@gmail.com">srenggworks2016@gmail.com</a></li></ul>
 <hr/><p>SREW Projects is a unit of S.R.Engineering Works | GSTIN 36BEIPR4767N1ZL</p>
 <p>© 2026 SREW Projects. All Rights Reserved.</p>
