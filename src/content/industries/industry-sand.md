@@ -56,4 +56,4 @@
 </ul>
 <h2>What to share for an M-sand plant quote</h2>
 <p>Send the rock type, largest feed size, feed grading, required tonnes per hour of finished sand, target sand grading, existing equipment if any, and available power and water. Include site location and whether you need washing, drying or installation. We can then review the circuit and quote the agreed scope.</p>
-<p><a href="/contact?product=M-Sand%20Plant">Request an M-sand plant quote</a></p>
+<p><a href="/contact?product=M-Sand%20Plant">Get an M-sand plant quote</a></p>

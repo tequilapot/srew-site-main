@@ -100,7 +100,7 @@
 <li><strong>Before releasing output:</strong> agree the commissioning checks and who will accept the first trial stock. If feed or grading changes, recheck the output assumptions for the new site.</li>
 </ul>
 <p><a href="/crusher-plant-capacity#sizing-worksheet">Use the crusher plant sizing worksheet</a> to compare fresh feed and finished tonnes. See a <a href="/project-30-tph-mobile-crusher">30 TPH wheel-mounted project</a> or a <a href="/project-60-tph-mobile-crusher">60 TPH unit photographed during manufacture</a> for examples; project photos do not establish what a quoted model includes.</p>
-<p><a href="/contact?product=Mobile%20Stone%20Crusher%20Plant">Request a mobile plant quote for your site</a></p>
+<p><a href="/contact?product=Mobile%20Stone%20Crusher%20Plant">Get a mobile plant quote for your site</a></p>
 <h2>Mobile Stone Crusher Plant gallery</h2>
 <div class="fig-grid"><figure><img width="1600" height="1200" alt="Mobile Stone Crusher Plant by SREW Projects Hyderabad, 60 tph mobile crushing plant hyderabad" decoding="async" loading="lazy" src="/images/seo/60-tph-mobile-crushing-plant-hyderabad.webp"/><figcaption>Mobile Stone Crusher Plant by SREW Projects Hyderabad, 60 tph mobile crushing plant hyderabad</figcaption></figure>
 <figure><img width="1280" height="960" alt="Mobile crusher plant frame under fabrication at SREW Projects" decoding="async" loading="lazy" sizes="(max-width: 768px) 100vw, 640px" src="/images/real/modular-mobile-crusher-srew-projects.webp" srcset="/images/real/modular-mobile-crusher-srew-projects-800.webp 800w, /images/real/modular-mobile-crusher-srew-projects.webp 1280w"/><figcaption>Mobile crusher plant frame under fabrication at SREW Projects</figcaption></figure>

@@ -82,51 +82,51 @@
 <p><a href="/contact?product=Crusher%20Plant%20Sizing">Send your feed and output requirements for a sizing review</a></p>
 <h2>2 TPH Stone Crusher Plant</h2>
 <p>A 2 TPH crusher plant from SREW Projects (mini mobile unit). Typical configuration: Mini jaw 10x6 + single-deck screen (mobile). Price: <strong>₹5,20,000 + GST (₹6,13,600 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=2%20TPH%20Crusher%20Plant">Request a 2 TPH plant quotation</a></p>
+<p><a href="/contact?product=2%20TPH%20Crusher%20Plant">Get a 2 TPH plant quote</a></p>
 <p><a href="/mini-stone-crusher-plant">Compare the 2-10 TPH mini mobile range</a></p>
 <h2>5 TPH Stone Crusher Plant</h2>
 <figure><img alt="5 TPH blue mobile jaw crusher on a wheeled trailer" decoding="async" width="1536" height="1024" loading="lazy" src="/images/seo/5-tph-mobile-jaw-crusher.jpg?v=navy-graphite-20261111"/><figcaption>5 TPH blue mobile jaw crusher on a wheeled trailer</figcaption></figure>
 <p>A 5 TPH crusher plant from SREW Projects (mini mobile unit). Typical configuration: Jaw 16x10 + vibrating screen (mobile). Price: <strong>₹6,00,000 + GST (₹7,08,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=5%20TPH%20Crusher%20Plant">Request a 5 TPH plant quotation</a></p>
+<p><a href="/contact?product=5%20TPH%20Crusher%20Plant">Get a 5 TPH plant quote</a></p>
 <p><a href="/mini-stone-crusher-plant">Compare the 2-10 TPH mini mobile range</a></p>
 <h2>10 TPH Stone Crusher Plant</h2>
 <figure><img alt="10 TPH stone crusher plant by SREW Projects" decoding="async" width="1500" height="837" loading="lazy" src="/images/seo/10-tph-mobile-crusher-plant.webp"/><figcaption>10 TPH stone crusher plant by SREW Projects</figcaption></figure>
 <p>Mini mobile plant with jaw crusher and screen. Jaw model, feed size and output grading require engineering confirmation; do not use the feed-size figures from other models.</p>
-<p><a href="/contact?product=10%20TPH%20Crusher%20Plant">Request a 10 TPH plant quotation</a></p>
+<p><a href="/contact?product=10%20TPH%20Crusher%20Plant">Get a 10 TPH plant quote</a></p>
 <p><a href="/mini-stone-crusher-plant">Compare the 2-10 TPH mini mobile range</a></p>
 <h2>20 TPH Stone Crusher Plant</h2>
 <figure><img alt="20 TPH mobile jaw crusher plant in the SREW Projects workshop" decoding="async" width="1400" height="645" loading="lazy" src="/images/seo/20-tph-mobile-jaw-crusher-workshop.jpg"/><figcaption>20 TPH mobile jaw crusher plant in the SREW Projects workshop</figcaption></figure>
 <p>A 20 TPH crusher plant from SREW Projects (small quarry plant). Typical configuration: Jaw 24x15 + screen + conveyor. Price: <strong>₹23,00,000 + GST (₹27,14,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=20%20TPH%20Crusher%20Plant">Request a 20 TPH plant quotation</a></p>
+<p><a href="/contact?product=20%20TPH%20Crusher%20Plant">Get a 20 TPH plant quote</a></p>
 <p>Indicative guide price only. The standard 20 TPH configuration and price require engineering confirmation. This is separate from any AF slag-processing configuration.</p>
 <h2>30 TPH Stone Crusher Plant</h2>
 <figure><img alt="30 TPH mobile stone crusher plant by SREW Projects" decoding="async" width="1600" height="900" loading="lazy" src="/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp"/><figcaption>30 TPH mobile reference project. The guide price below is for the listed single-stage configuration, not this mobile unit.</figcaption></figure>
 <p>A 30 TPH crusher plant from SREW Projects (small quarry plant). Typical configuration: Jaw 24x15 + 3-deck screen + conveyors. Price: <strong>₹38,00,000 + GST (₹44,84,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=30%20TPH%20Crusher%20Plant">Request a 30 TPH plant quotation</a></p>
+<p><a href="/contact?product=30%20TPH%20Crusher%20Plant">Get a 30 TPH plant quote</a></p>
 <h2>50 TPH Stone Crusher Plant</h2>
 <figure><img alt="50 TPH SREW Projects stone crusher plant render" decoding="async" width="1600" height="1194" loading="lazy" src="/images/seo/50-tph-stone-crusher-plant-render.jpg"/><figcaption>50 TPH SREW Projects stone crusher plant render</figcaption></figure>
 <p>A 50 TPH crusher plant from SREW Projects (mid-size aggregate plant). Typical configuration: Jaw 30x18 + HSI + screen. Price: <strong>₹65,00,000 + GST (₹76,70,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=50%20TPH%20Crusher%20Plant">Request a 50 TPH plant quotation</a></p>
+<p><a href="/contact?product=50%20TPH%20Crusher%20Plant">Get a 50 TPH plant quote</a></p>
 <h2>75 TPH Stone Crusher Plant</h2>
 <figure><img alt="Stone crusher plant installation in West Bengal by SREW Projects" decoding="async" width="1280" height="591" loading="lazy" src="/images/seo/crusher-plant-installation-west-bengal.jpg"/><figcaption>Stone crusher plant installation in West Bengal by SREW Projects</figcaption></figure>
 <p>A 75 TPH crusher plant from SREW Projects (mid-size aggregate plant). Typical configuration: Jaw 30x20 + HSI/cone + screen. Price: <strong>₹85,00,000 + GST (₹1,00,30,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=75%20TPH%20Crusher%20Plant">Request a 75 TPH plant quotation</a></p>
+<p><a href="/contact?product=75%20TPH%20Crusher%20Plant">Get a 75 TPH plant quote</a></p>
 <h2>100 TPH Stone Crusher Plant</h2>
 <figure><img alt="100 TPH stone crusher plant by SREW Projects" decoding="async" width="1600" height="739" loading="lazy" src="/images/seo/100-tph-stone-crusher-plant-hyderabad.webp"/><figcaption>100 TPH stone crusher plant by SREW Projects</figcaption></figure>
 <p>A 100 TPH crusher plant from SREW Projects (mid-size aggregate plant). Typical configuration: Jaw 36x24 + cone + screen. Price: <strong>₹1,15,00,000 + GST (₹1,35,70,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=100%20TPH%20Crusher%20Plant">Request a 100 TPH plant quotation</a></p>
+<p><a href="/contact?product=100%20TPH%20Crusher%20Plant">Get a 100 TPH plant quote</a></p>
 <h2>150 TPH Stone Crusher Plant</h2>
 <figure><img alt="150 TPH stone crusher plant by SREW Projects" decoding="async" width="1600" height="1200" loading="lazy" src="/images/seo/150-tph-crusher-plant-hsi-installation.webp"/><figcaption>150 TPH stone crusher plant by SREW Projects</figcaption></figure>
 <p>A 150 TPH crusher plant from SREW Projects (large aggregate and M-sand plant). Typical configuration: Jaw + HSI/cone + VSI + screens. Price: <strong>₹2,00,00,000 + GST (₹2,36,00,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=150%20TPH%20Crusher%20Plant">Request a 150 TPH plant quotation</a></p>
+<p><a href="/contact?product=150%20TPH%20Crusher%20Plant">Get a 150 TPH plant quote</a></p>
 <h2>200 TPH Stone Crusher Plant</h2>
 <figure><img alt="200 TPH stone crusher plant installation by SREW Projects" decoding="async" width="1400" height="1050" loading="lazy" src="/images/seo/200-tph-stone-crusher-plant-site.jpg"/><figcaption>200 TPH stone crusher plant installation by SREW Projects</figcaption></figure>
 <p>A 200 TPH crusher plant from SREW Projects (large aggregate and M-sand plant). Typical configuration: Jaw + cone + VSI + 3-deck screens. Price: <strong>₹3,10,00,000 + GST (₹3,65,80,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=200%20TPH%20Crusher%20Plant">Request a 200 TPH plant quotation</a></p>
+<p><a href="/contact?product=200%20TPH%20Crusher%20Plant">Get a 200 TPH plant quote</a></p>
 <h2>250 TPH Stone Crusher Plant</h2>
 <figure><img alt="250 TPH stone crusher plant and aggregate stockpiles at a SREW Projects site" decoding="async" width="1400" height="1050" loading="lazy" src="/images/seo/250-tph-stone-crusher-plant-site.jpg"/><figcaption>250 TPH stone crusher plant and aggregate stockpiles at a SREW Projects site</figcaption></figure>
 <p>A 250 TPH crusher plant from SREW Projects (large aggregate and M-sand plant). Typical configuration: Jaw 42x30 + cone + VSI + 2 screens. Price: <strong>₹3,25,00,000 + GST (₹3,83,50,000 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
-<p><a href="/contact?product=250%20TPH%20Crusher%20Plant">Request a 250 TPH plant quotation</a></p>
+<p><a href="/contact?product=250%20TPH%20Crusher%20Plant">Get a 250 TPH plant quote</a></p>
 
 <p><details><summary>What is the smallest crusher plant you make?</summary><p>A 2 TPH mini mobile stone crusher plant at ₹5,20,000 + GST (₹6,13,600 incl. 18% GST).</p>
 </details><details><summary>What is the largest?</summary><p>250 TPH. SREW Projects does not supply plants above 250 TPH.</p>
