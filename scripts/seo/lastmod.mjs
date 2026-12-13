@@ -20,5 +20,7 @@ for (const f of readdirSync('src/pages')) {
 }
 const local = date('src/data/local-pages.json');
 if (local) out['page/local'] = local;
+const africa = [date('src/data/africa-pages.json'), date('src/views/AfricaView.astro')].filter(Boolean).sort().at(-1);
+if (africa) out['page/africa'] = africa;
 writeFileSync('src/data/lastmod.json', JSON.stringify(out, null, 1) + '\n');
 console.log(Object.keys(out).length, 'dates written');

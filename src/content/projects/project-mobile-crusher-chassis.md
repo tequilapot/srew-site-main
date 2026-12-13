@@ -1,7 +1,7 @@
 ---
 {
  "title": "Mobile crusher chassis | SREW Projects",
- "description": "Mobile crusher chassis fabricated by S.R.Engineering Works.",
+ "description": "Mobile crusher chassis on a twin axle, fabricated by S.R.Engineering Works in Hyderabad.",
  "h1": "Mobile crusher chassis",
  "lead": "Mobile crusher chassis fabricated by S.R.Engineering Works.",
  "hero": {

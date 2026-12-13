@@ -1,9 +1,9 @@
 ---
 {
  "title": "C&D Waste Recycling Plants & Systems | SREW Projects",
- "description": "Integrated trommel screens, magnetic separators, and impact crushers for converting building rubble into recycled aggregates and eco-sand.",
+ "description": "C&D recycling plants with crushing, screening and steel recovery that turn building rubble into recycled aggregate and sand. Built by SREW Projects.",
  "h1": "C&D Waste Recycling Systems",
- "lead": "Eco-Friendly Circular Economy & Recycled Building Materials",
+ "lead": "Plants that turn construction and demolition waste into recycled aggregate and sand.",
  "hero": {
   "src": "/images/Industries/cd-waste-recycling-plant.webp",
   "alt": "C&D Waste Recycling Systems",
@@ -26,23 +26,23 @@
 }
 ---
 
-<h2>Sector Demands &amp; SREW Projects Approach</h2>
-<p>With urban centers driving toward sustainability, processing Construction &amp; Demolition (C&amp;D) waste has become critical. SREW Projects manufactures dedicated municipal waste recycling systems that convert building rubble, concrete slabs, bricks, and mortar into valuable construction assets. Our integrated plants utilize primary magnetic separators to retrieve reinforcement steel, trommel classification drums to separate light soil, and highly specialized secondary impact crushers to produce certified recycled aggregates and sand compliant with clean green norms.</p>
-<h4>Custom-Sized Circuit Sizing Flowchart Map</h4>
+<h2>What C&amp;D recycling needs</h2>
+<p>Construction and demolition (C&amp;D) waste such as concrete, brick and mortar can be crushed into recycled aggregate and sand. SREW Projects builds C&amp;D recycling plants that crush and screen the rubble and recover reinforcement steel.</p>
+<h3>A typical circuit</h3>
 <ol>
-<li><strong>Building Rubble</strong>: Feeder receives concrete slabs, brick batch and rubble.</li>
-<li><strong>Trommel Classifier</strong>: Separates wood, paper, and light garbage dynamically.</li>
-<li><strong>Magnetic Separator</strong>: Saves valuable reinforcement scrap steel for recycling.</li>
-<li><strong>Secondary Crusher</strong>: Breaks down remaining concrete into certified recycled stone.</li></ol>
-<h3>Featured Machinery for this Sector</h3>
-<h4>C&amp;D Recycling Plant</h4>
-<p>Integrated circular layouts converting municipal rubble to aggregates.</p>
-<h4>Hydraulic Impact Crusher</h4>
-<p>High-reduction crushers designed to process composite concrete feeds.</p>
+<li><strong>Feed</strong>: Rubble, concrete and brick are loaded into the feeder.</li>
+<li><strong>Crusher</strong>: Breaks the rubble down to aggregate sizes.</li>
+<li><strong>Magnetic separator</strong>: Recovers steel for scrap.</li>
+<li><strong>Screen</strong>: Grades the recycled aggregate and sand.</li></ol>
+<h3>Machines for this work</h3>
+<h4>C&amp;D recycling plant</h4>
+<p>Crushing, screening and metal recovery for building rubble.</p>
+<h4>Hydraulic impact crusher</h4>
+<p>Impact crushers for concrete and mixed rubble.</p>
 
-<h4>SREW Projects Edge</h4>
+<h3>Why SREW</h3>
 <ul>
-<li>In-house industrial fabrication and engineering expertise.</li>
-<li>High-Manganese wear-resistant parts optimized for mineral hardness.</li>
-<li>Integrated centralized automation via automated PLC panels.</li>
-<li>Zero-discharge water recovery and smart sound dampening.</li></ul>
+<li>Fabrication and engineering in-house at our Hyderabad works.</li>
+<li>Manganese steel wear parts.</li>
+<li>Control panels and PLC automation built in-house.</li>
+<li>Installation, commissioning and operator training by our team.</li></ul>

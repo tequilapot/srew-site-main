@@ -3,7 +3,7 @@
  "title": "Triple Shaft Vibrating Screen Manufacturer | SREW Projects",
  "description": "Triple shaft vibrating screens for grading aggregate and mined material. Built by SREW Projects, Hyderabad. Price on request.",
  "h1": "Triple Shaft Vibrating Screen",
- "lead": "High performance triple shaft vibrating screen for commercial aggregate and mining industries.",
+ "lead": "Triple shaft vibrating screens for grading aggregate and mined material.",
  "hero": {
   "src": "/images/real/vibrating-screen-plant-srew-projects.webp",
   "alt": "Vibrating screen working at a stone crusher plant built by SREW Projects",
@@ -30,13 +30,7 @@
  "legacyLinks": [
   "products"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Price, ex-works Hyderabad",
@@ -83,14 +77,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects Triple Shaft Vibrating Screen is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The Triple Shaft Vibrating Screen operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>Triple shaft vibrating screens for grading aggregate and mined material. Built by SREW Projects at our Dullapally works in Hyderabad. Price is on request; share your material and required output for a quote.</p>
 <h2>Technical Specifications</h2>
 <p>Specifications are prepared for your application.</p>
 <p>Send us your material, feed size, required output size and capacity, and we will share the model, motor and dimensions that fit your plant.</p>

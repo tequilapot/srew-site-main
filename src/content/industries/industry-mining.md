@@ -1,9 +1,9 @@
 ---
 {
  "title": "Mining Industry Crushing Solutions | SREW Projects",
- "description": "Heavy-duty primary jaw crushers, secondary cone crushers, and material handling systems for large-scale mining operations in India.",
+ "description": "Primary jaw crushers, secondary cone crushers and material handling for mines and quarries. Built by SREW Projects in Hyderabad, India.",
  "h1": "Mining Industry Solutions",
- "lead": "Extreme-Throughput Crushing &Tougest Sizing Systems",
+ "lead": "Primary and secondary crushing plants for hard rock and ore.",
  "hero": {
   "src": "/images/Industries/mining-crushing-plant-conveyors.webp",
   "alt": "Mining Industry Solutions",
@@ -28,23 +28,23 @@
 }
 ---
 
-<h2>Sector Demands &amp; SREW Projects Approach</h2>
-<p>SREW Projects is an engineering pioneer delivering high-capacity turnkey crushing layouts for hard rock mining, coal production, and mineral sizing. Mining quarry operations require robust, extreme-uptime engineering that operates continuously under harsh dust and vibration conditions. SREW Projects primary jaw crushers deploy heavy-duty flywheels and high-alloy toggle plates, while our cone crushers utilize hydraulic gap settings to ensure unyielding operational yield in granite, basalt, iron ore, and limestone mines.</p>
-<h4>Custom-Sized Circuit Sizing Flowchart Map</h4>
+<h2>What mining operations need</h2>
+<p>Mines and quarries need plants that run long shifts in dust and vibration and handle hard rock such as granite, basalt, iron ore and limestone. SREW Projects builds primary jaw crushers with heavy flywheels and toggle plates, and cone crushers with hydraulic gap setting for secondary sizing.</p>
+<h3>A typical circuit</h3>
 <ol>
-<li><strong>Apron Feeder</strong>: Heavy mining overburden loaded to apron feeder.</li>
-<li><strong>Primary Jaw</strong>: SREW Projects high-capacity Jaw Crusher performs heavy reduction.</li>
-<li><strong>Secondary Cone</strong>: Precise sizing under variable hardness feeds.</li>
-<li><strong>Multi-Deck Screen</strong>: Precision categorization to high-density stockpile.</li></ol>
-<h3>Featured Machinery for this Sector</h3>
-<h4>Jaw Crusher</h4>
-<p>Grease-lubricated high-capacity primary breakers built for hard mining granite.</p>
-<h4>Cone Crusher Plant</h4>
-<p>Single-cylinder hydraulic secondary sizing for exact particle size distribution.</p>
+<li><strong>Feeder</strong>: Run-of-mine rock is fed to the primary crusher.</li>
+<li><strong>Primary jaw crusher</strong>: First-stage reduction of large rock.</li>
+<li><strong>Secondary cone crusher</strong>: Sizes the crushed rock.</li>
+<li><strong>Multi-deck screen</strong>: Separates the products to stockpile.</li></ol>
+<h3>Machines for this work</h3>
+<h4>Jaw crusher</h4>
+<p>Grease-lubricated primary crushers for hard rock.</p>
+<h4>Cone crusher plant</h4>
+<p>Hydraulic cone crushers for secondary sizing.</p>
 
-<h4>SREW Projects Edge</h4>
+<h3>Why SREW</h3>
 <ul>
-<li>In-house industrial fabrication and engineering expertise.</li>
-<li>High-Manganese wear-resistant parts optimized for mineral hardness.</li>
-<li>Integrated centralized automation via automated PLC panels.</li>
-<li>Zero-discharge water recovery and smart sound dampening.</li></ul>
+<li>Fabrication and engineering in-house at our Hyderabad works.</li>
+<li>Manganese steel wear parts.</li>
+<li>Control panels and PLC automation built in-house.</li>
+<li>Installation, commissioning and operator training by our team.</li></ul>

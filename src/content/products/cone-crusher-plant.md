@@ -3,7 +3,7 @@
  "title": "Cone Crusher Plant Manufacturer | SREW Projects",
  "description": "Cone crusher plants for secondary & tertiary crushing of granite, basalt and gravel in quarry and mining projects. View specs, get a quote.",
  "h1": "Cone Crusher Plant",
- "lead": "High performance cone crusher plant for commercial aggregate and mining industries.",
+ "lead": "Cone crusher plants for secondary and tertiary crushing of granite, basalt and gravel in quarry and mining projects.",
  "hero": {
   "src": "/images/real/cone-crusher-plant-srew-projects.webp",
   "alt": "Turnkey cone crusher plant with feed tower built by SREW Projects",
@@ -43,13 +43,7 @@
   "products",
   "project-keesara"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Capacity",
@@ -102,14 +96,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects Cone Crusher Plant is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The Cone Crusher Plant operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>Cone crusher plants for secondary and tertiary crushing of granite, basalt and gravel in quarry and mining projects. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

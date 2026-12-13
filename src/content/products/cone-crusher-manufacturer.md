@@ -3,7 +3,7 @@
  "title": "Cone Crusher Manufacturer, 50-250 TPH | SREW Projects",
  "description": "Cone crushers for secondary and tertiary crushing and cubical aggregate, 50 to 250 TPH, from ₹16.5 lakh + GST. Built by SREW Projects in Hyderabad.",
  "h1": "Cone Crusher Manufacturer",
- "lead": "High-precision secondary and tertiary shaping crushers for aggregate cubicity.",
+ "lead": "Secondary and tertiary cone crushers for well-shaped aggregate.",
  "hero": {
   "src": "/images/real/cone-crusher-plant-srew-projects.webp",
   "alt": "Turnkey cone crusher plant with feed tower built by SREW Projects",
@@ -100,7 +100,7 @@
 ---
 
 <h2>Overview</h2>
-<p>SREW Projects Cone Crushers represent the pinnacle of secondary and tertiary crushing technology. Combining high speed, large stroke, and optimized crushing cavities, they deliver unparalleled performance and excellent product cubicity for premium aggregates.</p>
+<p>SREW Projects cone crushers are used for secondary and tertiary crushing. They combine high speed, a large stroke and a choice of crushing cavities to produce well-shaped aggregate.</p>
 <ul>
 <li><strong>Smart Control</strong> PLC automation</li>
 <li><strong>Multiple Cavities</strong> Versatile applications</li>

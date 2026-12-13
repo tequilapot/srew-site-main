@@ -3,7 +3,7 @@
  "title": "Single-Cylinder Cone Crusher Manufacturer | SREW Projects",
  "description": "Single-cylinder cone crushers, 50 to 100 TPH, ₹16.5 lakh + GST, for secondary crushing in aggregate plants. Built by SREW Projects, Hyderabad.",
  "h1": "Single-Cylinder Cone Crusher",
- "lead": "High performance single-cylinder cone crusher for commercial aggregate and mining industries.",
+ "lead": "Single-cylinder cone crushers of 50 to 100 TPH for secondary crushing in aggregate plants.",
  "hero": {
   "src": "/images/real/single-cylinder-cone-crusher-srew-projects.webp",
   "alt": "Single cylinder hydraulic cone crusher at the SREW Projects works",
@@ -37,13 +37,7 @@
  "legacyLinks": [
   "products"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Capacity",
@@ -94,14 +88,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects Single-Cylinder Cone Crusher is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The Single-Cylinder Cone Crusher operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>Single-cylinder cone crushers of 50 to 100 TPH for secondary crushing in aggregate plants. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

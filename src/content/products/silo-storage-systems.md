@@ -3,7 +3,7 @@
  "title": "Silo Storage System Manufacturer, Hyderabad | SREW Projects",
  "description": "Silo storage systems for sand and aggregate plants, ₹8 lakh + GST, ex-works Hyderabad. Built by SREW Projects. Get specifications and a quote.",
  "h1": "Silo Storage System",
- "lead": "High performance silo storage system for commercial aggregate and mining industries.",
+ "lead": "Silo storage systems for sand and aggregate plants.",
  "hero": {
   "src": "/images/Products/srew-silo.webp",
   "alt": "Silo Storage System Heavy Machinery",
@@ -25,13 +25,7 @@
  "legacyLinks": [
   "products"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Price, ex-works Hyderabad",
@@ -79,14 +73,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects Silo Storage System is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The Silo Storage System operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>Silo storage systems for sand and aggregate plants. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

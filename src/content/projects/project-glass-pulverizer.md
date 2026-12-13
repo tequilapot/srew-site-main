@@ -1,7 +1,7 @@
 ---
 {
  "title": "Glass pulverizer plant | SREW Projects",
- "description": "Dual-line glass pulverizer plant built by S.R.Engineering Works.",
+ "description": "Dual-line glass pulverizer plant with cyclones and filter housings, built by S.R.Engineering Works.",
  "h1": "Glass pulverizer plant",
  "lead": "Dual-line glass pulverizer plant built by S.R.Engineering Works.",
  "hero": {

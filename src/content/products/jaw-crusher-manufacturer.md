@@ -3,7 +3,7 @@
  "title": "Jaw Crusher Manufacturer in Hyderabad | SREW Projects",
  "description": "Jaw crusher manufacturer in Hyderabad: 20 to 150 TPH primary jaw crushers with manganese jaw plates for granite, basalt and limestone, from ₹7.56 lakh + GST.",
  "h1": "Jaw Crusher Manufacturer in Hyderabad",
- "lead": "Primary crushing machines engineered for extreme resistance and high capacity.",
+ "lead": "Jaw crushers for primary crushing of hard rock.",
  "hero": {
   "src": "/images/real/jaw-crusher-installation-srew-projects.webp",
   "alt": "Jaw crusher being installed at a stone crusher plant by SREW Projects, Hyderabad",

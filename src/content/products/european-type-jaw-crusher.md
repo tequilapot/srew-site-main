@@ -3,7 +3,7 @@
  "title": "European Type Jaw Crusher Manufacturer | SREW Projects",
  "description": "European type jaw crushers, 50 to 150 TPH, from ₹13.5 lakh + GST, for primary crushing in quarries and mining. Built by SREW Projects, Hyderabad.",
  "h1": "European Type Jaw Crusher",
- "lead": "High performance european type jaw crusher for commercial aggregate and mining industries.",
+ "lead": "European type jaw crushers of 50 to 150 TPH for primary crushing in quarries and mining.",
  "hero": {
   "src": "/images/seo/european-type-jaw-crusher-cutout.png",
   "alt": "European Type Jaw Crusher by SREW Projects",
@@ -57,13 +57,7 @@
   "products",
   "project-30-tph-mobile-crusher"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Capacity",
@@ -114,14 +108,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects European Type Jaw Crusher is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The European Type Jaw Crusher operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>European type jaw crushers of 50 to 150 TPH for primary crushing in quarries and mining. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

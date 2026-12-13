@@ -3,7 +3,7 @@
  "title": "Belt Conveyor Manufacturer, ₹28,000/m | SREW Projects",
  "description": "Belt conveyors for aggregate, sand and mining plants at ₹28,000 per metre + GST, ex-works Hyderabad. Built by SREW Projects. Get a quote.",
  "h1": "Belt Conveyor Manufacturer",
- "lead": "High performance belt conveyor for commercial aggregate and mining industries.",
+ "lead": "Belt conveyors for aggregate, sand and mining plants, priced per metre.",
  "hero": {
   "src": "/images/real/belt-conveyors-crusher-plant-srew-projects.webp",
   "alt": "Belt conveyors at a 100 TPH stone crusher plant built by SREW Projects",
@@ -47,13 +47,7 @@
  "legacyLinks": [
   "products"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Price, ex-works Hyderabad",
@@ -101,14 +95,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects Belt Conveyor is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The Belt Conveyor operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>Belt conveyors for aggregate, sand and mining plants, priced per metre. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Belt Width</th><th>Construction</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

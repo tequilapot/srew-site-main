@@ -3,7 +3,7 @@
  "title": "Sand Dryer Machine Manufacturer | SREW Projects",
  "description": "Sand dryer machines, 5 to 20 TPH, ₹13 lakh + GST, ex-works Hyderabad, for producing dry sand. Built by SREW Projects.",
  "h1": "Sand Dryer Machine",
- "lead": "High performance sand dryer for commercial aggregate and mining industries.",
+ "lead": "Sand dryer machines of 5 to 20 TPH for producing dry sand.",
  "hero": {
   "src": "/images/Products/srew-sand-dryer.webp",
   "alt": "Sand Dryer Heavy Machinery",
@@ -25,13 +25,7 @@
  "legacyLinks": [
   "products"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Capacity",
@@ -84,14 +78,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects Sand Dryer is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The Sand Dryer operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>Sand dryer machines of 5 to 20 TPH for producing dry sand. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

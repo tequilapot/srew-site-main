@@ -1,7 +1,7 @@
 ---
 {
  "title": "30 TPH mobile crushing plant | SREW Projects",
- "description": "30 TPH mobile crushing plant built by S.R.Engineering Works.",
+ "description": "30 TPH wheeled mobile crushing plant with jaw crusher, feed hopper and discharge conveyor, built by S.R.Engineering Works.",
  "h1": "30 TPH mobile crushing plant",
  "lead": "30 TPH mobile crushing plant built by S.R.Engineering Works.",
  "hero": {

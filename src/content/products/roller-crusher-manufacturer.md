@@ -3,7 +3,7 @@
  "title": "Roller Crusher Manufacturer, ₹13.5 Lakh | SREW Projects",
  "description": "Roller crushers rated 20 TPH for coal and limestone, ₹13.5 lakh + GST, ex-works Hyderabad. Built by SREW Projects. Get specifications and a quote.",
  "h1": "Roller Crusher Manufacturer",
- "lead": "High performance roller crusher for commercial aggregate and mining industries.",
+ "lead": "Roller crushers rated 20 TPH for coal and limestone.",
  "hero": {
   "src": "/images/Products/srew-roller-crusher.webp",
   "alt": "Roller Crusher Heavy Machinery",
@@ -43,13 +43,7 @@
  "legacyLinks": [
   "products"
  ],
- "bullets": [
-  "Robust and durable construction",
-  "High operational efficiency",
-  "Low maintenance requirements",
-  "Designed for harsh environments",
-  "Cost-effective production"
- ],
+ "bullets": [],
  "keySpecs": [
   {
    "label": "Capacity",
@@ -100,14 +94,7 @@
 ---
 
 <h2>Overview</h2>
-<p>The SREW Projects Roller Crusher is engineered to deliver exceptional performance in the most demanding conditions. Utilizing premium materials and advanced manufacturing techniques, it ensures reliable operation and maximum uptime for your plant.</p>
-<ul>
-<li><strong>High Efficiency</strong> Optimized throughput</li>
-<li><strong>Durable</strong> Heavy-duty wear parts</li>
-<li><strong>Easy Service</strong> Accessible maintenance points</li>
-<li><strong>High ROI</strong> Lower cost per ton</li></ul>
-<h2>How It Works</h2>
-<p>The Roller Crusher operates using proven mechanical principles optimized by SREW Projects engineering. Material is processed through the active chamber/zone where kinetic or vibratory energy effectively achieves the desired material reduction or separation.</p>
+<p>Roller crushers rated 20 TPH for coal and limestone. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

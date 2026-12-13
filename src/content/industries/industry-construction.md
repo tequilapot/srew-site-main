@@ -1,9 +1,9 @@
 ---
 {
  "title": "Construction & Infrastructure Aggregates | SREW Projects",
- "description": "Turnkey crushing plants, mobile units, M-Sand VSI crushers, and sizing screens for NHAI road, highway, and building projects.",
+ "description": "Crushing plants, mobile crushers, VSI crushers for M-Sand and screens for road, highway and building projects. Built by SREW Projects, Hyderabad.",
  "h1": "Construction & Infrastructure",
- "lead": "Precision-Graded Aggregate Production & Mobile Crushing Plants",
+ "lead": "Crushing and M-Sand plants for aggregate used in concrete, roads and buildings.",
  "hero": {
   "src": "/images/Industries/construction-aggregate-crushing-plant.webp",
   "alt": "Construction & Infrastructure",
@@ -28,23 +28,23 @@
 }
 ---
 
-<h2>Sector Demands &amp; SREW Projects Approach</h2>
-<p>The construction and infrastructure sector demands uncompromising gradation control and cubical aggregate shape index to meet stringent NHAI (National Highways Authority of India) and IRC road paving codes. SREW Projects designs integrated high-capacity crushing circuits utilizing secondary Cone crushers and high-speed Vertical Shaft Impactors (VSI) to produce top-tier concrete aggregates (10mm, 20mm, 40mm) and high-density Manufactured Sand (M-Sand). Our mobile skid units provide infrastructure contractors with the power to process materials right on-site.</p>
-<h4>Custom-Sized Circuit Sizing Flowchart Map</h4>
+<h2>What construction projects need</h2>
+<p>Concrete and road work need aggregate in set sizes, such as 10 mm, 20 mm and 40 mm, with a cubical shape, and M-Sand. SREW Projects builds crushing circuits that pair a primary jaw crusher with a cone crusher or VSI and a multi-deck screen to make these products. Mobile plants let contractors crush material on site.</p>
+<h3>A typical circuit</h3>
 <ol>
-<li><strong>NHAI Quarry Feed</strong>: Quarry basalt stone fed into loader hopper.</li>
-<li><strong>Primary Jaw</strong>: Initial crushing reduces stones down to 150mm.</li>
-<li><strong>VSI Crusher</strong>: High-velocity vertical shaft impact crusher shapes sand &amp; stone.</li>
-<li><strong>Gradation Screen</strong>: Multi-deck screen sieves aggregates to match NHAI road codes.</li></ol>
-<h3>Featured Machinery for this Sector</h3>
-<h4>Vertical Shaft Impactor (VSI)</h4>
-<p>Advanced shaping machine producing superior cubical M-Sand.</p>
-<h4>Mobile Crushing Plants</h4>
-<p>Skid-mounted crushing units for rapid infrastructure deployment on-site.</p>
+<li><strong>Feed</strong>: Quarry stone is loaded into the feed hopper.</li>
+<li><strong>Primary jaw crusher</strong>: Reduces the stone to around 150 mm.</li>
+<li><strong>VSI crusher</strong>: Shapes the stone and makes sand.</li>
+<li><strong>Screen</strong>: A multi-deck screen separates the finished sizes.</li></ol>
+<h3>Machines for this work</h3>
+<h4>VSI crusher</h4>
+<p>Shaping crusher for cubical M-Sand.</p>
+<h4>Mobile crushing plants</h4>
+<p>Crushing units that can be moved from site to site.</p>
 
-<h4>SREW Projects Edge</h4>
+<h3>Why SREW</h3>
 <ul>
-<li>In-house industrial fabrication and engineering expertise.</li>
-<li>High-Manganese wear-resistant parts optimized for mineral hardness.</li>
-<li>Integrated centralized automation via automated PLC panels.</li>
-<li>Zero-discharge water recovery and smart sound dampening.</li></ul>
+<li>Fabrication and engineering in-house at our Hyderabad works.</li>
+<li>Manganese steel wear parts.</li>
+<li>Control panels and PLC automation built in-house.</li>
+<li>Installation, commissioning and operator training by our team.</li></ul>

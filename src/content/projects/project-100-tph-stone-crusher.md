@@ -1,7 +1,7 @@
 ---
 {
  "title": "100 TPH stone crusher plant | SREW Projects",
- "description": "100 TPH stone crusher plant built by S.R.Engineering Works.",
+ "description": "100 TPH stone crusher plant built by S.R.Engineering Works, with conveyors and a clad screen house.",
  "h1": "100 TPH stone crusher plant",
  "lead": "100 TPH stone crusher plant built by S.R.Engineering Works.",
  "hero": {
