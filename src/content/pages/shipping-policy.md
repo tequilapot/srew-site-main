@@ -1,21 +1,21 @@
 ---
 {
  "title": "Shipping Policy | SREW Projects",
- "description": "Shipping and delivery policy of SREW Projects, Hyderabad: delivery within India, ex-works prices, dispatch 6 to 30 days from order confirmation.",
+ "description": "Shipping and delivery policy of SREW Projects, Hyderabad: delivery in India and abroad, ex-works prices, dispatch 6 to 30 days from order confirmation.",
  "ogImage": "/images/about-company.jpg",
  "legacyLinks": [],
  "h1": "Shipping Policy"
 }
 ---
 
-<p>Last updated: October 23, 2026</p>
+<p>Last updated: December 13, 2026</p>
 <p>This policy applies to machines and plants supplied by SREW Projects (S.R.Engineering Works).</p>
 <h3>1. Where we deliver</h3>
-<p>We supply machines and plants within India.</p>
+<p>We supply machines and plants to sites across India and in other countries, including Africa. For a site outside India we quote per project, with freight, installation and site work shown as separate lines.</p>
 <h3>2. Prices</h3>
 <p>All prices on this website are in Indian Rupees (INR) and are <strong>ex-works Hyderabad</strong>. Each price is shown both before GST and including 18% GST. Packing, loading, freight, transit insurance, unloading, installation and commissioning are not included unless stated in your quotation.</p>
 <h3>3. Freight</h3>
-<p>Freight charges depend on the size and weight of the machine and the delivery location. We give you a written freight quotation for your confirmation before dispatch. You may also arrange your own transport and collect the machine from our works.</p>
+<p>Freight charges depend on the size and weight of the machine and the delivery location, in India or abroad. We give you a written freight quotation for your confirmation before dispatch. You may also arrange your own transport and collect the machine from our works.</p>
 <h3>4. Dispatch time</h3>
 <p>Machines are fabricated to order. Dispatch is usually <strong>6 to 30 days from order confirmation, depending on the order</strong>. The expected dispatch date is stated in your order confirmation. Transit time depends on the distance to the delivery location.</p>
 <h3>5. Inspection and transit damage</h3>

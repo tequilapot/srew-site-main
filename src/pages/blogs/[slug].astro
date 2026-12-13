@@ -13,7 +13,7 @@ import Icon from '../../components/Icon.astro';
 import GlossaryRefs from '../../components/GlossaryRefs.astro';
 import { SITE, abs } from '../../lib/site';
 import { relatedForBlog, priceOf, type Blog } from '../../lib/graph';
-import { blogHero } from '../../lib/blogimg';
+import { blogCover } from '../../lib/blogimg';
 import { catSlug } from '../../lib/cats';
 
 export async function getStaticPaths() {
@@ -26,7 +26,7 @@ const { Content, headings } = await render(entry);
 const wordCount = (entry.body || '').replace(/<[^>]+>/g, ' ').split(/\s+/).filter(Boolean).length;
 const readMins = Math.max(3, Math.round(wordCount / 220));
 const { relProducts, relProjects, relBlogs } = await relatedForBlog(entry);
-const hero = blogHero(entry);
+const hero = blogCover(entry);
 const toc = headings.filter((h) => h.depth === 2);
 // Search title: keep the authored title when it fits about 60 characters, else the shorter of title/H1 cut at a natural separator.
 const seoTitle = (() => {

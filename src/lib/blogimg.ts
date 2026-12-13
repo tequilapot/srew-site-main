@@ -1,3 +1,5 @@
+import { existsSync } from 'node:fs';
+import { join } from 'node:path';
 import type { Blog } from './graph';
 
 const subjects: Record<string, [string, string]> = {
@@ -118,4 +120,11 @@ export function blogHero(b: Blog) {
     key = topics.find(([pattern]) => pattern.test(topic))?.[1] || key;
   if (!subjects[key]) key = 'plant';
   return { src: '/images/insights/' + subjects[key][0] + '.webp', alt: subjects[key][1], srcset: '' };
+}
+
+// Designed cover per post (scripts/blog/covers.py). The title follows the image, so the cover is decorative.
+export function blogCover(b: Blog) {
+  const src = `/images/blog/covers/${b.id}.webp`;
+  if (existsSync(join(process.cwd(), 'public', src))) return { src, alt: '', srcset: '' };
+  return blogHero(b);
 }

@@ -1,10 +1,10 @@
 ---
 import Icon from './Icon.astro';
 import type { Blog } from '../lib/graph';
-import { blogHero } from '../lib/blogimg';
+import { blogCover } from '../lib/blogimg';
 interface Props { b: Blog; big?: boolean }
 const { b, big = false } = Astro.props;
-const h = blogHero(b);
+const h = blogCover(b);
 const date = b.data.updated || b.data.published;
 ---
 <a class={`bcard ${big ? 'bcard--big' : ''}`} href={`/blogs/${b.id}`}>
