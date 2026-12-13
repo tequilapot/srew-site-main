@@ -69,7 +69,7 @@ while lat > LAT0:
 
 sw = round(W / ((LON1 - LON0) / STEP) * 0.56, 2)
 paths = ''.join(f'<path stroke="{col}" d="{"".join(dots[k])}"/>' for k, col in
-                (('land', '#2a4870'), ('served', '#f5b301'), ('hub', '#f5b301')))
+                (('land', '#c5cfdc'), ('served', '#f5b301'), ('hub', '#f5b301')))
 svg = (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">'
        f'<g fill="none" stroke-linecap="round" stroke-width="{sw}">{paths}</g></svg>\n')
 open(out, 'w').write(svg)

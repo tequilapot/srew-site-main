@@ -639,44 +639,41 @@ figure.block { margin-left: 0; margin-right: 0; }
 
 /* International experience strip */
 /* International deliveries: dot map with routes from the Hyderabad works */
-.xp { padding: clamp(3.5rem, 8vw, 6rem) 0; background: var(--ink); color: #fff; border-top: 3px solid var(--accent); }
+.xp { padding: clamp(3.5rem, 8vw, 6rem) 0; background: var(--paper); color: var(--text); border-top: 1px solid var(--line); }
 .xp__in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; }
-.xp h2 { color: #fff; margin: 0 0 .9rem; text-wrap: balance; }
-.xp__lead { color: #c9d6ea; font-size: 1.05rem; max-width: 46ch; margin: 0 0 1.75rem; }
-.xp__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 1.5rem; border-block: 1px solid rgb(255 255 255 / 16%); }
+.xp h2 { color: var(--ink); margin: 0 0 .9rem; text-wrap: balance; }
+.xp__lead { color: var(--muted); font-size: 1.05rem; max-width: 46ch; margin: 0 0 1.75rem; }
+.xp__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 1.5rem; border-block: 1px solid var(--line); }
 .xp__stats div { display: flex; flex-direction: column-reverse; gap: .15rem; padding: .95rem 0 .95rem 1rem; }
 .xp__stats div:first-child { padding-left: 0; }
-.xp__stats div + div { border-left: 1px solid rgb(255 255 255 / 16%); }
-.xp__stats dd { margin: 0; font-size: clamp(1.6rem, 2.6vw, 2.15rem); font-weight: 750; line-height: 1.05; letter-spacing: -0.02em; color: #fff; }
-.xp__stats div:first-child dd { color: var(--accent); }
-.xp__stats dt { font-size: .82rem; color: #9fb1ca; }
+.xp__stats div + div { border-left: 1px solid var(--line); }
+.xp__stats dd { margin: 0; font-size: clamp(1.6rem, 2.6vw, 2.15rem); font-weight: 750; line-height: 1.05; letter-spacing: -0.02em; color: var(--ink); }
+.xp__stats div:first-child dd { color: var(--blue); }
+.xp__stats dt { font-size: .82rem; color: var(--muted); }
 .xp__list { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; }
-.xp__list li { display: flex; align-items: center; gap: .6rem; padding: .6rem .65rem; border: 1px solid rgb(255 255 255 / 14%); border-radius: var(--r); background: rgb(255 255 255 / 4%); min-width: 0; }
-.xp__list img { width: 34px; height: auto; border-radius: 2px; box-shadow: 0 0 0 1px rgb(255 255 255 / 25%); }
-.xp__list strong { display: block; font-size: .92rem; line-height: 1.2; overflow-wrap: anywhere; }
-.xp__list small { display: block; font-size: .74rem; color: #9fb1ca; line-height: 1.3; }
-.xp__award { display: inline-flex; gap: .75rem; align-items: center; margin: 0; font-size: .95rem; line-height: 1.3; }
-.xp__award .icon { color: var(--accent); }
-.xp__award small { display: block; color: #9fb1ca; font-size: .85rem; }
+.xp__list li { display: flex; align-items: center; gap: .6rem; padding: .6rem .65rem; border: 1px solid var(--line); border-radius: var(--r); background: var(--mist); min-width: 0; }
+.xp__list img { width: 34px; height: auto; border-radius: 2px; box-shadow: 0 0 0 1px var(--line); }
+.xp__list strong { display: block; color: var(--ink); font-size: .92rem; line-height: 1.2; overflow-wrap: anywhere; }
+.xp__list small { display: block; font-size: .74rem; color: var(--muted); line-height: 1.3; }
 .xp__map { margin: 0; }
-.xp__stage { position: relative; background: #0d2443; border: 1px solid rgb(255 255 255 / 12%); border-radius: var(--r-lg); overflow: hidden; }
+.xp__stage { position: relative; background: var(--mist); border: 1px solid var(--line); border-radius: var(--r-lg); overflow: hidden; }
 .xp__dots { width: 100%; aspect-ratio: 1000 / 665; }
 .xp__routes { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
 .xp__arc, .xp__flow { fill: none; stroke-linecap: round; }
-.xp__arc { stroke: var(--accent); stroke-width: 2.2; stroke-dasharray: 1; stroke-dashoffset: 0; opacity: .9; }
-.xp__flow { stroke: #fff; stroke-width: 3.5; stroke-dasharray: .05 .95; stroke-dashoffset: 1; opacity: 0; }
-.xp__pin { fill: #fff; stroke: var(--accent); stroke-width: 3.5; }
-.xp__hub { fill: var(--accent); stroke: #fff; stroke-width: 3; }
+.xp__arc { stroke: var(--ink); stroke-width: 2.2; stroke-dasharray: 1; stroke-dashoffset: 0; opacity: .9; }
+.xp__flow { stroke: var(--accent); stroke-width: 3.5; stroke-dasharray: .05 .95; stroke-dashoffset: 1; opacity: 0; }
+.xp__pin { fill: var(--accent); stroke: var(--ink); stroke-width: 3; }
+.xp__hub { fill: var(--accent); stroke: var(--ink); stroke-width: 3; }
 .xp__pulse { fill: none; stroke: var(--accent); stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
-.xp__tag { position: absolute; margin: 0; padding: .3rem .55rem; font-size: .8rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgb(11 31 58 / 88%); border: 1px solid rgb(255 255 255 / 20%); border-radius: 3px; pointer-events: none; }
-.xp__tag small { display: block; font-size: .7rem; color: #9fb1ca; }
+.xp__tag { position: absolute; margin: 0; padding: .3rem .55rem; font-size: .8rem; line-height: 1.25; white-space: nowrap; color: var(--ink); background: rgb(255 255 255 / 94%); border: 1px solid var(--line); border-radius: 3px; box-shadow: var(--shadow); pointer-events: none; }
+.xp__tag small { display: block; font-size: .7rem; color: var(--muted); }
 .xp__tag--e { transform: translate(14px, -50%); }
 .xp__tag--w { transform: translate(calc(-100% - 14px), -50%); }
 .xp__tag--hub { transform: translate(-50%, calc(-100% - 18px)); border-color: var(--accent); text-align: center; }
-.xp__map figcaption { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .85rem; font-size: .82rem; color: #9fb1ca; }
+.xp__map figcaption { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .85rem; font-size: .82rem; color: var(--muted); }
 .xp__key { display: inline-flex; align-items: center; gap: .5rem; }
-.xp__key::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px var(--accent); }
-.xp__key--hub::before { background: var(--accent); box-shadow: 0 0 0 2px #fff; }
+.xp__key::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 2px var(--ink); }
+.xp__key--hub::before { width: 12px; height: 12px; background: var(--accent); box-shadow: 0 0 0 3px var(--ink); }
 /* Animate only when the script is running and motion is allowed; otherwise the routes stay drawn. */
 @media (prefers-reduced-motion: no-preference) {
   .xp__map.is-ready .xp__arc { stroke-dashoffset: 1; transition: stroke-dashoffset 1.3s cubic-bezier(.45, 0, .2, 1) var(--d); }
