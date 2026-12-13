@@ -1,0 +1,10 @@
+{
+  "_note": "Owner-confirmed plant deliveries outside India. Marker points are country centres used only to place map markers, not project sites.",
+  "hub": { "name": "Hyderabad, India", "role": "Head office and works", "a3": "IND", "lon": 78.47, "lat": 17.38 },
+  "countries": [
+    { "name": "Uganda", "code": "ug", "a3": "UGA", "lon": 32.4, "lat": 1.3, "label": "w" },
+    { "name": "Kenya", "code": "ke", "a3": "KEN", "lon": 37.9, "lat": 0.2, "label": "e" },
+    { "name": "Madagascar", "code": "mg", "a3": "MDG", "lon": 46.8, "lat": -19.0, "label": "e" }
+  ],
+  "map": { "lon0": -20, "lon1": 106, "lat0": -37, "lat1": 42, "width": 1000, "height": 665 }
+}

@@ -1,31 +1,88 @@
 ---
-// Keep the destinations and recognition tied to the owner's confirmed deliveries.
+// International deliveries: owner-confirmed countries from src/data/deliveries.json,
+// drawn over a dot map built by scripts/map/build-delivery-map.py from the same data.
 import Icon from './Icon.astro';
-interface Props { tone?: 'ink' | 'light' }
-const { tone = 'ink' } = Astro.props;
-const countries = [
-  { name: 'Madagascar', code: 'mg' },
-  { name: 'Kenya', code: 'ke' },
-  { name: 'Uganda', code: 'ug' },
-];
+import data from '../data/deliveries.json';
+
+const { hub, countries, map } = data;
+const pt = (lon: number, lat: number) => ({
+  x: ((lon - map.lon0) / (map.lon1 - map.lon0)) * map.width,
+  y: ((map.lat1 - lat) / (map.lat1 - map.lat0)) * map.height,
+});
+const pct = (p: { x: number; y: number }) => `left:${((p.x / map.width) * 100).toFixed(2)}%;top:${((p.y / map.height) * 100).toFixed(2)}%`;
+const h = pt(hub.lon, hub.lat);
+// Each route bows north of the straight line between Hyderabad and the country.
+const routes = countries.map((c, i) => {
+  const p = pt(c.lon, c.lat);
+  const dx = p.x - h.x, dy = p.y - h.y, len = Math.hypot(dx, dy);
+  let nx = -dy / len, ny = dx / len;
+  if (ny > 0) { nx = -nx; ny = -ny; }
+  const cx = (h.x + p.x) / 2 + nx * len * 0.3, cy = (h.y + p.y) / 2 + ny * len * 0.3;
+  return { ...c, p, d: `M${h.x.toFixed(1)} ${h.y.toFixed(1)}Q${cx.toFixed(1)} ${cy.toFixed(1)} ${p.x.toFixed(1)} ${p.y.toFixed(1)}`, delay: `${0.2 + i * 0.35}s` };
+});
+const names = countries.map((c) => c.name);
+const list = `${names.slice(0, -1).join(', ')} and ${names.at(-1)}`;
 ---
-<section class={`xp xp--${tone}`} aria-labelledby="xp-h">
+<section class="xp" aria-labelledby="xp-h">
   <div class="wrap xp__in">
-    <div class="xp__head">
-      <p class={`eyebrow ${tone === 'ink' ? 'eyebrow--light' : ''}`}>International deliveries</p>
+    <div class="xp__copy">
+      <p class="eyebrow eyebrow--light">International deliveries</p>
       <h2 id="xp-h">Built in Hyderabad. Delivered to Africa.</h2>
+      <p class="xp__lead">We design and build our plants at our works in Hyderabad and ship them to sites in {list}.</p>
+      <dl class="xp__stats">
+        <div><dt>Countries in Africa</dt><dd>{countries.length}</dd></div>
+        <div><dt>Projects delivered</dt><dd>120+</dd></div>
+        <div><dt>Clients served</dt><dd>45+</dd></div>
+      </dl>
+      <ul class="xp__list">
+        {countries.map(({ name, code }) => (
+          <li>
+            <img src={`/images/flags/${code}.png`} width="160" height="107" alt="" loading="lazy" decoding="async" />
+            <span><strong>{name}</strong><small>Plant deliveries</small></span>
+          </li>
+        ))}
+      </ul>
+      <p class="xp__award">
+        <Icon name="award" size={28} />
+        <span><strong>Best Engineering Team</strong><small>Certified by the Kenya team</small></span>
+      </p>
     </div>
-    <ul class="xp__list">
-      {countries.map(({ name, code }) => (
-        <li class="xp__c">
-          <img class="xp__flag" src={`/images/flags/${code}.png`} width="160" height="107" alt="" loading="lazy" />
-          {name}
-        </li>
-      ))}
-    </ul>
-    <p class="xp__award">
-      <Icon name="award" size={32} />
-      <span><strong>Best Engineering Team</strong>{' '}<small>Certified by the Kenya team</small></span>
-    </p>
+
+    <figure class="xp__map" data-xp-map>
+      <div class="xp__stage">
+        <img class="xp__dots" src="/images/map/srew-delivery-map.svg" width={map.width} height={map.height} alt="" loading="lazy" decoding="async" />
+        <svg class="xp__routes" viewBox={`0 0 ${map.width} ${map.height}`} aria-hidden="true" focusable="false">
+          {routes.map((r) => (
+            <g style={`--d:${r.delay}`}>
+              <path class="xp__arc" d={r.d} pathLength="1" />
+              <path class="xp__flow" d={r.d} pathLength="1" />
+              <circle class="xp__pin" cx={r.p.x.toFixed(1)} cy={r.p.y.toFixed(1)} r="6" />
+            </g>
+          ))}
+          <circle class="xp__pulse" cx={h.x.toFixed(1)} cy={h.y.toFixed(1)} r="10" />
+          <circle class="xp__hub" cx={h.x.toFixed(1)} cy={h.y.toFixed(1)} r="8" />
+        </svg>
+        <p class="xp__tag xp__tag--hub" style={pct(h)}><strong>{hub.name}</strong><small>{hub.role}</small></p>
+        {routes.map((r) => (
+          <p class={`xp__tag xp__tag--${r.label}`} style={pct(r.p)}><strong>{r.name}</strong></p>
+        ))}
+      </div>
+      <figcaption>
+        <span class="xp__key xp__key--hub">Head office and works</span>
+        <span class="xp__key">Countries we have delivered to</span>
+      </figcaption>
+    </figure>
   </div>
 </section>
+
+<script>
+  // Draw the routes once the map scrolls into view.
+  for (const el of document.querySelectorAll<HTMLElement>('[data-xp-map]')) {
+    if (!('IntersectionObserver' in window)) continue;
+    el.classList.add('is-ready');
+    const io = new IntersectionObserver((es) => {
+      if (es.some((e) => e.isIntersecting)) { el.classList.add('is-on'); io.disconnect(); }
+    }, { threshold: 0.3 });
+    io.observe(el);
+  }
+</script>

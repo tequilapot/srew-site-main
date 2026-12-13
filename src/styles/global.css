@@ -638,20 +638,69 @@ figure.block { margin-left: 0; margin-right: 0; }
 [data-lb] { cursor: zoom-in; }
 
 /* International experience strip */
-.xp { padding: clamp(2.75rem, 6vw, 4.75rem) 0; }
-.xp--ink { background: linear-gradient(110deg, var(--ink) 20%, #123c67); color: #fff; }
-.xp__in { display: grid; grid-template-columns: 1fr 1.15fr; grid-template-areas: "heading countries" "award countries"; gap: 1.5rem 3rem; align-items: center; }
-.xp__head { grid-area: heading; }
-.xp h2 { color: inherit; margin: 0; text-wrap: balance; }
-.xp__list { grid-area: countries; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
-.xp__c { display: grid; justify-items: center; gap: .8rem; padding: .5rem 0; font-size: clamp(.875rem, 1.6vw, 1.15rem); font-weight: 650; }
-.xp__c + .xp__c { border-left: 1px solid var(--line); }
-.xp--ink .xp__c + .xp__c { border-color: rgb(255 255 255 / 20%); }
-.xp__flag { width: clamp(48px, 6vw, 84px); height: auto; border-radius: 3px; box-shadow: 0 0 0 1px rgb(255 255 255 / 25%), 0 4px 10px rgb(0 0 0 / 12%); }
-.xp__award { grid-area: award; display: flex; gap: .75rem; align-items: center; margin: 0; font-size: .95rem; }
+/* International deliveries: dot map with routes from the Hyderabad works */
+.xp { padding: clamp(3.5rem, 8vw, 6rem) 0; background: var(--ink); color: #fff; border-top: 3px solid var(--accent); }
+.xp__in { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(2rem, 4vw, 4rem); align-items: center; }
+.xp h2 { color: #fff; margin: 0 0 .9rem; text-wrap: balance; }
+.xp__lead { color: #c9d6ea; font-size: 1.05rem; max-width: 46ch; margin: 0 0 1.75rem; }
+.xp__stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0 0 1.5rem; border-block: 1px solid rgb(255 255 255 / 16%); }
+.xp__stats div { display: flex; flex-direction: column-reverse; gap: .15rem; padding: .95rem 0 .95rem 1rem; }
+.xp__stats div:first-child { padding-left: 0; }
+.xp__stats div + div { border-left: 1px solid rgb(255 255 255 / 16%); }
+.xp__stats dd { margin: 0; font-size: clamp(1.6rem, 2.6vw, 2.15rem); font-weight: 750; line-height: 1.05; letter-spacing: -0.02em; color: #fff; }
+.xp__stats div:first-child dd { color: var(--accent); }
+.xp__stats dt { font-size: .82rem; color: #9fb1ca; }
+.xp__list { list-style: none; margin: 0 0 1.5rem; padding: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .6rem; }
+.xp__list li { display: flex; align-items: center; gap: .6rem; padding: .6rem .65rem; border: 1px solid rgb(255 255 255 / 14%); border-radius: var(--r); background: rgb(255 255 255 / 4%); min-width: 0; }
+.xp__list img { width: 34px; height: auto; border-radius: 2px; box-shadow: 0 0 0 1px rgb(255 255 255 / 25%); }
+.xp__list strong { display: block; font-size: .92rem; line-height: 1.2; overflow-wrap: anywhere; }
+.xp__list small { display: block; font-size: .74rem; color: #9fb1ca; line-height: 1.3; }
+.xp__award { display: inline-flex; gap: .75rem; align-items: center; margin: 0; font-size: .95rem; line-height: 1.3; }
 .xp__award .icon { color: var(--accent); }
-.xp__award small { display: block; color: var(--muted); font-size: .875rem; }
-.xp--ink .xp__award small { color: #c9d6ea; }
+.xp__award small { display: block; color: #9fb1ca; font-size: .85rem; }
+.xp__map { margin: 0; }
+.xp__stage { position: relative; background: #0d2443; border: 1px solid rgb(255 255 255 / 12%); border-radius: var(--r-lg); overflow: hidden; }
+.xp__dots { width: 100%; aspect-ratio: 1000 / 665; }
+.xp__routes { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.xp__arc, .xp__flow { fill: none; stroke-linecap: round; }
+.xp__arc { stroke: var(--accent); stroke-width: 2.2; stroke-dasharray: 1; stroke-dashoffset: 0; opacity: .9; }
+.xp__flow { stroke: #fff; stroke-width: 3.5; stroke-dasharray: .05 .95; stroke-dashoffset: 1; opacity: 0; }
+.xp__pin { fill: #fff; stroke: var(--accent); stroke-width: 3.5; }
+.xp__hub { fill: var(--accent); stroke: #fff; stroke-width: 3; }
+.xp__pulse { fill: none; stroke: var(--accent); stroke-width: 2; opacity: 0; transform-box: fill-box; transform-origin: center; }
+.xp__tag { position: absolute; margin: 0; padding: .3rem .55rem; font-size: .8rem; line-height: 1.25; white-space: nowrap; color: #fff; background: rgb(11 31 58 / 88%); border: 1px solid rgb(255 255 255 / 20%); border-radius: 3px; pointer-events: none; }
+.xp__tag small { display: block; font-size: .7rem; color: #9fb1ca; }
+.xp__tag--e { transform: translate(14px, -50%); }
+.xp__tag--w { transform: translate(calc(-100% - 14px), -50%); }
+.xp__tag--hub { transform: translate(-50%, calc(-100% - 18px)); border-color: var(--accent); text-align: center; }
+.xp__map figcaption { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; margin-top: .85rem; font-size: .82rem; color: #9fb1ca; }
+.xp__key { display: inline-flex; align-items: center; gap: .5rem; }
+.xp__key::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px var(--accent); }
+.xp__key--hub::before { background: var(--accent); box-shadow: 0 0 0 2px #fff; }
+/* Animate only when the script is running and motion is allowed; otherwise the routes stay drawn. */
+@media (prefers-reduced-motion: no-preference) {
+  .xp__map.is-ready .xp__arc { stroke-dashoffset: 1; transition: stroke-dashoffset 1.3s cubic-bezier(.45, 0, .2, 1) var(--d); }
+  .xp__map.is-ready .xp__pin { transform-box: fill-box; transform-origin: center; transform: scale(0); transition: transform .35s ease calc(var(--d) + 1.15s); }
+  .xp__map.is-on .xp__arc { stroke-dashoffset: 0; }
+  .xp__map.is-on .xp__pin { transform: scale(1); }
+  .xp__map.is-on .xp__flow { animation: xp-flow 3.2s linear calc(var(--d) + 1.4s) infinite; }
+  .xp__map.is-on .xp__pulse { animation: xp-pulse 2.4s ease-out infinite; }
+}
+@keyframes xp-flow { 0% { stroke-dashoffset: 1; opacity: 1; } 85% { opacity: 1; } 100% { stroke-dashoffset: 0; opacity: 0; } }
+@keyframes xp-pulse { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(3.2); opacity: 0; } }
+@media (max-width: 1024px) {
+  .xp__in { grid-template-columns: 1fr; }
+  .xp__copy { max-width: 720px; }
+}
+@media (max-width: 560px) {
+  .xp__list { grid-template-columns: 1fr; }
+  .xp__stats div { padding-left: .7rem; }
+  .xp__tag { font-size: .68rem; padding: .2rem .4rem; }
+  .xp__tag small { display: none; }
+  .xp__tag--e { transform: translate(9px, -50%); }
+  .xp__tag--w { transform: translate(calc(-100% - 9px), -50%); }
+  .xp__tag--hub { transform: translate(-50%, calc(-100% - 12px)); }
+}
 
 /* Footer credentials */
 .ftr__creds { display: flex; align-items: center; gap: 1rem; }
@@ -678,7 +727,6 @@ figure.block { margin-left: 0; margin-right: 0; }
   .prose .item-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .7rem; }
   .prose .item-card h3, .prose .item-card h4 { font-size: .92rem; margin: .7rem .75rem .25rem; }
   .prose .item-card p { font-size: .82rem; margin: 0 .75rem .7rem; }
-  .xp__in { grid-template-columns: 1fr; grid-template-areas: "heading" "countries" "award"; }
   .ftr__creds { gap: .8rem; }
   .ytm__box { height: min(78vh, 720px); }
   .ytm__x { top: -50px; }
