@@ -6,6 +6,7 @@ import { catSlug } from './cats';
 import { catList, sortedBlogs } from './blogs';
 import lastmod from '../data/lastmod.json';
 import localPages from '../data/local-pages.json';
+import africa from '../data/africa-pages.json';
 
 export type SmUrl = { loc: string; lastmod?: string };
 const lm = lastmod as Record<string, string>;
@@ -33,6 +34,7 @@ export async function sitemapSets(): Promise<Record<string, SmUrl[]>> {
     { loc: '/crusher-price-calculator', lastmod: lm['page/crusher-price-calculator'] },
     { loc: '/sitemap', lastmod: lm['page/index'] },
     ...localPages.map((p) => ({ loc: `/${p.slug}`, lastmod: lm['page/local'] })),
+    ...[africa.hub, ...africa.countries].map((p) => ({ loc: `/${p.slug}`, lastmod: lm['page/africa'] })),
     ...coll('industries', industries),
     ...coll('pages', pages),
     { loc: '/blogs', lastmod: latest(blogUrls) },

@@ -7,6 +7,7 @@ import { CATEGORIES, CATEGORY_ORDER } from '../lib/site';
 import { catList, sortedBlogs } from '../lib/blogs';
 import { catSlug } from '../lib/cats';
 import localPages from '../data/local-pages.json';
+import africa from '../data/africa-pages.json';
 
 const [products, projects, industries, pages, blogs] = await Promise.all([
   getCollection('products'), getCollection('projects'), getCollection('industries'), getCollection('pages'), sortedBlogs(),
@@ -16,6 +17,8 @@ const main = [
   ['Home', '/'], ['Products', '/products'], ['Projects', '/projects'], ['Industries', '/industries'], ['Insights', '/blogs'],
   ['Videos', '/videos'], ['FAQ', '/faq'], ['Glossary', '/glossary'], ['Crusher price calculator', '/crusher-price-calculator'], ['Contact and quote', '/contact'],
   ...localPages.map((p) => [p.crumb, '/' + p.slug]),
+  ['Stone crusher plants for Africa', '/' + africa.hub.slug],
+  ...africa.countries.map((c) => ['Stone crusher plants for ' + c.name, '/' + c.slug]),
   ...pages.map((p) => [p.data.h1, '/' + p.id]),
 ];
 ---

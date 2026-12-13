@@ -1,0 +1,186 @@
+---
+// Africa landing pages: one hub (/stone-crusher-plant-africa) and one page per country in src/data/africa-pages.json.
+// Copy uses only facts already on the site or in the brochure: 2 to 250 TPH, Hyderabad works, published from prices,
+// 6 to 30 day dispatch, 6 to 12 month warranty, installation and training abroad, deliveries to Madagascar, Kenya and Uganda.
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+import PageHero from '../components/PageHero.astro';
+import Answer from '../components/Answer.astro';
+import Faq from '../components/Faq.astro';
+import QuoteForm from '../components/QuoteForm.astro';
+import ProductCard from '../components/ProductCard.astro';
+import ProjectCard from '../components/ProjectCard.astro';
+import BlogCard from '../components/BlogCard.astro';
+import SectionHead from '../components/SectionHead.astro';
+import Exports from '../components/Exports.astro';
+import Icon from '../components/Icon.astro';
+import { SITE, abs } from '../lib/site';
+import data from '../data/africa-pages.json';
+import lastmod from '../data/lastmod.json';
+
+interface Props { slug: string }
+type Country = { slug: string; name: string; short?: string; iso: string; delivered: boolean };
+const countries = data.countries as Country[];
+const isHub = Astro.props.slug === data.hub.slug;
+const c = countries.find((x) => x.slug === Astro.props.slug);
+if (!isHub && !c) throw new Error('Unknown Africa page: ' + Astro.props.slug);
+const place = isHub ? 'Africa' : c!.name;
+const inPlace = isHub ? 'in Africa' : `in ${c!.name}`;
+const delivered = SITE.exportCountries.join(', ').replace(/, ([^,]*)$/, ' and $1');
+
+const [products, projects, blogs] = await Promise.all([getCollection('products'), getCollection('projects'), getCollection('blogs', (b) => !b.data.noindex)]);
+const pick = <T extends { id: string }>(ids: string[], list: T[]) => ids.map((id) => list.find((x) => x.id === id)).filter(Boolean) as T[];
+const prods = pick(data.products, products);
+const projs = pick(data.projects, projects);
+const guides = pick(data.blogs, blogs);
+
+const title = isHub ? 'Stone Crusher Plants for Africa | SREW Projects' : `Stone Crusher Plant Supplier for ${c!.short ?? c!.name} | SREW Projects`;
+const h1 = isHub ? 'Stone crusher plants for Africa' : `Stone crusher plants for ${c!.name}`;
+const description = isHub
+  ? `SREW Projects builds 2 to 250 TPH stone crusher plants in Hyderabad, India, and supplies them to sites in Africa, with installation, training and spares. Delivered to ${delivered}.`
+  : `Stone crusher plants of 2 to 250 TPH for ${c!.name}, built by SREW Projects in Hyderabad, India. Quoted per project with freight, installation, training and spares.`;
+const lead = isHub
+  ? `SREW Projects (S.R.Engineering Works) designs and builds crushing, screening and sand plants at its works in Hyderabad, India, and supplies them to sites in Africa. We have delivered plants to ${delivered}.`
+  : `SREW Projects (S.R.Engineering Works) designs and builds crushing, screening and sand plants at its works in Hyderabad, India, and quotes for plant sites ${inPlace}.`;
+const answer = isHub
+  ? `SREW Projects supplies stone crusher plants of 2 to 250 TPH to sites in Africa and has delivered plants to ${delivered}. Each plant is sized to your rock and output, quoted per project ex-works Hyderabad with freight quoted separately, and installed and commissioned by our team. Plants start from ₹5,20,000 for a 2 TPH mini mobile plant.`
+  : c!.delivered
+    ? `SREW Projects has delivered plants to ${c!.name}. We build stone crusher plants of 2 to 250 TPH at our works in Hyderabad, India, quote each site ${inPlace} per project with freight quoted separately, and install, commission and train your operators on site.`
+    : `SREW Projects builds stone crusher plants of 2 to 250 TPH at its works in Hyderabad, India, and quotes for sites ${inPlace} per project, with freight quoted separately. We have delivered plants to ${delivered}, and our team installs, commissions and trains your operators on site.`;
+
+const steps = [
+  ['Tell us about your site', `Share your rock or material, feed size, required output in TPH, product sizes and the site location ${inPlace}.`],
+  ['We size the plant', 'Our engineers select the crushers, screens, washers and conveyors and confirm the configuration with you.'],
+  ['Written quotation', 'You receive a quotation with scope, price ex-works Hyderabad, payment terms, dispatch time and warranty. Freight is quoted in writing before dispatch.'],
+  ['Built in Hyderabad', 'We fabricate and machine the components and build the control panels at our Dullapally works. Dispatch is usually 6 to 30 days from order confirmation, depending on the machine.'],
+  ['Inspection and dispatch', 'Every machine is inspected before dispatch, and you are welcome to inspect it at our works.'],
+  ['Installation and training', `Our team handles erection, trials and commissioning at your site ${inPlace}, and trains your operators.`],
+];
+const cover = [
+  ['Complete crusher plants', 'Stationary, mobile and modular plants from 2 to 250 TPH.', '/products#plants'],
+  ['Crushers', 'Jaw, cone, VSI, impact, hammer and roller crushers.', '/products#crushers'],
+  ['Screening', 'Vibrating screens for sizing and grading aggregates and sand.', '/products#screens'],
+  ['Sand processing', 'Sand washers, dewatering screens, fine sand recovery and dryers.', '/products#sand'],
+  ['Material handling', 'Feeders, hoppers, belt conveyors and silo storage.', '/products#material-handling'],
+  ['Controls and spares', 'Control panels, PLC automation and crusher spare parts.', '/spare-parts'],
+];
+const support = [
+  'Spares from stock: liners, jaw plates, mantles, concaves, blow bars, screen meshes, pulleys and idlers, or made to your drawing.',
+  'Warranty of 6 to 12 months against manufacturing defects, depending on the product. Wear parts are not covered.',
+  'Crusher repair and reconditioning from the same works.',
+  'Operator training at your site during commissioning.',
+];
+const industries = [
+  ['Mining', 'Primary and secondary crushing of hard rock and ore.', '/industry-mining'],
+  ['Construction', 'Aggregates and M-Sand for concrete and roads.', '/industry-construction'],
+  ['Recycling', 'C&D waste, glass and fine material recovery.', '/industry-recycling'],
+  ['Sand', 'Washing, dewatering, drying and storage.', '/industry-sand'],
+];
+const faqs = [
+  { q: `Do you supply stone crusher plants to ${place}?`, a: c?.delivered ? `Yes. SREW Projects has delivered plants to ${c.name}. We build plants of 2 to 250 TPH at our works in Hyderabad, India.` : `Yes. SREW Projects builds plants of 2 to 250 TPH at its works in Hyderabad, India, and quotes for sites ${inPlace} per project. We have delivered plants to ${delivered}.` },
+  { q: `How are prices quoted for a site ${inPlace}?`, a: 'Published prices are from prices, ex-works Hyderabad. Plants start from ₹5,20,000 for a 2 TPH mini mobile plant and from ₹23,00,000 for a 20 TPH stationary plant. For a site outside India we quote per project, with freight, installation and site work shown as separate lines.' },
+  { q: `Do you install and commission the plant ${inPlace}?`, a: 'Yes. Our team handles erection, trials and commissioning at your site in India or abroad, and trains your operators. Installation is quoted as an additional charge.' },
+  { q: 'What support do you give after commissioning?', a: 'Spares from stock, repairs and operator training. Machines carry a 6 to 12 month warranty against manufacturing defects, depending on the product. Wear parts are not covered by warranty.' },
+  { q: 'How long does dispatch take?', a: 'Machines are fabricated to order. Dispatch is usually 6 to 30 days from order confirmation, depending on the machine. Shipping time to your site depends on the route and is confirmed with the freight quotation.' },
+  { q: 'What do you need from me to quote?', a: 'Your material, feed size, required output in TPH, product sizes and the site location. Send them through the quote form, by WhatsApp or by phone on ' + SITE.phoneDisplay + '.' },
+];
+
+const crumbs = isHub ? [{ name: 'Africa' }] : [{ name: 'Africa', href: '/' + data.hub.slug }, { name: c!.name }];
+const url = abs('/' + Astro.props.slug);
+const area = isHub ? countries.map((x) => ({ '@type': 'Country', name: x.name })) : { '@type': 'Country', name: c!.name };
+const ld = [
+  { '@type': 'WebPage', '@id': url + '#webpage', url, name: title, description, about: { '@id': url + '#service' }, publisher: { '@id': SITE.url + '/#organization' }, inLanguage: 'en' },
+  { '@type': 'Service', '@id': url + '#service', name: h1, serviceType: 'Stone crusher plant design, supply, installation and commissioning', provider: { '@id': SITE.url + '/#organization' }, areaServed: area, url },
+  { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
+];
+const hero = { src: '/images/home/stone-crusher-plant-render-1100.webp', srcset: '/images/home/stone-crusher-plant-render-640.webp 640w, /images/home/stone-crusher-plant-render-1100.webp 1100w' };
+const others = countries.filter((x) => x.slug !== Astro.props.slug);
+---
+<Base title={title} description={description} crumbs={crumbs} jsonld={ld} ogImage={hero.src} updated={(lastmod as any)['page/africa']}>
+  <Fragment slot="head">
+    {!isHub && <meta name="geo.region" content={c!.iso} />}
+    <meta name="geo.placename" content={place} />
+    <link rel="alternate" hreflang="en" href={url} />
+    <link rel="alternate" hreflang="x-default" href={url} />
+  </Fragment>
+  <PageHero title={h1} lead={lead} eyebrow="Built in Hyderabad, delivered to Africa" crumbs={crumbs} image={hero}>
+    <p class="phero__btns"><a class="btn btn--accent" href="/contact">Get a quote <Icon name="arrow" size={18} /></a> <a class="btn btn--ghost-light" href={SITE.whatsapp}><Icon name="chat" size={18} /> WhatsApp</a></p>
+  </PageHero>
+  <div class="wrap sec sec--tight">
+    <div class="layout">
+      <div>
+        <div class="block"><Answer text={answer} /></div>
+        {isHub && (
+          <div class="block prose">
+            <h2>Countries we cover</h2>
+            <p>We quote for plant sites across Africa. These pages cover our first markets. We have also delivered plants to Kenya and Uganda.</p>
+            <ul class="af-list">{countries.map((x) => <li><a href={'/' + x.slug}><strong>{x.name}</strong><span>{x.delivered ? 'Plants delivered' : 'Quoted per project'}</span></a></li>)}</ul>
+          </div>
+        )}
+        <div class="block prose">
+          <h2>How we deliver {isHub ? 'to Africa' : `to ${c!.name}`}</h2>
+          <ol class="af-steps">{steps.map(([h, p]) => <li><strong>{h}</strong><span>{p}</span></li>)}</ol>
+        </div>
+        <div class="block prose">
+          <h2>What we cover</h2>
+          <ul class="af-cards">{cover.map(([h, p, href]) => <li><a href={href}><strong>{h}</strong><span>{p}</span></a></li>)}</ul>
+        </div>
+        <div class="block prose">
+          <h2>Support after commissioning</h2>
+          <ul>{support.map((t) => <li>{t}</li>)}</ul>
+          <p>See the <a href="/returns-warranty">returns and warranty policy</a> and <a href="/spare-parts">crusher spare parts</a>.</p>
+        </div>
+        <div class="block prose">
+          <h2>Industries we help {inPlace}</h2>
+          <ul class="af-cards">{industries.map(([h, p, href]) => <li><a href={href}><strong>{h}</strong><span>{p}</span></a></li>)}</ul>
+        </div>
+        <div class="block prose">
+          <h2>Prices</h2>
+          <p>Plants start from <strong>₹5,20,000</strong> for a 2 TPH mini mobile plant and from <strong>₹23,00,000</strong> for a 20 TPH stationary plant, ex-works Hyderabad. Freight, installation and site work {inPlace} are quoted separately. See the <a href="/crusher-price-calculator">full price list and calculator</a>.</p>
+        </div>
+        <div class="block"><Faq faqs={faqs} heading={`Questions from buyers ${inPlace}`} /></div>
+      </div>
+      <aside class="aside-sticky">
+        <QuoteForm heading="Get a plant quote" compact />
+        <div class="relbox"><p>{isHub ? 'Country pages' : 'Other countries'}</p><ul>
+          {!isHub && <li><a href={'/' + data.hub.slug}>All of Africa</a></li>}
+          {others.map((x) => <li><a href={'/' + x.slug}>{x.name}</a></li>)}
+        </ul></div>
+      </aside>
+    </div>
+  </div>
+  <Exports />
+  <section class="sec sec--mist">
+    <div class="wrap">
+      <SectionHead eyebrow="Equipment" title="Machines and plants we build" href="/products" cta="All products" />
+      <div class="grid g4 keep2">{prods.map((p) => <ProductCard p={p} />)}</div>
+    </div>
+  </section>
+  <section class="sec">
+    <div class="wrap">
+      <SectionHead eyebrow="Proof on site" title="Projects and case studies" href="/projects" cta="All projects" />
+      <div class="grid g3">{projs.map((p) => <ProjectCard p={p} />)}</div>
+    </div>
+  </section>
+  {guides.length > 0 && (
+    <section class="sec sec--mist">
+      <div class="wrap">
+        <SectionHead eyebrow="Insights" title="Guides for export buyers" href="/blogs" cta="All guides" />
+        <div class="grid g4 keep2">{guides.map((b) => <BlogCard b={b} />)}</div>
+      </div>
+    </section>
+  )}
+</Base>
+<style>
+  .af-steps { list-style: none; padding: 0; counter-reset: s; display: grid; gap: .75rem; }
+  .af-steps li { counter-increment: s; position: relative; padding: .9rem 1rem .9rem 3.4rem; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--paper); }
+  .af-steps li::before { content: counter(s); position: absolute; left: 1rem; top: .9rem; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--accent); color: var(--ink); font-weight: 800; display: grid; place-items: center; font-size: .9rem; }
+  .af-steps strong, .af-cards strong, .af-list strong { display: block; color: var(--ink); }
+  .af-steps span, .af-cards span, .af-list span { color: var(--muted); font-size: .95rem; }
+  .af-cards, .af-list { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .75rem; }
+  .af-list { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .af-cards li, .af-list li { margin: 0; }
+  .af-cards a, .af-list a { display: block; height: 100%; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--mist); text-decoration: none; }
+  .af-cards a:hover, .af-list a:hover { border-color: var(--accent); }
+  @media (max-width: 640px) { .af-cards, .af-list { grid-template-columns: 1fr; } }
+</style>

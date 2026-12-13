@@ -1,0 +1,33 @@
+{
+  "_note": "Africa landing pages. The 10 countries are the top 10 in Africa on the Global Peace Index 2026, chosen by the owner as the first markets. 'delivered' is true only for owner-confirmed deliveries (see deliveries.json). geo.region uses the ISO 3166-1 code; no coordinates are published.",
+  "hub": { "slug": "stone-crusher-plant-africa", "name": "Africa" },
+  "countries": [
+    { "slug": "stone-crusher-plant-mauritius", "name": "Mauritius", "iso": "MU", "delivered": false },
+    { "slug": "stone-crusher-plant-equatorial-guinea", "name": "Equatorial Guinea", "iso": "GQ", "delivered": false },
+    { "slug": "stone-crusher-plant-botswana", "name": "Botswana", "iso": "BW", "delivered": false },
+    { "slug": "stone-crusher-plant-gambia", "name": "The Gambia", "short": "Gambia", "iso": "GM", "delivered": false },
+    { "slug": "stone-crusher-plant-madagascar", "name": "Madagascar", "iso": "MG", "delivered": true },
+    { "slug": "stone-crusher-plant-namibia", "name": "Namibia", "iso": "NA", "delivered": false },
+    { "slug": "stone-crusher-plant-morocco", "name": "Morocco", "iso": "MA", "delivered": false },
+    { "slug": "stone-crusher-plant-sierra-leone", "name": "Sierra Leone", "iso": "SL", "delivered": false },
+    { "slug": "stone-crusher-plant-senegal", "name": "Senegal", "iso": "SN", "delivered": false },
+    { "slug": "stone-crusher-plant-ghana", "name": "Ghana", "iso": "GH", "delivered": false }
+  ],
+  "products": [
+    "stone-crusher-plant",
+    "mobile-stone-crusher-plant",
+    "mini-stone-crusher-plant",
+    "jaw-crusher-manufacturer",
+    "cone-crusher-manufacturer",
+    "vsi-crusher-m-sand",
+    "vibrating-screen-manufacturer",
+    "sand-washing-machine"
+  ],
+  "projects": ["project-singareni", "project-150-tph-crushing-plant", "project-60-tph-mobile-crusher"],
+  "blogs": [
+    "exporting-rmc-plants-crushers-sand-washers-middle-east-africa-saarc",
+    "export-pricing-ex-works-fob-cif-crushing-equipment-rmc-plants",
+    "containerized-knock-down-design-cuts-export-shipping-cost-plants",
+    "custom-50hz-60hz-voltage-tropicalized-motor-export-plant-buyers"
+  ]
+}
