@@ -1,7 +1,7 @@
 ---
 {
  "title": "Cone Crusher Plant Manufacturer | SREW Projects",
- "description": "Cone crusher plants for secondary & tertiary crushing of granite, basalt and gravel in quarry and mining projects. View specs, get a quote.",
+ "description": "Cone crusher plants for secondary & tertiary crushing of granite, basalt and gravel in quarry and mining projects, built in Hyderabad.",
  "h1": "Cone Crusher Plant",
  "lead": "Cone crusher plants for secondary and tertiary crushing of granite, basalt and gravel in quarry and mining projects.",
  "hero": {
