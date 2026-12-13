@@ -31,12 +31,14 @@ const CAT_RENDER: Record<string, string> = {
   'material-handling': 'belt-conveyor', recycling: 'glass-crusher', automation: 'control-panel', fabrication: 'ss-tank',
 };
 const featProjects = byId(['project-singareni', 'project-150-tph-crushing-plant', 'project-100-tph-cd-recycling', 'project-60-tph-mobile-crusher', 'project-mirchi-pulverizer', 'project-200-tph-stone-crusher'], projects);
-// Featured project image overrides; otherwise use the case study's own photo.
-const DELIVERED_IMG: Record<string, { src: string; alt: string; pos?: string; lead?: string }> = {
-  'project-singareni': { src: '/images/seo/250-tph-stone-crusher-plant-site.jpg', alt: '250 TPH stone crusher plant and aggregate stockpiles at a SREW Projects site' },
-  'project-150-tph-crushing-plant': { src: '/images/seo/150-tph-crusher-plant-hsi-installation.webp', alt: '150 TPH crusher plant with HSI crusher installation by SREW Projects' },
-  'project-100-tph-cd-recycling': { src: '/images/seo/100-tph-stone-crusher-plant-hyderabad.webp', alt: '100 TPH crushing plant by SREW Projects, Hyderabad', pos: '50% 60%' },
-  'project-200-tph-stone-crusher': { src: '/images/seo/200-tph-stone-crusher-plant-site.jpg', alt: '200 TPH stone crusher plant installation by SREW Projects' },
+// Home page shows designed renders only (owner request, Dec 2026); each case study keeps its own site photos.
+const DELIVERED_IMG: Record<string, { src: string; alt: string; pos?: string; lead?: string; fit?: 'contain' }> = {
+  'project-singareni': { src: '/images/home/cone-crusher-640.webp', alt: 'Illustrative render of a SREW cone crusher. The project configuration may differ.', fit: 'contain' },
+  'project-150-tph-crushing-plant': { src: '/images/home/bucket-sand-washer-640.webp', alt: 'Illustrative render of a SREW sand washer. The project configuration may differ.', fit: 'contain' },
+  'project-100-tph-cd-recycling': { src: '/images/home/jaw-crusher-640.webp', alt: 'Illustrative render of a SREW jaw crusher. The project configuration may differ.', fit: 'contain' },
+  'project-60-tph-mobile-crusher': { src: '/images/home/hero-tire-mobile-crusher-640.webp', alt: 'Illustrative render of a complete SREW mobile crushing plant. The project configuration may differ.', fit: 'contain' },
+  'project-mirchi-pulverizer': { src: '/images/home/pulverizer-640.webp', alt: 'Illustrative render of a SREW pulverizer. The project configuration may differ.', fit: 'contain' },
+  'project-200-tph-stone-crusher': { src: '/images/home/vsi-crusher-640.webp', alt: 'Illustrative render of a SREW VSI crusher. The project configuration may differ.', fit: 'contain' },
 };
 const clients = [
   ['ncc-urban-infrastructure-logo.png', 'NCC Urban Infrastructure'], ['balaji-crushing-screening-logo.png', 'Balaji Crushing & Screening'],
@@ -138,7 +140,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
 
   <section class="sec engineering">
     <div class="wrap split">
-      <img class="engineering__photo" src="/images/seo/150-tph-stone-crusher-plant-hyderabad.webp" loading="lazy" decoding="async" width="960" height="800" alt="SREW team working on a stone crushing and screening plant in Hyderabad" />
+      <div class="engineering__photo"><HomeImg k="stone-crusher-plant-render" alt="SREW stone crusher plant, 3D render" sizes="(max-width: 760px) 92vw, 46vw" /></div>
       <div>
         <p class="eyebrow">Why SREW</p>
         <h2>One team from plant design to commissioning</h2>

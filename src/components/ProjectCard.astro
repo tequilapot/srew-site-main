@@ -2,13 +2,13 @@
 import Icon from './Icon.astro';
 import { INDUSTRY_LABEL } from '../lib/site';
 import type { Project } from '../lib/graph';
-interface Props { p: Project; img?: { src: string; alt?: string; pos?: string; lead?: string } }
+interface Props { p: Project; img?: { src: string; alt?: string; pos?: string; lead?: string; fit?: 'contain' } }
 const { p, img } = Astro.props;
 const projectDetails = [p.data.location, p.data.deliveryYear ? `Delivered ${p.data.deliveryYear}` : null].filter(Boolean).join(" · ");
 const h = img ? { src: img.src, srcset: '', alt: img.alt || p.data.hero?.alt } : p.data.hero;
 ---
 <a class="prcard" href={`/${p.id}`}>
-  <div class="prcard__img">
+  <div class={`prcard__img${img?.fit ? ' prcard__img--render' : ''}`}>
     {h && <img src={h.src} srcset={h.srcset || undefined} sizes="(max-width: 720px) 100vw, 400px" alt={h.alt || p.data.name} width="800" height="600" loading="lazy" decoding="async" style={img?.pos ? `object-position:${img.pos}` : undefined} />}
     {p.data.capacity && <span class="prcard__chip">{p.data.capacity}</span>}
   </div>
