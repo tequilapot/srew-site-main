@@ -19,14 +19,31 @@ const groups = [
   ...[...new Set(items.filter((i) => !i.group.startsWith('plant')).map((i) => i.group))].map((g) => [g, g]),
 ];
 const incl = (n: number) => Math.round(n * (1 + data.gstRate));
+// Lowest published price in each group, shown as "from" prices.
+const fromOf = (pred: (i: PriceItem) => boolean) => items.filter(pred).reduce((a, b) => (b.price < a.price ? b : a));
+const glance = [
+  ['Stationary crusher plants', '20 to 250 TPH', fromOf((i) => i.group === 'plant-stationary'), '/stone-crusher-plant'],
+  ['Mobile and modular plants', '50 to 250 TPH', fromOf((i) => i.group === 'plant-mobile'), '/mobile-stone-crusher-plant'],
+  ['Mini mobile plants', '2 to 10 TPH', fromOf((i) => i.group === 'plant-mini'), '/mini-stone-crusher-plant'],
+  ['Crushers', 'Jaw, cone, HSI, VSI, roll', fromOf((i) => i.group === 'Crushers'), '/products#crushers'],
+  ['Screens and sand equipment', 'Screens, washers, dryers', fromOf((i) => i.group === 'Screening and sand processing' && i.unit !== 'per metre' && i.price >= 100000), '/products#sand'],
+  ['Feeders, hoppers and silos', 'Feeding and storage', fromOf((i) => i.group === 'Feeding, handling and storage' && i.unit !== 'per metre' && !i.from), '/products#material-handling'],
+  ['Recycling and pulverizing', 'Glass crushers, pulverizers', fromOf((i) => i.group === 'Recycling and pulverizing'), '/products#recycling'],
+  ['SS fabrication', 'Tanks, kitchen equipment', fromOf((i) => i.group === 'SS fabrication'), '/ss-fabrication'],
+] as const;
 const crumbs = [{ name: 'Crusher price calculator' }];
 const path = '/crusher-price-calculator';
-const answer = `SREW Projects publishes crusher plant prices from ${rupees(lowest.price)} + GST for a ${lowest.tph![0]} TPH mini mobile plant to ${rupees(highest.price)} + GST for a ${highest.tph![0]} TPH stationary plant, ex-works Hyderabad. Pick a plant size or machines below for an indicative range. It is a budget guide, not a quotation.`;
+const answer = `SREW Projects crusher plants start from ${rupees(lowest.price)} + GST for a ${lowest.tph![0]} TPH mini mobile plant. Stationary plants start from ${rupees(glance[0][2].price)} + GST at ${glance[0][2].tph![0]} TPH, and the largest published plant is from ${rupees(highest.price)} + GST at ${highest.tph![0]} TPH, all ex-works Hyderabad. Use the calculator for an indicative range. It is a budget guide, not a quotation.`;
 const faqs = [
   { q: 'Which prices does the crusher price calculator use?', a: 'Only prices already published on SREW Projects product pages, such as the stone crusher plant, mobile stone crusher plant, mini stone crusher plant, jaw, cone, HSI and VSI crusher, sand washing, dewatering screen, feeder, hopper, silo and conveyor pages. Every line below the calculator names its source page.' },
   { q: 'Are the prices ex-works and do they include GST?', a: 'Prices are ex-works Hyderabad and exclude GST. The calculator can also show the amount including 18 percent GST, as the product pages do. Freight, erection, civil foundations and power connection are not part of an ex-works price unless your written quotation says so.' },
   { q: 'What if my capacity is between two published plant sizes?', a: 'The calculator shows the range between the published plant just below and the published plant just above your capacity. It does not estimate an in-between price. The exact configuration and price are confirmed in a quotation.' },
   { q: 'Why is there no price for a hammer crusher, damping screen or C&D recycling plant?', a: 'SREW does not publish a price for these items, so the calculator does not invent one. Tick them under quote on request and they are included in your WhatsApp or quote enquiry.' },
+  { q: 'Why are prices shown as "from" prices?', a: 'Each figure is the published price of the standard configuration listed beside it. Your price can be higher if you need a larger feed opening, extra crushing or screening stages, sand washing, more conveyors, a higher control and automation level or other options. It is never a discount on the listed configuration.' },
+  { q: 'What is not included in an ex-works price?', a: 'Packing, loading, freight, transit insurance, unloading, civil foundations, power connection, installation and commissioning are not included unless your written quotation says so. Ask for these as separate lines so you can compare quotations on the same scope.' },
+  { q: 'How long does delivery take?', a: 'Machines are fabricated to order. Dispatch is usually 6 to 30 days from order confirmation, depending on the order, and the expected dispatch date is stated in your order confirmation. Transit time depends on the distance to your site.' },
+  { q: 'What warranty comes with the price?', a: 'New machines carry a warranty of 6 to 12 months against manufacturing defects, depending on the product. Normal wear parts such as jaw plates, mantles, concaves, blow bars and screen meshes are not covered. Bought-out items such as motors and gearboxes carry their own manufacturer warranty.' },
+  { q: 'Do you quote for sites outside India?', a: 'Yes. Plants for sites outside India are quoted per project, with freight quoted separately. SREW Projects has delivered plants to Madagascar, Kenya and Uganda.' },
   { q: 'Is the calculator result a quotation?', a: 'No. It is an indicative budget range from published prices. The final price depends on rock type, feed size, product sizes, scope and options. Contact SREW Projects on ' + SITE.phoneDisplay + ' or WhatsApp for a written quotation.' },
 ];
 const ld = [
@@ -43,26 +60,33 @@ const ld = [
 ];
 const ogImage = '/images/seo/150-tph-stone-crusher-plant-full-view.webp';
 ---
-<Base title="Crusher Price Calculator | SREW Projects" description="Indicative ex-works price range for stone crusher plants and machines, from prices published by SREW Projects. GST extra. Quote on request." ogImage={ogImage} crumbs={crumbs} jsonld={ld} updated={(lastmod as any)['page/crusher-price-calculator']}>
-  <PageHero title="Crusher price calculator" lead="An indicative budget range for crusher plants, crushers, screens and sand equipment, built only from prices published on this website." eyebrow="Tools" crumbs={crumbs} image={{ src: ogImage, alt: '' }} />
+<Base title="Crusher Plant Price List and Calculator | SREW Projects" description="Stone crusher plant prices from ₹5,20,000 + GST, ex-works Hyderabad. Plants, crushers, screens and sand equipment with from prices, what is included, delivery and warranty." ogImage={ogImage} crumbs={crumbs} jsonld={ld} updated={(lastmod as any)['page/crusher-price-calculator']}>
+  <PageHero title="Crusher plant prices and calculator" lead="From prices for crusher plants, crushers, screens, sand and handling equipment, what each price includes, and an indicative budget calculator." eyebrow="Tools" crumbs={crumbs} image={{ src: ogImage, alt: '' }} />
   <section class="sec sec--tight">
     <div class="wrap">
       <Answer text={answer} label="Quick answer" />
+      <h2 class="pg-h">Prices at a glance</h2>
+      <ul class="pg-glance">
+        {glance.map(([label, sub, it, href]) => (
+          <li><a href={href}><span class="pg-glance__k">{label}</span><strong>From {rupees(it.price)}{it.unit === 'per metre' ? ' per metre' : ''}</strong><small>+ GST, ex-works · {sub}</small></a></li>
+        ))}
+      </ul>
+      <h2 class="pg-h" id="calculator">Budget calculator</h2>
       <PriceCalc />
     </div>
   </section>
   <section class="sec sec--mist" id="price-list">
     <div class="wrap prose pc-tables">
-      <h2>Every price used by the calculator</h2>
-      <p>Prices are in rupees, plus GST, ex-works Hyderabad. The GST-inclusive figure is at 18 percent, as shown on each product page. Indicative only; confirm scope and price in a written quotation. See also <a href="/crusher-plant-capacity">crusher plant capacity and prices</a> and the <a href="/glossary">glossary of crushing terms</a>.</p>
+      <h2>Full price list</h2>
+      <p>Every price is a from price for the configuration shown, in rupees, plus GST, ex-works Hyderabad. The GST-inclusive figure is at 18 percent, as shown on each product page. Indicative only; confirm scope and price in a written quotation. See also <a href="/crusher-plant-capacity">crusher plant capacity and prices</a> and the <a href="/glossary">glossary of crushing terms</a>.</p>
       {groups.map(([g, label]) => (
         <>
           <h3>{label}</h3>
           <table>
-            <thead><tr><th scope="col">Item</th><th scope="col">Capacity</th><th scope="col">Price + GST</th><th scope="col">Incl. 18% GST</th><th scope="col">Source</th></tr></thead>
+            <thead><tr><th scope="col">Item</th><th scope="col">Capacity</th><th scope="col">From price + GST</th><th scope="col">Incl. 18% GST</th><th scope="col">Source</th></tr></thead>
             <tbody>
               {items.filter((i) => i.group === g).map((i) => (
-                <tr><th scope="row">{i.name}{i.config && <small> ({i.config})</small>}</th><td>{i.capacity}</td><td>{i.from ? 'From ' : ''}{rupees(i.price)}{i.unit === 'per metre' ? ' per metre' : ''}</td><td>{i.from ? 'From ' : ''}{'\u20B9' + inr(incl(i.price))}{i.unit === 'per metre' ? ' per metre' : ''}</td><td><a href={'/' + i.source}>{i.source.replace(/-/g, ' ')}</a></td></tr>
+                <tr><th scope="row">{i.name}{i.config && <small> ({i.config})</small>}</th><td>{i.capacity}</td><td>From {rupees(i.price)}{i.unit === 'per metre' ? ' per metre' : ''}</td><td>From {'\u20B9' + inr(incl(i.price))}{i.unit === 'per metre' ? ' per metre' : ''}</td><td><a href={'/' + i.source}>{i.source.replace(/-/g, ' ')}</a></td></tr>
               ))}
             </tbody>
           </table>
@@ -72,10 +96,80 @@ const ogImage = '/images/seo/150-tph-stone-crusher-plant-full-view.webp';
       <p>No price is published for: {data.quoteOnly.map((q, i) => <><a href={'/' + q.source}>{q.name}</a>{i < data.quoteOnly.length - 1 ? ', ' : '.'}</>)} Plants above 250 TPH, below 2 TPH or with a custom layout are quoted per project.</p>
     </div>
   </section>
-  <section class="sec sec--tight"><div class="wrap prose"><Faq faqs={faqs} heading="Crusher price calculator FAQ" /></div></section>
+  <section class="sec" id="price-guide">
+    <div class="wrap prose pg-guide">
+      <h2>What the price includes</h2>
+      <p>A published price covers the machine or plant in the configuration listed, built at our works in Hyderabad and ready for dispatch. The following are <strong>not included unless your written quotation says so</strong>:</p>
+      <ul>
+        <li>Packing, loading, freight, transit insurance and unloading at site</li>
+        <li>Civil foundations and site preparation</li>
+        <li>Power connection and site electrical works</li>
+        <li>Installation, trials and commissioning, available at an additional charge as quoted</li>
+        <li>GST at 18 percent, shown separately on every price</li>
+      </ul>
+      <h2>What changes the price</h2>
+      <ul>
+        <li><strong>Capacity and stages:</strong> a 2 stage jaw and screen plant costs less than a 3 stage plant with a cone, HSI or VSI crusher.</li>
+        <li><strong>Rock and feed size:</strong> harder or larger feed needs a bigger jaw opening and heavier wear parts.</li>
+        <li><strong>Product sizes:</strong> more aggregate sizes or M-Sand need more screen decks, conveyors or a VSI crusher.</li>
+        <li><strong>Sand washing and drying:</strong> washers, dewatering screens and dryers are added to the plant price.</li>
+        <li><strong>Mobility:</strong> wheel-mounted, tyre-mounted and modular plants are priced differently from stationary plants.</li>
+        <li><strong>Controls:</strong> control panels and PLC automation are quoted to your scope.</li>
+        <li><strong>Structures and storage:</strong> hoppers, silos, sheds and extra conveyor length.</li>
+      </ul>
+      <h2>Your total project budget</h2>
+      <p>When you compare quotations, ask each supplier to show these as separate lines:</p>
+      <table>
+        <thead><tr><th scope="col">Cost line</th><th scope="col">Who usually provides it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Machinery and plant</th><td>SREW Projects, at the published from price for the configuration</td></tr>
+          <tr><th scope="row">Freight to site</th><td>Quoted in writing before dispatch, or you collect from our works</td></tr>
+          <tr><th scope="row">Civil foundations</th><td>Buyer, to our foundation drawings</td></tr>
+          <tr><th scope="row">Electrical supply and cabling</th><td>Buyer, unless included in the quotation</td></tr>
+          <tr><th scope="row">Installation and commissioning</th><td>SREW Projects, at an additional charge as quoted</td></tr>
+          <tr><th scope="row">Spare and wear parts</th><td>SREW Projects, from stock or made to drawing</td></tr>
+        </tbody>
+      </table>
+      <h2>Delivery, inspection and installation</h2>
+      <ul>
+        <li>Machines are fabricated to order. Dispatch is usually <strong>6 to 30 days from order confirmation</strong>, and the expected date is stated in your order confirmation.</li>
+        <li>Every machine is inspected before dispatch, and you are welcome to inspect it at our works.</li>
+        <li>Freight depends on size, weight and site location. We give you a written freight quotation before dispatch.</li>
+        <li>Our team installs the plant, runs trials, commissions it and trains your operators at your site.</li>
+      </ul>
+      <h2>Warranty, spares and service</h2>
+      <ul>
+        <li>Warranty of <strong>6 to 12 months</strong> against manufacturing defects, depending on the product. See the <a href="/returns-warranty">returns and warranty policy</a>.</li>
+        <li>Wear parts such as jaw plates, mantles, concaves, blow bars and screen meshes are not covered by warranty. We supply them from stock or make them to your drawing. See <a href="/spare-parts">crusher spare parts</a>.</li>
+        <li>Crusher repair and reconditioning, fabrication and operator training are available from the same works.</li>
+      </ul>
+      <h2>Sites outside India</h2>
+      <p>Plants for sites outside India are quoted per project, with freight and site work quoted separately. SREW Projects has delivered plants to Madagascar, Kenya and Uganda.</p>
+      <h2>How to get a firm quotation</h2>
+      <ol>
+        <li>Share your material, feed size, required output in TPH, product sizes and site location.</li>
+        <li>Our engineers size the plant and confirm the configuration with you.</li>
+        <li>You receive a written quotation with scope, price, payment terms, dispatch time and warranty.</li>
+        <li>Fabrication starts on order confirmation. An order can be cancelled only before fabrication starts.</li>
+      </ol>
+      <p class="pg-cta"><a class="btn btn--accent" href="/contact">Get a quotation</a> <a class="btn btn--ghost" href={SITE.whatsapp}>WhatsApp {SITE.phoneDisplay}</a></p>
+    </div>
+  </section>
+  <section class="sec sec--tight"><div class="wrap prose"><Faq faqs={faqs} heading="Crusher price FAQ" /></div></section>
 </Base>
 <style is:global>
   .pc-tables table { font-size: .9rem; }
   .pc-tables th small { display: block; font-weight: 450; color: var(--muted); }
   .pc-tables tbody th { width: auto; }
+  .pg-h { font-size: clamp(1.35rem, 2.2vw, 1.75rem); margin: 2.25rem 0 1rem; }
+  .pg-glance { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .75rem; }
+  .pg-glance a { display: flex; flex-direction: column; gap: .2rem; height: 100%; padding: 1rem 1.1rem; border: 1px solid var(--line); border-top: 3px solid var(--ink); border-radius: var(--r-lg); background: var(--paper); color: var(--text); text-decoration: none; transition: border-color .2s; }
+  .pg-glance a:hover { border-color: var(--blue); border-top-color: var(--accent); }
+  .pg-glance__k { font-size: .85rem; font-weight: 650; color: var(--ink); }
+  .pg-glance strong { font-size: clamp(1.15rem, 1.8vw, 1.4rem); color: var(--ink); letter-spacing: -0.01em; }
+  .pg-glance small { font-size: .78rem; color: var(--muted); }
+  .pg-guide table { display: table; }
+  .pg-cta { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 1.5rem; }
+  @media (max-width: 1024px) { .pg-glance { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 480px) { .pg-glance { grid-template-columns: 1fr; } }
 </style>

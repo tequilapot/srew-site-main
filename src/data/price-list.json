@@ -68,6 +68,19 @@
    "source": "stone-crusher-plant"
   },
   {
+   "id": "sp-cone-100",
+   "group": "plant-stationary",
+   "name": "100 TPH cone crusher plant, 3 stage",
+   "tph": [
+    100,
+    100
+   ],
+   "capacity": "100 TPH",
+   "price": 11500000,
+   "config": "Jaw + cone crusher + vibrating screen",
+   "source": "cone-crusher-plant"
+  },
+  {
    "id": "sp-150",
    "group": "plant-stationary",
    "name": "150 TPH stone crusher plant",
@@ -486,6 +499,60 @@
    "price": 75000,
    "source": "belt-conveyor-manufacturer",
    "from": true
+  },
+  {
+   "id": "ss-tank-1200",
+   "group": "SS fabrication",
+   "name": "SS storage tank, 1200 litre",
+   "capacity": "SS 304, 3 mm wall",
+   "price": 135000,
+   "from": true,
+   "source": "ss-fabrication"
+  },
+  {
+   "id": "ss-idli",
+   "group": "SS fabrication",
+   "name": "SS commercial idli steamer",
+   "capacity": "120 idlis",
+   "price": 215000,
+   "from": true,
+   "source": "ss-fabrication"
+  },
+  {
+   "id": "ss-steam",
+   "group": "SS fabrication",
+   "name": "Commercial steam cooking plant",
+   "capacity": "100 meals",
+   "price": 85000,
+   "from": true,
+   "source": "ss-fabrication"
+  },
+  {
+   "id": "ss-counter",
+   "group": "SS fabrication",
+   "name": "SS service counter",
+   "capacity": "SS 304, 5 ft",
+   "price": 38000,
+   "from": true,
+   "source": "ss-fabrication"
+  },
+  {
+   "id": "ss-range",
+   "group": "SS fabrication",
+   "name": "SS commercial gas range",
+   "capacity": "3 burners",
+   "price": 32000,
+   "from": true,
+   "source": "ss-fabrication"
+  },
+  {
+   "id": "ss-table",
+   "group": "SS fabrication",
+   "name": "Kitchen work table with sink",
+   "capacity": "SS 304, 4 x 1.5 ft",
+   "price": 32000,
+   "from": true,
+   "source": "ss-fabrication"
   }
  ],
  "quoteOnly": [
