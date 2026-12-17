@@ -5,11 +5,11 @@
  "h1": "European Type Jaw Crusher",
  "lead": "European type jaw crushers of 50 to 150 TPH for primary crushing in quarries and mining.",
  "hero": {
-  "src": "/images/seo/european-type-jaw-crusher-cutout.png",
+  "src": "/images/seo/european-type-jaw-crusher-cutout.webp",
   "alt": "European Type Jaw Crusher by SREW Projects",
   "srcset": ""
  },
- "ogImage": "/images/seo/european-type-jaw-crusher-cutout.png",
+ "ogImage": "/images/seo/european-type-jaw-crusher-og.jpg",
  "videos": [
   {
    "id": "5ywq-PwrnUI",
@@ -33,7 +33,7 @@
  ],
  "gallery": [
   {
-   "src": "/images/seo/european-type-jaw-crusher-cutout.png",
+   "src": "/images/seo/european-type-jaw-crusher-cutout.webp",
    "alt": "European Type Jaw Crusher by SREW Projects",
    "srcset": ""
   },

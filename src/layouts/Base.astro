@@ -18,8 +18,9 @@ interface Props {
   noindex?: boolean;
   updated?: string;
   preloadImage?: { type?: string; src: string; srcset?: string; sizes?: string };
+  lang?: string;
 }
-const { title, description, ogImage, ogType = 'website', jsonld = [], crumbs = [], noindex = false, preloadImage, updated } = Astro.props;
+const { title, description, ogImage, ogType = 'website', jsonld = [], crumbs = [], noindex = false, preloadImage, updated, lang = 'en-IN' } = Astro.props;
 const path = Astro.props.path ?? Astro.url.pathname.replace(/\.html$/, '').replace(/\/$/, '') ?? '/';
 const canonical = SITE.url + (path === '' ? '/' : path);
 const og = abs(ogImage || SITE.defaultOg);
@@ -69,7 +70,7 @@ const clamp = (s: string, max = 158) => {
 const metaDescription = clamp(description);
 ---
 <!doctype html>
-<html lang="en-IN">
+<html lang={lang}>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />

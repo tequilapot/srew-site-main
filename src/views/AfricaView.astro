@@ -19,7 +19,9 @@ import data from '../data/africa-pages.json';
 import lastmod from '../data/lastmod.json';
 
 interface Props { slug: string }
-type Country = { slug: string; name: string; short?: string; iso: string; delivered: boolean };
+type Source = { title: string; publisher: string; date: string; url: string };
+type Local = { port: string; intro: string; projects: { text: string; source: Source }[] };
+type Country = { slug: string; name: string; short?: string; iso: string; delivered: boolean; local?: Local };
 const countries = data.countries as Country[];
 const isHub = Astro.props.slug === data.hub.slug;
 const c = countries.find((x) => x.slug === Astro.props.slug);
@@ -27,6 +29,8 @@ if (!isHub && !c) throw new Error('Unknown Africa page: ' + Astro.props.slug);
 const place = isHub ? 'Africa' : c!.name;
 const inPlace = isHub ? 'in Africa' : `in ${c!.name}`;
 const delivered = SITE.exportCountries.join(', ').replace(/, ([^,]*)$/, ' and $1');
+const local = isHub ? undefined : c!.local;
+const freight = local ? `Freight to ${local.port} or to your site is quoted in writing before dispatch.` : 'Freight is quoted in writing before dispatch.';
 
 const [products, projects, blogs] = await Promise.all([getCollection('products'), getCollection('projects'), getCollection('blogs', (b) => !b.data.noindex)]);
 const pick = <T extends { id: string }>(ids: string[], list: T[]) => ids.map((id) => list.find((x) => x.id === id)).filter(Boolean) as T[];
@@ -51,7 +55,7 @@ const answer = isHub
 const steps = [
   ['Tell us about your site', `Share your rock or material, feed size, required output in TPH, product sizes and the site location ${inPlace}.`],
   ['We size the plant', 'Our engineers select the crushers, screens, washers and conveyors and confirm the configuration with you.'],
-  ['Written quotation', 'You receive a quotation with scope, price ex-works Hyderabad, payment terms, dispatch time and warranty. Freight is quoted in writing before dispatch.'],
+  ['Written quotation', 'You receive a quotation with scope, price ex-works Hyderabad, payment terms, dispatch time and warranty. ' + freight],
   ['Built in Hyderabad', 'We fabricate and machine the components and build the control panels at our Dullapally works. Dispatch is usually 6 to 30 days from order confirmation, depending on the machine.'],
   ['Inspection and dispatch', 'Every machine is inspected before dispatch, and you are welcome to inspect it at our works.'],
   ['Installation and training', `Our team handles erection, trials and commissioning at your site ${inPlace}, and trains your operators.`],
@@ -96,7 +100,7 @@ const ld = [
 const hero = { src: '/images/home/stone-crusher-plant-render-1100.webp', srcset: '/images/home/stone-crusher-plant-render-640.webp 640w, /images/home/stone-crusher-plant-render-1100.webp 1100w' };
 const others = countries.filter((x) => x.slug !== Astro.props.slug);
 ---
-<Base title={title} description={description} crumbs={crumbs} jsonld={ld} ogImage={hero.src} updated={(lastmod as any)['page/africa']}>
+<Base title={title} description={description} crumbs={crumbs} jsonld={ld} ogImage={hero.src} updated={(lastmod as any)['page/africa']} lang="en">
   <Fragment slot="head">
     {!isHub && <meta name="geo.region" content={c!.iso} />}
     <meta name="geo.placename" content={place} />
@@ -113,8 +117,16 @@ const others = countries.filter((x) => x.slug !== Astro.props.slug);
         {isHub && (
           <div class="block prose">
             <h2>Countries we cover</h2>
-            <p>We quote for plant sites across Africa. These pages cover our first markets. We have also delivered plants to Kenya and Uganda.</p>
+            <p>We quote for plant sites across Africa. Each country page shows how we quote, deliver and support plants there.</p>
             <ul class="af-list">{countries.map((x) => <li><a href={'/' + x.slug}><strong>{x.name}</strong><span>{x.delivered ? 'Plants delivered' : 'Quoted per project'}</span></a></li>)}</ul>
+          </div>
+        )}
+        {local && (
+          <div class="block prose">
+            <h2>Crusher plant demand in {c!.name}</h2>
+            <p>{local.intro}</p>
+            <ul>{local.projects.map((x) => <li>{x.text} <span class="af-src">Source: <a href={x.source.url} rel="nofollow noopener" target="_blank">{x.source.publisher}</a>, {x.source.date}.</span></li>)}</ul>
+            <p>If you supply aggregates, sand or road base to work like this, tell us your output and site and we will size a plant for it.</p>
           </div>
         )}
         <div class="block prose">
@@ -182,5 +194,6 @@ const others = countries.filter((x) => x.slug !== Astro.props.slug);
   .af-cards li, .af-list li { margin: 0; }
   .af-cards a, .af-list a { display: block; height: 100%; padding: .9rem 1rem; border: 1px solid var(--line); border-radius: var(--r-lg); background: var(--mist); text-decoration: none; }
   .af-cards a:hover, .af-list a:hover { border-color: var(--accent); }
+  .af-src { color: var(--muted); font-size: .85rem; }
   @media (max-width: 640px) { .af-cards, .af-list { grid-template-columns: 1fr; } }
 </style>

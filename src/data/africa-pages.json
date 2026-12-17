@@ -1,5 +1,5 @@
 {
-  "_note": "Africa landing pages. The 10 countries are the top 10 in Africa on the Global Peace Index 2026, chosen by the owner as the first markets. 'delivered' is true only for owner-confirmed deliveries (see deliveries.json). geo.region uses the ISO 3166-1 code; no coordinates are published.",
+  "_note": "Africa landing pages. The first 10 countries are the top 10 in Africa on the Global Peace Index 2026, chosen by the owner as the first markets. Kenya, Uganda, Tanzania, Mozambique and Zambia were added for the East and Southern Africa push (Dec 2026). 'delivered' is true only for owner-confirmed deliveries (see deliveries.json). 'local' holds sourced public facts shown on the country page; every project line carries its source. geo.region uses the ISO 3166-1 code; no coordinates are published.",
   "hub": { "slug": "stone-crusher-plant-africa", "name": "Africa" },
   "countries": [
     { "slug": "stone-crusher-plant-mauritius", "name": "Mauritius", "iso": "MU", "delivered": false },
@@ -11,7 +11,159 @@
     { "slug": "stone-crusher-plant-morocco", "name": "Morocco", "iso": "MA", "delivered": false },
     { "slug": "stone-crusher-plant-sierra-leone", "name": "Sierra Leone", "iso": "SL", "delivered": false },
     { "slug": "stone-crusher-plant-senegal", "name": "Senegal", "iso": "SN", "delivered": false },
-    { "slug": "stone-crusher-plant-ghana", "name": "Ghana", "iso": "GH", "delivered": false }
+    { "slug": "stone-crusher-plant-ghana", "name": "Ghana", "iso": "GH", "delivered": false },
+    { "slug": "stone-crusher-plant-kenya", "name": "Kenya", "iso": "KE", "delivered": true, "local": {
+        "port": "Mombasa",
+        "intro": "Demand for crushed stone and manufactured sand in Kenya comes from road, rail, airport and cement work. Recent public projects include:",
+        "projects": [
+          {
+            "text": "Jomo Kenyatta International Airport modernisation, a US$1.2 billion contract signed in June 2026.",
+            "source": {
+              "title": "Kenya signs $1.2bn deal to expand Nairobi airport",
+              "publisher": "Engineering News",
+              "date": "2026-06-24",
+              "url": "https://engineeringnews.co.za/article/kenya-signs-12bn-deal-with-chinese-firm-to-expand-nairobi-airport-2026-06-24"
+            }
+          },
+          {
+            "text": "Uplands to Ruiru road, a Sh4 billion tarmac contract awarded in March 2026.",
+            "source": {
+              "title": "Chinese firm wins Sh4bn deal to tarmac Uplands-Ruiru road",
+              "publisher": "Business Daily",
+              "date": "2026-03-30",
+              "url": "https://www.businessdailyafrica.com/bd/economy/chinese-firm-wins-sh4bn-deal-to-tarmac-uplands-ruiru-road-5408220"
+            }
+          },
+          {
+            "text": "A Sh70 billion cement plant in Kitui, reported in October 2026.",
+            "source": {
+              "title": "Ruto to launch Sh70bn cement plant in Kitui",
+              "publisher": "The Standard",
+              "date": "2026-10-27",
+              "url": "https://www.standardmedia.co.ke/health/national/article/2001560946/ruto-launch-a-sh70-b-cement-plant-in-kitui"
+            }
+          }
+        ]
+      }
+    },
+    { "slug": "stone-crusher-plant-uganda", "name": "Uganda", "iso": "UG", "delivered": true, "local": {
+        "port": "Mombasa",
+        "intro": "Demand for crushed stone in Uganda comes from highway and city road work. Recent public projects include:",
+        "projects": [
+          {
+            "text": "AFCON roads, Lots 1 to 9, covering roads in the Kampala metropolitan area and Hoima, with bids opened in August 2026.",
+            "source": {
+              "title": "AFCON roads invitation to bid, Lots 1-9",
+              "publisher": "Uganda Ministry of Works and Transport",
+              "date": "2026-08-04",
+              "url": "https://works.go.ug/wp-content/uploads/2026/07/AFCON-ROADS-ADVERT-WEBSITE-edited.pdf"
+            }
+          },
+          {
+            "text": "Kampala to Hoima highway, reported 40 percent complete in October 2026.",
+            "source": {
+              "title": "Kampala-Hoima highway works 40% complete",
+              "publisher": "Daily Monitor",
+              "date": "2026-10",
+              "url": "https://www.monitor.co.ug/uganda/news/national/kampala-hoima-highway-works-40-complete-as-govt-plans-shs175b-advance-5632030"
+            }
+          }
+        ]
+      }
+    },
+    { "slug": "stone-crusher-plant-tanzania", "name": "Tanzania", "iso": "TZ", "delivered": false, "local": {
+        "port": "Dar es Salaam",
+        "intro": "Demand for crushed stone in Tanzania comes from funded road corridors and new cement capacity. Recent public projects include:",
+        "projects": [
+          {
+            "text": "Road corridors funded in the 2026/27 Works budget, including Arusha to Holili, Tanga to Makurunge and the Dodoma outer ring road.",
+            "source": {
+              "title": "Tanzania Works budget 2026/27",
+              "publisher": "TanzaniaInvest",
+              "date": "2026-05-21",
+              "url": "https://www.tanzaniainvest.com/?p=33437"
+            }
+          },
+          {
+            "text": "A six-lane highway in Dodoma worth TZS 241 billion, launched in May 2026.",
+            "source": {
+              "title": "Dodoma launches Sh241bn six-lane highway",
+              "publisher": "The Citizen",
+              "date": "2026-05-18",
+              "url": "https://www.thecitizen.co.tz/tanzania/news/national/dodoma-s-rush-hour-gridlock-set-to-ease-as-tanzania-launches-sh241-billion-six-lane-highway-project-5465092"
+            }
+          },
+          {
+            "text": "A planned 2 Mt a year cement plant in Morogoro with 1 Mt a year of aggregates.",
+            "source": {
+              "title": "Conch plans 2Mta cement plant in Tanzania",
+              "publisher": "CemNet",
+              "date": "2026-11-02",
+              "url": "https://www.cemnet.com/News/story/182386/conch-plans-2mta-cement-plant-in-tanzania.html"
+            }
+          }
+        ]
+      }
+    },
+    { "slug": "stone-crusher-plant-mozambique", "name": "Mozambique", "iso": "MZ", "delivered": false, "local": {
+        "port": "Maputo, Beira or Nacala",
+        "intro": "Demand for crushed stone in Mozambique comes from the national road programme and new cement plants. Recent public projects include:",
+        "projects": [
+          {
+            "text": "Road contracts in Inhambane and Sofala worth 20.6 billion meticais, about 485 km, awarded in October 2026.",
+            "source": {
+              "title": "ANE awards 20.6 billion meticais for Inhambane and Sofala road contracts",
+              "publisher": "Club of Mozambique",
+              "date": "2026-10-17",
+              "url": "https://clubofmozambique.com/news/mozambique-ane-awards-20-6-billion-meticais-for-inhambane-and-sofala-road-contracts/"
+            }
+          },
+          {
+            "text": "Rehabilitation of 240 km of the N324 in Zambézia, awarded in November 2026.",
+            "source": {
+              "title": "Moçambique reabilita 240 quilómetros de estradas no centro do país",
+              "publisher": "RTP (Lusa)",
+              "date": "2026-11-04",
+              "url": "https://www.rtp.pt/noticias/economia/mocambique-reabilita-240-quilometros-de-estradas-no-centro-do-pais-por-179-7-milhoes_n1776769"
+            }
+          },
+          {
+            "text": "New cement capacity at Nacala, Dondo and other sites.",
+            "source": {
+              "title": "Update on Mozambique, October 2026",
+              "publisher": "Global Cement",
+              "date": "2026-10-21",
+              "url": "https://www.globalcement.com/news/analysis/21394-update-on-mozambique-october-2026"
+            }
+          }
+        ]
+      }
+    },
+    { "slug": "stone-crusher-plant-zambia", "name": "Zambia", "iso": "ZM", "delivered": false, "local": {
+        "port": "Dar es Salaam",
+        "intro": "Demand for crushed stone in Zambia comes from road upgrades and mining. Recent public projects include:",
+        "projects": [
+          {
+            "text": "Upgrade of about 100 km of the Isoka to Muyombe road, signed in January 2026.",
+            "source": {
+              "title": "CGC signs Zambia Isoka-Muyombe road upgrade contract",
+              "publisher": "CGC",
+              "date": "2026-01-12",
+              "url": "https://en.cecep.cn/encecep/Pre/ents/2026/1/I1463470828673826816.html"
+            }
+          },
+          {
+            "text": "Rehabilitation and maintenance of the M12 Chipata to Lundazi road, signed in June 2026.",
+            "source": {
+              "title": "CGC signs Zambia road project contract",
+              "publisher": "CGC",
+              "date": "2026-06-09",
+              "url": "https://en.cecep.cn/encecep/Pre/ents/2026/6/I1518936519199424512.html"
+            }
+          }
+        ]
+      }
+    }
   ],
   "products": [
     "stone-crusher-plant",
