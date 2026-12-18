@@ -9,7 +9,7 @@
  "products/dewatering-screen": "2026-12-08",
  "products/european-type-jaw-crusher": "2026-12-13",
  "products/fine-sand-recycling-machine": "2026-12-13",
- "products/glass-crusher-machine": "2026-12-08",
+ "products/glass-crusher-machine": "2026-12-18",
  "products/grease-jaw-crusher": "2026-12-13",
  "products/grizzly-feeder-manufacturer": "2026-12-13",
  "products/hammer-crusher-manufacturer": "2026-12-13",
@@ -42,7 +42,7 @@
  "projects/project-200-tph-stone-crusher": "2026-12-08",
  "projects/project-30-tph-mobile-crusher": "2026-12-13",
  "projects/project-60-tph-mobile-crusher": "2026-12-11",
- "projects/project-glass-crusher": "2026-12-08",
+ "projects/project-glass-crusher": "2026-12-18",
  "projects/project-glass-pulverizer": "2026-12-13",
  "projects/project-hyderabad-recycling": "2026-12-13",
  "projects/project-keesara": "2026-12-08",
@@ -643,7 +643,7 @@
  "page/stone-crusher-plant-sierra-leone": "2026-12-13",
  "page/stone-crusher-plant-telangana": "2026-12-08",
  "page/thankyou": "2026-12-01",
- "page/videos": "2026-12-08",
+ "page/videos": "2026-12-18",
  "page/local": "2026-12-08",
  "page/africa": "2026-12-17"
 }
