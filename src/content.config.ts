@@ -19,8 +19,9 @@ const shared = {
   gallery: z.array(image).optional().default([]),
   legacyLinks: z.array(z.string()).optional().default([]),
   tags: z.array(z.string()).optional().default([]),
-  // Show the SREW YouTube Short (src/data/hero-video.json) as the hero media.
-  heroVideo: z.boolean().optional().default(false),
+  // Show a YouTube Short as the hero media: true uses the site default (src/data/hero-video.json),
+  // an object gives this page its own Short (poster = path prefix of -400/-720 .avif/.webp/.jpg files).
+  heroVideo: z.union([z.boolean(), z.object({ id: z.string(), title: z.string(), desc: z.string(), poster: z.string(), url: z.string() })]).optional().default(false),
 };
 
 const products = defineCollection({

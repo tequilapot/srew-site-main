@@ -2,9 +2,10 @@
 // Click-to-play YouTube Short card. The iframe (youtube-nocookie) is created only when the visitor
 // clicks; it opens in a 9:16 modal so the vertical Short is never letterboxed.
 import Icon from './Icon.astro';
-import hv from '../data/hero-video.json';
-interface Props { variant?: 'float' | 'panel' | 'inline'; label?: string; eager?: boolean; sizes?: string }
-const { variant = 'panel', label = 'Watch it running', eager = false, sizes = '(max-width: 760px) 40vw, 300px' } = Astro.props;
+import defaultVideo from '../data/hero-video.json';
+interface Props { variant?: 'float' | 'panel' | 'inline'; label?: string; eager?: boolean; sizes?: string; video?: { id: string; title: string; poster: string } }
+const { variant = 'panel', label = 'Watch it running', eager = false, sizes = '(max-width: 760px) 40vw, 300px', video } = Astro.props;
+const hv = video ?? defaultVideo;
 const set = (ext: string) => `${hv.poster}-400.${ext} 400w, ${hv.poster}-720.${ext} 720w`;
 ---
 <button type="button" class={`hv hv--${variant}`} data-ytmodal={hv.id} data-title={hv.title} aria-label={`Play video: ${hv.title}`}>

@@ -10,6 +10,13 @@
   "srcset": "/images/real/glass-crusher-hammer-crusher-srew-projects-800.webp 800w, /images/real/glass-crusher-hammer-crusher-srew-projects.webp 1280w"
  },
  "ogImage": "/images/real/glass-crusher-hammer-crusher-srew-projects.webp",
+ "heroVideo": {
+  "id": "5VKvDLEsu6E",
+  "title": "Glass Crusher, 300 kg per hour",
+  "desc": "The SREW Projects glass crusher with blower and cyclone, rated 300 kg per hour.",
+  "poster": "/images/video/glass-crusher-short",
+  "url": "https://www.youtube.com/shorts/5VKvDLEsu6E"
+ },
  "faqs": [
   {
    "q": "What output size do the standalone glass crushers produce?",

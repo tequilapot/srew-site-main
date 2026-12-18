@@ -13,7 +13,7 @@ import BlogCard from '../components/BlogCard.astro';
 import SectionHead from '../components/SectionHead.astro';
 import GlossaryRefs from '../components/GlossaryRefs.astro';
 import HeroVideo from '../components/HeroVideo.astro';
-import hv from '../data/hero-video.json';
+import defaultVideo from '../data/hero-video.json';
 import { render } from 'astro:content';
 import { SITE, CATEGORIES, abs } from '../lib/site';
 import { relatedForProduct, priceOf, capacityOf, type Product } from '../lib/graph';
@@ -56,6 +56,7 @@ if (priceNum > 0) {
 if (!(priceNum > 0)) { productLd['@type'] = 'Thing'; delete productLd.brand; delete productLd.manufacturer; delete productLd.category; delete productLd.additionalProperty; }
 const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) };
 const webpageLd = { '@type': 'WebPage', url: abs(`/${entry.id}`), name: d.title, dateModified: (lastmod as any)[`products/${entry.id}`], speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } };
+const hv = typeof d.heroVideo === 'object' ? d.heroVideo : defaultVideo;
 const videoLd = d.videos.map((v) => ({ '@type': 'VideoObject', name: v.title, description: v.desc || v.title, thumbnailUrl: [`https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`], embedUrl: `https://www.youtube.com/embed/${v.id}`, contentUrl: `https://www.youtube.com/watch?v=${v.id}`, uploadDate: '2026-04-05' }));
 if (d.heroVideo && !d.videos.some((v) => v.id === hv.id)) videoLd.unshift({ '@type': 'VideoObject', name: hv.title, description: hv.desc, thumbnailUrl: [abs(`${hv.poster}-720.jpg`), `https://i.ytimg.com/vi/${hv.id}/oar2.jpg`], embedUrl: `https://www.youtube.com/embed/${hv.id}`, contentUrl: hv.url, uploadDate: '2026-04-05' });
 const sections = [
@@ -85,7 +86,7 @@ const sections = [
       </div>
       {d.heroVideo ? (
         <div class="pd-hero__media vstage">
-          <div class="vstage__card"><HeroVideo variant="panel" label="Watch on site" eager sizes="(max-width: 760px) 46vw, 260px" /></div>
+          <div class="vstage__card"><HeroVideo variant="panel" label="Watch on site" eager sizes="(max-width: 760px) 46vw, 260px" video={hv} /></div>
           <div class="vstage__txt">
             <p class="vstage__k">SREW on site</p>
             <p class="vstage__h">{hv.title}</p>
