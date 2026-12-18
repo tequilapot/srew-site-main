@@ -10,6 +10,14 @@
   "srcset": "/images/projects/glass-crusher-three-quarter-view-480.webp 480w, /images/projects/glass-crusher-three-quarter-view-800.webp 800w"
  },
  "ogImage": "/images/projects/glass-crusher-three-quarter-view-800.webp",
+ "videos": [
+  {
+   "id": "5VKvDLEsu6E",
+   "title": "Glass Crusher, 300 kg per hour (Short)",
+   "desc": "The SREW Projects glass crusher with blower and cyclone, rated 300 kg per hour.",
+   "uploadDate": "2026-12-17"
+  }
+ ],
  "downloads": [
   {
    "name": "Specification sheet",
