@@ -44,6 +44,8 @@ const clients = [
   ['ncc-urban-infrastructure-logo.png', 'NCC Urban Infrastructure'], ['balaji-crushing-screening-logo.png', 'Balaji Crushing & Screening'],
   ['aparna-enterprises-logo.png', 'Aparna Enterprises'], ['toshani-projects-logo.png', 'Toshani Projects'], ['Patel-logo.png', 'Patel Infrastructure'],
   ['SSREC-logo.png', 'SSREC'], ['glindco-logo.png', 'Glindco'], ['magnatech-logo.png', 'Magnatech'], ['markolines-registered-logo.png', 'Markolines'], ['versan-logo.png', 'Versan'],
+  ['ksr.svg', 'KSR', 200, 80], ['adhvik-infra-projects.png', 'Adhvik Infra Projects', 2250, 488],
+  ['active-carbon.png', 'Active Carbon', 350, 377], ['amar-infrastructure.png', 'Amar Infrastructure Ltd.', 339, 109],
 ];
 const faqs = companyFaqs;
 const lb = localBusinessLd();
@@ -174,7 +176,7 @@ const faqLd = { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Que
   <section class="sec">
     <div class="wrap">
       <SectionHead title="Our clients in construction and aggregates" />
-      <div class="logos">{clients.map(([f, n]) => <div><img src={`/images/clients/${f}`} alt={n} width="160" height="48" loading="lazy" decoding="async" /></div>)}</div>
+      <div class="logos">{clients.map(([f, n, w = 160, h = 48]) => <div><img src={`/images/clients/${f}`} alt={n} width={w} height={h} loading="lazy" decoding="async" /></div>)}</div>
     </div>
   </section>
 
