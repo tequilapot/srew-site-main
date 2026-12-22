@@ -30,7 +30,7 @@
   "cone-crusher-manufacturer",
   "vsi-crusher-m-sand"
  ],
- "name": "Stone Crusher Machine Price List",
+ "name": "Stone Crusher Machine",
  "category": "crushers",
  "tags": [
   "jaw",
