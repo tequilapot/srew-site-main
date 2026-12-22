@@ -15,7 +15,8 @@
   "title": "Glass Crusher, 300 kg per hour",
   "desc": "The SREW Projects glass crusher with blower and cyclone, rated 300 kg per hour.",
   "poster": "/images/video/glass-crusher-short",
-  "url": "https://www.youtube.com/shorts/5VKvDLEsu6E"
+  "url": "https://www.youtube.com/shorts/5VKvDLEsu6E",
+  "uploadDate": "2026-12-17"
  },
  "faqs": [
   {
