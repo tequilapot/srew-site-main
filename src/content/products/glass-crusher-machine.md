@@ -102,7 +102,7 @@
 <li><strong>Bars, hotels and bottling units:</strong> to handle waste glass on site.</li>
 <li><strong>Glass powder makers:</strong> as the first stage before grinding.</li>
 </ul>
-<h2>Related equipment</h2>
+<h2>Equipment used alongside</h2>
 <ul>
 <li><a href="/pulverizer-machine">Pulverizer Machine</a></li>
 <li><a href="/hammer-crusher-manufacturer">Hammer Crusher</a></li>

@@ -111,7 +111,7 @@
 
 <h2>Cone crusher price</h2>
 <p><strong>Price:</strong> Single cylinder hydraulic cone crusher 50-100 TPH: ₹16,50,000 + GST (₹19,47,000 incl. 18% GST) · Hydraulic cone crusher 50-150 TPH: ₹48,55,000 + GST (₹57,28,900 incl. 18% GST) · Mobile cone crusher plant 50-150 TPH: ₹38,50,000 + GST (₹45,43,000 incl. 18% GST) (ex-works Hyderabad).</p>
-<p>All prices are ex-works Hyderabad, before GST, transport, erection and civil work. For a complete plant with a cone crusher, see the <a href="/cone-crusher-plant">cone crusher plant</a> page and the <a href="/crusher-plant-capacity">crusher plant price list</a>.</p>
+<p>All prices are ex-works Hyderabad, before GST, transport, erection and civil work. For a complete plant with a cone crusher, see the <a href="/cone-crusher-plant">cone crusher plant</a> page and the <a href="/crusher-plant-capacity">crusher plant price list</a>. Compare every crusher on the <a href="/stone-crusher-machine-price">stone crusher machine price list</a>.</p>
 
 <h2>Which cone crusher type to choose</h2>
 <ul>

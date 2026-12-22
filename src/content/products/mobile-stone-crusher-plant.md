@@ -113,7 +113,7 @@
 </details><details><summary>What capacities do you build?</summary><p>Standard category: 20-250 TPH. Listed standard mobile models begin at 50 TPH. Mini mobile plants cover 2-10 TPH. Availability and the final layout require a project quotation.</p>
 </details><details><summary>Wheel-mounted or modular?</summary><p>Wheel-mounted plants suit frequent relocation; modular skid plants suit semi-permanent sites with faster installation than a fixed plant.</p>
 </details></p>
-<h2>Related equipment</h2>
+<h2>Equipment used alongside</h2>
 <ul>
 <li><a href="/stone-crusher-plant">Stone Crusher Plant</a></li>
 <li><a href="/crusher-plant-capacity">Crusher Plant 2-250 TPH</a></li>

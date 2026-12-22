@@ -120,7 +120,7 @@
 </details><details><summary>Spiral or bucket wheel?</summary><p>Spiral washers give stronger scrubbing for clayey sand; bucket-wheel washers lose fewer fines and use less power.</p>
 </details><details><summary>Do you supply complete washing plants?</summary><p>Yes, up to 250 TPH, including dewatering screens and slurry pumps.</p>
 </details></p>
-<h2>Related equipment</h2>
+<h2>Equipment used alongside</h2>
 <ul>
 <li><a href="/dewatering-screen">Dewatering Screen</a></li>
 <li><a href="/vsi-crusher-m-sand">VSI Crusher / Sand Making Machine</a></li>

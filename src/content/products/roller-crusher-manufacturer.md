@@ -1,7 +1,7 @@
 ---
 {
- "title": "Roller Crusher Manufacturer, ₹13.5 Lakh | SREW Projects",
- "description": "Roller crushers rated 20 TPH for coal and limestone, ₹13.5 lakh + GST, ex-works Hyderabad. Built by SREW Projects. Get specifications and a quote.",
+ "title": "Roller Crusher, 20 TPH, ₹13.5 Lakh | SREW Projects",
+ "description": "Double roll crusher for coal and limestone, 400 mm rolls, 20 TPH, ₹13.5 lakh + GST ex-works Hyderabad. Fewer fines than a hammer crusher.",
  "h1": "Roller Crusher Manufacturer",
  "lead": "Roller crushers rated 20 TPH for coal and limestone.",
  "hero": {
@@ -73,17 +73,13 @@
   "jaw-crusher-manufacturer"
  ],
  "bestFor": [
-  "Mining",
-  "Quarrying",
-  "Infrastructure Projects",
-  "Recycling"
+  "Coal handling",
+  "Limestone crushing",
+  "Feed for pulverizers"
  ],
  "materials": [
-  "Granite",
-  "Basalt",
-  "Limestone",
-  "Gravel",
-  "Recycled Concrete"
+  "Coal",
+  "Limestone"
  ],
  "name": "Roller Crusher",
  "category": "crushers",
@@ -99,3 +95,12 @@
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>Double roll crusher</td><td>Roll diameter 400 mm; for coal and limestone</td><td>20 TPH</td><td>₹13,50,000 + GST (₹15,93,000 incl. 18% GST)</td></tr></tbody></table>
+<h2>How a roll crusher works</h2>
+<p>A double roll crusher has two heavy rolls turning towards each other. Material is drawn into the gap and squeezed until it breaks, and the gap between the rolls sets the largest size that comes out. Because it crushes by pressure rather than impact, a roll crusher makes fewer fines and less dust than a hammer crusher.</p>
+<h2>Where it is used</h2>
+<ul>
+<li><strong>Coal:</strong> crushing to a controlled top size for boilers and kilns.</li>
+<li><strong>Limestone:</strong> secondary crushing where too much powder is waste.</li>
+<li><strong>Before grinding:</strong> as the crusher ahead of a <a href="/pulverizer-machine">pulverizer</a>.</li>
+</ul>
+<p>For hard granite or basalt, choose a <a href="/jaw-crusher-manufacturer">jaw crusher</a> and <a href="/cone-crusher-manufacturer">cone crusher</a> instead. For brittle material where fines don't matter, a <a href="/hammer-crusher-manufacturer">hammer crusher</a> gives more reduction in one pass.</p>

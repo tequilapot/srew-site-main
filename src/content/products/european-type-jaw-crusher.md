@@ -114,3 +114,9 @@
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>European type jaw crusher 30x18</td><td>Feed opening 30" x 18"; secondary crushing</td><td>50-100 TPH</td><td>₹13,50,000 + GST (₹15,93,000 incl. 18% GST)</td></tr>
 <tr><td>European type jaw crusher 36x24</td><td>Feed opening 36" x 24"; primary crushing</td><td>100-150 TPH</td><td>₹16,50,000 + GST (₹19,47,000 incl. 18% GST)</td></tr></tbody></table>
+<h2>Choosing a European type jaw crusher</h2>
+<ul>
+<li><strong>30x18:</strong> 50-100 TPH, used as a secondary jaw or as the primary crusher in a smaller plant.</li>
+<li><strong>36x24:</strong> 100-150 TPH, the primary crusher for larger quarry plants.</li>
+</ul>
+<p>The jaw opening must take the largest rock from your quarry, so check the feed size before picking a model. All jaw crusher models, prices and wear parts are on the <a href="/jaw-crusher-manufacturer">jaw crusher page</a>. Most plants follow the jaw with a <a href="/cone-crusher-manufacturer">cone crusher</a>.</p>

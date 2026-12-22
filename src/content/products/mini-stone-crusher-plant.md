@@ -91,7 +91,7 @@
 </details><details><summary>What capacities do you build?</summary><p>Mini mobile plants cover 2-10 TPH. <a href="/stone-crusher-plant">Standard plants cover 20-250 TPH</a>.</p>
 </details><details><summary>How do I select a mini plant?</summary><p>Share material type, maximum feed size, required product sizes, power availability and project location. Our team will confirm the configuration and site requirements.</p>
 </details></p>
-<h2>Related equipment</h2>
+<h2>Equipment used alongside</h2>
 <ul>
 <li><a href="/stone-crusher-plant">Stone Crusher Plant</a></li>
 <li><a href="/crusher-plant-capacity">Crusher Plant 2-250 TPH</a></li>

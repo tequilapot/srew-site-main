@@ -115,7 +115,7 @@
 <tr><td>SREW-V1000</td><td>30</td><td>65-90</td><td>75 kW / 100 HP</td><td>~4.6 t</td></tr>
 <tr><td>SREW-V1200</td><td>43</td><td>80-140</td><td>90 kW / 125 HP</td><td>~6.4 t</td></tr>
 <tr><td>SREW-V2500</td><td>45</td><td>180-250</td><td>187 kW / 250 HP</td><td>~9.7 t</td></tr></tbody></table>
-<p><strong>Price:</strong> VSI crusher / sand making machine 30-90 TPH: ₹12,00,000 + GST (₹14,16,000 incl. 18% GST) (ex-works Hyderabad).</p>
+<p><strong>Price:</strong> VSI crusher / sand making machine 30-90 TPH: ₹12,00,000 + GST (₹14,16,000 incl. 18% GST) (ex-works Hyderabad). Compare every crusher on the <a href="/stone-crusher-machine-price">stone crusher machine price list</a>.</p>
 <h2>Why a VSI crusher makes better M-Sand</h2>
 <p>A VSI crusher breaks rock mainly by throwing it at high speed against other rock. That rock-on-rock action knocks off sharp edges, so the sand comes out cubical rather than flaky. Cubical sand packs better in concrete and plaster and needs less cement and water for the same strength. Our guide on <a href="/blogs/aggregate-flakiness-elongation-index-cubical-shape-vsi-crushers">flakiness and cubical shape</a> explains why buyers test for it.</p>
 <h2>Where a VSI fits in the plant</h2>

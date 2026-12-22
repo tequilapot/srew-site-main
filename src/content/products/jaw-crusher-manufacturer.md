@@ -135,7 +135,7 @@
 
 <h2>Jaw crusher price</h2>
 <p><strong>Price:</strong> Stone jaw crusher 20x10: ₹7,56,000 + GST (₹8,92,080 incl. 18% GST) · Grease type jaw crusher 24x15: ₹8,50,000 + GST (₹10,03,000 incl. 18% GST) · Jaw crusher 30x20: ₹12,50,000 + GST (₹14,75,000 incl. 18% GST) · European type jaw crusher 30x18: ₹13,50,000 + GST (₹15,93,000 incl. 18% GST) · European type jaw crusher 36x24: ₹16,50,000 + GST (₹19,47,000 incl. 18% GST) · Double toggle jaw crusher 36x24 / 42x30: ₹35,00,000 + GST (₹41,30,000 incl. 18% GST) (ex-works Hyderabad).</p>
-<p>All prices are ex-works Hyderabad, before GST, transport, erection and civil work. A full plant price, with feeder, screen and conveyors, is on the <a href="/crusher-plant-capacity">crusher plant price list</a>.</p>
+<p>All prices are ex-works Hyderabad, before GST, transport, erection and civil work. A full plant price, with feeder, screen and conveyors, is on the <a href="/crusher-plant-capacity">crusher plant price list</a>. Compare every crusher on the <a href="/stone-crusher-machine-price">stone crusher machine price list</a>.</p>
 
 <h2>How to choose the right jaw crusher size</h2>
 <ul>

@@ -92,7 +92,7 @@
 <p><details><summary>What moisture does a dewatering screen achieve?</summary><p>Typically 12-15% for washed M-sand, depending on gradation.</p>
 </details><details><summary>What is the price?</summary><p>DWS-1230 ₹3,75,000; DWS-1536 ₹5,50,000; DWS-1842 ₹7,00,000 (+ GST, ex-works Hyderabad).</p>
 </details></p>
-<h2>Related equipment</h2>
+<h2>Equipment used alongside</h2>
 <ul>
 <li><a href="/sand-washing-machine">Sand Washing Machine</a></li>
 <li><a href="/vibrating-screen-manufacturer">Vibrating Screen</a></li>

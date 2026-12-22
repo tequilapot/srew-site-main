@@ -98,3 +98,10 @@
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>Hydraulic cone crusher</td><td>Hydraulic cone for secondary and tertiary crushing</td><td>50-150 TPH</td><td>₹48,55,000 + GST (₹57,28,900 incl. 18% GST)</td></tr></tbody></table>
+<h2>When to choose a multi-cylinder cone crusher</h2>
+<p>A multi-cylinder hydraulic cone crusher holds the bowl with several hydraulic cylinders around it. They protect the crusher from uncrushable metal and let the operator change the setting quickly. It is the choice for tertiary crushing, where the plant needs well-shaped 20 mm and 10 mm aggregate or feed for a <a href="/vsi-crusher-m-sand">VSI sand making machine</a>.</p>
+<ul>
+<li><strong>Choose multi-cylinder:</strong> 50 to 150 TPH, hard rock, finer and better-shaped products.</li>
+<li><strong>Choose <a href="/single-cylinder-cone-crusher">single cylinder</a>:</strong> secondary crushing on a smaller budget.</li>
+</ul>
+<p>Compare every model on the <a href="/cone-crusher-manufacturer">cone crusher page</a> or the <a href="/stone-crusher-machine-price">stone crusher machine price list</a>.</p>

@@ -93,3 +93,10 @@
 <table><thead>
 <tr><th>Model</th><th>Key specifications</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>Single cylinder hydraulic cone crusher</td><td>Hydraulic setting adjustment and cavity clearing; secondary crushing</td><td>50-100 TPH</td><td>₹16,50,000 + GST (₹19,47,000 incl. 18% GST)</td></tr></tbody></table>
+<h2>When to choose a single cylinder cone crusher</h2>
+<p>A single cylinder hydraulic cone crusher uses one hydraulic cylinder under the main shaft to set the gap and to clear the chamber if it jams. It is simpler and cheaper than a multi-cylinder cone, which suits secondary crushing in plants of 50 to 100 TPH.</p>
+<ul>
+<li><strong>Choose single cylinder:</strong> secondary crushing after a jaw crusher, a lower purchase price and simpler maintenance.</li>
+<li><strong>Choose <a href="/multi-cylinder-hydraulic-cone-crusher">multi-cylinder</a>:</strong> higher output and finer tertiary crushing for 20 mm, 10 mm and sand feed.</li>
+</ul>
+<p>See the <a href="/cone-crusher-manufacturer">cone crusher range</a> for all models, or the <a href="/cone-crusher-plant">cone crusher plant</a> for a complete line.</p>

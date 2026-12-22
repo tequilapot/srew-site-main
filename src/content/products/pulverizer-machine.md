@@ -101,7 +101,7 @@
 <p><details><summary>Which materials can be pulverised?</summary><p>Limestone, dolomite, calcite, gypsum, quartz, coal and similar non-metallic minerals.</p>
 </details><details><summary>What is the price of a pulverizing plant?</summary><p>Starting from ₹7,50,000 + GST (₹8,85,000 incl. 18% GST), ex-works Hyderabad, for a complete 1-5 TPH MS plant.</p>
 </details></p>
-<h2>Related equipment</h2>
+<h2>Equipment used alongside</h2>
 <ul>
 <li><a href="/glass-crusher-machine">Glass Crusher Machine</a></li>
 <li><a href="/roller-crusher-manufacturer">Double Roll Crusher</a></li>

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Grizzly Feeder Manufacturer | SREW Projects",
- "description": "Grizzly feeders of 50 to 250 TPH that take heavy shock loads and pre-screen fines, from ₹5 lakh + GST. Built by SREW Projects, Hyderabad.",
+ "title": "Vibrating Grizzly Feeder, 50-250 TPH | SREW Projects",
+ "description": "Vibrating grizzly feeders for crusher plants, 50-250 TPH, from ₹5 lakh + GST ex-works Hyderabad. Feeds the jaw crusher and removes fines.",
  "h1": "Grizzly Feeder Manufacturer",
  "lead": "Vibratory feeders that take heavy shock loads and screen out fines before the crusher.",
  "hero": {
@@ -44,3 +44,12 @@
 <p><strong>Price:</strong> Vibrating grizzly feeder 50-150 TPH: ₹5,00,000 + GST (₹5,90,000 incl. 18% GST) · Grizzly feeder 150-250 TPH: ₹8,50,000 + GST (₹10,03,000 incl. 18% GST) (ex-works Hyderabad).</p>
 <h3>₹1.5Cr, ₹2Cr</h3>
 <p>Average direct savings per setup when utilizing SREW Projects over major European imports.</p>
+<h2>What a grizzly feeder does</h2>
+<p>A vibrating grizzly feeder sits under the loading hopper at the start of a crusher plant. It feeds rock steadily into the <a href="/jaw-crusher-manufacturer">jaw crusher</a>, and its grizzly bars let small stones and soil drop through before they reach the crusher. That bypass takes load off the jaw and keeps dirt out of the aggregate.</p>
+<h2>How to choose a feeder</h2>
+<ul>
+<li><strong>Capacity:</strong> match the feeder to the jaw crusher, not to the whole plant.</li>
+<li><strong>Pan size:</strong> a wider pan takes larger rock from the loader or dumper.</li>
+<li><strong>Bar spacing:</strong> sets the size of material that bypasses the jaw.</li>
+</ul>
+<p>Feeders work with a <a href="/loading-hopper-manufacturer">loading hopper</a> above them. See the full plant on the <a href="/stone-crusher-plant">stone crusher plant</a> page.</p>

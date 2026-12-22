@@ -78,7 +78,7 @@
 <tr><th scope="row">Site</th><td>Location, yard footprint, power, water if washing is needed, loader access, and expected relocation frequency.</td></tr>
 <tr><th scope="row">Scope to quote</th><td>Ask bidders to separate machinery, freight, civil and electrical works, installation, commissioning and spares.</td></tr>
 </tbody></table>
-<p>Ask each supplier to state fresh feed TPH, finished TPH by grade, and the rock, moisture and grading assumptions behind those figures. Compare quotes on the same basis. If your plant will need to move, see the <a href="/mobile-stone-crusher-plant#mobile-plant-site-checklist">mobile plant site and relocation checklist</a>.</p>
+<p>Ask each supplier to state fresh feed TPH, finished TPH by grade, and the rock, moisture and grading assumptions behind those figures. Compare quotes on the same basis. If your plant will need to move, see the <a href="/mobile-stone-crusher-plant#mobile-plant-site-checklist">mobile plant site and relocation checklist</a>. Compare every crusher on the <a href="/stone-crusher-machine-price">stone crusher machine price list</a>.</p>
 <p><a href="/contact?product=Crusher%20Plant%20Sizing">Send your feed and output requirements for a sizing review</a></p>
 <h2>2 TPH Stone Crusher Plant</h2>
 <p>A 2 TPH crusher plant from SREW Projects (mini mobile unit). Typical configuration: Mini jaw 10x6 + single-deck screen (mobile). Price: <strong>₹5,20,000 + GST (₹6,13,600 incl. 18% GST)</strong>, ex-works Hyderabad. Configuration depends on rock type, feed size and product sizes.</p>
