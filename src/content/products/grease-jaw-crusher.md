@@ -1,7 +1,7 @@
 ---
 {
- "title": "Grease Jaw Crusher | SREW Projects",
- "description": "Grease-lubricated jaw crushing for primary size reduction. Published range: 20-60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.",
+ "title": "Grease Jaw Crusher 24x15, 20-60 TPH | SREW Projects",
+ "description": "Grease lubricated jaw crusher 24x15 for primary crushing, 20 to 60 TPH, ₹8.5 lakh + GST, ex-works Hyderabad. Built by SREW Projects.",
  "h1": "Grease Jaw Crusher",
  "lead": "Grease-lubricated jaw crushing for primary size reduction. Published range: 20-60 TPH; indicative price ₹8,50,000 + GST, ex-works Hyderabad.",
  "hero": {

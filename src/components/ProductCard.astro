@@ -1,7 +1,6 @@
 ---
 import Icon from './Icon.astro';
 import HomeImg from './HomeImg.astro';
-import { CATEGORIES } from '../lib/site';
 import { priceOf, capacityOf, type Product } from '../lib/graph';
 interface Props { p: Product; compact?: boolean; render?: string }
 const { p, compact = false, render } = Astro.props;
@@ -17,7 +16,6 @@ const price = priceOf(p);
     ? <div class="pcard__img pcard__img--render"><HomeImg k={render} alt={`${p.data.name} by SREW Projects, 3D render`} /></div>
     : <div class="pcard__img"><img src={src} alt={`${p.data.name} by SREW Projects`} width="600" height="450" loading="lazy" decoding="async" /></div>}
   <div class="pcard__body">
-    <span class="pcard__cat">{CATEGORIES[p.data.category]?.short}</span>
     <h3 class="pcard__name">{p.data.name}</h3>
     {!compact && <dl class="pcard__specs">
       {cap && <div><dt>Capacity</dt><dd>{cap}</dd></div>}

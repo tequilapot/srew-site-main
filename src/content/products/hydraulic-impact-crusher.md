@@ -1,7 +1,7 @@
 ---
 {
- "title": "Hydraulic Impact Crusher | SREW Projects",
- "description": "Impact crushing with hydraulic housing opening for maintenance access. Published range: 50-75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.",
+ "title": "Hydraulic Impact Crusher, 50-75 TPH | SREW Projects",
+ "description": "Hydraulic impact crusher, 50 to 75 TPH, with a hydraulically opened housing for maintenance access. ₹10.5 lakh + GST, ex-works Hyderabad.",
  "h1": "Hydraulic Impact Crusher",
  "lead": "Impact crushing with hydraulic housing opening for maintenance access. Published range: 50-75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.",
  "hero": {

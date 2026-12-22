@@ -1,7 +1,7 @@
 ---
 {
- "title": "100 TPH Crusher Plant Cost & Setup Guide | SREW Projects",
- "description": "Expert guide on 100 TPH stone crusher plant costs, power specifications, detailed equipment configuration, land requirements.",
+ "title": "100 TPH Crusher Plant Cost and Setup Guide",
+ "description": "100 TPH stone crusher plant cost in India: machinery from ₹1.15 crore + GST, ex-works Hyderabad, plus equipment, power, land and setup steps.",
  "h1": "100 TPH Crusher Plant Machinery Setup & Price Analysis",
  "lead": "Expert guide on 100 TPH stone crusher plant costs, power specifications, detailed equipment configuration, land requirements, and complete project setup costs.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

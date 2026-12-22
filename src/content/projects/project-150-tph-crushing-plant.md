@@ -1,6 +1,6 @@
 ---
 {
- "title": "150 TPH crushing, screening and washing plant | SREW Projects",
+ "title": "150 TPH Crushing and Washing Plant | SREW Projects",
  "description": "150 TPH crushing, screening and washing plant built by S.R.Engineering Works.",
  "h1": "150 TPH crushing, screening and washing plant",
  "lead": "150 TPH crushing, screening and washing plant built by S.R.Engineering Works.",

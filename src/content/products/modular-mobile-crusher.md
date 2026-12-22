@@ -1,7 +1,7 @@
 ---
 {
- "title": "Modular Mobile Crusher | SREW Projects",
- "description": "Crushing and screening modules for project-specific plant layouts. Published range: 150-250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.",
+ "title": "Modular Mobile Crusher Plant, 150-250 TPH | SREW Projects",
+ "description": "Modular crushing and screening plant, 150 to 250 TPH, laid out for your site, ₹1.35 crore + GST, ex-works Hyderabad. Built by SREW Projects.",
  "h1": "Modular Mobile Crusher",
  "lead": "Crushing and screening modules for project-specific plant layouts. Published range: 150-250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.",
  "hero": {

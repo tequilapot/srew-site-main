@@ -5,7 +5,6 @@ const { eyebrow, title, text, href, cta = 'View all', light = false } = Astro.pr
 ---
 <div class={`shead ${light ? 'shead--light' : ''}`}>
   <div>
-    {eyebrow && <p class={`eyebrow ${light ? 'eyebrow--light' : ''}`}>{eyebrow}</p>}
     <h2>{title}</h2>
     {text && <p class="shead__text">{text}</p>}
   </div>

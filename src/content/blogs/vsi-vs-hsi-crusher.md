@@ -1,7 +1,7 @@
 ---
 {
  "title": "VSI vs HSI Crusher: Sand Production Compared | SREW Projects",
- "description": "Expert comparison between VSI and HSI crushers. Discover differences in sand production efficiency, wear-parts cost, and rock abrasiveness limits.",
+ "description": "VSI vs HSI crusher: which one to choose for M-sand or aggregate, by rock hardness, product shape, wear part cost and output.",
  "h1": "VSI vs HSI Crusher: Sizing, Sand Production & Sizing Sizing",
  "lead": "Expert comparison between VSI and HSI crushers. Discover differences in sand production efficiency, wear-parts cost, and rock abrasiveness limits.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

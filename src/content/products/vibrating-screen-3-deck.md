@@ -1,7 +1,7 @@
 ---
 {
- "title": "3 Deck Vibrating Screen | SREW Projects",
- "description": "Three-deck screening for separating crushed material into graded fractions. Published range: 100-200 TPH; indicative price ₹7,00,000 + GST, ex-works Hyderabad.",
+ "title": "3 Deck Vibrating Screen, 100-200 TPH | SREW Projects",
+ "description": "3 deck vibrating screen that grades crushed stone into three sizes, 100 to 200 TPH, ₹7 lakh + GST, ex-works Hyderabad. Built by SREW Projects.",
  "h1": "3 Deck Vibrating Screen",
  "lead": "Three-deck screening for separating crushed material into graded fractions. Published range: 100-200 TPH; indicative price ₹7,00,000 + GST, ex-works Hyderabad.",
  "hero": {

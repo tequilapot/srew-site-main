@@ -1,7 +1,7 @@
 ---
 {
- "title": "M-Sand Plant Cost, Equipment Sizing & Setup Guide | SREW Projects",
- "description": "Comprehensive B2B guide to M-sand plant setup costs, vertical shaft impactor (VSI) selection, sand washing plants, and ROI payback analysis.",
+ "title": "M-Sand Plant Cost, Equipment and Setup Guide",
+ "description": "M-sand plant cost in India: how VSI crusher, screen and sand washer choices set the price, with SREW VSI crushers from ₹12 lakh + GST.",
  "h1": "Manufactured Sand (M-Sand) Plant Setup Cost & Price Guide",
  "lead": "Comprehensive B2B guide to M-sand plant setup costs, vertical shaft impactor (VSI) selection, sand washing plants, and ROI payback analysis.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

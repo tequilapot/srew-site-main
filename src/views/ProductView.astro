@@ -74,7 +74,6 @@ const sections = [
     <div class="wrap pd-hero__in">
       <div>
         <Breadcrumbs items={crumbs} />
-        <p class="eyebrow">{cat.label}</p>
         <h1>{d.h1}</h1>
         {d.lead && <p class="pd-hero__lead">{d.lead}</p>}
         {d.bullets.length > 0 && <ul class="pd-bullets">{d.bullets.map((b) => <li><Icon name="check" size={16} />{b}</li>)}</ul>}
@@ -115,8 +114,8 @@ const sections = [
           <Answer text={answer} />
           {(d.bestFor.length > 0 || d.materials.length > 0) && (
             <div class="facts">
-              {d.bestFor.length > 0 && <div><h2 class="facts__h">Best for</h2><ul class="chips">{d.bestFor.map((x) => <li>{x}</li>)}</ul></div>}
-              {d.materials.length > 0 && <div><h2 class="facts__h">Materials</h2><ul class="chips">{d.materials.map((x) => <li>{x}</li>)}</ul></div>}
+              {d.bestFor.length > 0 && <div><h2 class="facts__h">Best for</h2><p class="facts__p">{d.bestFor.join(', ')}</p></div>}
+              {d.materials.length > 0 && <div><h2 class="facts__h">Materials</h2><p class="facts__p">{d.materials.join(', ')}</p></div>}
             </div>
           )}
         </div>

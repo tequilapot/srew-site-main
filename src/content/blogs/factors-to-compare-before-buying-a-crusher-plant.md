@@ -1,7 +1,7 @@
 ---
 {
  "title": "5 Critical Factors Before Buying a Crusher Plant | SREW Projects",
- "description": "Essential B2B guide for quarry owners planning a crusher plant purchase. Covers rock abrasiveness, yield distribution, electrical grids, and maintenance.",
+ "description": "What to compare before buying a crusher plant: rock hardness and abrasion, product sizes, power supply, wear parts and after-sales service.",
  "h1": "Critical Factors to Compare Before Buying a Crusher Plant",
  "lead": "Essential B2B guide for quarry owners planning a crusher plant purchase. Covers rock abrasiveness, yield distribution, electrical grids, and maintenance.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

@@ -7,7 +7,6 @@ const { title, lead, eyebrow, crumbs, image } = Astro.props;
   {image && <img class="phero__bg" src={image.src} srcset={image.srcset || undefined} sizes="100vw" alt="" width="1600" height="900" fetchpriority="high" decoding="async" />}
   <div class="wrap phero__in">
     <Breadcrumbs items={crumbs} light />
-    {eyebrow && <p class="eyebrow eyebrow--light">{eyebrow}</p>}
     <h1>{title}</h1>
     {lead && <p class="phero__lead">{lead}</p>}
     <slot />

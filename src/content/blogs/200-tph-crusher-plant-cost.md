@@ -1,7 +1,7 @@
 ---
 {
- "title": "200 TPH Crusher Plant Cost & Configuration | SREW Projects",
- "description": "Comprehensive B2B cost analysis, layout configurations, power requirements, and complete project costs for an enterprise-level 200 TPH crushing plant.",
+ "title": "200 TPH Crusher Plant Cost and Configuration",
+ "description": "200 TPH stone crusher plant cost in India: machinery from ₹3.1 crore + GST, ex-works Hyderabad, with the equipment line-up, power load and land needed.",
  "h1": "200 TPH Enterprise Crusher Plant Cost & Configuration Guide",
  "lead": "Comprehensive B2B cost analysis, layout configurations, power requirements, and complete project costs for an enterprise-level 200 TPH crushing plant.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

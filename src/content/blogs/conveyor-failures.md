@@ -1,7 +1,7 @@
 ---
 {
  "title": "Conveyor Failures: B2B Prevention & Maintenance | SREW Projects",
- "description": "Essential troubleshooting guide for conveyor failures in industrial crushing plants. Details belt mistracking, splice wear, and pulley slippage.",
+ "description": "Conveyor problems in crusher plants and how to fix them: belt mistracking, splice wear, pulley slippage and spillage at transfer points.",
  "h1": "B2B Guide to Conveyor Failures, Belt Tracking & Prevention",
  "lead": "Essential troubleshooting guide for conveyor failures in industrial crushing plants. Details belt mistracking, splice wear, and pulley slippage.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

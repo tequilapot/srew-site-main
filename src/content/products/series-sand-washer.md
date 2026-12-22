@@ -1,7 +1,7 @@
 ---
 {
- "title": "Series Sand Washer | SREW Projects",
- "description": "Bucket wheel sand washing for removing fines from sand. Published model: 100 TPH, 30 HP; indicative price ₹17,00,000 + GST, ex-works Hyderabad.",
+ "title": "Bucket Wheel Sand Washer, 100 TPH | SREW Projects",
+ "description": "Bucket wheel sand washer that removes silt and fines from sand, 100 TPH, 30 HP, ₹17 lakh + GST, ex-works Hyderabad. Built by SREW Projects.",
  "h1": "Series Sand Washer",
  "lead": "Bucket wheel sand washing for removing fines from sand. Published model: 100 TPH, 30 HP; indicative price ₹17,00,000 + GST, ex-works Hyderabad.",
  "hero": {

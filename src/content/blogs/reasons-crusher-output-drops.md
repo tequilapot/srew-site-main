@@ -1,7 +1,7 @@
 ---
 {
  "title": "Why Crusher Plant Output Drops & How to Fix It | SREW Projects",
- "description": "Troubleshooting guide for stone crusher plants. Discover reasons why TPH output drops, including feed moisture, wear profiles, and CSS calibration.",
+ "description": "Why stone crusher output (TPH) drops: wet or sticky feed, worn liners, wrong closed side setting, uneven feeding and screen blinding.",
  "h1": "Why Crusher Plant Output Drops & How to Restore Peak Sizing",
  "lead": "Troubleshooting guide for stone crusher plants. Discover reasons why TPH output drops, including feed moisture, wear profiles, and CSS calibration.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

@@ -1,6 +1,6 @@
 ---
 {
- "title": "Tire Mobile Crusher Manufacturer | SREW Projects",
+ "title": "Tyre Mounted Mobile Crusher, ₹60 Lakh | SREW Projects",
  "description": "Tyre mounted mobile crushers, 50 to 100 TPH, ₹60 lakh + GST, ex-works Hyderabad, for quarries and sites that need relocation. Built by SREW Projects.",
  "h1": "Tire Mobile Crusher",
  "lead": "Tyre mounted mobile crushers of 50 to 100 TPH for quarries and sites that need relocation.",
