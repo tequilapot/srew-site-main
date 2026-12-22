@@ -807,6 +807,11 @@
       "permanent": true
     },
     {
+      "source": "/blogs/53-day-content-execution-blueprint-publishing-10-articles-daily-this",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
       "source": "/blog/:slug",
       "destination": "/blogs/:slug",
       "permanent": true
