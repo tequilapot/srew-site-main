@@ -1,7 +1,7 @@
 ---
 {
- "title": "Stone Crusher Plant Investment & ROI Guide | SREW Projects",
- "description": "Essential B2B business guide to stone crusher plant investments. Covers raw quarry lease costs, licenses, daily operating costs, and ROI payback models.",
+ "title": "Stone Crusher Business: Profit, Investment and ROI",
+ "description": "Stone crusher business profit per day and payback, worked through for a 100 TPH plant: machinery, civil and power cost, royalty, wear parts and selling price.",
  "h1": "Stone Crusher Plant Complete Investment & Business Guide",
  "lead": "Essential B2B business guide to stone crusher plant investments. Covers raw quarry lease costs, licenses, daily operating costs, and ROI payback models.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",

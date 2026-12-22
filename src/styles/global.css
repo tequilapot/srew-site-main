@@ -252,7 +252,7 @@ p { margin: 0 0 1em; }
 .chips li { border: 1px solid var(--line); border-radius: 99px; padding: .35rem .8rem; font-size: .88rem; background: #fff; }
 .facts { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-bottom: 2rem; }
 .facts > div { border: 1px solid var(--line); border-radius: var(--r-lg); padding: 1rem 1.1rem; }
-.facts h3 { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-bottom: .6rem; }
+.facts h3, .facts .facts__h { font-size: .78rem; text-transform: uppercase; letter-spacing: .1em; color: var(--muted); margin-bottom: .6rem; }
 
 /* Prose (migrated + article content) */
 .prose { font-size: 1.05rem; line-height: 1.75; color: #283548; max-width: 76ch; }

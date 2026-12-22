@@ -98,20 +98,30 @@
  ]
 }
 ---
+<h2>What a cone crusher does in a stone crusher plant</h2>
+<p>A cone crusher is the secondary or tertiary crusher. It takes the output of the <a href="/jaw-crusher-manufacturer">jaw crusher</a> and reduces it to aggregate sizes such as 40 mm, 20 mm and 10 mm. Inside, the mantle gyrates within the concave bowl and crushes stone against manganese liners, which gives a cubical shape that ready-mix and road contractors ask for. SREW Projects builds cone crushers in Hyderabad for granite, basalt and quartz plants.</p>
 
-<h2>Overview</h2>
-<p>SREW Projects cone crushers are used for secondary and tertiary crushing. They combine high speed, a large stroke and a choice of crushing cavities to produce well-shaped aggregate.</p>
-<ul>
-<li><strong>Smart Control</strong> PLC automation</li>
-<li><strong>Multiple Cavities</strong> Versatile applications</li>
-<li><strong>Tramp Iron Relief</strong> Hydraulic protection</li>
-<li><strong>Excellent Shape</strong> Laminated crushing</li></ul>
-<h2>How It Works</h2>
-<p>The mantle performs a gyratory motion within the concave bowl, driven by an eccentric sleeve. As material flows down the crushing chamber, it is repeatedly compressed and crushed against the manganese liners. The laminated crushing action ensures excellent cubicity.</p>
-<h2>Complete Specifications Matrix</h2>
+<h2>Models and specifications</h2>
 <table><thead>
 <tr><th>Model</th><th>Max Feed (mm)</th><th>Capacity (TPH)</th><th>Motor</th><th>Crusher Weight</th></tr></thead><tbody>
 <tr><td>SREW-C100</td><td>110-120</td><td>50-110</td><td>75-90 kW / 100-125 HP</td><td>~6-7.5 t</td></tr>
 <tr><td>SREW-C150</td><td>150</td><td>90-200</td><td>90-132 kW / 125-180 HP</td><td>~10 t</td></tr>
 <tr><td>SREW-C200</td><td>175</td><td>120-250</td><td>132-200 kW / 180-270 HP</td><td>~12 t</td></tr></tbody></table>
+<p>Actual capacity depends on the closed side setting (CSS), the cavity chosen and the feed size coming from the jaw crusher. Send your feed and product sizes, and SREW will confirm the model and cavity in writing.</p>
+
+<h2>Cone crusher price</h2>
 <p><strong>Price:</strong> Single cylinder hydraulic cone crusher 50-100 TPH: ₹16,50,000 + GST (₹19,47,000 incl. 18% GST) · Hydraulic cone crusher 50-150 TPH: ₹48,55,000 + GST (₹57,28,900 incl. 18% GST) · Mobile cone crusher plant 50-150 TPH: ₹38,50,000 + GST (₹45,43,000 incl. 18% GST) (ex-works Hyderabad).</p>
+<p>All prices are ex-works Hyderabad, before GST, transport, erection and civil work. For a complete plant with a cone crusher, see the <a href="/cone-crusher-plant">cone crusher plant</a> page and the <a href="/crusher-plant-capacity">crusher plant price list</a>.</p>
+
+<h2>Which cone crusher type to choose</h2>
+<ul>
+<li><a href="/single-cylinder-cone-crusher">Single cylinder hydraulic cone crusher</a>: the lower cost choice for secondary crushing in small and mid-size plants.</li>
+<li><a href="/multi-cylinder-hydraulic-cone-crusher">Multi-cylinder hydraulic cone crusher</a>: for higher tonnage and finer tertiary crushing.</li>
+<li>Mobile cone crusher plant: when the plant has to move between sites. Its price is listed above, and other mobile options are on the <a href="/mobile-stone-crusher-plant">mobile stone crusher plant</a> page.</li>
+</ul>
+
+<h2>Cone crusher or HSI?</h2>
+<p>Both are used as secondary crushers. A cone crusher suits hard, abrasive rock such as granite and basalt, because its liners last longer in that stone. An <a href="/hsi-crusher-manufacturer">HSI crusher</a> suits softer stone such as limestone. Read <a href="/blogs/cone-crusher-vs-hsi-secondary-aggregate-crushing">cone crusher vs HSI</a> and the <a href="/blogs/jaw-crusher-vs-cone-crusher">jaw crusher vs cone crusher guide</a> for details.</p>
+
+<h2>Wear parts and service</h2>
+<p>The mantle and concave are the main wear parts. SREW supplies replacement liners and other <a href="/spare-parts">crusher spare parts</a> for its own machines.</p>

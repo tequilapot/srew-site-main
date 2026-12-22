@@ -115,8 +115,8 @@ const sections = [
           <Answer text={answer} />
           {(d.bestFor.length > 0 || d.materials.length > 0) && (
             <div class="facts">
-              {d.bestFor.length > 0 && <div><h3>Best for</h3><ul class="chips">{d.bestFor.map((x) => <li>{x}</li>)}</ul></div>}
-              {d.materials.length > 0 && <div><h3>Materials</h3><ul class="chips">{d.materials.map((x) => <li>{x}</li>)}</ul></div>}
+              {d.bestFor.length > 0 && <div><h2 class="facts__h">Best for</h2><ul class="chips">{d.bestFor.map((x) => <li>{x}</li>)}</ul></div>}
+              {d.materials.length > 0 && <div><h2 class="facts__h">Materials</h2><ul class="chips">{d.materials.map((x) => <li>{x}</li>)}</ul></div>}
             </div>
           )}
         </div>
