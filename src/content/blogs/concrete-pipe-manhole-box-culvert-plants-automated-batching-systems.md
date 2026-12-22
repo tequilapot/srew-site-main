@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Automated Batching in Concrete Pipe and Box Culvert Plants",
  "description": "How precast pipe, manhole and box culvert plants use automated batching: low-slump mixes, weighing, mixers, moulds.",
  "h1": "How concrete pipe, manhole and box culvert plants use automated batching, and what feeds them",

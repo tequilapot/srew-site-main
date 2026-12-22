@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Upgrading Manual Relay Panels to SCADA Batching: Cost-Benefit",
  "description": "Cost-benefit analysis of moving from manual relay batching panels to PLC/SCADA automation: cement savings, fewer rejected loads, cycle speed and ROI formula.",
  "h1": "Cost-Benefit Analysis of Upgrading from Manual Relay Panels to SCADA Batching Automation",

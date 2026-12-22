@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Net-Zero RMC: Fly Ash, GGBS & Carbon-Curing in Batching Plants",
  "description": "How Indian RMC plants cut embodied carbon using fly ash, GGBS, washed M-Sand, and CO2 curing, plus the multi-silo and screw conveyor upgrades needed on site.",
  "h1": "Net-Zero Ready Mix Concrete: Integrating Fly Ash, GGBS, and Carbon-Curing Tech in Batching Plants",

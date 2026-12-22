@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "High-Capacity RMC Plants for Highway, Expressway & Airport Work",
  "description": "How 90 to 120 cu.m/hr RMC plants support expressway, highway and airport projects in India, and why on-site aggregate.",
  "h1": "How high-capacity RMC plants speed up expressway, highway and airport projects",

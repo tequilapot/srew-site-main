@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Transit Mixer Spiral Blades Maintain Slump on Long Hauls",
  "description": "How Archimedes spiral blades inside a transit mixer drum agitate concrete without segregation, preserve slump on long hauls and reverse for clean discharge.",
  "h1": "How Transit Mixer Drum Spiral Blades Maintain Concrete Slump During Long Hauls",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Acoustic Enclosures and Silencers for Quieter Roots Blowers",
  "description": "How silencers, acoustic hoods, vibration isolation and layout reduce roots blower noise toward 75 dB, with where each measure helps and what to ask suppliers.",
  "h1": "How acoustic enclosures and silencers reduce roots blower noise below 75 dB",

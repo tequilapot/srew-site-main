@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "30 vs 60 cu.m/hr RMC Plant: Capex, Land, Power and Profit",
  "description": "Compare a 30 cu.m/hr and a 60 cu.m/hr RMC plant on real output, land, power, fleet, capex and daily profit, with a fill-in method and no invented prices.",
  "h1": "30 cu.m/hr vs 60 cu.m/hr RMC plant: capex, land, power and daily profit compared",

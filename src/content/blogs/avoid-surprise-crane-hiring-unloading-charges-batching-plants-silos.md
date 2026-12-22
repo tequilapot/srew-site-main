@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Avoid Crane Hire and Unloading Surprises on Plants and Silos",
  "description": "Budget crane hire, unloading, rigging and idle-day charges for heavy silos and plant structures.",
  "h1": "How to avoid surprise crane hiring and unloading charges on heavy batching plants and silos",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "GPS Transit Mixer Tracking & RMC Batching Software Integration",
  "description": "How linking GPS transit mixer tracking, drum sensors and RMC batching software prevents cold joints, slump loss, water tampering and rejected concrete loads.",
  "h1": "Integrating GPS Transit Mixer Tracking with RMC Batching Software to Prevent Cold Joints",

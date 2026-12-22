@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Fixing Cement Silo Bridging with Roots Blowers and Air Pads",
  "description": "A worked example, not a real client, of curing cement silo bridging and rat-holing with fluidisation pads and a roots blower: diagnosis.",
  "h1": "Eliminating cement silo bridging with tri-lobe roots blowers and fluidisation pads: a worked example",

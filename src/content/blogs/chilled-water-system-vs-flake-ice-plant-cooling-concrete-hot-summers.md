@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Chilled Water vs Flake Ice Plant for Hot-Weather Concrete",
  "description": "Compare chilled water systems and flake ice plants for cooling concrete in Indian summers: latent heat cooling, water-cement ratio control.",
  "h1": "Chilled water system vs. flake ice plant for cooling concrete in hot Indian summers",

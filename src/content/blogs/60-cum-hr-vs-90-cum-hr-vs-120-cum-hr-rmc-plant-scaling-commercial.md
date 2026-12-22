@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "60 vs 90 vs 120 cu.m/hr RMC Plant: Commercial Scaling",
  "description": "Compare 60, 90 and 120 cu.m/hr RMC plants for commercial concrete dispatch in India: real output, transit mixer fleet, cement silos, M-Sand supply and power.",
  "h1": "60 cu.m/hr vs. 90 cu.m/hr vs. 120 cu.m/hr RMC plant: scaling for commercial dispatch",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Laser-Screed Flooring Concrete for Warehouses from RMC Units",
  "description": "How warehouse and industrial park floors are poured with laser screeds, what the concrete needs from the RMC plant, and where sand.",
  "h1": "How industrial parks and warehousing hubs use laser-screed flooring concrete from dedicated RMC units",

@@ -61,10 +61,10 @@
   }
  ],
  "related": [
-  "jaw-crusher-manufacturer",
-  "european-type-jaw-crusher",
-  "grease-jaw-crusher",
-  "cone-crusher-manufacturer"
+  "cone-crusher-manufacturer",
+  "multi-cylinder-hydraulic-cone-crusher",
+  "cone-crusher-plant",
+  "jaw-crusher-manufacturer"
  ],
  "bestFor": [
   "Mining",

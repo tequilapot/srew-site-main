@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Containerised vs Civil-Foundation RMC Plants for Highway Work",
  "description": "Compare portable containerised batching plants with civil-foundation plants for highway projects: set-up time, output, relocation.",
  "h1": "Portable containerised RMC plants vs civil-foundation batching plants for highway projects",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "On-Site Concrete Plants for Developers: Where the Saving Comes From",
  "description": "How real estate developers can decide on a dedicated on-site concrete plant: volume threshold, cost components, aggregate and sand supply.",
  "h1": "How real estate developers evaluate an on-site concrete plant and where the cost saving really comes from",

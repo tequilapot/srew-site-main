@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Cost of an RMC Plant Stopping Mid-Pour During Slab Casting",
  "description": "How to calculate the real cost when a batching plant stops during a slab pour: lost concrete, cold joint repairs, idle crew.",
  "h1": "How downtime costs are calculated when an RMC plant stops mid-pour during slab casting",

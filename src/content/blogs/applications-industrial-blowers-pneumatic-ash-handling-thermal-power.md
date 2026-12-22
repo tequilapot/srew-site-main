@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Industrial Blowers in Pneumatic Ash Handling for Power Plants",
  "description": "How industrial roots blowers and compressors power lean-phase and dense-phase pneumatic fly ash conveying from ESP hoppers to storage silos at thermal power.",
  "h1": "Applications of industrial blowers in pneumatic ash handling for thermal power plants",

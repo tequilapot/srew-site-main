@@ -67,10 +67,10 @@
   }
  ],
  "related": [
-  "jaw-crusher-manufacturer",
-  "european-type-jaw-crusher",
-  "grease-jaw-crusher",
-  "cone-crusher-manufacturer"
+  "hammer-crusher-manufacturer",
+  "pulverizer-machine",
+  "glass-crusher-machine",
+  "jaw-crusher-manufacturer"
  ],
  "bestFor": [
   "Mining",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Upgrading an RMC Plant from 45 to 75 cu.m/hr: Worked Example",
  "description": "A worked example, not a real client, of how a modular RMC plant layout allows capacity growth from 45 to 75 cu.m/hr.",
  "h1": "How modular design lets an RMC owner grow from 45 to 75 cu.m/hr: a worked example",

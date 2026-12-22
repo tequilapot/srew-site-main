@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "24/7 Highway 90 cu.m/hr RMC Operation: Reliability Worked Example",
  "description": "An illustrative worked example of keeping a 90 cu.m/hr highway RMC plant and its silos, conveyors and M-Sand supply running 24/7 with zero unplanned.",
  "h1": "Worked example: engineering a 90 cu.m/hr RMC operation for continuous 24/7 highway concreting",

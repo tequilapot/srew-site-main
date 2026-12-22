@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Pre-Dispatch Dry Run & Load Cell Calibration Before Shipment",
  "description": "What to witness before a plant leaves the works: no-load and trial dry runs, vibration and temperature checks, load cell calibration with test weights.",
  "h1": "How a pre-dispatch dry run and load cell calibration are done before plant shipment",

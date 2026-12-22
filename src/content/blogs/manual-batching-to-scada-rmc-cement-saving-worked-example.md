@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Manual Batching to SCADA RMC: Cement Saving Worked Example",
  "description": "A worked example of estimating cement savings after moving from manual to SCADA batching: inputs, formula and checks, using round illustrative numbers only.",
  "h1": "From manual batching to SCADA at an RMC plant: how cement savings are worked out",

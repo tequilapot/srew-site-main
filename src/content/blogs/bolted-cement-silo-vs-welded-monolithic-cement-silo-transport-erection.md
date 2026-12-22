@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Bolted vs Welded Cement Silo: Transport, Erection & Resale Value",
  "description": "Compare bolted sectional cement silos and welded monolithic silos on trailer freight cost, crane erection, site sealing, relocation and resale value in India.",
  "h1": "Bolted Cement Silo vs. Welded Monolithic Cement Silo: Transport, Erection & Resale Value",

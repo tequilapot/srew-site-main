@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "RMC Plant Price in India 2026: Cost Breakdown 30 to 120 cu.m/hr",
  "description": "What makes up the cost of an RMC plant in India: batching plant, silos, screw conveyors, civil works, power, transit mixers and working capital.",
  "h1": "RMC plant price in India (2026): what drives the cost from 30 to 120 cu.m/hr",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Controlling Silo & Conveyor Dust to Extend Motor & Bearing Life",
  "description": "How fugitive cement silo and conveyor transfer dust destroys electric motors and pillow-block bearings, and practical dust sealing, bag-filter.",
  "h1": "Controlling Fugitive Silo and Conveyor Dust to Extend Electric Motor and Bearing Lifespan",

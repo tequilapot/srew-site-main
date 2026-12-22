@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "UPS Battery & SCADA Database Backup Maintenance for RMC Plants",
  "description": "Protect RMC batching PCs from power cuts and hard-drive crashes: UPS battery load testing, surge protection, automated SCADA backups, and recovery drills.",
  "h1": "UPS battery and SCADA database backup maintenance for RMC batching computers",

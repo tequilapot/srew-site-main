@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Silo Level Sensors and GPS Fleet Sync for RMC Dispatch",
  "description": "How silo level sensors and GPS on transit mixers cut RMC dispatch delays: what each sensor does, how the data links up, and a simple rollout plan.",
  "h1": "How real-time silo level sensors and GPS fleet sync prevent costly RMC dispatch delays",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Why Infrastructure EPCs Standardise Across Six RMC Sites",
  "description": "An illustrative worked example showing why EPC contractors standardise silos, conveyors, M-Sand circuits and PLC panels across multi-site concrete.",
  "h1": "Worked example: why an infrastructure EPC standardises support equipment across six RMC sites",

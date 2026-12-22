@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Bolted vs Site-Welded Cement Silos: Cost for Multi-Site Contractors",
  "description": "Compare bolted and site-welded cement silos on erection time, relocation, quality control and total cost for contractors who move between sites.",
  "h1": "Cost impact of bolted cement silos vs site-welded silos for multi-site contractors",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Relay Semi-Automatic vs SCADA Automatic Batching Plant Compared",
  "description": "Relay-based semi-automatic batching or a PLC and SCADA batching plant with locked recipes?",
  "h1": "Relay-based semi-automatic batching vs fully automated, recipe-locked SCADA batching",

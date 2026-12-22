@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "30, 45, 60, 90 & 120 cu.m/hr RMC Plant Spec Matrix Compared",
  "description": "Side-by-side spec matrix for 30, 45, 60, 90, and 120 cu.m/hr RMC plants: mixer size, cycle time, power load, cement silos, conveyors, and M-Sand feed needs.",
  "h1": "Complete spec matrix: comparing 30, 45, 60, 90, and 120 cu.m/hr RMC plant models",

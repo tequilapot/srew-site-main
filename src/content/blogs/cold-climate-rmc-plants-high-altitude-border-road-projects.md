@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Cold-Climate RMC Plants for High-Altitude & Border Road Projects",
  "description": "What a ruggedized RMC plant needs to run in freezing, high-altitude conditions: heated aggregates, hot water, insulated silos.",
  "h1": "What a ruggedized cold-climate RMC plant needs on high-altitude road projects",

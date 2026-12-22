@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "SCADA Production Reports for RMC Cement Reconciliation",
  "description": "A worked example showing how PLC and SCADA batch logs, silo load cells and screw conveyor interlocks help an RMC plant reconcile cement stock and cut.",
  "h1": "Using SCADA production reports to tighten RMC cement reconciliation: a worked example",

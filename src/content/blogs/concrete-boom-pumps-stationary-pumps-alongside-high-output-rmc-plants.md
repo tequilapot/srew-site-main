@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Boom Pumps and Stationary Pumps with High-Output RMC Plants",
  "description": "Where boom pumps and stationary pumps fit beside a high-output RMC plant: matching pump rate to plant output, mix design.",
  "h1": "Applications of concrete boom pumps and stationary pumps alongside high-output RMC plants",

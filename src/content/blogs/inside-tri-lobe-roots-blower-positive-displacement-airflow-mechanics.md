@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Inside a Tri-Lobe Roots Blower: Airflow Mechanics Explained",
  "description": "How a tri-lobe roots blower moves air by positive displacement: rotor timing, lobe clearance, pulsation damping.",
  "h1": "Inside a Tri-Lobe Roots Blower: Positive Displacement Airflow Mechanics Explained",

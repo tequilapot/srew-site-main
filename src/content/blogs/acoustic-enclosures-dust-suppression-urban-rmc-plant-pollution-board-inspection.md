@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Worked Example: Noise & Dust Controls for an Urban RMC Plant",
  "description": "A labelled worked example of the dust and noise measures an urban RMC plant needs to pass a pollution control board inspection.",
  "h1": "Worked example: acoustic enclosures and dust suppression for an urban RMC plant inspection",

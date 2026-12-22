@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Screw Conveyor Pitch, Flight Thickness & Fill Factor for Cement",
  "description": "Learn how screw diameter, pitch, flight thickness, inclination angle and fill factor determine cement transfer TPH.",
  "h1": "How Screw Conveyor Pitch, Flight Thickness, and Fill Factor Determine Cement Transfer TPH",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Earthing, Surge Arrestors and Stabilizers for SCADA Cabins",
  "description": "How copper earthing grids, surge arrestors and servo stabilizers protect SCADA and PLC control cabins at crusher and batching plants: design basics.",
  "h1": "Copper earthing, surge protection and voltage stabilisation for SCADA control cabins",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Pin-Bush vs Gear Coupling for Blower and Conveyor Drives",
  "description": "How pin-bush and gear couplings work in roots blower, belt conveyor and screw conveyor drives, what misalignment each tolerates.",
  "h1": "Flexible pin-bush and gear couplings in high-torque blower and conveyor drives",

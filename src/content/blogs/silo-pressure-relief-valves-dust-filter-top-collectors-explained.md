@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Silo Pressure Relief Valves and Top Dust Filters Explained",
  "description": "How silo pressure relief valves and top-mounted dust filters work, why cement silos need both, how to size them, test them and avoid blockages and overfills.",
  "h1": "Understanding silo pressure relief valves (PRV) and dust filter top collectors",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Remote PLC Diagnostics for Batching Sensor Calibration: Example",
  "description": "An illustrative worked example of diagnosing load cell and gate sensor drift over remote PLC access in minutes.",
  "h1": "Worked example: resolving a batching sensor calibration drift via remote PLC diagnostics",

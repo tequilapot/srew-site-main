@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Moisture Compensation and Batching Software for RMC Labour",
  "description": "Compare moisture compensation and batching software for RMC plants: what to test, which sensors matter.",
  "h1": "How to evaluate automated moisture compensation and batching software to cut labour in an RMC plant",

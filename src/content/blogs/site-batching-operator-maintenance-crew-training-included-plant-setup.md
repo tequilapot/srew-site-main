@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "On-Site Batching Operator & Maintenance Crew Training Guide",
  "description": "What on-site operator and maintenance crew training should cover during plant commissioning, how to structure it in your purchase order.",
  "h1": "On-site batching operator and maintenance crew training included with every plant setup",

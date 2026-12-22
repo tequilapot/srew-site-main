@@ -66,10 +66,10 @@
   }
  ],
  "related": [
-  "jaw-crusher-manufacturer",
-  "european-type-jaw-crusher",
-  "grease-jaw-crusher",
-  "cone-crusher-manufacturer"
+  "cone-crusher-manufacturer",
+  "single-cylinder-cone-crusher",
+  "cone-crusher-plant",
+  "vsi-crusher-m-sand"
  ],
  "bestFor": [
   "Mining",

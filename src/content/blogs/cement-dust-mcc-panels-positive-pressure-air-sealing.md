@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Cement Dust Ruins MCC Panels and How to Stop It",
  "description": "Why cement and crusher dust kill motor control panels, the failure signs to watch, and how sealing.",
  "h1": "How cement dust ruins MCC panels, and how positive pressure air sealing stops it",

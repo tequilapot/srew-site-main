@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How a Twin-Shaft Concrete Mixer Works: Mixing Action Explained",
  "description": "How a twin-shaft concrete mixer works: counter-rotating shafts, paddle layout, mixing time and homogeneity.",
  "h1": "How a twin-shaft concrete mixer works: the mixing action, step by step",

@@ -1,7 +1,7 @@
 ---
 {
- "title": "Hammer Crusher Manufacturer | SREW Projects",
- "description": "Hammer crushers for aggregate and mining plants, built by SREW Projects in Hyderabad. Price on request; share your material and output for a quote.",
+ "title": "Hammer Crusher Manufacturer in Hyderabad | SREW Projects",
+ "description": "Hammer crushers for coal, limestone, glass and other brittle material, built at our Hyderabad works. Share material and output for a price.",
  "h1": "Hammer Crusher Manufacturer",
  "lead": "Hammer crushers for aggregate and mining plants.",
  "hero": {
@@ -41,10 +41,10 @@
   }
  ],
  "related": [
-  "jaw-crusher-manufacturer",
-  "european-type-jaw-crusher",
-  "grease-jaw-crusher",
-  "cone-crusher-manufacturer"
+  "pulverizer-machine",
+  "roller-crusher-manufacturer",
+  "glass-crusher-machine",
+  "jaw-crusher-manufacturer"
  ],
  "bestFor": [
   "Mining",
@@ -69,11 +69,15 @@
 }
 ---
 
-<h2>Overview</h2>
-<p>Hammer crushers for aggregate and mining plants. Built by SREW Projects at our Dullapally works in Hyderabad. Price is on request; share your material and required output for a quote.</p>
-<h2>Technical Specifications</h2>
-<p>Specifications are prepared for your application.</p>
-<p>Send us your material, feed size, required output size and capacity, and we will share the model, motor and dimensions that fit your plant.</p>
-<h2>Specifications</h2>
-<p>Specifications are prepared for your application.</p>
-<p>Send us your material, feed size, required output size and capacity, and we will share the model, motor and dimensions that fit your plant.</p>
+<h2>What a hammer crusher does</h2>
+<p>A hammer crusher breaks material with hammers fixed to a fast-turning rotor. The hammers strike the material and throw it against breaker plates, and a grate under the rotor lets through only pieces small enough to pass. Hammer crushers give a high size reduction in one machine, which is why they are used for coal, limestone, gypsum, glass and other brittle, medium-hard material.</p>
+<h2>Where a hammer crusher fits</h2>
+<ul>
+<li><strong>Before a pulverizer:</strong> it brings lumps down to a size a <a href="/pulverizer-machine">pulverizer</a> can grind.</li>
+<li><strong>Glass recycling:</strong> our <a href="/glass-crusher-machine">glass crushers</a> use a hammer rotor to make cullet.</li>
+<li><strong>Coal and limestone:</strong> single-stage crushing to a controlled top size.</li>
+</ul>
+<h2>Hammer crusher or other crushers?</h2>
+<p>Hammer crushers wear fast on hard, abrasive rock such as granite. For that rock, a <a href="/jaw-crusher-manufacturer">jaw crusher</a> followed by a <a href="/cone-crusher-manufacturer">cone crusher</a> is the better choice. For softer, sticky material a <a href="/roller-crusher-manufacturer">roll crusher</a> can make fewer fines.</p>
+<h2>Specifications and price</h2>
+<p>We size each hammer crusher for the job, so the price is on request. Send us your material, feed size, required output size and capacity, and we will share the model, motor, dimensions and price that fit your plant.</p>

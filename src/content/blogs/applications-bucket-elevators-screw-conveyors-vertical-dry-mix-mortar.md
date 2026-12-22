@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Bucket Elevators & Screw Conveyors in Dry-Mix Mortar Towers",
  "description": "How bucket elevators and screw conveyors work in vertical dry-mix mortar towers: sand lifting, binder dosing, wear zones, capacity sizing and silo feeding.",
  "h1": "Applications of Bucket Elevators and Screw Conveyors in Vertical Dry-Mix Mortar Towers",

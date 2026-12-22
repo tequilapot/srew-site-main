@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "High-Altitude Cold-Weather RMC Plants for Hydro & Tunnel Sites",
  "description": "Planning RMC and aggregate support equipment for hydro and tunnel projects in Himachal, Uttarakhand and J&K: sub-zero water heating.",
  "h1": "High-altitude and cold-weather RMC plants for hydro and tunnel projects in Himachal, Uttarakhand and J&K",

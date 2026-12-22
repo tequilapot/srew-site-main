@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Safe Lug Inspection and Tandem Crane Lifts for Cement Silos",
  "description": "Safety guide for lifting large cement silos: lifting lug inspection, tandem crane planning, rigging checks, weather limits, roles.",
  "h1": "Safe lifting lug inspection and tandem crane operations for 100-ton bolted cement silos",

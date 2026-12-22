@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Plant Traffic Flow Layout for Mixers, Tippers and Loaders",
  "description": "How to plan one way routes, queuing, weighbridge, loading bays and stockpile access for transit mixers.",
  "h1": "Designing an efficient traffic flow layout for transit mixers, tippers and wheel loaders",

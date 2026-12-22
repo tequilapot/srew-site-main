@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Factory Inspection Checklist: Bolted Cement Silos & Plants",
  "description": "Pre-purchase factory inspection checklist for bolted cement silos and batching plants: steel thickness, welds, gaskets, screw drives and load cells.",
  "h1": "Pre-Purchase Factory Inspection Checklist for Custom Bolted Cement Silos and Batching Plants",

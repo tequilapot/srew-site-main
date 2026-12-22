@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Inline 4-Bin vs Star-Type Radial Bin Batching Plant Compared",
  "description": "Compare inline four-bin and star-type radial bin aggregate layouts on land, grade changes, loader access, cross-contamination, cost and maintenance.",
  "h1": "Inline 4-bin aggregate feeder vs star-type radial bin batching plant compared",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Matching Silos, Screw Conveyors and Blowers to an RMC Plant",
  "description": "Size cement silos, screw conveyors and blowers to your RMC plant output: storage days, conveyor rates.",
  "h1": "How to match silos, screw conveyors and blowers to your main RMC plant",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Portable Batching Plants for Wind Turbine Foundation Pours",
  "description": "How contractors plan concrete for wind turbine foundations with a portable batching plant: pour size, continuous supply, aggregates, power, water.",
  "h1": "Applications of portable concrete batching plants in wind turbine foundation construction",

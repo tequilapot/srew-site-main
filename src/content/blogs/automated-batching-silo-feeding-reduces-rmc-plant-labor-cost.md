@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Automation and Silo Feeding Reduce Concrete Plant Labour",
  "description": "Where labour savings come from when a concrete plant automates batching and silo feeding: manual tasks removed, errors avoided.",
  "h1": "How automated batching and silo feeding reduce labour cost at a concrete plant",

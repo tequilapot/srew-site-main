@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Stationary vs Mobile RMC Plant: Which Fits Your Projects?",
  "description": "Stationary and mobile or compact RMC plants compared on output, foundations, relocation, cost and quality.",
  "h1": "Stationary RMC plant vs mobile or compact RMC plant: which fits your project pipeline?",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Standardizing 60 cu.m/hr RMC Plants Across 4 Highway Packages",
  "description": "Worked example of standardizing 60 cu.m/hr RMC plant layouts, silos, screw conveyors, M-Sand supply and control panels across four highway construction.",
  "h1": "Multi-location rollout: standardizing 60 cu.m/hr RMC plants across 4 highway packages (worked example)",

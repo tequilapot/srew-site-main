@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Dried Sand & Screw Conveyors in Dry-Mix Mortar Plants",
  "description": "How dried sand and screw conveyors are used in dry-mix mortar and tile adhesive plants: moisture targets, grading, storage.",
  "h1": "Dried silica sand and screw conveyors in dry-mix mortar and tile adhesive plants",

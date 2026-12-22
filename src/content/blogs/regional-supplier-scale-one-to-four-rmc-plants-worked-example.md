@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Scaling from 1 to 4 RMC Plants in 3 Years: A Worked Example",
  "description": "A worked example, not a real client, of a regional supplier growing from one RMC plant to four: funding, aggregates, fleet.",
  "h1": "How a regional building material supplier can scale from one to four RMC plants in three years: a worked example",

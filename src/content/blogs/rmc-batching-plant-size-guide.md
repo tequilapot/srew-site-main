@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "RMC Batching Plant Size Guide: 30 to 120 cu.m/hr (2026)",
  "description": "How to size an RMC batching plant in India: convert daily pour demand into cu.m/hr, allow for cycle losses and peaks, and match silos.",
  "h1": "How to choose the right RMC batching plant size: 30, 45, 60, 90 or 120 cu.m/hr",

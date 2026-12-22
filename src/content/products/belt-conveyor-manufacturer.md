@@ -1,7 +1,7 @@
 ---
 {
- "title": "Belt Conveyor Manufacturer, ₹28,000/m | SREW Projects",
- "description": "Belt conveyors for aggregate, sand and mining plants at ₹28,000 per metre + GST, ex-works Hyderabad. Built by SREW Projects. Get a quote.",
+ "title": "Belt Conveyor Manufacturer, ₹28,000/m Price | SREW Projects",
+ "description": "Belt conveyors in 650 and 800 mm widths at ₹28,000 per metre + GST, ex-works Hyderabad, plus screw conveyors for sand, cement and minerals.",
  "h1": "Belt Conveyor Manufacturer",
  "lead": "Belt conveyors for aggregate, sand and mining plants, priced per metre.",
  "hero": {
@@ -67,10 +67,10 @@
   }
  ],
  "related": [
-  "control-panel-automation",
-  "sand-dryer-manufacturer",
-  "fine-sand-recycling-machine",
-  "ss-fabrication"
+  "grizzly-feeder-manufacturer",
+  "vibrating-screen-manufacturer",
+  "stone-crusher-plant",
+  "loading-hopper-manufacturer"
  ],
  "bestFor": [
   "Mining",
@@ -94,8 +94,23 @@
 }
 ---
 
-<h2>Overview</h2>
-<p>Belt conveyors for aggregate, sand and mining plants, priced per metre. Built by SREW Projects at our Dullapally works in Hyderabad and priced ex-works. The table below lists the models and prices.</p>
+<h2>Belt conveyors for crusher, sand and mineral plants</h2>
+<p>SREW Projects builds complete belt conveyors at our Dullapally works in Hyderabad: the steel structure, drive, idlers, pulleys and belt, priced per metre of conveyor length. We supply them on their own or as part of a <a href="/stone-crusher-plant">stone crusher plant</a>, where conveyors link the feeder, crushers, screens and stockpiles.</p>
+<h2>What sets the price of a belt conveyor</h2>
+<ul>
+<li><strong>Length:</strong> the price is per metre, so the layout of your plant sets most of the cost.</li>
+<li><strong>Belt width:</strong> 650 mm suits smaller plants and single product lines; 800 mm carries more tonnes per hour at the same belt speed.</li>
+<li><strong>Incline:</strong> steeper conveyors need more drive power and can let material roll back, so layout height matters.</li>
+<li><strong>Material:</strong> sharp aggregate, wet sand and hot or sticky material each change the belt grade, idler spacing and cleaning you need.</li>
+</ul>
+<h2>Parts of a belt conveyor</h2>
+<ul>
+<li><strong>Structure:</strong> fabricated frame and support columns.</li>
+<li><strong>Drive:</strong> motor, gearbox and head pulley.</li>
+<li><strong>Idlers:</strong> troughing idlers that carry the loaded belt and return idlers underneath.</li>
+<li><strong>Pulleys:</strong> head, tail and snub pulleys, with a take-up to keep the belt tight.</li>
+</ul>
+<p>Most belt problems start with poor tracking, worn idlers and spillage at loading points. Our guide to <a href="/blogs/conveyor-failures">common conveyor failures</a> explains how to prevent them.</p>
 <h2>Complete Specifications Matrix</h2>
 <table><thead>
 <tr><th>Model</th><th>Belt Width</th><th>Construction</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>

@@ -68,10 +68,10 @@
   }
  ],
  "related": [
-  "jaw-crusher-manufacturer",
-  "european-type-jaw-crusher",
-  "grease-jaw-crusher",
-  "cone-crusher-manufacturer"
+  "hammer-crusher-manufacturer",
+  "pulverizer-machine",
+  "belt-conveyor-manufacturer",
+  "vibrating-screen-manufacturer"
  ],
  "name": "Glass Crusher Machine",
  "category": "recycling",
@@ -94,6 +94,14 @@
 <li><strong>Complete line:</strong> ask for an itemised quote for feeding, crushing, conveying and screening. Include washing and separate output grades if required.</li>
 </ul>
 <p>See the <a href="/project-glass-crusher">glass crusher project</a> and <a href="/project-glass-pulverizer">dual-line glass pulverizer project</a>, or <a href="/contact?product=Glass%20Crusher%20Machine">get a glass crusher or line quote</a>.</p>
+<h2>How a glass crusher works</h2>
+<p>Bottles or sheet glass go into the feed opening, and a hammer rotor breaks them against the crusher body. The broken glass, called cullet, drops out at 0 to 10 mm. Cullet is easier to store, cheaper to transport and can be melted again by glass makers. For finer glass powder, the cullet can go on to a <a href="/pulverizer-machine">pulverizer</a>.</p>
+<h2>Who buys a glass crusher</h2>
+<ul>
+<li><strong>Recyclers and scrap dealers:</strong> to cut the volume of bottles before transport.</li>
+<li><strong>Bars, hotels and bottling units:</strong> to handle waste glass on site.</li>
+<li><strong>Glass powder makers:</strong> as the first stage before grinding.</li>
+</ul>
 <h2>Related equipment</h2>
 <ul>
 <li><a href="/pulverizer-machine">Pulverizer Machine</a></li>

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "5 Signs of a Low-Quality Cement Screw Conveyor or Silo",
  "description": "Five warning signs in a cement screw conveyor or storage silo quote: thin steel plates, weak flight welding, poor sealing.",
  "h1": "5 Signs of a Low-Quality Cement Screw Conveyor or Silo You Should Walk Away From",

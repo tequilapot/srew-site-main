@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Plant Commissioning Week: Cold Trials & Load Cell Calibration",
  "description": "Day-by-day guide to plant commissioning week: mechanical cold trials, interlock checks, load cell calibration with test weights, and hot production runs.",
  "h1": "Commissioning Week: What Happens During Cold Trials, Load Cell Calibration, and Hot Concrete Runs?",

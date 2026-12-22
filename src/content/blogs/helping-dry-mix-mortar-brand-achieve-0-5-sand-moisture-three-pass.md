@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Dry-Mix Mortar Sand Drying Below 0.5% Moisture: Worked Example",
  "description": "An illustrative worked example of drying washed sand below 0.5% moisture for dry-mix mortar using a rotary dryer, screens, conveyors and dry storage silos.",
  "h1": "Worked example: reaching under 0.5% sand moisture for a dry-mix mortar brand with a rotary dryer",

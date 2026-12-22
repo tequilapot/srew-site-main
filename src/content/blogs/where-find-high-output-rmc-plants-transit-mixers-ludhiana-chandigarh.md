@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "High-Output RMC Plants & Transit Mixers in Punjab & Chandigarh",
  "description": "How contractors in Ludhiana, Chandigarh, and Mohali source 60 to 120 cu.m/hr RMC plants, transit mixers, cement silos, and washed M-Sand across Punjab.",
  "h1": "Where to find high-output RMC plants and transit mixers in Ludhiana, Chandigarh, and Punjab",

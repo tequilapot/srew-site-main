@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Microwave Moisture Sensors & Cement Savings: Worked Example",
  "description": "An illustrative worked example of why sand holds surface moisture, how microwave moisture sensors stop conservative cement over-dosing and where dryers fit.",
  "h1": "Worked example: how microwave moisture sensors help cut cement over-dosing by around 15 kg per cubic metre",

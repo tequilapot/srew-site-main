@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Wet Concrete Batching Plant vs Dry-Batch Transit Mixer Plant",
  "description": "Compare wet central-mix concrete batching plants and dry-batch transit mixer loading plants on slump control, cycle time, wear, water dosing and haul limits.",
  "h1": "Wet concrete batching plant vs. dry-batch transit mixer loading plant compared",

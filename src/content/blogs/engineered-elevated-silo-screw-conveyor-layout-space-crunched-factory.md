@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Elevated Silo and Screw Conveyor Layout: Worked Example",
  "description": "A worked example of fitting bulk cement silos, inclined screw conveyors and belt feeds into a tight factory plot without blocking truck turning or.",
  "h1": "Engineering an elevated silo and screw conveyor layout for a space-crunched factory: a worked example",

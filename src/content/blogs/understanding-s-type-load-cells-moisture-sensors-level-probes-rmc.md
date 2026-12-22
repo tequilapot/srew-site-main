@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "S-Type Load Cells, Moisture Sensors & Level Probes in RMC",
  "description": "How S-type load cells, microwave moisture probes and rotary level sensors control weigh batching, water correction and silo safety in RMC plants.",
  "h1": "Understanding S-Type Load Cells, Moisture Sensors, and Level Probes in RMC Batching",

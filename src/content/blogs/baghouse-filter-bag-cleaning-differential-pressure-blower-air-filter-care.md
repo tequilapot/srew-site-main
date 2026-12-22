@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Baghouse Bag Cleaning, DP Checks and Blower Filter Care",
  "description": "Maintenance guide for baghouse filter bags, differential pressure readings and roots blower air filters: cleaning methods, alarm limits.",
  "h1": "Baghouse filter bag cleaning, differential pressure checks and blower air filter care",

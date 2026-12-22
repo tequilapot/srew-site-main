@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Compact 30 vs High-Output 120 cu.m/hr RMC Plants: Footprint, Speed",
  "description": "Compare 30 and 120 cu.m/hr RMC plants on land, power, silos, aggregate bins, dispatch speed and fleet needs, with a simple method to pick the right band.",
  "h1": "Compact 30 cu.m/hr vs high-output 120 cu.m/hr RMC plants: footprint vs dispatch speed",

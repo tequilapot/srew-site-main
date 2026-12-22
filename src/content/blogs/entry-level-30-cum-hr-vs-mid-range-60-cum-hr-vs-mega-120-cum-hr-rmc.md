@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "30 vs 60 vs 120 cu.m/hr RMC Plant Price Comparison",
  "description": "Compare 30, 60 and 120 cu.m/hr RMC batching plant prices and cost drivers: skip vs belt feeding, mixer size, silos, fleet, land and aggregate supply.",
  "h1": "Entry-Level (30 cu.m/hr) vs. Mid-Range (60 cu.m/hr) vs. Mega (120 cu.m/hr) RMC Plant Price Comparison",

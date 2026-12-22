@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Optimizing Batch Size & Mixer Fill Ratio to Cut RMC Power Cost",
  "description": "How matching concrete batch size to optimal twin-shaft mixer fill ratio cuts kWh per cu.m, reduces idle conveyor and screw runtime.",
  "h1": "How optimizing batch size and mixer fill ratio cuts power cost per cubic meter of concrete",

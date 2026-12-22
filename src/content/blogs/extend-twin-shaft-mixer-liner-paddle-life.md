@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Extend Twin-Shaft Mixer Liner & Paddle Life: Practical Guide",
  "description": "Practical ways to extend twin-shaft concrete mixer liner and paddle life: gap control, rotation, washout, loading sequence.",
  "h1": "How to extend twin-shaft concrete mixer liner and paddle life",

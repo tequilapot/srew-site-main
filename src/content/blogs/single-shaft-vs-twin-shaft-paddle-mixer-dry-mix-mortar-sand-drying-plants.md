@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Single-Shaft vs Twin-Shaft Paddle Mixers in Dry-Mix Mortar Plants",
  "description": "Compare single-shaft and twin-shaft paddle mixers for dry-mix mortar lines fed by dried sand: mixing time, homogeneity, wear, power, cleaning and cost.",
  "h1": "Single-shaft vs twin-shaft paddle mixer in dry-mix mortar and sand drying plants",

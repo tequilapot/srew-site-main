@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "PLC Batch Controller vs PC-Based SCADA: Architecture Compared",
  "description": "Compare PLC batch controllers and PC-based SCADA for plants: architecture, reliability, data logging, reporting, cybersecurity, cost and when to combine both.",
  "h1": "PLC batch controller vs PC-based SCADA software: architecture and data logging differences",

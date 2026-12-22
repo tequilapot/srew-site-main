@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Precast Concrete: Twin-Shaft vs Planetary Batching Example",
  "description": "Worked example of why a precast concrete plant moves to twin-shaft or planetary mixing and upgrades its silos, screw conveyors.",
  "h1": "Why a precast concrete manufacturer moves to twin-shaft or planetary batching: a worked example",

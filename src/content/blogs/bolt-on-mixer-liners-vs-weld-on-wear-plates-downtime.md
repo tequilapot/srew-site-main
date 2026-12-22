@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Bolt-On Mixer Liners vs Weld-On Wear Plates: Downtime Compared",
  "description": "Compare bolt-on replaceable liners with weld-on wear plates for mixers and chutes: downtime per change, cost per tonne, safety.",
  "h1": "Bolt-on replaceable mixer liners vs weld-on wear plates: a downtime comparison",

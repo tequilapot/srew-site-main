@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "SCADA PC Batching Control vs PLC Touch Panel for RMC Plants",
  "description": "Compare PC-based SCADA batching control with a standalone PLC and touch panel for an RMC plant: cost, reliability, reports, remote access.",
  "h1": "SCADA PC-based batching control vs standalone PLC touch panel for RMC plants",

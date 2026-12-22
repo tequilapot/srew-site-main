@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "48 C Summer Heat in Concrete Batching: Worked Example",
  "description": "A worked example of managing 48 degree C summer ambient heat in concrete batching with chilled water, shaded aggregate bins.",
  "h1": "Managing 48 degree C summer ambient heat in continuous concrete batching: a worked example",

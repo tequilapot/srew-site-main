@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "60 cu.m/hr RMC Plant Payback: A Worked Example",
  "description": "A worked example of the payback period for a 60 cu.m/hr ready mix plant using round illustrative numbers.",
  "h1": "Payback on a 60 cu.m/hr RMC plant: a worked example with round numbers",

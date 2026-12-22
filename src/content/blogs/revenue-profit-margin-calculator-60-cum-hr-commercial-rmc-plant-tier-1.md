@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "60 cu.m/hr Commercial RMC Plant: Revenue & Margin Calculator",
  "description": "How to model revenue, gross margin, utilization, fleet cost and payback for a 60 cu.m/hr commercial RMC plant in Tier-1 vs Tier-2 Indian cities without.",
  "h1": "Revenue and profit margin calculator for a 60 cu.m/hr commercial RMC plant in Tier-1 and Tier-2 cities",

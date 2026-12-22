@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Why Heavy ISMB/ISMC Columns Matter in 4-Bin Inline RMC Plants",
  "description": "How column sections, bracing, base plates and welds decide the life of a 4-bin inline RMC plant structure.",
  "h1": "Structural steel design: why heavy ISMB and ISMC columns matter in 4-bin inline RMC plants",

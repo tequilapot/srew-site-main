@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Batching Plant Foundation, Ramp & Settling Tank Guidelines",
  "description": "Guidelines for batching plant civil works: soil tests, mixer and silo foundations, anchor bolts, aggregate ramps and bin walls, washout and settling tanks.",
  "h1": "Civil foundation, aggregate ramp and settling tank guidelines for batching plants",

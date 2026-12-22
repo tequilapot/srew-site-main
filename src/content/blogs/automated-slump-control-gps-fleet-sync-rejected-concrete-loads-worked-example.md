@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Slump Control and GPS Fleet Sync vs Rejected Loads: Example",
  "description": "A labelled worked example showing how moisture probes, automatic slump control and GPS fleet sync cut rejected concrete loads.",
  "h1": "How automated slump control and GPS fleet sync can eliminate rejected concrete loads: a worked example",

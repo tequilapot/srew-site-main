@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "RMC Plant Add-Ons: Moisture Probes, Admixture Scales, Ice Flakers",
  "description": "Which RMC plant attachments pay back: aggregate moisture probes, admixture scales and ice flakers, with what each fixes.",
  "h1": "RMC plant add-ons that raise output: moisture probes, admixture scales and ice flakers",

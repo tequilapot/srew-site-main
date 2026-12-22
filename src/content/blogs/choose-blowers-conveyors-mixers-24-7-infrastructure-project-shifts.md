@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Blowers, Conveyors and Mixers for 24/7 Project Shifts",
  "description": "How to choose blowers, belt and screw conveyors and mixers that survive round-the-clock project shifts: duty rating, spares, cooling.",
  "h1": "Choosing blowers, conveyors and mixers for 24/7 infrastructure project shifts",

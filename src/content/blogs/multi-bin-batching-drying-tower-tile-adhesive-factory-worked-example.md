@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Worked Example: Multi-Bin Drying & Batching Tower for Tile Adhesive",
  "description": "An illustrative worked example of a tile adhesive factory line: sand drying, grading, multi-bin storage tower, weighing and mixing.",
  "h1": "Worked example: a multi-bin batching and drying tower for a tile adhesive factory",

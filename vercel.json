@@ -807,6 +807,81 @@
       "permanent": true
     },
     {
+      "source": "/blogs/category/case-studies-and-worked-examples/page/2",
+      "destination": "/blogs/category/case-studies-and-worked-examples",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/18",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/19",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/20",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/21",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/22",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/23",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/page/24",
+      "destination": "/blogs",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/category/costs-and-roi/page/3",
+      "destination": "/blogs/category/costs-and-roi",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/category/engineering-deep-dives/page/3",
+      "destination": "/blogs/category/engineering-deep-dives",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/category/comparisons/page/3",
+      "destination": "/blogs/category/comparisons",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/category/industry-applications/page/3",
+      "destination": "/blogs/category/industry-applications",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/category/maintenance-and-wear-parts/page/3",
+      "destination": "/blogs/category/maintenance-and-wear-parts",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/category/regional-guides/page/3",
+      "destination": "/blogs/category/regional-guides",
+      "permanent": true
+    },
+    {
+      "source": "/blogs/category/buyer-guides/page/3",
+      "destination": "/blogs/category/buyer-guides",
+      "permanent": true
+    },
+    {
       "source": "/blogs/53-day-content-execution-blueprint-publishing-10-articles-daily-this",
       "destination": "/blogs",
       "permanent": true

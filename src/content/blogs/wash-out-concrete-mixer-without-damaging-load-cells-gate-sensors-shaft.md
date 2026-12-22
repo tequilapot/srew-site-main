@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Safe Concrete Mixer Washout: Protecting Load Cells & Seals",
  "description": "Step-by-step concrete mixer washout SOP that protects weigh load cells, hydraulic gate sensors.",
  "h1": "How to Wash Out a Concrete Mixer Without Damaging Load Cells, Gate Sensors, or Shaft Seals",

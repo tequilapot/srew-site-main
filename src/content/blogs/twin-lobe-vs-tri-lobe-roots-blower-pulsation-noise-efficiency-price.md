@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Twin-Lobe vs Tri-Lobe Roots Blower: Pulsation, Noise, Efficiency",
  "description": "Compare twin-lobe and tri-lobe roots blowers on pulsation, noise, efficiency, pressure range, cost and maintenance.",
  "h1": "Twin-lobe or tri-lobe roots blower: pulsation, noise, efficiency and price compared",

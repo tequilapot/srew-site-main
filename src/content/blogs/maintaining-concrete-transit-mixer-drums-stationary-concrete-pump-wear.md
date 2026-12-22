@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Maintaining Concrete Transit Mixer Drums & Pump Wear Plates",
  "description": "Practical maintenance checklist for concrete transit mixer drums, blades, rollers and stationary concrete pump wear plates.",
  "h1": "Maintaining concrete transit mixer drums and stationary concrete pump wear plates",

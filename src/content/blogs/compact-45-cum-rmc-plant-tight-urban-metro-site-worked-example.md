@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Compact 45 m³/hr RMC Plant on a Tight Urban Metro Site: Worked Example",
  "description": "A worked example of planning a compact 45 m³/hr RMC plant on a cramped urban metro site: footprint, silos, aggregate storage, logistics.",
  "h1": "Worked example: how a compact 45 cu.m/hr RMC plant can solve a tight urban metro site",

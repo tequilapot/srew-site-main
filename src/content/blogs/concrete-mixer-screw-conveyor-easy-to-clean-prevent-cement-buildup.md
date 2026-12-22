@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Concrete Mixer and Screw Conveyor Design for Easy Cleaning",
  "description": "Design features that stop cement build-up in concrete mixers and screw conveyors: access doors, liners, flights.",
  "h1": "What makes a concrete mixer and screw conveyor easy to clean and free of cement build-up",

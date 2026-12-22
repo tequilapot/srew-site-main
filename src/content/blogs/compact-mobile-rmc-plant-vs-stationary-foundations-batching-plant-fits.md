@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Mobile vs Stationary Foundations RMC Plant: Budget Guide",
  "description": "Compare compact mobile RMC plants and stationary foundation batching plants: civil work, relocation cost, silo setup.",
  "h1": "Compact mobile RMC plant vs. stationary foundations batching plant: which fits your budget?",

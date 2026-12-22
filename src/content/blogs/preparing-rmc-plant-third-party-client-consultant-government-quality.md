@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Preparing Your RMC Plant for Client, Consultant & Govt Audits",
  "description": "Audit readiness checklist for Indian RMC plants covering IS 4926 compliance, load-cell calibration, aggregate gradation, silo storage, and batching records.",
  "h1": "Preparing Your RMC Plant for Third-Party Client, Consultant, and Government Quality Audits",

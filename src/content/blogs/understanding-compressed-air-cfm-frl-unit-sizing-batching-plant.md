@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Compressed Air CFM & FRL Sizing for Batching Plant Cylinders",
  "description": "How to calculate compressed air CFM, receiver tank volume, air line diameter and FRL unit sizing for batching plant gates, butterfly valves and silo pads.",
  "h1": "Understanding Compressed Air CFM and FRL Unit Sizing for Batching Plant Pneumatic Cylinders",

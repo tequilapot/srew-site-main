@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Manual Slump Testing vs Automated Wattmeter & Moisture Control",
  "description": "Compare manual slump cone testing with microwave sand moisture sensors and mixer wattmeter curves for controlling concrete workability and water-cement ratio.",
  "h1": "Manual slump testing vs. automated mixer wattmeter and moisture sensor slump control",

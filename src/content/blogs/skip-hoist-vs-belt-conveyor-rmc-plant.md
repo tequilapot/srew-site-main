@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Skip Hoist vs Belt Conveyor RMC Plant: Which Is Better?",
  "description": "Skip hoist and belt conveyor RMC plants compared on footprint, cycle time, output, maintenance and cost.",
  "h1": "Skip hoist RMC plant vs belt conveyor RMC plant: footprint, cycle time and cost compared",
