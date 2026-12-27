@@ -13,7 +13,7 @@ function setup() {
   return logs;
 }
 async function submit(overrides={}) {
-  const req={method:'POST',headers:{host:'site.invalid',origin:'https://site.invalid','x-forwarded-for':`192.0.2.${++ip}`},body:{formType:'contact',name:'Test Person',email:'test@example.invalid',phone:'9876543210',...overrides}};
+  const req={method:'POST',headers:{host:'site.invalid',origin:'https://site.invalid','content-type':'application/json','x-forwarded-for':`192.0.2.${++ip}`},body:{formType:'contact',name:'Test Person',email:'test@example.invalid',phone:'9876543210',...overrides}};
   const res={setHeader(){},status(code){this.code=code;return this;},json(body){this.body=body;return this;}};
   await handler(req,res);return res;
 }
@@ -47,4 +47,19 @@ test('wrong-origin requests never invoke delivery providers',async()=>{
  const req={method:'POST',headers:{host:'site.invalid',origin:'https://other.invalid'},body:{}};
  const res={setHeader(){},status(code){this.code=code;return this;},json(body){this.body=body;return this;}};
  await handler(req,res);assert.equal(res.code,403);assert.equal(called,false);
+});
+test('spreadsheet formula prefixes are neutralized before sheet delivery',async()=>{
+ setup();let sheetData;
+ globalThis.fetch=async(url,opts)=>{if(String(url).includes('sheet.invalid')){sheetData=opts.body;return sheetOK();}return new Response('{"success":true}');};
+ const res=await submit({name:'=1+1'});assert.equal(res.code,200);assert.equal(sheetData.get('name'),"'=1+1");
+});
+test('invalid phone numbers are rejected before delivery',async()=>{
+ setup();let called=false;globalThis.fetch=async()=>{called=true;throw new Error('unexpected');};
+ const res=await submit({phone:'call-me'});assert.equal(res.code,400);assert.equal(called,false);
+});
+test('non-json posts are rejected',async()=>{
+ setup();let called=false;globalThis.fetch=async()=>{called=true;throw new Error('unexpected');};
+ const req={method:'POST',headers:{host:'site.invalid',origin:'https://site.invalid','content-type':'text/plain','x-forwarded-for':`192.0.2.${++ip}`},body:{formType:'contact',name:'Test Person',email:'test@example.invalid'}};
+ const res={setHeader(){},status(code){this.code=code;return this;},json(body){this.body=body;return this;}};
+ await handler(req,res);assert.equal(res.code,415);assert.equal(called,false);
 });
