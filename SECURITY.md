@@ -1,21 +1,15 @@
 # Security Policy
 
-## Supported Versions
+This repository is the public SREW Projects website at https://www.srewprojects.com.
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
+## Supported deployment
 
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+The live site is the Astro build on Vercel, plus the serverless handlers in `api/`.
 
-## Reporting a Vulnerability
+## Reporting a vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Email the site owner through the contact address published on https://www.srewprojects.com/contact. Do not open a public issue for a suspected secret leak or an unpatched weakness.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+## Secrets
+
+API keys, Google Apps Script URLs, and similar credentials belong in the Vercel project environment. They must not be committed. If a credential has appeared in git history, rotate it even after the file is cleaned.

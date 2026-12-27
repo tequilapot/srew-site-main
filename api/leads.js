@@ -8,7 +8,19 @@ const MAX_BODY_BYTES = 16 * 1024;
 function send(res, status, payload) {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("Content-Type", "application/json; charset=utf-8");
+  res.setHeader("X-Content-Type-Options", "nosniff");
+  res.setHeader("X-Frame-Options", "DENY");
   return res.status(status).json(payload);
+}
+
+/** Spreadsheet cells that start with = + - @ can be treated as formulas. */
+function sheetSafe(value) {
+  const text = String(value ?? "");
+  return /^[=+\-@]/.test(text) ? `'${text}` : text;
+}
+
+function phoneDigits(value) {
+  return String(value || "").replace(/\D/g, "");
 }
 
 function clean(value, maxLength = 500) {
@@ -197,6 +209,12 @@ export default async function handler(req, res) {
     return send(res, 400, { ok: false, error: "Invalid enquiry type" });
   }
 
+  const startedAt = Number(body.formStartedAt);
+  const elapsed = Date.now() - startedAt;
+  if (!Number.isFinite(startedAt) || elapsed < 1500 || elapsed > 2 * 60 * 60 * 1000) {
+    return send(res, 400, { ok: false, error: "Please try sending the enquiry again." });
+  }
+
   let googleIdentity = null;
   const idToken = clean(body.googleIdToken, 6000);
   if (idToken) {
@@ -227,6 +245,9 @@ export default async function handler(req, res) {
   if (lead.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) {
     return send(res, 400, { ok: false, error: "Please enter a valid email address" });
   }
+  if (lead.phone && (phoneDigits(lead.phone).length < 8 || phoneDigits(lead.phone).length > 15)) {
+    return send(res, 400, { ok: false, error: "Please enter a valid phone number" });
+  }
 
   const leadId = `SREW-${new Date().toISOString().slice(0, 10).replaceAll("-", "")}-${randomBytes(3).toString("hex").toUpperCase()}`;
   const context = { ...(body.pageContext || {}), googleSubject: googleIdentity?.subject || "" };
@@ -242,21 +263,21 @@ export default async function handler(req, res) {
     : process.env.GOOGLE_SHEETS_GENERAL_URL;
   const sheetFields = formType === "brochure"
     ? {
-        name: lead.name,
+        name: sheetSafe(lead.name),
         email: "",
-        phone: lead.phone,
-        subject,
-        message,
-        requirement,
+        phone: sheetSafe(lead.phone),
+        subject: sheetSafe(subject),
+        message: sheetSafe(message),
+        requirement: sheetSafe(requirement),
         source: formType,
       }
     : {
-        name: lead.name,
-        email: lead.phone,
-        phone: lead.email,
-        subject,
-        message,
-        requirement,
+        name: sheetSafe(lead.name),
+        email: sheetSafe(lead.phone),
+        phone: sheetSafe(lead.email),
+        subject: sheetSafe(subject),
+        message: sheetSafe(message),
+        requirement: sheetSafe(requirement),
         source: formType,
       };
   const emailFields = {

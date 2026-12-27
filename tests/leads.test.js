@@ -13,7 +13,7 @@ function setup() {
   return logs;
 }
 async function submit(overrides={}) {
-  const req={method:'POST',headers:{host:'site.invalid',origin:'https://site.invalid','x-forwarded-for':`192.0.2.${++ip}`},body:{formType:'contact',name:'Test Person',email:'test@example.invalid',phone:'9876543210',...overrides}};
+  const req={method:'POST',headers:{host:'site.invalid',origin:'https://site.invalid','x-forwarded-for':`192.0.2.${++ip}`},body:{formType:'contact',name:'Test Person',email:'test@example.invalid',phone:'9876543210',formStartedAt:Date.now()-4000,...overrides}};
   const res={setHeader(){},status(code){this.code=code;return this;},json(body){this.body=body;return this;}};
   await handler(req,res);return res;
 }
