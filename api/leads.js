@@ -8,19 +8,7 @@ const MAX_BODY_BYTES = 16 * 1024;
 function send(res, status, payload) {
   res.setHeader("Cache-Control", "no-store");
   res.setHeader("Content-Type", "application/json; charset=utf-8");
-  res.setHeader("X-Content-Type-Options", "nosniff");
-  res.setHeader("X-Frame-Options", "DENY");
   return res.status(status).json(payload);
-}
-
-/** Spreadsheet cells that start with = + - @ can be treated as formulas. */
-function sheetSafe(value) {
-  const text = String(value ?? "");
-  return /^[=+\-@]/.test(text) ? `'${text}` : text;
-}
-
-function phoneDigits(value) {
-  return String(value || "").replace(/\D/g, "");
 }
 
 function clean(value, maxLength = 500) {
@@ -30,6 +18,17 @@ function clean(value, maxLength = 500) {
     .replace(/[\u0000-\u0008\u000B\u000C\u000E-\u001F\u007F]/g, "")
     .trim()
     .slice(0, maxLength);
+}
+
+function sheetSafe(value) {
+  return /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
+}
+
+function pruneRateLimits(now) {
+  if (requestsByClient.size < 5000) return;
+  for (const [key, prior] of requestsByClient) {
+    if (now - prior.startedAt > RATE_LIMIT_WINDOW_MS) requestsByClient.delete(key);
+  }
 }
 
 function requestBody(req) {
@@ -55,11 +54,22 @@ function checkOrigin(req) {
   }
 }
 
+function checkFetchSite(req) {
+  const site = String(req.headers["sec-fetch-site"] || "").toLowerCase();
+  return !site || site === "same-origin" || site === "same-site" || site === "none";
+}
+
+function checkJsonType(req) {
+  const type = String(req.headers["content-type"] || "").toLowerCase();
+  return !type || type.includes("application/json");
+}
+
 function checkRateLimit(req) {
   const forwarded = String(req.headers["x-forwarded-for"] || "").split(",")[0].trim();
   const address = forwarded || String(req.socket?.remoteAddress || "unknown");
   const key = createHash("sha256").update(address).digest("hex").slice(0, 24);
   const now = Date.now();
+  pruneRateLimits(now);
   const prior = requestsByClient.get(key);
   if (!prior || now - prior.startedAt > RATE_LIMIT_WINDOW_MS) {
     requestsByClient.set(key, { startedAt: now, count: 1 });
@@ -195,7 +205,8 @@ export default async function handler(req, res) {
   }
   const bodySize = Number(req.headers["content-length"] || 0);
   if (bodySize > MAX_BODY_BYTES) return send(res, 413, { ok: false, error: "Request is too large" });
-  if (!checkOrigin(req)) return send(res, 403, { ok: false, error: "Request origin is not allowed" });
+  if (!checkJsonType(req)) return send(res, 415, { ok: false, error: "Send the enquiry as JSON" });
+  if (!checkOrigin(req) || !checkFetchSite(req)) return send(res, 403, { ok: false, error: "Request origin is not allowed" });
   if (!checkRateLimit(req)) return send(res, 429, { ok: false, error: "Please wait a few minutes before trying again" });
 
   const body = requestBody(req);
@@ -207,12 +218,6 @@ export default async function handler(req, res) {
   const formType = clean(body.formType, 30).toLowerCase();
   if (!["quote", "contact", "brochure", "industry"].includes(formType)) {
     return send(res, 400, { ok: false, error: "Invalid enquiry type" });
-  }
-
-  const startedAt = Number(body.formStartedAt);
-  const elapsed = Date.now() - startedAt;
-  if (!Number.isFinite(startedAt) || elapsed < 1500 || elapsed > 2 * 60 * 60 * 1000) {
-    return send(res, 400, { ok: false, error: "Please try sending the enquiry again." });
   }
 
   let googleIdentity = null;
@@ -245,7 +250,7 @@ export default async function handler(req, res) {
   if (lead.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) {
     return send(res, 400, { ok: false, error: "Please enter a valid email address" });
   }
-  if (lead.phone && (phoneDigits(lead.phone).length < 8 || phoneDigits(lead.phone).length > 15)) {
+  if (lead.phone && !/^[0-9+\-\s()]{8,20}$/.test(lead.phone)) {
     return send(res, 400, { ok: false, error: "Please enter a valid phone number" });
   }
 

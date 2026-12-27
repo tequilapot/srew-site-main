@@ -83,6 +83,7 @@ const uid = 'pc';
     const el = (id: string) => document.getElementById(id) as HTMLElement;
     const money = (n: number) => rupees(n) + (words(n) ? ' (' + words(n) + ')' : '');
     const range = (lo: number, hi: number, f = money) => (lo === hi ? f(lo) : f(lo) + ' to ' + f(hi));
+    const esc = (value: string) => value.replace(/[&<>"']/g, (ch) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[ch] as string));
     const render = () => {
       const fd = new FormData(form);
       const kind = String(fd.get('plant'));
@@ -97,7 +98,7 @@ const uid = 'pc';
           note = r.note;
           if (r.status !== 'quote') { lo += r.low; hi += r.high; hasPrice = true; }
           planQuote = r.status === 'quote';
-          lines.push(...r.items.map((i) => '<li' + (planQuote ? ' class="pc__ref"' : '') + '><span>' + i.name + '<small>' + (planQuote ? 'Nearest published size, not included in the total' : i.config || '') + '</small></span><b>' + rupees(i.price) + '</b></li>'));
+          lines.push(...r.items.map((i) => '<li' + (planQuote ? ' class="pc__ref"' : '') + '><span>' + esc(i.name) + '<small>' + (planQuote ? 'Nearest published size, not included in the total' : esc(i.config || '')) + '</small></span><b>' + rupees(i.price) + '</b></li>'));
           wa.push(tph + ' TPH plant' + (r.status === 'quote' ? ' (quote requested)' : ''));
         }
       }
@@ -107,7 +108,7 @@ const uid = 'pc';
         if (!c.checked) return;
         const i = byId.get(c.dataset.id!)!, n = Math.max(1, Math.min(999, Math.floor(Number(q.value)) || 1));
         lo += i.price * n; hi += i.price * n; hasPrice = true;
-        lines.push('<li><span>' + i.name + (n > 1 || i.unit ? '<small>' + n + (i.unit ? ' m' : ' nos') + ' x ' + rupees(i.price) + '</small>' : '') + '</span><b>' + rupees(i.price * n) + '</b></li>');
+        lines.push('<li><span>' + esc(i.name) + (n > 1 || i.unit ? '<small>' + n + (i.unit ? ' m' : ' nos') + ' x ' + rupees(i.price) + '</small>' : '') + '</span><b>' + rupees(i.price * n) + '</b></li>');
         wa.push(n + (i.unit ? ' m ' : ' x ') + i.name);
       });
       const qs = [...form.querySelectorAll<HTMLInputElement>('input[name="q"]:checked')].map((c) => c.value);

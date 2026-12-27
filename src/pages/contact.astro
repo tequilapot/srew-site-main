@@ -41,6 +41,6 @@ const ld = { '@type': 'ContactPage', name: 'Contact SREW Projects', about: { '@i
     <div class="wrap"><MapEmbed heading="Find our works in Dullapally, Hyderabad" /></div>
   </section>
   <script is:inline>
-    (function(){var p=new URLSearchParams(location.search).get('product');if(!p)return;var f=document.querySelector('form[data-lead]');if(!f)return;var i=f.querySelector('[name=interest]'),s=f.querySelector('[name=subject]'),m=f.querySelector('[name=message]');if(i)i.value=p;if(s)s.value='Quote: '+p;if(m&&!m.value)m.value='I need a quote for: '+p;})();
+    (function(){var p=new URLSearchParams(location.search).get('product');if(!p)return;p=String(p).slice(0,180);var f=document.querySelector('form[data-lead]');if(!f)return;var i=f.querySelector('[name=interest]'),s=f.querySelector('[name=subject]'),m=f.querySelector('[name=message]');if(i)i.value=p;if(s)s.value='Quote: '+p;if(m&&!m.value)m.value='I need a quote for: '+p;})();
   </script>
 </Base>
