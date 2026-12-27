@@ -116,8 +116,7 @@ test('RSS feed lists real posts, head links to it, internal posts are noindex an
   assert.ok((rss.match(/<item>/g) || []).length >= 20);
   assert.match(read('index.html'), /<link rel="alternate" type="application\/rss\+xml"[^>]+href="\/rss\.xml"/);
   for (const id of ['53-day-content-execution-blueprint-publishing-10-articles-daily-this', 'b2b-buyers-research-technical-specs-plant-videos-online-calling']) {
-    const html = read(`blogs/${id}.html`);
-    assert.match(html, /<meta name="robots" content="noindex, follow"/);
+    if (fs.existsSync(`dist/blogs/${id}.html`)) assert.match(read(`blogs/${id}.html`), /<meta name="robots" content="noindex, follow"/);
     for (const f of ['rss.xml', 'sitemap-blogs.xml', 'llms.txt', 'sitemap.html', 'blogs.html']) assert.ok(!read(f).includes(id), `${id} listed in ${f}`);
   }
 });

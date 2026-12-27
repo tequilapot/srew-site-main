@@ -20,6 +20,17 @@ function clean(value, maxLength = 500) {
     .slice(0, maxLength);
 }
 
+function sheetSafe(value) {
+  return /^[=+\-@\t\r]/.test(value) ? `'${value}` : value;
+}
+
+function pruneRateLimits(now) {
+  if (requestsByClient.size < 5000) return;
+  for (const [key, prior] of requestsByClient) {
+    if (now - prior.startedAt > RATE_LIMIT_WINDOW_MS) requestsByClient.delete(key);
+  }
+}
+
 function requestBody(req) {
   if (req.body && typeof req.body === "object") return req.body;
   if (typeof req.body === "string") {
@@ -43,11 +54,22 @@ function checkOrigin(req) {
   }
 }
 
+function checkFetchSite(req) {
+  const site = String(req.headers["sec-fetch-site"] || "").toLowerCase();
+  return !site || site === "same-origin" || site === "same-site" || site === "none";
+}
+
+function checkJsonType(req) {
+  const type = String(req.headers["content-type"] || "").toLowerCase();
+  return !type || type.includes("application/json");
+}
+
 function checkRateLimit(req) {
   const forwarded = String(req.headers["x-forwarded-for"] || "").split(",")[0].trim();
   const address = forwarded || String(req.socket?.remoteAddress || "unknown");
   const key = createHash("sha256").update(address).digest("hex").slice(0, 24);
   const now = Date.now();
+  pruneRateLimits(now);
   const prior = requestsByClient.get(key);
   if (!prior || now - prior.startedAt > RATE_LIMIT_WINDOW_MS) {
     requestsByClient.set(key, { startedAt: now, count: 1 });
@@ -183,7 +205,8 @@ export default async function handler(req, res) {
   }
   const bodySize = Number(req.headers["content-length"] || 0);
   if (bodySize > MAX_BODY_BYTES) return send(res, 413, { ok: false, error: "Request is too large" });
-  if (!checkOrigin(req)) return send(res, 403, { ok: false, error: "Request origin is not allowed" });
+  if (!checkJsonType(req)) return send(res, 415, { ok: false, error: "Send the enquiry as JSON" });
+  if (!checkOrigin(req) || !checkFetchSite(req)) return send(res, 403, { ok: false, error: "Request origin is not allowed" });
   if (!checkRateLimit(req)) return send(res, 429, { ok: false, error: "Please wait a few minutes before trying again" });
 
   const body = requestBody(req);
@@ -227,6 +250,9 @@ export default async function handler(req, res) {
   if (lead.email && !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(lead.email)) {
     return send(res, 400, { ok: false, error: "Please enter a valid email address" });
   }
+  if (lead.phone && !/^[0-9+\-\s()]{8,20}$/.test(lead.phone)) {
+    return send(res, 400, { ok: false, error: "Please enter a valid phone number" });
+  }
 
   const leadId = `SREW-${new Date().toISOString().slice(0, 10).replaceAll("-", "")}-${randomBytes(3).toString("hex").toUpperCase()}`;
   const context = { ...(body.pageContext || {}), googleSubject: googleIdentity?.subject || "" };
@@ -242,21 +268,21 @@ export default async function handler(req, res) {
     : process.env.GOOGLE_SHEETS_GENERAL_URL;
   const sheetFields = formType === "brochure"
     ? {
-        name: lead.name,
+        name: sheetSafe(lead.name),
         email: "",
-        phone: lead.phone,
-        subject,
-        message,
-        requirement,
+        phone: sheetSafe(lead.phone),
+        subject: sheetSafe(subject),
+        message: sheetSafe(message),
+        requirement: sheetSafe(requirement),
         source: formType,
       }
     : {
-        name: lead.name,
-        email: lead.phone,
-        phone: lead.email,
-        subject,
-        message,
-        requirement,
+        name: sheetSafe(lead.name),
+        email: sheetSafe(lead.phone),
+        phone: sheetSafe(lead.email),
+        subject: sheetSafe(subject),
+        message: sheetSafe(message),
+        requirement: sheetSafe(requirement),
         source: formType,
       };
   const emailFields = {

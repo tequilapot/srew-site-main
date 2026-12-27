@@ -8,3 +8,6 @@ public/css/
 .astro/
 scripts/blog/__pycache__/
 .covers-svg/
+.env
+.env.*
+!.env.example

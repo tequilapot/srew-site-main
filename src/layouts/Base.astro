@@ -114,9 +114,14 @@ const metaDescription = clamp(description);
   <script>
     import '../scripts/site.ts';
   </script>
-  <script is:inline define:vars={{ ga: SITE.gaId, px: SITE.fbPixel }}>
+  <script type="application/json" id="analytics-ids" set:html={JSON.stringify({ ga: SITE.gaId, px: SITE.fbPixel }).replace(/</g, '\\u003c')} />
+  <script is:inline>
     // Analytics load after first interaction or 4s idle, so they never block rendering.
     (function () {
+      var ids = {};
+      try { ids = JSON.parse(document.getElementById('analytics-ids').textContent || '{}'); } catch (e) {}
+      var ga = ids.ga || '';
+      var px = ids.px || '';
       var done = false;
       function load() {
         if (done) return; done = true;

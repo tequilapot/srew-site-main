@@ -8,23 +8,23 @@ const uid = Math.random().toString(36).slice(2, 7);
   <p class="qform__h">{heading}</p>
   <p class="qform__sub">Share your material and capacity. We reply within one working day.</p>
   <div class="qform__grid">
-    <label><span>Name *</span><input name="name" required autocomplete="name" /></label>
-    <label><span>Phone *</span><input name="phone" type="tel" required autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{8,}" /></label>
-    <label class="qform__full"><span>Email *</span><input name="email" type="email" required autocomplete="email" /></label>
-    {!compact && <label><span>Company</span><input name="company" autocomplete="organization" /></label>}
-    {!compact && <label><span>Site location</span><input name="location" placeholder="District, state" /></label>}
+    <label><span>Name *</span><input name="name" required maxlength="120" autocomplete="name" /></label>
+    <label><span>Phone *</span><input name="phone" type="tel" required maxlength="60" autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{8,}" /></label>
+    <label class="qform__full"><span>Email *</span><input name="email" type="email" required maxlength="200" autocomplete="email" /></label>
+    {!compact && <label><span>Company</span><input name="company" maxlength="160" autocomplete="organization" /></label>}
+    {!compact && <label><span>Site location</span><input name="location" maxlength="160" placeholder="District, state" /></label>}
     <label><span>Capacity</span>
       <select name="capacity">
         <option value="">Select TPH</option>
         <option>Below 20 TPH</option><option>20 to 50 TPH</option><option>50 to 100 TPH</option><option>100 to 200 TPH</option><option>Above 200 TPH</option><option>Not sure yet</option>
       </select>
     </label>
-    <label><span>Material</span><input name="material" placeholder="Granite, basalt, C&D…" /></label>
-    <label class="qform__full"><span>Requirement</span><textarea name="message" rows={compact ? 2 : 3} placeholder="Product, output sizes, timeline"></textarea></label>
+    <label><span>Material</span><input name="material" maxlength="160" placeholder="Granite, basalt, C&D…" /></label>
+    <label class="qform__full"><span>Requirement</span><textarea name="message" maxlength="2400" rows={compact ? 2 : 3} placeholder="Product, output sizes, timeline"></textarea></label>
   </div>
   <input type="hidden" name="interest" value={interest} />
   <input type="hidden" name="subject" value={interest ? `Quote: ${interest}` : 'Website enquiry'} />
-  <label class="hp" aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+  <label class="hp" hidden aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
   <button type="submit" class="btn btn--accent btn--block">Send enquiry</button>
   <p class="qform__status" data-status role="status" aria-live="polite"></p>
   <p class="qform__alt">Prefer to talk? <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a> · <a href={SITE.whatsapp} target="_blank" rel="noopener">WhatsApp</a></p>
