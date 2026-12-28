@@ -4,7 +4,7 @@
  "title": "Mini Mobile Stone Crusher Plants 2-20 TPH | SREW Projects",
  "description": "Mini mobile stone crusher plants of 2, 5 and 10 TPH. Indicative prices ₹5.20 lakh, ₹6 lakh and ₹18.45 lakh + GST, ex-works Hyderabad.",
  "h1": "Mini Mobile Stone Crusher Plants: 2-20 TPH",
- "lead": "Compact mobile crushing options for smaller material-processing requirements. Choose a 2, 5 or 10 TPH configuration according to your material, feed size, required grading and site access. Capacities and prices are indicative; final equipment selection requires engineering confirmation.",
+ "lead": "Compact mobile crushing options for smaller material-processing requirements. Choose a 2, 5, 10 or 20 TPH configuration according to your material, feed size, required grading and site access. Capacities and prices are indicative; final equipment selection requires engineering confirmation.",
  "hero": {
   "src": "/images/seo/5-tph-mobile-jaw-crusher.jpg?v=navy-graphite-20261111",
   "alt": "Illustrative SREW Projects 5 TPH mini mobile crusher in navy and graphite",
