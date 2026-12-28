@@ -77,7 +77,7 @@ export async function relatedForProduct(p: Product) {
   );
   const relBlogs = rank(
     blogs,
-    (x) => (linksTo(x, p.id) ? 6 : 0) + (x.data.relatedProducts?.[0] === p.id ? 3 : 0) + tagScore(p.data.tags, x.data.tags) + (x.data.isNew ? 0.5 : 0),
+    (x) => (linksTo(x, p.id) ? 6 : 0) + (x.data.relatedProducts?.[0] === p.id ? 3 : 0) + (x.data.category === 'Commercial Guides' && x.data.relatedProducts?.includes(p.id) ? 4 : 0) + tagScore(p.data.tags, x.data.tags) + (x.data.isNew ? 0.5 : 0),
     6,
     2,
   );

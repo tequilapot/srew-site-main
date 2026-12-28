@@ -9,6 +9,7 @@ import Faq from '../components/Faq.astro';
 import data from '../data/price-list.json';
 import { SITE, abs } from '../lib/site';
 import { rupees, inr, type PriceItem } from '../lib/pricing';
+import { getCollection } from 'astro:content';
 
 const items = data.items as PriceItem[];
 const plants = items.filter((i) => i.group.startsWith('plant'));
@@ -59,8 +60,10 @@ const ld = [
   { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 const ogImage = '/images/seo/150-tph-stone-crusher-plant-full-view.webp';
+// Price and cost articles, linked from the price list so buyers and AI search can reach each machine's price guide.
+const guides = (await getCollection('blogs', (b) => b.data.category === 'Commercial Guides' && !b.data.noindex)).sort((a, b) => a.data.h1.localeCompare(b.data.h1, 'en', { numeric: true }));
 ---
-<Base title="Crusher Plant Price List and Calculator | SREW Projects" description="Stone crusher plant prices from ₹5,20,000 + GST, ex-works Hyderabad. Plants, crushers, screens and sand equipment with from prices, what is included, delivery and warranty." ogImage={ogImage} crumbs={crumbs} jsonld={ld} updated={(lastmod as any)['page/crusher-price-calculator']}>
+<Base title="Crusher Plant Price List and Calculator | SREW Projects" description={`Stone crusher plant prices from ${rupees(lowest.price)} + GST, ex-works Hyderabad. Plants, crushers, screens and sand equipment with from prices, what is included, delivery and warranty.`} ogImage={ogImage} crumbs={crumbs} jsonld={ld} updated={(lastmod as any)['page/crusher-price-calculator']}>
   <PageHero title="Crusher plant prices and calculator" lead="From prices for crusher plants, crushers, screens, sand and handling equipment, what each price includes, and an indicative budget calculator." eyebrow="Tools" crumbs={crumbs} image={{ src: ogImage, alt: '' }} />
   <section class="sec sec--tight">
     <div class="wrap">
@@ -94,6 +97,8 @@ const ogImage = '/images/seo/150-tph-stone-crusher-plant-full-view.webp';
       ))}
       <h3>Quote on request</h3>
       <p>No price is published for: {data.quoteOnly.map((q, i) => <><a href={'/' + q.source}>{q.name}</a>{i < data.quoteOnly.length - 1 ? ', ' : '.'}</>)} Plants above 250 TPH, below 2 TPH or with a custom layout are quoted per project.</p>
+      <h3>Price guides by machine and capacity</h3>
+      <ul>{guides.map((g) => <li><a href={`/blogs/${g.id}`}>{g.data.h1}</a></li>)}</ul>
     </div>
   </section>
   <section class="sec" id="price-guide">
