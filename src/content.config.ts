@@ -3,7 +3,7 @@ import { glob } from 'astro/loaders';
 
 const image = z.object({ src: z.string(), alt: z.string().default(''), srcset: z.string().optional().default('') });
 const faq = z.object({ q: z.string(), a: z.string() });
-const video = z.object({ id: z.string(), title: z.string().default(''), desc: z.string().optional().default(''), duration: z.string().optional().default('') });
+const video = z.object({ id: z.string(), title: z.string().default(''), desc: z.string().optional().default(''), duration: z.string().optional().default(''), uploadDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional() });
 const download = z.object({ name: z.string(), href: z.string(), meta: z.string().optional().default('PDF') });
 
 const shared = {
@@ -21,7 +21,7 @@ const shared = {
   tags: z.array(z.string()).optional().default([]),
   // Show a YouTube Short as the hero media: true uses the site default (src/data/hero-video.json),
   // an object gives this page its own Short (poster = path prefix of -400/-720 .avif/.webp/.jpg files).
-  heroVideo: z.union([z.boolean(), z.object({ id: z.string(), title: z.string(), desc: z.string(), poster: z.string(), url: z.string() })]).optional().default(false),
+  heroVideo: z.union([z.boolean(), z.object({ id: z.string(), title: z.string(), desc: z.string(), poster: z.string(), url: z.string(), uploadDate: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).optional() })]).optional().default(false),
 };
 
 const products = defineCollection({
