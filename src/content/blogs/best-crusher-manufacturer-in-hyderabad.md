@@ -5,8 +5,9 @@
  "h1": "Looking for the best crusher manufacturer in Hyderabad? Make these 8 checks first",
  "lead": "Every crusher maker calls itself the best. A plant that runs for years is decided by eight plain checks you can make in one factory visit and two phone calls.",
  "hero": {
-  "src": "/images/blog/plant1-800.webp",
-  "alt": "250 TPH aggregate plant built by SREW Projects for Singareni Collieries"
+  "src": "/images/projects/250-tph-stone-crusher-plant-feed-tower-800.webp",
+  "alt": "250 TPH stone crusher plant with feed bin, ladder and conveyor, built by SREW Projects for Singareni Collieries",
+  "srcset": "/images/projects/250-tph-stone-crusher-plant-feed-tower-480.webp 480w, /images/projects/250-tph-stone-crusher-plant-feed-tower-800.webp 800w, /images/projects/250-tph-stone-crusher-plant-feed-tower-1280.webp 1280w"
  },
  "category": "Regional Guides",
  "keyword": "best crusher manufacturer in hyderabad",
@@ -74,6 +75,8 @@ Search for **crusher manufacturers in Hyderabad** and every result says it is th
 
 Ask to visit the works on a normal working day. You should see frames being welded, shafts being machined and machines being assembled, not only a finished machine painted for show. A real factory visit tells you more than any brochure.
 
+<figure><img src="/images/projects/200-tph-stone-crusher-equipment-on-trailer-800.webp" alt="200 TPH stone crusher plant equipment loaded for transport, with S.R.Engineering Works painted on the machine" width="800" height="600" loading="lazy" decoding="async" /><figcaption>200 TPH stone crusher plant equipment built by SREW Projects, loaded for dispatch.</figcaption></figure>
+
 ### 2. Is the plant sized to your rock?
 
 A good manufacturer asks about your material before quoting: rock type, largest feed size, product sizes and output in TPH. A quote that arrives without those questions is a standard machine, not your plant. SREW Projects builds every machine on demand for the buyer's material and site.
@@ -85,6 +88,8 @@ Ask for the ex-works price, the GST, and what is included and excluded: freight,
 ### 4. Does the maker build the size you need?
 
 Buy from a maker whose standard range covers your output, so you are not the first customer for that size. SREW Projects builds mini mobile crushers of 2 to 20 TPH, and stone crusher plants and mobile crushers of 30 to 250 TPH. We do not build plants above 250 TPH.
+
+<figure style="max-width:420px"><img src="/images/projects/2-tph-mini-mobile-jaw-crusher-800.webp" alt="2 TPH mobile jaw crusher with screen on a wheeled chassis, built by SREW Projects" width="800" height="1314" loading="lazy" decoding="async" /><figcaption>2 TPH mini mobile jaw crusher with screen on a wheeled chassis.</figcaption></figure>
 
 ### 5. Are spares in stock?
 
@@ -101,6 +106,8 @@ Dispatch time and warranty belong in the quotation, not in a phone promise. At S
 ### 8. Can you visit a running plant?
 
 Ask for a plant that has been running for a while and go and see it work. Talk to the operator, not only the owner. SREW Projects has built for NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.
+
+<figure><img src="/images/projects/150-tph-crushing-screening-washing-plant-800.webp" alt="150 TPH crushing, screening and washing plant with an inclined screen, conveyors and bins, by SREW Projects" width="800" height="450" loading="lazy" decoding="async" /><figcaption>150 TPH crushing, screening and washing plant by SREW Projects.</figcaption></figure>
 
 ## How SREW Projects answers the 8 checks
 
