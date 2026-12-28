@@ -16,7 +16,7 @@ export const GET: APIRoute = async () => {
     '',
     ...SITE.facts.map((f) => `- ${f}`),
     '',
-    `Contact: ${SITE.phoneDisplay} or ${SITE.phone2Display}, ${SITE.email} (also ${SITE.email2}), ${SITE.addressLine}. Hours: ${SITE.hours}. Map: ${SITE.mapUrl}`,
+    `Contact: ${SITE.phoneDisplay} (call or WhatsApp), ${SITE.email}, ${SITE.addressLine}. Hours: ${SITE.hours}. Map: ${SITE.mapUrl}`,
     '',
     ...CATEGORY_ORDER.flatMap((k) => {
       const items = products.filter((p) => p.data.category === k);
@@ -45,6 +45,8 @@ export const GET: APIRoute = async () => {
     line('HTML sitemap', '/sitemap'),
     `- [Google Business Profile](${SITE.gbpUrl})`,
     line('Warranty and returns', '/returns-warranty'),
+    line('Shipping policy (India and export)', '/shipping-policy'),
+    line('Full reference for AI tools', '/llms-full.txt'),
     '',
   ];
   return new Response(out.join('\n'), { headers: { 'Content-Type': 'text/plain; charset=utf-8' } });

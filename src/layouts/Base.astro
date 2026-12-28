@@ -4,6 +4,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import VideoModal from '../components/VideoModal.astro';
 import { SITE, CATEGORIES, CATEGORY_ORDER, abs } from '../lib/site';
+import { returnPolicyLd } from '../lib/commerce';
 import LastUpdated from '../components/LastUpdated.astro';
 
 export interface Crumb { name: string; href?: string }
@@ -38,7 +39,6 @@ const org = {
   address: { '@type': 'PostalAddress', streetAddress: SITE.address.street, addressLocality: SITE.address.locality, addressRegion: SITE.address.region, postalCode: SITE.address.postalCode, addressCountry: SITE.address.country },
   contactPoint: [
     { '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales', email: SITE.email, areaServed: ['IN', 'MG', 'KE', 'UG'], availableLanguage: ['English', 'Hindi', 'Telugu'] },
-    { '@type': 'ContactPoint', telephone: SITE.phone2, contactType: 'customer service', email: SITE.email, areaServed: 'IN', availableLanguage: ['English', 'Hindi', 'Telugu'] },
   ],
   areaServed: [{ '@type': 'Country', name: 'India' }, ...SITE.exportCountries.map((c) => ({ '@type': 'Country', name: c }))],
   sameAs: SITE.sameAs,
@@ -46,6 +46,7 @@ const org = {
   description: SITE.description,
   slogan: SITE.tagline,
   disambiguatingDescription: SITE.facts.join(' '),
+  hasMerchantReturnPolicy: returnPolicyLd(),
   knowsAbout: [...CATEGORY_ORDER.map((k) => CATEGORIES[k].label), 'Mini mobile stone crushers', 'Stone crusher plants', 'Coal crushers', 'Glass bottle crushers'],
   location: { '@id': SITE.url + '/#localbusiness' },
 };

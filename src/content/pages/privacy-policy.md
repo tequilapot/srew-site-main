@@ -12,7 +12,7 @@
 
 <p>Last updated: November 6, 2026</p>
 <h3>1. Introduction</h3>
-<p>Welcome to SREW Projects (S.R.Engineering Works) ("we," "our," or "us"). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice, or our practices with regards to your personal information, please contact us at srenggworks2016@gmail.com.</p>
+<p>Welcome to SREW Projects (S.R.Engineering Works) ("we," "our," or "us"). We are committed to protecting your personal information and your right to privacy. If you have any questions or concerns about this privacy notice, or our practices with regards to your personal information, please contact us at contact@srewprojects.com.</p>
 <p>This privacy notice describes how we might use your information if you:</p>
 <ul>
 <li>Visit our website at srewprojects.com</li>
@@ -57,5 +57,5 @@
 <h3>9. Do We Make Updates to This Notice?</h3>
 <p>We may update this privacy notice from time to time. The updated version will be indicated by an updated "Last updated" date and the updated version will be effective as soon as it is accessible. We encourage you to review this privacy notice frequently to be informed of how we are protecting your information.</p>
 <h3>10. How Can You Contact Us About This Notice?</h3>
-<p>If you have questions or comments about this notice, you may email us at srenggworks2016@gmail.com or by post to:</p>
+<p>If you have questions or comments about this notice, you may email us at contact@srewprojects.com or by post to:</p>
 <p>SREW Projects (S.R.Engineering Works)<br/> Sy.No.155/A, Ayyappa Temple Road, Dullapally<br/> Hyderabad, Medchal-Malkajgiri, Telangana 500100<br/> India<br/> GSTIN: 36BEIPR4767N1ZL</p>

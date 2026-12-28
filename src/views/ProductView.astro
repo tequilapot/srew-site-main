@@ -16,6 +16,7 @@ import HeroVideo from '../components/HeroVideo.astro';
 import defaultVideo from '../data/hero-video.json';
 import { render } from 'astro:content';
 import { SITE, CATEGORIES, abs } from '../lib/site';
+import { returnPolicyLd, shippingDetailsLd } from '../lib/commerce';
 import { relatedForProduct, priceOf, capacityOf, type Product } from '../lib/graph';
 import { productAnswer, productFaqs } from '../lib/aeo';
 
@@ -50,6 +51,8 @@ if (priceNum > 0) {
     '@type': 'Offer', priceCurrency: 'INR', price: priceNum, availability: 'https://schema.org/InStock', url: abs(`/${entry.id}`),
     seller: { '@id': SITE.url + '/#organization' }, itemCondition: 'https://schema.org/NewCondition',
     priceSpecification: { '@type': 'UnitPriceSpecification', price: priceNum, priceCurrency: 'INR', valueAddedTaxIncluded: false },
+    hasMerchantReturnPolicy: returnPolicyLd(),
+    shippingDetails: shippingDetailsLd(),
   };
 }
 // Google requires offers, review or rating on Product. Without a published price, describe the item as a plain Thing.

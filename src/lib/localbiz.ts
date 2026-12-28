@@ -14,7 +14,7 @@ export function localBusinessLd() {
     image: abs(SITE.defaultOg),
     logo: abs(SITE.logo),
     url: SITE.url,
-    telephone: [SITE.phone, SITE.phone2],
+    telephone: SITE.phone,
     email: SITE.email,
     taxID: SITE.gst,
     priceRange: '₹₹₹',
@@ -24,7 +24,6 @@ export function localBusinessLd() {
     openingHoursSpecification: [{ '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'], opens: '09:00', closes: '18:00' }],
     contactPoint: [
       { '@type': 'ContactPoint', telephone: SITE.phone, contactType: 'sales' },
-      { '@type': 'ContactPoint', telephone: SITE.phone2, contactType: 'customer service' },
     ],
     areaServed: [
       ...SITE.areaServed.map((a) => ({ '@type': 'State', name: a })),
