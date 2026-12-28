@@ -61,7 +61,7 @@ const steps = [
   ['Installation and training', `Our team handles erection, trials and commissioning at your site ${inPlace}, and trains your operators.`],
 ];
 const cover = [
-  ['Complete crusher plants', 'Stationary, mobile and modular plants from 2 to 250 TPH.', '/products#plants'],
+  ['Complete crusher plants', 'Stationary, mobile and modular plants of 20 to 250 TPH, and mini mobile plants of 2 to 10 TPH.', '/products#plants'],
   ['Crushers', 'Jaw, cone, VSI, impact, hammer and roller crushers.', '/products#crushers'],
   ['Screening', 'Vibrating screens for sizing and grading aggregates and sand.', '/products#screens'],
   ['Sand processing', 'Sand washers, dewatering screens, fine sand recovery and dryers.', '/products#sand'],
@@ -82,7 +82,7 @@ const industries = [
 ];
 const faqs = [
   { q: `Do you supply stone crusher plants to ${place}?`, a: c?.delivered ? `Yes. SREW Projects has delivered plants to ${c.name}. We build plants of 2 to 250 TPH at our works in Hyderabad, India.` : `Yes. SREW Projects builds plants of 2 to 250 TPH at its works in Hyderabad, India, and quotes for sites ${inPlace} per project. We have delivered plants to ${delivered}.` },
-  { q: `How are prices quoted for a site ${inPlace}?`, a: 'Published prices are from prices, ex-works Hyderabad. Plants start from ₹5,20,000 for a 2 TPH mini mobile plant and from ₹23,00,000 for a 20 TPH stationary plant. For a site outside India we quote per project, with freight, installation and site work shown as separate lines.' },
+  { q: `How are prices quoted for a site ${inPlace}?`, a: 'Published prices are from prices, ex-works Hyderabad. Plants start from ₹5,20,000 for a 2 TPH mini mobile plant and from ₹38,00,000 for a 20 TPH stationary plant. For a site outside India we quote per project, with freight, installation and site work shown as separate lines.' },
   { q: `Do you install and commission the plant ${inPlace}?`, a: 'Yes. Our team handles erection, trials and commissioning at your site in India or abroad, and trains your operators. Installation is quoted as an additional charge.' },
   { q: 'What support do you give after commissioning?', a: 'Spares from stock, repairs and operator training. Machines carry a 6 to 12 month warranty against manufacturing defects, depending on the product. Wear parts are not covered by warranty.' },
   { q: 'How long does dispatch take?', a: 'Machines are fabricated to order. Dispatch is usually 6 to 30 days from order confirmation, depending on the machine. Shipping time to your site depends on the route and is confirmed with the freight quotation.' },
@@ -148,7 +148,7 @@ const others = countries.filter((x) => x.slug !== Astro.props.slug);
         </div>
         <div class="block prose">
           <h2>Prices</h2>
-          <p>Plants start from <strong>₹5,20,000</strong> for a 2 TPH mini mobile plant and from <strong>₹23,00,000</strong> for a 20 TPH stationary plant, ex-works Hyderabad. Freight, installation and site work {inPlace} are quoted separately. See the <a href="/crusher-price-calculator">full price list and calculator</a>.</p>
+          <p>Plants start from <strong>₹5,20,000</strong> for a 2 TPH mini mobile plant and from <strong>₹38,00,000</strong> for a 20 TPH stationary plant, ex-works Hyderabad. Freight, installation and site work {inPlace} are quoted separately. See the <a href="/crusher-price-calculator">full price list and calculator</a>.</p>
         </div>
         <div class="block"><Faq faqs={faqs} heading={`Questions from buyers ${inPlace}`} /></div>
       </div>

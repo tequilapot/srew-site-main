@@ -48,7 +48,7 @@
 ---
 
 <h2>Who we are</h2>
-<p>SREW Projects designs, builds and installs crushing, screening, sand and material handling plants of 2 to 250 TPH at its works in Dullapally, Hyderabad. We work with operators in mining, aggregates, construction and recycling.</p>
+<p>SREW Projects designs, builds and installs standard crushing and screening plants of 20 to 250 TPH, mini mobile plants of 2 to 10 TPH, and sand and material handling equipment at its works in Dullapally, Hyderabad. We work with operators in mining, aggregates, construction and recycling.</p>
 <p>We coordinate equipment selection, fabrication and plant integration around the material, target output and site requirements agreed for each project.</p>
 <p><strong>SREW Projects is a unit of S.R.Engineering Works | GSTIN 36BEIPR4767N1ZL</strong></p>
 <h2>What we build</h2>
