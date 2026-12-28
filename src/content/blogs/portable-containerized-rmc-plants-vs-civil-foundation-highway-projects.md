@@ -54,7 +54,7 @@
   },
   {
    "q": "Does SREW Projects supply the aggregates equipment?",
-   "a": "Yes. SREW Projects builds stone crusher plants from 20 to 250 TPH, mobile crusher plants and M-Sand VSI plants that supply aggregate to highway concrete plants."
+   "a": "Yes. SREW Projects builds stone crusher plants from 30 to 250 TPH, mobile crusher plants and M-Sand VSI plants that supply aggregate to highway concrete plants."
   }
  ],
  "published": "2026-12-01",

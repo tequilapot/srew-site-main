@@ -1,8 +1,8 @@
 ---
 {
- "title": "Stone Crusher Plant 20-250 TPH, ₹38 Lakh+ | SREW Projects",
- "description": "Stone crusher plant maker in Hyderabad: standard plants of 20 to 250 TPH. Published 30 TPH price ₹38 lakh + GST, ex-works. Mini 2-10 TPH plants listed apart.",
- "h1": "Stone Crusher Plant Manufacturer in Hyderabad: Standard Plants 20-250 TPH",
+ "title": "Stone Crusher Plant 30-250 TPH, ₹38 Lakh+ | SREW Projects",
+ "description": "Stone crusher plant maker in Hyderabad: standard plants of 30 to 250 TPH. Published 30 TPH price ₹38 lakh + GST, ex-works. Mini 2-20 TPH plants listed apart.",
+ "h1": "Stone Crusher Plant Manufacturer in Hyderabad: Standard Plants 30-250 TPH",
  "lead": "A stone crusher plant from SREW Projects is a complete crushing plant: grizzly feeder, primary jaw crusher, secondary cone or HSI crusher, optional VSI for M-sand, vibrating screens, conveyors and control panel. We design the flow sheet for your rock, product sizes and site, then fabricate, install and commission it.",
  "hero": {
   "src": "/images/seo/150-tph-stone-crusher-plant-full-view.webp",
@@ -17,7 +17,7 @@
   },
   {
    "q": "Which capacities do you supply?",
-   "a": "Standard plants: 20-250 TPH. Mini mobile plants: 2-10 TPH. See the capacity guide for indicative sizes."
+   "a": "Standard plants: 30-250 TPH. Mini mobile plants: 2-20 TPH. See the capacity guide for indicative sizes."
   },
   {
    "q": "How much does a stone crusher plant cost?",
@@ -89,7 +89,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "20-250 TPH"
+   "value": "30-250 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -138,7 +138,7 @@
 <tr><td>250 TPH 3-stage stone crusher plant</td><td>250 TPH</td><td>Jaw 42x30 + cone + VSI + 2 screens</td><td>₹3,25,00,000 + GST (₹3,83,50,000 incl. 18% GST)</td></tr></tbody></table>
 <p>Prices + GST, ex-works Hyderabad. Compare every crusher on the <a href="/stone-crusher-machine-price">stone crusher machine price list</a>.</p>
 <p>Need a mini mobile plant?</p>
-<p>Our <a href="/mini-stone-crusher-plant">2-10 TPH mini mobile plants</a> are a separate range. Confirm feed size, output grading and site requirements with our team before ordering. The 20 TPH standard configuration and quotation require engineering confirmation.</p>
+<p>Our <a href="/mini-stone-crusher-plant">2-20 TPH mini mobile plants</a> are a separate range. Confirm feed size, output grading and site requirements with our team before ordering. The 20 TPH standard configuration and quotation require engineering confirmation.</p>
 <h2>Stone Crusher Plant gallery</h2>
 <div class="fig-grid"><figure><img width="1600" height="739" alt="Stone Crusher Plant by SREW Projects Hyderabad, 100 tph stone crusher plant hyderabad" decoding="async" loading="lazy" src="/images/seo/100-tph-stone-crusher-plant-hyderabad.webp"/><figcaption>Stone Crusher Plant by SREW Projects Hyderabad, 100 tph stone crusher plant hyderabad</figcaption></figure>
 <figure><img width="1600" height="1200" alt="Stone Crusher Plant by SREW Projects Hyderabad, 200 tph stone crusher plant" decoding="async" loading="lazy" src="/images/seo/200-tph-stone-crusher-plant.webp"/><figcaption>Stone Crusher Plant by SREW Projects Hyderabad, 200 tph stone crusher plant</figcaption></figure>
@@ -150,7 +150,7 @@
 <figure><img width="1200" height="1600" alt="Stone Crusher Plant by SREW Projects Hyderabad, vsi crusher tower stone crusher plant" decoding="async" loading="lazy" src="/images/seo/vsi-crusher-tower-stone-crusher-plant.webp"/><figcaption>Stone Crusher Plant by SREW Projects Hyderabad, vsi crusher tower stone crusher plant</figcaption></figure>
 <figure><img width="1600" height="1200" alt="Stone Crusher Plant by SREW Projects Hyderabad, surge hopper tower crusher plant" decoding="async" loading="lazy" src="/images/seo/surge-hopper-tower-crusher-plant.webp"/><figcaption>Stone Crusher Plant by SREW Projects Hyderabad, surge hopper tower crusher plant</figcaption></figure></div>
 <p><details><summary>How much does a stone crusher plant cost?</summary><p>30 TPH ₹38,00,000; 50 TPH ₹65,00,000; 100 TPH ₹1,15,00,000; 150 TPH ₹2,00,00,000; 200 TPH ₹3,10,00,000; 250 TPH ₹3,25,00,000 (all + GST, ex-works Hyderabad).</p>
-</details><details><summary>Which capacities do you supply?</summary><p>Standard plants: 20-250 TPH. <a href="/mini-stone-crusher-plant">Mini mobile plants: 2-10 TPH</a>. See the capacity guide for indicative sizes.</p>
+</details><details><summary>Which capacities do you supply?</summary><p>Standard plants: 30-250 TPH. <a href="/mini-stone-crusher-plant">Mini mobile plants: 2-20 TPH</a>. See the capacity guide for indicative sizes.</p>
 </details><details><summary>Do you install and commission?</summary><p>Yes, SREW Projects fabricates in Hyderabad and installs and commissions plants across India.</p>
 </details></p>
 <h2>Equipment used alongside</h2>

@@ -52,7 +52,7 @@
   },
   {
    "q": "Does SREW build quarry-duty plants?",
-   "a": "SREW builds crushing plants from 20 to 250 TPH. Specify the rock, hours per day and feed size so the quotation reflects the duty."
+   "a": "SREW builds crushing plants from 30 to 250 TPH. Specify the rock, hours per day and feed size so the quotation reflects the duty."
   }
  ],
  "published": "2026-12-01",

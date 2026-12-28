@@ -1,9 +1,9 @@
 ---
 {
  "heroVideo": true,
- "title": "Mini Mobile Stone Crusher Plants 2-10 TPH | SREW Projects",
+ "title": "Mini Mobile Stone Crusher Plants 2-20 TPH | SREW Projects",
  "description": "Mini mobile stone crusher plants of 2, 5 and 10 TPH. Indicative prices ₹5.20 lakh, ₹6 lakh and ₹18.45 lakh + GST, ex-works Hyderabad.",
- "h1": "Mini Mobile Stone Crusher Plants: 2-10 TPH",
+ "h1": "Mini Mobile Stone Crusher Plants: 2-20 TPH",
  "lead": "Compact mobile crushing options for smaller material-processing requirements. Choose a 2, 5 or 10 TPH configuration according to your material, feed size, required grading and site access. Capacities and prices are indicative; final equipment selection requires engineering confirmation.",
  "hero": {
   "src": "/images/seo/5-tph-mobile-jaw-crusher.jpg?v=navy-graphite-20261111",
@@ -18,11 +18,11 @@
   },
   {
    "q": "What capacities do you build?",
-   "a": "Mini mobile plants cover 2-10 TPH. Standard plants cover 20-250 TPH."
+   "a": "Mini mobile plants cover 2-20 TPH. Standard plants cover 30-250 TPH."
   },
   {
    "q": "What is the price of a mobile stone crusher plant in India?",
-   "a": "2 TPH: ₹5,20,000; 5 TPH: ₹6,00,000; 10 TPH: ₹18,45,000. All prices are indicative, + GST, ex-works Hyderabad."
+   "a": "2 TPH: ₹5,20,000; 5 TPH: ₹6,00,000; 10 TPH: ₹18,45,000; 20 TPH: ₹23,00,000. All prices are indicative, + GST, ex-works Hyderabad."
   }
  ],
  "downloads": [
@@ -43,7 +43,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "2-10 TPH"
+   "value": "2-20 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -84,11 +84,12 @@
 <tr><th>Model</th><th>Capacity</th><th>Configuration</th><th>Price (INR, + GST, ex-works Hyderabad)</th></tr></thead><tbody>
 <tr><td>2 TPH mini mobile plant</td><td>2 TPH</td><td>Mini jaw and screen; final specification by quotation</td><td>₹5,20,000 + GST (₹6,13,600 incl. 18% GST)</td></tr>
 <tr><td>5 TPH mini mobile plant</td><td>5 TPH</td><td>Jaw and vibrating screen on mobile chassis; final specification by quotation</td><td>₹6,00,000 + GST (₹7,08,000 incl. 18% GST)</td></tr>
-<tr><td>10 TPH mini mobile plant</td><td>10 TPH</td><td>Wheel-mounted jaw and screen; feed size, jaw model and grading require confirmation</td><td>₹18,45,000 + GST (₹21,77,100 incl. 18% GST)</td></tr></tbody></table>
+<tr><td>10 TPH mini mobile plant</td><td>10 TPH</td><td>Wheel-mounted jaw and screen; feed size, jaw model and grading require confirmation</td><td>₹18,45,000 + GST (₹21,77,100 incl. 18% GST)</td></tr>
+<tr><td>20 TPH plant</td><td>20 TPH</td><td>Jaw 24x15 + screen + conveyor; final specification by quotation</td><td>₹23,00,000 + GST (₹27,14,000 incl. 18% GST)</td></tr></tbody></table>
 <p>Prices + GST, ex-works Hyderabad.</p>
 
-<p><details><summary>What is the price of a mobile stone crusher plant in India?</summary><p>2 TPH: ₹5,20,000; 5 TPH: ₹6,00,000; 10 TPH: ₹18,45,000. All prices are indicative, + GST, ex-works Hyderabad.</p>
-</details><details><summary>What capacities do you build?</summary><p>Mini mobile plants cover 2-10 TPH. <a href="/stone-crusher-plant">Standard plants cover 20-250 TPH</a>.</p>
+<p><details><summary>What is the price of a mobile stone crusher plant in India?</summary><p>2 TPH: ₹5,20,000; 5 TPH: ₹6,00,000; 10 TPH: ₹18,45,000; 20 TPH: ₹23,00,000. All prices are indicative, + GST, ex-works Hyderabad.</p>
+</details><details><summary>What capacities do you build?</summary><p>Mini mobile plants cover 2-20 TPH. <a href="/stone-crusher-plant">Standard plants cover 30-250 TPH</a>.</p>
 </details><details><summary>How do I select a mini plant?</summary><p>Share material type, maximum feed size, required product sizes, power availability and project location. Our team will confirm the configuration and site requirements.</p>
 </details></p>
 <h2>Equipment used alongside</h2>

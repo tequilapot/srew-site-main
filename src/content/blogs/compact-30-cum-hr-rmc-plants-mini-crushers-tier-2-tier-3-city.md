@@ -99,7 +99,7 @@ If nearby quarries charge high delivered rates or supply flaky stone and dusty c
 | Single-stage crusher plant | 30 TPH | Jaw 24x15, screen and conveyors | ₹38,00,000 |
 | Industrial storage silo | 10 to 100 t | Mild steel IS 1079, 10 mm sheet | ₹8,00,000 |
 
-Notice the capacity math before ordering. A 2 to 10 TPH [mini stone crusher plant](/mini-stone-crusher-plant) is suited to small captive jobs, block makers or trial crushing, whereas a commercial 30 cu.m/hr RMC plant running 150 cu.m/day needs roughly 250 tonnes of aggregate daily, which aligns far better with a 30 TPH [stone crusher plant](/stone-crusher-plant) running one steady shift.
+Notice the capacity math before ordering. A 2 to 20 TPH [mini stone crusher plant](/mini-stone-crusher-plant) is suited to small captive jobs, block makers or trial crushing, whereas a commercial 30 cu.m/hr RMC plant running 150 cu.m/day needs roughly 250 tonnes of aggregate daily, which aligns far better with a 30 TPH [stone crusher plant](/stone-crusher-plant) running one steady shift.
 
 ## Automation, controls and site readiness
 

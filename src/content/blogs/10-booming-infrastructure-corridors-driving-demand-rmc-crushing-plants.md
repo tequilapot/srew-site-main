@@ -54,7 +54,7 @@
   },
   {
    "q": "Can SREW Projects supply crushers, silos, and conveyors to corridor sites anywhere in India?",
-   "a": "Yes. SREW Projects ships 20 to 250 TPH stationary and mobile stone crushers, VSI M-Sand units, storage silos, belt conveyors, and control panels from Hyderabad to project camps across India."
+   "a": "Yes. SREW Projects ships 30 to 250 TPH stationary and mobile stone crushers, VSI M-Sand units, storage silos, belt conveyors, and control panels from Hyderabad to project camps across India."
   }
  ],
  "published": "2026-12-02",

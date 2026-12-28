@@ -113,4 +113,4 @@ The 3D model should not be filed after the drawings are issued. Use it to plan t
 
 ## Where SREW Projects fits
 
-SREW Projects, an ISO 9001:2015 certified manufacturer in Dullapally, Hyderabad, engineers custom layouts for [stone crusher plants](/stone-crusher-plant) from 20 to 250 TPH, with design, fabrication, installation and commissioning by one team. Share your site survey for a layout review, and see the [crusher plant capacity](/crusher-plant-capacity) page for published prices.
+SREW Projects, an ISO 9001:2015 certified manufacturer in Dullapally, Hyderabad, engineers custom layouts for [stone crusher plants](/stone-crusher-plant) from 30 to 250 TPH, with design, fabrication, installation and commissioning by one team. Share your site survey for a layout review, and see the [crusher plant capacity](/crusher-plant-capacity) page for published prices.

@@ -92,7 +92,7 @@ SREW Projects publishes prices for many machines, such as the [jaw crusher](/jaw
 
 ## Where new Indian equipment wins
 
-1. A typical 20 to 250 TPH crushing and screening plant.
+1. A typical 30 to 250 TPH crushing and screening plant.
 2. Projects that need quick delivery and commissioning.
 3. Buyers who want warranty and financing.
 4. Plants running on Indian rock, power and climate.

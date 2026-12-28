@@ -54,7 +54,7 @@ A **mobile crusher** mounts the crusher, screen and conveyors on a chassis or sk
 
 All prices are + GST, ex-works Hyderabad.
 
-### Mini mobile plants (2-10 TPH)
+### Mini mobile plants (2-20 TPH)
 
 | Model | Configuration | Price |
 |---|---|---|

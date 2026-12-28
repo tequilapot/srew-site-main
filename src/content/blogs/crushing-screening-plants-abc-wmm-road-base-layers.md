@@ -52,7 +52,7 @@
   },
   {
    "q": "Which SREW plants suit road contractors?",
-   "a": "SREW Projects builds stone crusher plants from 20 to 250 TPH, with prices from ₹38,00,000 + GST for a 30 TPH plant, and mobile plants from ₹38,50,000 + GST for 50 to 150 TPH."
+   "a": "SREW Projects builds stone crusher plants from 30 to 250 TPH, with prices from ₹38,00,000 + GST for a 30 TPH plant, and mobile plants from ₹38,50,000 + GST for 50 to 150 TPH."
   }
  ],
  "published": "2026-12-01",

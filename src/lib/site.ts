@@ -60,7 +60,7 @@ export const CATEGORIES: Record<string, { label: string; short: string; blurb: s
   plants: {
     label: 'Crushing Plants',
     short: 'Plants',
-    blurb: 'Turnkey stationary, mobile and modular plants of 20 to 250 TPH, and mini mobile plants of 2 to 10 TPH.',
+    blurb: 'Turnkey stationary, mobile and modular plants of 30 to 250 TPH, and mini mobile plants of 2 to 20 TPH.',
     image: '/images/cards/stone-crusher-plant.webp',
   },
   crushers: {

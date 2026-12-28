@@ -693,7 +693,7 @@
   "id": "mobile-crusher",
   "term": "Mobile crusher plant",
   "category": "Plant, handling and fabrication",
-  "definition": "A crushing plant built on a wheeled or tyre-mounted chassis, or on skids in the modular type, so it can be moved between sites. SREW lists mini mobile plants of 2 to 10 TPH and mobile and modular plants of 20 to 250 TPH.",
+  "definition": "A crushing plant built on a wheeled or tyre-mounted chassis, or on skids in the modular type, so it can be moved between sites. SREW lists mini mobile plants of 2 to 20 TPH and mobile and modular plants of 30 to 250 TPH.",
   "links": [
    {
     "label": "Mobile stone crusher plant",
@@ -1058,7 +1058,7 @@
   "id": "stone-crusher-plant",
   "term": "Stone crusher plant",
   "category": "Plant, handling and fabrication",
-  "definition": "A complete crushing plant: grizzly feeder, primary jaw crusher, secondary cone or HSI crusher, an optional VSI for M-Sand, vibrating screens, conveyors and a control panel. SREW designs the flowsheet for the rock, product sizes and site, and builds standard plants of 20 to 250 TPH.",
+  "definition": "A complete crushing plant: grizzly feeder, primary jaw crusher, secondary cone or HSI crusher, an optional VSI for M-Sand, vibrating screens, conveyors and a control panel. SREW designs the flowsheet for the rock, product sizes and site, and builds standard plants of 30 to 250 TPH.",
   "links": [
    {
     "label": "Stone crusher plant",

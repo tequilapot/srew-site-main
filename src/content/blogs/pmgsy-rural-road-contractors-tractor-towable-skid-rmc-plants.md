@@ -91,7 +91,7 @@ A good rule is to estimate your annual concrete volume and the distance to the n
 
 Concrete needs about 1.6 to 1.9 tonnes of aggregate per cubic metre. For a rural contractor, that means bringing sand and coarse aggregate to site in quantity.
 
-- **Coarse aggregate.** A nearby quarry crusher works, or a [mobile stone crusher plant](/mobile-stone-crusher-plant) can be placed at the quarry or a central stockyard. SREW's mobile cone crusher plant for 50 to 150 TPH is listed from ₹38,50,000 + GST, and smaller mini plants of 2 to 10 TPH exist for very small contractors.
+- **Coarse aggregate.** A nearby quarry crusher works, or a [mobile stone crusher plant](/mobile-stone-crusher-plant) can be placed at the quarry or a central stockyard. SREW's mobile cone crusher plant for 50 to 150 TPH is listed from ₹38,50,000 + GST, and smaller mini plants of 2 to 20 TPH exist for very small contractors.
 - **Sand.** River sand is increasingly restricted, so many contractors switch to M-Sand. A [VSI crusher](/vsi-crusher-m-sand) from 30 to 250 TPH produces crushed sand, and a [washing machine](/sand-washing-machine) removes dust and silt.
 - **Storage.** Separate bins or covered stockpiles for 10 mm, 20 mm and sand, so moisture and grading stay consistent.
 

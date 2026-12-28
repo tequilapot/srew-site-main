@@ -1,9 +1,9 @@
 ---
 {
- "title": "Mobile Crusher Plant 20-250 TPH, ₹38.5L+ | SREW Projects",
- "description": "Mobile crusher plants from 20 to 250 TPH, from ₹38.5 lakh + GST. Compare wheel-mounted and modular setups, site access, relocation and output.",
- "h1": "Mobile Stone Crusher Plants: Standard Range 20-250 TPH",
- "lead": "SREW Projects supplies wheel-mounted and modular crushing and screening configurations for quarry and project sites. The standard plant category covers 20-250 TPH; the models listed below start at 50 TPH. Plant selection, foundations, transport and commissioning requirements are confirmed for each site.",
+ "title": "Mobile Crusher Plant 30-250 TPH, ₹38.5L+ | SREW Projects",
+ "description": "Mobile crusher plants from 30 to 250 TPH, from ₹38.5 lakh + GST. Compare wheel-mounted and modular setups, site access, relocation and output.",
+ "h1": "Mobile Stone Crusher Plants: Standard Range 30-250 TPH",
+ "lead": "SREW Projects supplies wheel-mounted and modular crushing and screening configurations for quarry and project sites. The standard plant category covers 30-250 TPH; the models listed below start at 50 TPH. Plant selection, foundations, transport and commissioning requirements are confirmed for each site.",
  "hero": {
   "src": "/images/real/mobile-crushing-unit-srew-projects.webp",
   "alt": "30 TPH wheel-mounted mobile crushing unit built by SREW Projects",
@@ -17,7 +17,7 @@
   },
   {
    "q": "What capacities do you build?",
-   "a": "Standard category: 20-250 TPH. Listed standard mobile models begin at 50 TPH. Mini mobile plants cover 2-10 TPH. Availability and the final layout require a project quotation."
+   "a": "Standard category: 30-250 TPH. Listed standard mobile models begin at 50 TPH. Mini mobile plants cover 2-20 TPH. Availability and the final layout require a project quotation."
   },
   {
    "q": "What is the price of a mobile stone crusher plant in India?",
@@ -46,7 +46,7 @@
  "keySpecs": [
   {
    "label": "Capacity",
-   "value": "20-250 TPH"
+   "value": "30-250 TPH"
   },
   {
    "label": "Price, ex-works Hyderabad",
@@ -80,7 +80,7 @@
 }
 ---
 
-<p>For smaller outputs, see <a href="/mini-stone-crusher-plant">mini mobile plants, 2-10 TPH</a>.</p>
+<p>For smaller outputs, see <a href="/mini-stone-crusher-plant">mini mobile plants, 2-20 TPH</a>.</p>
 <h2>Mobile Stone Crusher Plant models, specifications and prices</h2>
 <table><thead>
 <tr><th>Model</th><th>Capacity</th><th>Configuration</th><th>Price (INR, + GST, ex-works Hyderabad)</th></tr></thead><tbody>
@@ -110,7 +110,7 @@
 <figure><img width="1600" height="1200" alt="Mobile Stone Crusher Plant by SREW Projects Hyderabad, mobile crusher plant chassis wheels" decoding="async" loading="lazy" src="/images/seo/mobile-crusher-plant-chassis-wheels.webp"/><figcaption>Mobile Stone Crusher Plant by SREW Projects Hyderabad, mobile crusher plant chassis wheels</figcaption></figure>
 <figure><img width="984" height="738" alt="Mobile stone crusher plant with jaw crusher and screen by SREW Projects" decoding="async" loading="lazy" sizes="(max-width: 768px) 100vw, 640px" src="/images/real/mobile-stone-crusher-plant-srew-projects.webp" srcset="/images/real/mobile-stone-crusher-plant-srew-projects-800.webp 800w, /images/real/mobile-stone-crusher-plant-srew-projects.webp 1280w"/><figcaption>Mobile stone crusher plant with jaw crusher and screen by SREW Projects</figcaption></figure></div>
 <p><details><summary>What is the price of a mobile stone crusher plant in India?</summary><p>Published standard mobile models: mobile cone plant ₹38,50,000; 50 TPH jaw plant ₹56,00,000; 200 TPH ₹1,20,00,000; 250 TPH ₹1,30,00,000. Prices are indicative, + GST, ex-works Hyderabad. Mini mobile prices are listed separately.</p>
-</details><details><summary>What capacities do you build?</summary><p>Standard category: 20-250 TPH. Listed standard mobile models begin at 50 TPH. Mini mobile plants cover 2-10 TPH. Availability and the final layout require a project quotation.</p>
+</details><details><summary>What capacities do you build?</summary><p>Standard category: 30-250 TPH. Listed standard mobile models begin at 50 TPH. Mini mobile plants cover 2-20 TPH. Availability and the final layout require a project quotation.</p>
 </details><details><summary>Wheel-mounted or modular?</summary><p>Wheel-mounted plants suit frequent relocation; modular skid plants suit semi-permanent sites with faster installation than a fixed plant.</p>
 </details></p>
 <h2>Equipment used alongside</h2>

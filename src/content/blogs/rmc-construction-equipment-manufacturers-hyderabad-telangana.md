@@ -90,7 +90,7 @@ Hyderabad and the districts around it, from Medchal and Sangareddy to Rangareddy
 Construction material businesses in Telangana often need several kinds of equipment. Different specialists build different parts.
 
 - **RMC batching plants and concrete mixers** come from specialist batching plant makers.
-- **Crushers and screens** for 40, 20, 10 and 6 mm aggregate. SREW builds [jaw crushers](/jaw-crusher-manufacturer), [cone crushers](/cone-crusher-manufacturer), HSI crushers and [vibrating screens](/vibrating-screen-manufacturer), and complete [stone crusher plants](/stone-crusher-plant) from 20 to 250 TPH.
+- **Crushers and screens** for 40, 20, 10 and 6 mm aggregate. SREW builds [jaw crushers](/jaw-crusher-manufacturer), [cone crushers](/cone-crusher-manufacturer), HSI crushers and [vibrating screens](/vibrating-screen-manufacturer), and complete [stone crusher plants](/stone-crusher-plant) from 30 to 250 TPH.
 - **M-Sand and washing.** SREW builds [VSI crushers for M-Sand](/vsi-crusher-m-sand), [sand washing machines](/sand-washing-machine) and [dewatering screens](/dewatering-screen).
 - **Drying, storage and conveying.** SREW builds [sand dryers](/sand-dryer-manufacturer), [storage silos](/silo-storage-systems), belt and screw conveyors.
 

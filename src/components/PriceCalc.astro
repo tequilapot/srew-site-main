@@ -6,9 +6,9 @@ import { SITE } from '../lib/site';
 import { rupees, type PriceItem } from '../lib/pricing';
 const items = data.items as PriceItem[];
 const kinds = [
-  ['plant-stationary', 'Stationary plant', '20 to 250 TPH'],
+  ['plant-stationary', 'Stationary plant', '30 to 250 TPH'],
   ['plant-mobile', 'Mobile or modular plant', '50 to 250 TPH'],
-  ['plant-mini', 'Mini mobile plant', '2 to 10 TPH'],
+  ['plant-mini', 'Mini mobile plant', '2 to 20 TPH'],
   ['none', 'No complete plant', 'Machines only'],
 ];
 const groups = [...new Set(items.filter((i) => !i.group.startsWith('plant')).map((i) => i.group))];

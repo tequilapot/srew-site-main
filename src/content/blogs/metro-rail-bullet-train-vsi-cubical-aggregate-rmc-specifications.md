@@ -86,7 +86,7 @@ Particle shape affects how concrete behaves. Cubical particles pack well and nee
 
 ## How crushers shape aggregate
 
-Jaw crushers are good primary reducers but often produce a flaky product. [Cone crushers](/cone-crusher-manufacturer) in closed circuit with a screen give a better shape, and [VSI crushers](/vsi-crusher-m-sand) improve it further by impact breakage. Plants serving demanding projects often run jaw, cone and VSI stages with screens, so that the final products meet shape and grading limits. SREW's [stone crusher plants](/stone-crusher-plant) range from 20 to 250 TPH, and a 200 TPH crushing plant with VSI is published at ₹3,10,00,000 + GST.
+Jaw crushers are good primary reducers but often produce a flaky product. [Cone crushers](/cone-crusher-manufacturer) in closed circuit with a screen give a better shape, and [VSI crushers](/vsi-crusher-m-sand) improve it further by impact breakage. Plants serving demanding projects often run jaw, cone and VSI stages with screens, so that the final products meet shape and grading limits. SREW's [stone crusher plants](/stone-crusher-plant) range from 30 to 250 TPH, and a 200 TPH crushing plant with VSI is published at ₹3,10,00,000 + GST.
 
 ## M-Sand for rail concrete
 

@@ -52,7 +52,7 @@
   },
   {
    "q": "Does SREW Projects supply both options?",
-   "a": "Yes. SREW publishes standard plants from 20 to 250 TPH and also engineers layouts around the customer's site, with design, manufacture, installation and commissioning handled by one team."
+   "a": "Yes. SREW publishes standard plants from 30 to 250 TPH and also engineers layouts around the customer's site, with design, manufacture, installation and commissioning handled by one team."
   }
  ],
  "published": "2026-12-01",

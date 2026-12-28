@@ -22,9 +22,9 @@ const incl = (n: number) => Math.round(n * (1 + data.gstRate));
 // Lowest published price in each group, shown as "from" prices.
 const fromOf = (pred: (i: PriceItem) => boolean) => items.filter(pred).reduce((a, b) => (b.price < a.price ? b : a));
 const glance = [
-  ['Stationary crusher plants', '20 to 250 TPH', fromOf((i) => i.group === 'plant-stationary'), '/stone-crusher-plant'],
+  ['Stationary crusher plants', '30 to 250 TPH', fromOf((i) => i.group === 'plant-stationary'), '/stone-crusher-plant'],
   ['Mobile and modular plants', '50 to 250 TPH', fromOf((i) => i.group === 'plant-mobile'), '/mobile-stone-crusher-plant'],
-  ['Mini mobile plants', '2 to 10 TPH', fromOf((i) => i.group === 'plant-mini'), '/mini-stone-crusher-plant'],
+  ['Mini mobile plants', '2 to 20 TPH', fromOf((i) => i.group === 'plant-mini'), '/mini-stone-crusher-plant'],
   ['Crushers', 'Jaw, cone, HSI, VSI, roll', fromOf((i) => i.group === 'Crushers'), '/products#crushers'],
   ['Screens and sand equipment', 'Screens, washers, dryers', fromOf((i) => i.group === 'Screening and sand processing' && i.unit !== 'per metre' && i.price >= 100000), '/products#sand'],
   ['Feeders, hoppers and silos', 'Feeding and storage', fromOf((i) => i.group === 'Feeding, handling and storage' && i.unit !== 'per metre' && !i.from), '/products#material-handling'],

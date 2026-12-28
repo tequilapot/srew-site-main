@@ -64,9 +64,9 @@
 <p>A working plant needs a feeder, crushers, screens, conveyors and a control panel together. These are the starting prices for complete plants. The <a href="/crusher-plant-capacity">crusher plant price list</a> gives the price for each capacity from 2 to 250 TPH.</p>
 <table><thead>
 <tr><th>Plant</th><th>Capacity</th><th>Price (+ GST, ex-works Hyderabad)</th></tr></thead><tbody>
-<tr><td><a href="/mini-stone-crusher-plant">Mini mobile stone crusher plant</a></td><td>2-10 TPH</td><td>From ₹5,20,000 + GST</td></tr>
-<tr><td><a href="/stone-crusher-plant">Stone crusher plant</a></td><td>20-250 TPH</td><td>From ₹38,00,000 + GST</td></tr>
-<tr><td><a href="/mobile-stone-crusher-plant">Mobile stone crusher plant</a></td><td>20-250 TPH</td><td>From ₹38,50,000 + GST</td></tr>
+<tr><td><a href="/mini-stone-crusher-plant">Mini mobile stone crusher plant</a></td><td>2-20 TPH</td><td>From ₹5,20,000 + GST</td></tr>
+<tr><td><a href="/stone-crusher-plant">Stone crusher plant</a></td><td>30-250 TPH</td><td>From ₹38,00,000 + GST</td></tr>
+<tr><td><a href="/mobile-stone-crusher-plant">Mobile stone crusher plant</a></td><td>30-250 TPH</td><td>From ₹38,50,000 + GST</td></tr>
 <tr><td><a href="/tire-mobile-crusher">Tyre mounted mobile crusher</a></td><td>50-100 TPH</td><td>₹60,00,000 + GST</td></tr></tbody></table>
 <h2>What decides the price of a stone crusher machine</h2>
 <ul>

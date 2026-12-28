@@ -52,7 +52,7 @@
   },
   {
    "q": "Does SREW build modular plants?",
-   "a": "SREW publishes a modular mobile crushing plant at ₹1,35,00,000 + GST (150 to 250 TPH, ex-works Hyderabad) and builds fixed plants from 20 to 250 TPH."
+   "a": "SREW publishes a modular mobile crushing plant at ₹1,35,00,000 + GST (150 to 250 TPH, ex-works Hyderabad) and builds fixed plants from 30 to 250 TPH."
   }
  ],
  "published": "2026-12-01",
