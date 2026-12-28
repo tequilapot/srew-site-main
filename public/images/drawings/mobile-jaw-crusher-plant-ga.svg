@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-labelledby="t d">
+<title id="t">Mobile jaw crusher plant, side elevation drawing by SREW Projects</title>
+<desc id="d">CAD-style line drawing of a wheel-mounted mobile jaw crusher plant with feed hopper, vibrating grizzly feeder, jaw crusher, flywheels, discharge conveyor, chassis and axles.</desc>
+<defs>
+<pattern id="g" width="25" height="25" patternUnits="userSpaceOnUse"><path d="M25 0H0V25" fill="none" stroke="#1f3a5c" stroke-width="0.6"/></pattern>
+<marker id="a" viewBox="0 0 10 10" refX="10" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 1L10 5L0 9z" fill="#8fd3ff"/></marker>
+</defs>
+<rect width="1200" height="675" fill="#0b1f36"/>
+<rect width="1200" height="675" fill="url(#g)"/>
+<rect x="14" y="14" width="1172" height="647" fill="none" stroke="#cfe8ff" stroke-width="2"/>
+<rect x="22" y="22" width="1156" height="631" fill="none" stroke="#cfe8ff" stroke-width="0.8"/>
+<g fill="none" stroke="#eaf6ff" stroke-width="2" stroke-linejoin="round">
+<!-- ground -->
+<path d="M60 520H1140" stroke="#5f86ad" stroke-dasharray="14 6 3 6"/>
+<!-- chassis main beam -->
+<path d="M120 420H900L940 400H990V420"/>
+<path d="M120 420V440H900V420"/>
+<path d="M160 440V455M300 440V455M460 440V455M620 440V455M780 440V455"/>
+<!-- gooseneck / king pin -->
+<path d="M120 420V395H70V420Z"/><circle cx="85" cy="432" r="6"/>
+<!-- jacks -->
+<path d="M150 455V505M140 505H160M860 455V505M850 505H870"/>
+<!-- axles and wheels -->
+<g><circle cx="680" cy="478" r="40"/><circle cx="680" cy="478" r="16"/><circle cx="780" cy="478" r="40"/><circle cx="780" cy="478" r="16"/></g>
+<path d="M640 455H820" stroke-width="1.4"/>
+<!-- feed hopper -->
+<path d="M150 260L360 260L330 340H180Z"/>
+<path d="M165 260L150 230M345 260L360 230" stroke-width="1.4"/>
+<path d="M180 340V420M330 340V420"/>
+<path d="M180 380L330 360M180 360L330 380" stroke-width="1"/>
+<!-- grizzly feeder -->
+<path d="M190 340L420 360L420 378L190 358Z"/>
+<path d="M230 346V362M270 350V366M310 353V369M350 356V372M390 359V375" stroke-width="1"/>
+<circle cx="250" cy="392" r="10"/><circle cx="360" cy="400" r="10"/>
+<path d="M250 382V358M360 390V370" stroke-width="1"/>
+<!-- jaw crusher body -->
+<path d="M430 290H600V420H430Z"/>
+<path d="M445 300L520 400M585 300L540 400" stroke-width="1.6"/>
+<path d="M430 290L415 280H445" stroke-width="1"/>
+<!-- flywheel and pulley -->
+<circle cx="560" cy="270" r="58"/><circle cx="560" cy="270" r="10"/>
+<path d="M560 212V328M502 270H618M519 229L601 311M601 229L519 311" stroke-width="0.9"/>
+<!-- motor and belts -->
+<rect x="640" y="330" width="80" height="55" rx="4"/>
+<path d="M662 330V318H698V330" stroke-width="1.2"/>
+<path d="M600 225L700 325M600 315L700 345" stroke-width="1" stroke-dasharray="6 4"/>
+<!-- discharge conveyor under crusher, rising to rear -->
+<path d="M450 425L1080 250"/>
+<path d="M460 440L1085 266"/>
+<circle cx="458" cy="433" r="9"/><circle cx="1083" cy="258" r="11"/>
+<path d="M600 404L615 444M760 360L775 400M920 316L935 356" stroke-width="1.2"/>
+<path d="M1000 288L1020 400H990" stroke-width="1.4"/>
+<!-- walkway rails -->
+<path d="M420 290V240H620V265" stroke-width="1.2"/>
+<path d="M420 255H560" stroke-width="0.8"/>
+<!-- control panel -->
+<rect x="800" y="345" width="50" height="70"/><path d="M810 360H840M810 372H840" stroke-width="0.8"/>
+</g>
+<!-- centre lines -->
+<g stroke="#ff9f43" stroke-width="1" stroke-dasharray="18 5 3 5" fill="none">
+<path d="M680 425V535M780 425V535M560 195V345"/>
+</g>
+<!-- dimensions -->
+<g stroke="#8fd3ff" stroke-width="1" fill="none">
+<path d="M70 585H1085" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M70 545V595M1085 275V595" stroke-dasharray="3 3"/>
+<path d="M1120 230V520" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M360 230H1130M1100 520H1130" stroke-dasharray="3 3"/>
+</g>
+<g font-family="'Courier New',monospace" fill="#cfe8ff" font-size="15">
+<text x="520" y="578">OVERALL LENGTH (TO ORDER)</text>
+<text x="1110" y="380" transform="rotate(-90 1110 380)" text-anchor="middle">TRANSPORT HEIGHT</text>
+<g font-size="13" fill="#eaf6ff">
+<text x="150" y="215">1 FEED HOPPER</text>
+<text x="215" y="320">2 VIBRATING GRIZZLY FEEDER</text>
+<text x="440" y="188">3 JAW CRUSHER + FLYWHEEL</text>
+<text x="640" y="402">4 MOTOR</text>
+<text x="850" y="248">5 DISCHARGE CONVEYOR</text>
+<text x="790" y="338">6 PANEL</text>
+<text x="625" y="545">7 AXLES + WHEELS</text>
+<text x="60" y="385">8 KING PIN</text>
+</g>
+</g>
+<path d="M440 192L470 285M330 324L330 345M960 252L940 318" stroke="#ff9f43" stroke-width="1" fill="none"/>
+<!-- title block -->
+<g font-family="'Courier New',monospace">
+<rect x="770" y="600" width="406" height="50" fill="#0b1f36" stroke="#cfe8ff" stroke-width="1.5"/>
+<path d="M770 625H1176M960 600V650" stroke="#cfe8ff" stroke-width="0.8"/>
+<text x="780" y="618" fill="#ffffff" font-size="14" font-weight="700">SREW PROJECTS</text>
+<text x="970" y="618" fill="#cfe8ff" font-size="12">MOBILE JAW CRUSHER PLANT</text>
+<text x="780" y="643" fill="#cfe8ff" font-size="11">SIDE ELEVATION, INDICATIVE</text>
+<text x="970" y="643" fill="#cfe8ff" font-size="11">NOT TO SCALE  BUILT TO ORDER</text>
+<text x="36" y="640" fill="#8fb4d8" font-size="11">Representative drawing. Final layout per site and capacity.</text>
+</g>
+</svg>

@@ -68,6 +68,8 @@
 
 Search for **crusher manufacturers in Hyderabad** and every result says it is the best. A crusher plant is a crore-scale decision that you live with for ten years, so the word best should mean something you can check. These eight checks take one visit to the works, one visit to a running plant and two phone calls.
 
+<figure><img src="/images/drawings/mobile-jaw-crusher-plant-ga.svg" alt="CAD-style side elevation of a wheel-mounted mobile jaw crusher plant: feed hopper, grizzly feeder, jaw crusher, motor, discharge conveyor, axles and king pin" width="1200" height="675" loading="lazy" decoding="async" /><figcaption>Mobile jaw crusher plant, side elevation. Representative drawing; every SREW Projects plant is laid out to order for your site and capacity.</figcaption></figure>
+
 ## The 8 checks
 
 ### 1. Can you see machines being built?
