@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "30 tph jaw crusher",
  "answer": "For 30 TPH, SREW Projects uses the 24x15 grease type jaw crusher, rated 20 to 60 TPH, at ₹8,50,000 + GST (₹10,03,000 incl. 18% GST), ex-works Hyderabad. A complete 30 TPH stone crusher plant with the 24x15 jaw, a 3-deck screen and conveyors is ₹38,00,000 + GST.",
+ "takeaways": [
+  "A 30 TPH line runs on the 24x15 grease type jaw crusher, ₹8,50,000 + GST.",
+  "A complete 30 TPH plant is ₹38,00,000 + GST, ex-works Hyderabad.",
+  "At 8 hours a day, 30 TPH is about 240 tonnes."
+ ],
  "relatedProducts": [
   "grease-jaw-crusher",
   "jaw-crusher-manufacturer",

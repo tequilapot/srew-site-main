@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "cone crusher price in india",
  "answer": "SREW Projects cone crushers start at ₹16,50,000 + GST for a single cylinder hydraulic cone crusher (50 to 100 TPH). A multi-cylinder hydraulic cone crusher (50 to 150 TPH) is ₹48,55,000 + GST, a mobile cone crusher plant for secondary crushing is ₹38,50,000 + GST, and a 100 TPH three-stage cone crusher plant is ₹1,15,00,000 + GST, ex-works Hyderabad.",
+ "takeaways": [
+  "SREW Projects cone crushers start at ₹16,50,000 + GST for a single cylinder model.",
+  "A multi-cylinder hydraulic cone is ₹48,55,000 + GST.",
+  "A cone is the secondary crusher for hard rock and cubical aggregate."
+ ],
  "relatedProducts": [
   "single-cylinder-cone-crusher",
   "multi-cylinder-hydraulic-cone-crusher",

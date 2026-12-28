@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "jaw crusher price in india",
  "answer": "SREW Projects jaw crushers start at ₹7,56,000 + GST for a 20x10 stone jaw crusher. A 24x15 grease type jaw for 20 to 60 TPH is ₹8,50,000, a European type 30x18 for 50 to 100 TPH is ₹13,50,000, a 36x24 for 100 to 150 TPH is ₹16,50,000, and a double toggle 36x24 or 42x30 is ₹35,00,000, all + GST, ex-works Hyderabad.",
+ "takeaways": [
+  "SREW Projects jaw crushers start at ₹7,56,000 + GST, ex-works Hyderabad.",
+  "Pick the 24x15 for 20 to 60 TPH, the 30x18 for 50 to 100 TPH and the 36x24 for 100 to 150 TPH.",
+  "Spares, including jaw plates, are kept in stock."
+ ],
  "relatedProducts": [
   "jaw-crusher-manufacturer",
   "grease-jaw-crusher",

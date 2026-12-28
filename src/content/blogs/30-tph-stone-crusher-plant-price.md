@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "30 tph stone crusher price",
  "answer": "A 30 TPH stone crusher plant from SREW Projects (jaw 24x15, 3-deck screen and conveyors) costs ₹38,00,000 + GST (₹44,84,000 incl. 18% GST), ex-works Hyderabad. Land, civil foundations, power, approvals and installation are extra.",
+ "takeaways": [
+  "A 30 TPH SREW Projects plant is ₹38,00,000 + GST, ex-works Hyderabad.",
+  "It makes about 240 tonnes a day over 8 hours.",
+  "Land, civil, power and installation are extra."
+ ],
  "relatedProducts": [
   "stone-crusher-plant",
   "crusher-plant-capacity",

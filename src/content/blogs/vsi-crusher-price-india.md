@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "vsi crusher price",
  "answer": "SREW Projects publishes its VSI crusher (sand making machine) for 30 to 90 TPH at ₹12,00,000 + GST (₹14,16,000 incl. 18% GST), ex-works Hyderabad. For a complete M-sand line, add a spiral sand washer from ₹2,50,000 + GST and a dewatering screen from ₹3,75,000 + GST.",
+ "takeaways": [
+  "The SREW Projects VSI sand making machine for 30 to 90 TPH is ₹12,00,000 + GST.",
+  "A VSI is fed with crushed stone from a jaw and a cone or HSI.",
+  "Add a sand washer and a dewatering screen for washed M-sand."
+ ],
  "relatedProducts": [
   "vsi-crusher-m-sand",
   "sand-washing-machine",

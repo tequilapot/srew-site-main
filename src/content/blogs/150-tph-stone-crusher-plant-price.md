@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "150 tph stone crusher price",
  "answer": "A 150 TPH stone crusher plant from SREW Projects (jaw, HSI or cone, VSI and screens) costs ₹2,00,00,000 + GST (₹2,36,00,000 incl. 18% GST), ex-works Hyderabad. Land, civil foundations, power, approvals and installation are extra.",
+ "takeaways": [
+  "A 150 TPH SREW Projects plant is ₹2,00,00,000 + GST, ex-works Hyderabad.",
+  "It usually adds a VSI for M-sand.",
+  "It makes about 1,200 tonnes a day over 8 hours."
+ ],
  "relatedProducts": [
   "stone-crusher-plant",
   "crusher-plant-capacity",

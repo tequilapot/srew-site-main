@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "glass bottle crusher machine price",
  "answer": "SREW Projects glass crusher machines start at ₹1,85,000 + GST for a 1 to 3 TPH glass crusher. A 500 kg glass bottle crusher for 200 to 500 kg per hour is ₹2,10,000 + GST, ex-works Hyderabad. Lines with feeding, screening and washing are quoted separately.",
+ "takeaways": [
+  "SREW Projects glass crushers start at ₹1,85,000 + GST for 1 to 3 TPH.",
+  "The 500 kg bottle crusher is ₹2,10,000 + GST.",
+  "Lines with screening and washing are quoted separately."
+ ],
  "relatedProducts": [
   "glass-crusher-machine",
   "pulverizer-machine"

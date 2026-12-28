@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "mini mobile stone crusher price",
  "answer": "SREW Projects mini mobile stone crushers cost ₹5,20,000 for 2 TPH, ₹6,00,000 for 5 TPH, ₹18,45,000 for 10 TPH and ₹23,00,000 for 20 TPH, all + GST, ex-works Hyderabad.",
+ "takeaways": [
+  "SREW Projects mini mobile stone crushers cover 2 to 20 TPH.",
+  "Prices run from ₹5,20,000 to ₹23,00,000 + GST, ex-works Hyderabad.",
+  "Above 20 TPH, the standard plant range starts at 30 TPH."
+ ],
  "relatedProducts": [
   "mini-stone-crusher-plant",
   "mobile-stone-crusher-plant",

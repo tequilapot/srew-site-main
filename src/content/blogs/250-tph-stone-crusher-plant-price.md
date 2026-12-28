@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "250 tph stone crusher price",
  "answer": "A 250 TPH stone crusher plant from SREW Projects (jaw 42x30, cone, VSI and 2 screens) costs ₹3,25,00,000 + GST (₹3,83,50,000 incl. 18% GST), ex-works Hyderabad. Land, civil foundations, power, approvals and installation are extra.",
+ "takeaways": [
+  "A 250 TPH SREW Projects plant is ₹3,25,00,000 + GST, ex-works Hyderabad.",
+  "250 TPH is the largest size SREW Projects builds.",
+  "A mobile 250 TPH plant is ₹1,30,00,000 + GST."
+ ],
  "relatedProducts": [
   "stone-crusher-plant",
   "crusher-plant-capacity",

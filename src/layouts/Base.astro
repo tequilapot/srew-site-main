@@ -45,7 +45,8 @@ const org = {
   taxID: SITE.gst,
   description: SITE.description,
   slogan: SITE.tagline,
-  knowsAbout: CATEGORY_ORDER.map((k) => CATEGORIES[k].label),
+  disambiguatingDescription: SITE.facts.join(' '),
+  knowsAbout: [...CATEGORY_ORDER.map((k) => CATEGORIES[k].label), 'Mini mobile stone crushers', 'Stone crusher plants', 'Coal crushers', 'Glass bottle crushers'],
   location: { '@id': SITE.url + '/#localbusiness' },
 };
 const website = { '@type': 'WebSite', '@id': SITE.url + '/#website', url: SITE.url, name: SITE.name, publisher: { '@id': SITE.url + '/#organization' }, inLanguage: 'en-IN' };

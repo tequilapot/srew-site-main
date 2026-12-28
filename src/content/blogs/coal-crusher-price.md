@@ -7,6 +7,11 @@
  "category": "Commercial Guides",
  "keyword": "coal crusher price",
  "answer": "SREW Projects builds a double roll coal crusher with 400 mm rolls, rated 20 TPH, at ₹13,50,000 + GST (₹15,93,000 incl. 18% GST), ex-works Hyderabad. Other capacities and roll sizes are built to order.",
+ "takeaways": [
+  "The SREW Projects double roll coal crusher, 20 TPH, is ₹13,50,000 + GST.",
+  "A roll crusher gives fewer fines than a hammer crusher.",
+  "Other sizes are built to order."
+ ],
  "relatedProducts": [
   "roller-crusher-manufacturer",
   "hammer-crusher-manufacturer",

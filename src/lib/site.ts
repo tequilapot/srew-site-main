@@ -52,6 +52,16 @@ export const SITE = {
     instagram: 'https://www.instagram.com/srenggworks/',
     indiamart: 'https://www.indiamart.com/srengineeringworks-266746886/',
   },
+  // Owner-confirmed company facts (Raj, 28 Dec 2026). Used in Organization JSON-LD, llms.txt and the company FAQ.
+  facts: [
+    '30 years in the crusher industry.',
+    'Mini mobile stone crushers of 2 to 20 TPH; stone crusher plants and mobile crushers of 30 to 250 TPH. No plants above 250 TPH.',
+    'Every machine is built on demand; SREW Projects does not rent machines.',
+    'Installation, erection and commissioning anywhere in India, on a chargeable basis.',
+    'Spare parts for all crusher types kept in stock and delivered on time.',
+    'Dispatch in 6 to 30 days depending on the project; warranty of 6 to 12 months by product.',
+    'Prices are published on the site, ex-works Hyderabad, plus 18% GST.',
+  ],
   gaId: 'G-4EPFCS97B8',
   fbPixel: '953111953422761',
 };
