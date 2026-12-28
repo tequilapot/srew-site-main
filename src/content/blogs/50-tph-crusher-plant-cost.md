@@ -1,9 +1,9 @@
 ---
 {
- "title": "50 TPH Crusher Plant Cost & Complete Setup Guide | SREW Projects",
- "description": "Cost and setup guide for a 50 TPH stone crusher plant: jaw crusher, screens, conveyors, electrical load and investment payback explained.",
- "h1": "50 TPH Crusher Plant Setup Cost, Layout & ROI Guide",
- "lead": "Comprehensive B2B cost estimation and setup guide for a 50 TPH stone crusher plant. Detail analysis of primary jaw crushers, screens, conveyors, electrical loads, and investment payback.",
+ "title": "50 TPH Stone Crusher Plant Price, ₹65 Lakh + GST",
+ "description": "A 50 TPH stone crusher plant from SREW Projects costs ₹65,00,000 + GST, ex-works Hyderabad. Machines, power, land, setup cost and payback.",
+ "h1": "50 TPH stone crusher plant price and setup cost",
+ "lead": "What a 50 TPH stone crusher plant costs, the machines in it, the power and land it needs, and the full setup cost.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
@@ -33,7 +33,7 @@
 }
 ---
 
-<p>A 50 TPH (Tons Per Hour) stone crushing plant represents the perfect entry point for small-to-medium quarry operators, road contractors, and regional aggregate suppliers. Balancing a compact footprint with high-quality cubical yield, a well-engineered 50 TPH crushing loop delivers low capital expenditure (CAPEX) while maintaining substantial margins. This guide breaks down the detailed cost sheets, core machinery setup, and returns analysis for modern 50 TPH plants.</p>
+<p>A 50 TPH stone crusher plant from SREW Projects costs <strong>₹65,00,000 + GST (₹76,70,000 incl. 18% GST)</strong>, ex-works Hyderabad. That is the machinery price; land, civil foundations, power connection, approvals and installation are extra. This guide covers the machines in a 50 TPH line, what else you need to budget for, and how to get a firm quotation.</p>
 <h3>1. Complete 50 TPH Plant Equipment Layout</h3>
 <p>A standard 50 TPH crushing circuit requires a robust two-stage crushing configuration to ensure appropriate size reduction, high throughput, and reliable output shape. For medium-hard basalt or granite quarrying, the optimal equipment layout includes:</p>
 <ul>
@@ -53,4 +53,14 @@
 <p>To try other capacities or add machines, use the <a href="/crusher-price-calculator">crusher price calculator</a>. It uses only published prices: a capacity between two published sizes shows the range of the published plants either side, and anything outside the published sizes is offered as a quote request.</p>
 
 
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your rock, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>
 <p><strong>See also:</strong> <a href="/project-30-tph-mobile-crusher">30 TPH mobile plant</a> · <a href="/project-60-tph-mobile-crusher">60 TPH mobile crusher</a> · <a href="/crusher-price-calculator">crusher price calculator</a> · <a href="/stone-crusher-plant">Stone crusher plant</a></p>

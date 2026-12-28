@@ -1,8 +1,8 @@
 ---
 {
- "title": "Glass Crusher Machine, from ₹1.85 Lakh | SREW Projects",
+ "title": "Glass Bottle Crusher Machine Price, from ₹1.85 Lakh",
  "description": "Glass crusher machines for bottles and cullet, 1 to 3 TPH, from ₹1.85 lakh + GST, built in Hyderabad. Quote for crushing, screening and optional washing.",
- "h1": "Glass Crusher Machines and Bottle Recycling Lines",
+ "h1": "Glass Bottle Crusher Machines and Recycling Lines",
  "lead": "Reduce glass bottles or sheet glass to cullet. Choose a standalone hammer crusher or request a configured line with feeding, conveying, screening and optional washing. The listed prices cover standalone machines; configured lines are quoted separately.",
  "hero": {
   "src": "/images/real/glass-crusher-hammer-crusher-srew-projects.webp",
@@ -101,6 +101,16 @@
 <li><strong>Recyclers and scrap dealers:</strong> to cut the volume of bottles before transport.</li>
 <li><strong>Bars, hotels and bottling units:</strong> to handle waste glass on site.</li>
 <li><strong>Glass powder makers:</strong> as the first stage before grinding.</li>
+</ul>
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your glass, output and space. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
 </ul>
 <h2>Equipment used alongside</h2>
 <ul>

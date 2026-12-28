@@ -1,7 +1,7 @@
 ---
 {
- "title": "Stone Crusher Plant 30-250 TPH, ₹38 Lakh+ | SREW Projects",
- "description": "Stone crusher plant maker in Hyderabad: standard plants of 30 to 250 TPH. Published 30 TPH price ₹38 lakh + GST, ex-works. Mini 2-20 TPH plants listed apart.",
+ "title": "Stone Crusher Plant Price, 30-250 TPH, from ₹38 Lakh",
+ "description": "Stone crusher plants of 30 to 250 TPH from ₹38 lakh + GST, ex-works Hyderabad. 30 years in crushers, spares in stock, installation across India.",
  "h1": "Stone Crusher Plant Manufacturer in Hyderabad: Standard Plants 30-250 TPH",
  "lead": "A stone crusher plant from SREW Projects is a complete crushing plant: grizzly feeder, primary jaw crusher, secondary cone or HSI crusher, optional VSI for M-sand, vibrating screens, conveyors and control panel. We design the flow sheet for your rock, product sizes and site, then fabricate, install and commission it.",
  "hero": {
@@ -159,4 +159,14 @@
 <li><a href="/mobile-stone-crusher-plant">Mobile Stone Crusher Plant</a></li>
 <li><a href="/jaw-crusher-manufacturer">Jaw Crusher</a></li>
 <li><a href="/vsi-crusher-m-sand">VSI Crusher / Sand Making Machine</a></li></ul>
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your rock, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>
 <p><strong>See also:</strong> <a href="/project-100-tph-stone-crusher">100 TPH stone plant</a> · <a href="/project-150-tph-crushing-plant">150 TPH washing plant</a> · <a href="/project-singareni">250 TPH Singareni plant</a></p>

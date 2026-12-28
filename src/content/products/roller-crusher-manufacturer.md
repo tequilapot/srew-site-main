@@ -1,9 +1,9 @@
 ---
 {
- "title": "Roller Crusher, 20 TPH, ₹13.5 Lakh | SREW Projects",
+ "title": "Coal Crusher, Double Roll, 20 TPH, ₹13.5 Lakh",
  "description": "Double roll crusher for coal and limestone, 400 mm rolls, 20 TPH, ₹13.5 lakh + GST ex-works Hyderabad. Fewer fines than a hammer crusher.",
- "h1": "Roller Crusher Manufacturer",
- "lead": "Roller crushers rated 20 TPH for coal and limestone.",
+ "h1": "Coal Crusher and Double Roll Crusher Manufacturer",
+ "lead": "Double roll crushers rated 20 TPH for coal and limestone, with other sizes built to order.",
  "hero": {
   "src": "/images/Products/srew-roller-crusher.webp",
   "alt": "Roller Crusher Heavy Machinery",
@@ -104,3 +104,16 @@
 <li><strong>Before grinding:</strong> as the crusher ahead of a <a href="/pulverizer-machine">pulverizer</a>.</li>
 </ul>
 <p>For hard granite or basalt, choose a <a href="/jaw-crusher-manufacturer">jaw crusher</a> and <a href="/cone-crusher-manufacturer">cone crusher</a> instead. For brittle material where fines don't matter, a <a href="/hammer-crusher-manufacturer">hammer crusher</a> gives more reduction in one pass.</p>
+
+<h2>Double roll coal crusher</h2>
+<p>For coal, a double roll crusher gives a more even product with fewer fines than a hammer crusher. The SREW Projects roller crusher uses 400 mm rolls, is rated 20 TPH and is priced at ₹13,50,000 + GST, ex-works Hyderabad. For other capacities or roll sizes, send your coal size, moisture and required output and we will quote a machine built to order.</p>
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your coal or mineral, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>

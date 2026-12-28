@@ -1,9 +1,9 @@
 ---
 {
- "title": "Stone Crusher Business: Profit, Investment and ROI",
+ "title": "Stone Crusher Business Profit Per Day, Investment and ROI",
  "description": "Stone crusher business profit per day and payback, worked through for a 100 TPH plant: machinery, civil and power cost, royalty, wear parts and selling price.",
- "h1": "Stone Crusher Plant Complete Investment & Business Guide",
- "lead": "Essential B2B business guide to stone crusher plant investments. Covers raw quarry lease costs, licenses, daily operating costs, and ROI payback models.",
+ "h1": "Stone crusher business: profit per day, investment and ROI",
+ "lead": "How much a stone crusher business earns per day, what it costs to set up and how long payback takes, worked through for a 100 TPH plant.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
@@ -28,7 +28,7 @@
 }
 ---
 
-<p>Investing in a stone crushing plant is a highly lucrative B2B business venture, driven by the massive infrastructure development across India. However, successfully executing this project requires careful CAPEX calculations, quarry yield evaluations, regulatory license compliance, and detailed operational cost (OPEX) budgeting. SREW Projects' comprehensive aggregate investment guide helps operators avoid common pitfalls and secure strong payback structures.</p>
+<p>A stone crusher business earns the gap between what each tonne of aggregate sells for and what it costs to make: rock or royalty, power or diesel, wear parts, labour and loan repayment. This guide works the numbers through for a 100 TPH plant, using the SREW Projects published machinery price of ₹1,15,00,000 + GST, ex-works Hyderabad, and lists the licences you need before you start.</p>
 <h3>1. Licensing &amp; Regulatory Compliance Checklist</h3>
 <p>Before deploying any heavy machinery on site, aggregate developers must secure the following approvals from local state authorities:</p>
 <ul>
@@ -48,3 +48,14 @@
 <tr><td><strong>Aggregate Selling Price</strong></td> <td> NHAI concrete aggregate average market price </td> <td>₹380.00 / Ton</td></tr>
 <tr><td>Projected Net Margin</td> <td> Daily Output Profit (1000 Tons Shift) </td> <td> ₹1.95 Lakhs / Day </td></tr></tbody></table>
 <p class="note">The plant and machinery figure is the price SREW Projects publishes for its 100 TPH stone crusher plant (jaw 36x24, cone crusher and screen), plus GST, ex-works Hyderabad. The civil and electrical figures are illustrative site costs and are not SREW published prices. The running-cost, selling-price and margin rows are an illustrative worked example. Try other capacities in the <a href="/crusher-price-calculator">crusher price calculator</a>.</p>
+
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your rock, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>

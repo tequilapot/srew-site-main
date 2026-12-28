@@ -1,8 +1,8 @@
 ---
 {
  "heroVideo": true,
- "title": "Stone Crusher Plant Price List, 2-250 TPH | SREW Projects",
- "description": "Stone crusher plant prices: 30 TPH ₹38 lakh, 100 TPH ₹1.15 crore, 200 TPH ₹3.1 crore + GST, ex-works Hyderabad. Configurations for 2 to 250 TPH.",
+ "title": "Stone Crusher Plant Price List by TPH, 2 to 250 TPH",
+ "description": "Stone crusher price by capacity: 10 TPH ₹18.45 lakh, 30 TPH ₹38 lakh, 100 TPH ₹1.15 crore, 250 TPH ₹3.25 crore + GST, ex-works Hyderabad.",
  "h1": "Crusher Plant from 2 TPH to 250 TPH: Configurations and Prices",
  "lead": "Standard plants: 30-250 TPH. Mini mobile plants: 2-20 TPH.",
  "hero": {
@@ -133,3 +133,14 @@
 </details><details><summary>What is the largest?</summary><p>250 TPH. SREW Projects does not supply plants above 250 TPH.</p>
 </details></p>
 <p>See also: <a href="/stone-crusher-plant">Stone crusher plant</a> · <a href="/mobile-stone-crusher-plant">Mobile stone crusher plant</a> · <a href="/sand-washing-machine">Sand washing machine</a></p>
+
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your rock, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>

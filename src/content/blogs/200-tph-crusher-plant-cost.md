@@ -1,9 +1,9 @@
 ---
 {
- "title": "200 TPH Crusher Plant Cost and Configuration",
- "description": "200 TPH stone crusher plant cost in India: machinery from ₹3.1 crore + GST, ex-works Hyderabad, with the equipment line-up, power load and land needed.",
- "h1": "200 TPH Enterprise Crusher Plant Cost & Configuration Guide",
- "lead": "Comprehensive B2B cost analysis, layout configurations, power requirements, and complete project costs for an enterprise-level 200 TPH crushing plant.",
+ "title": "200 TPH Stone Crusher Plant Price, ₹3.1 crore + GST",
+ "description": "A 200 TPH stone crusher plant from SREW Projects costs ₹3,10,00,000 + GST, ex-works Hyderabad. Machines, power, land, setup cost and payback.",
+ "h1": "200 TPH stone crusher plant price and setup cost",
+ "lead": "What a 200 TPH stone crusher plant costs, the machines in it, the power and land it needs, and the full setup cost.",
  "ogImage": "/images/crusher-plant-jaw-crusher-site-team.jpg",
  "faqs": [
   {
@@ -31,7 +31,7 @@
 }
 ---
 
-<p>A 200 TPH (Tons Per Hour) stone crushing plant represents a full-scale industrial aggregate manufacturing enterprise. Operating at this scale is highly profitable, allowing operators to secure bulk supply contracts for high-speed expressways, large-scale metropolitan housing construction, and commercial concrete manufacturing. Achieving a reliable 200 TPH output requires state-of-the-art machinery, hydraulic automation, and heavy structural engineering. This guide details SREW Projects' turnkey 200 TPH CAPEX breakdown and technical specifications.</p>
+<p>A 200 TPH stone crusher plant from SREW Projects costs <strong>₹3,10,00,000 + GST (₹3,65,80,000 incl. 18% GST)</strong>, ex-works Hyderabad. That is the machinery price; land, civil foundations, power connection, approvals and installation are extra. This guide covers the machines in a 200 TPH line, what else you need to budget for, and how to get a firm quotation.</p>
 <h3>1. Enterprise-Grade 200 TPH Equipment Blueprint</h3>
 <p>A continuous 200 TPH output demands high-amplitude machinery and robust feed capacities. The optimal three-stage crushing circuit designed by SREW Projects includes:</p>
 <ul>
@@ -50,4 +50,14 @@
 </tbody></table>
 <p>To try other capacities or add machines, use the <a href="/crusher-price-calculator">crusher price calculator</a>. It uses only published prices: a capacity between two published sizes shows the range of the published plants either side, and anything outside the published sizes is offered as a quote request.</p>
 
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your rock, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>
 <p><strong>See also:</strong> <a href="/crusher-price-calculator">crusher price calculator</a> · <a href="/stone-crusher-plant">Stone crusher plant</a></p>

@@ -1,9 +1,9 @@
 ---
 {
  "heroVideo": true,
- "title": "Mini Mobile Stone Crusher Plants 2-20 TPH | SREW Projects",
- "description": "Mini mobile stone crusher plants of 2, 5 and 10 TPH. Indicative prices ₹5.20 lakh, ₹6 lakh and ₹18.45 lakh + GST, ex-works Hyderabad.",
- "h1": "Mini Mobile Stone Crusher Plants: 2-20 TPH",
+ "title": "Mini Mobile Stone Crusher 2-20 TPH Price, from ₹5.2 Lakh",
+ "description": "Mini mobile stone crushers of 2, 5, 10 and 20 TPH from ₹5.2 lakh + GST, built in Hyderabad, with spares in stock and installation across India.",
+ "h1": "Mini Mobile Stone Crusher Plants, 2 to 20 TPH: Models and Prices",
  "lead": "Compact mobile crushing options for smaller material-processing requirements. Choose a 2, 5, 10 or 20 TPH configuration according to your material, feed size, required grading and site access. Capacities and prices are indicative; final equipment selection requires engineering confirmation.",
  "hero": {
   "src": "/images/seo/5-tph-mobile-jaw-crusher.jpg?v=navy-graphite-20261111",
@@ -98,4 +98,17 @@
 <li><a href="/crusher-plant-capacity">Crusher Plant 2-250 TPH</a></li>
 <li><a href="/jaw-crusher-manufacturer">Jaw Crusher</a></li>
 <li><a href="/cone-crusher-manufacturer">Cone Crusher</a></li></ul>
+<h2>Who buys a mini mobile stone crusher</h2>
+<p>A mini mobile crusher of 2 to 20 TPH suits small contractors, village and farm road work, builders who crush their own stone or demolition waste, and new operators who want to test a local aggregate market before buying a 30 TPH or larger plant. It is built on a mobile chassis, so it can be moved between sites.</p>
+<p>Not sure which size you need? Divide the tonnes you need per day by your working hours. For 80 tonnes over 8 hours, look at a 10 TPH unit; for 160 tonnes, the 20 TPH plant. Share your material and our team will confirm the size.</p>
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your material, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>
 <p><strong>See also:</strong> <a href="/project-2-tph-mobile-crusher">2 TPH mobile crusher</a></p>

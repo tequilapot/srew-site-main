@@ -1,12 +1,12 @@
 ---
 {
- "title": "Stone Crusher Plant Setup Cost in India, 2026 Guide",
- "description": "Stone crusher plant setup cost in India: machinery from ₹38 lakh (30 TPH) to ₹3.25 crore (250 TPH) + GST, plus land, civil, power and approvals.",
+ "title": "Stone Crusher Plant Setup Cost in India 2026, from ₹5.2 Lakh",
+ "description": "Stone crusher plant setup cost in India: mini mobile 2-20 TPH from ₹5.2 lakh, plants 30-250 TPH from ₹38 lakh + GST, plus land, civil, power and approvals.",
  "h1": "Stone crusher plant setup cost in India: a complete 2026 breakdown",
  "lead": "Machinery is only one part of the bill. This guide breaks a crusher plant budget into its real components, using our published ex-works prices for the equipment.",
  "category": "Commercial Guides",
  "keyword": "stone crusher plant setup cost",
- "answer": "At SREW Projects, complete stone crusher plant machinery starts at ₹38,00,000 + GST for a 30 TPH single-stage plant and runs to ₹3,25,00,000 + GST for a 250 TPH three-stage plant (ex-works Hyderabad). Total project cost is higher: add land, civil foundations, power connection or DG set, approvals, transport, erection and working capital.",
+ "answer": "At SREW Projects, a mini mobile stone crusher of 2 to 20 TPH starts at ₹5,20,000 + GST, and complete stone crusher plant machinery starts at ₹38,00,000 + GST for a 30 TPH single-stage plant and runs to ₹3,25,00,000 + GST for a 250 TPH three-stage plant (ex-works Hyderabad). Total project cost is higher: add land, civil foundations, power connection or DG set, approvals, transport, erection and working capital.",
  "relatedProducts": [
   "stone-crusher-plant",
   "crusher-plant-capacity",
@@ -112,6 +112,17 @@ Compare quotes at the same **fresh-feed rate and required finished grades**, the
 | Wear exclusions, operator training and acceptance checks | Shows which costs and obligations remain after handover. |
 
 For model-by-model comparisons, use the [capacity and price table](/crusher-plant-capacity) and its [sizing worksheet](/crusher-plant-capacity#sizing-worksheet). For a plant that must move between sites, see the [mobile vs fixed crusher comparison](/blogs/mobile-crusher-vs-fixed-crusher).
+
+<h2>Why buyers choose SREW Projects</h2>
+<ul>
+<li><strong>30 years in the crusher industry:</strong> our team at Dullapally, Hyderabad has designed and built crushers and crushing plants for 30 years.</li>
+<li><strong>Cost-effective, published prices:</strong> ex-works prices + GST are shown on the site, and the final price is confirmed in a written quotation.</li>
+<li><strong>Built on demand:</strong> every machine is made to order for your rock, output and site. We manufacture; we do not rent machines.</li>
+<li><strong>Spares in stock for all types:</strong> jaw plates, mantles, concaves, blow bars and screen meshes, delivered on time.</li>
+<li><strong>Installation across India:</strong> our team handles erection and commissioning anywhere in India, on a chargeable basis.</li>
+<li><strong>Dispatch and warranty:</strong> dispatch in 6 to 30 days depending on the project, and 6 to 12 months warranty by product.</li>
+<li><strong>Clients:</strong> NCC Urban Infrastructure, Aparna Enterprises, Patel Infrastructure, Amar Infrastructure Ltd. and Singareni Collieries, where we built a 250 TPH aggregate plant.</li>
+</ul>
 
 ## How to get an accurate quote
 
