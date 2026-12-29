@@ -4,23 +4,23 @@ interface Props { interest?: string; heading?: string; compact?: boolean; type?:
 const { interest = '', heading = 'Get a quote', compact = false, type = 'quote' } = Astro.props;
 const uid = Math.random().toString(36).slice(2, 7);
 ---
-<form class={`qform ${compact ? 'qform--compact' : ''}`} data-lead={type} novalidate>
+<form class={`qform ${compact ? 'qform--compact' : ''}`} data-lead={type} novalidate toolname="request_quote" tooldescription="Sends a quotation enquiry for a crusher, screen, sand or crushing plant to SREW Projects, Hyderabad. The sales team replies within one working day. Name, phone and email are required.">
   <p class="qform__h">{heading}</p>
   <p class="qform__sub">Share your material and capacity. We reply within one working day.</p>
   <div class="qform__grid">
-    <label><span>Name *</span><input name="name" required maxlength="120" autocomplete="name" /></label>
-    <label><span>Phone *</span><input name="phone" type="tel" required maxlength="60" autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{8,}" /></label>
-    <label class="qform__full"><span>Email *</span><input name="email" type="email" required maxlength="200" autocomplete="email" /></label>
-    {!compact && <label><span>Company</span><input name="company" maxlength="160" autocomplete="organization" /></label>}
-    {!compact && <label><span>Site location</span><input name="location" maxlength="160" placeholder="District, state" /></label>}
+    <label><span>Name *</span><input name="name" required maxlength="120" autocomplete="name" toolparamdescription="Full name of the buyer" /></label>
+    <label><span>Phone *</span><input name="phone" type="tel" required maxlength="60" autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{8,}" toolparamdescription="Phone number with country code, digits only" /></label>
+    <label class="qform__full"><span>Email *</span><input name="email" type="email" required maxlength="200" autocomplete="email" toolparamdescription="Email address for the quotation" /></label>
+    {!compact && <label><span>Company</span><input name="company" maxlength="160" autocomplete="organization" toolparamdescription="Company name, if any" /></label>}
+    {!compact && <label><span>Site location</span><input name="location" maxlength="160" placeholder="District, state" toolparamdescription="Site location: district, state and country" /></label>}
     <label><span>Capacity</span>
-      <select name="capacity">
+      <select name="capacity" toolparamdescription="Required plant capacity in tonnes per hour (TPH)">
         <option value="">Select TPH</option>
         <option>Below 20 TPH</option><option>20 to 50 TPH</option><option>50 to 100 TPH</option><option>100 to 200 TPH</option><option>Above 200 TPH</option><option>Not sure yet</option>
       </select>
     </label>
-    <label><span>Material</span><input name="material" maxlength="160" placeholder="Granite, basalt, C&D…" /></label>
-    <label class="qform__full"><span>Requirement</span><textarea name="message" maxlength="2400" rows={compact ? 2 : 3} placeholder="Product, output sizes, timeline"></textarea></label>
+    <label><span>Material</span><input name="material" maxlength="160" placeholder="Granite, basalt, C&D…" toolparamdescription="Material to crush or process, such as granite, basalt, coal, glass or C&D waste" /></label>
+    <label class="qform__full"><span>Requirement</span><textarea name="message" maxlength="2400" toolparamdescription="Product needed, output sizes and timeline" rows={compact ? 2 : 3} placeholder="Product, output sizes, timeline"></textarea></label>
   </div>
   <input type="hidden" name="interest" value={interest} />
   <input type="hidden" name="subject" value={interest ? `Quote: ${interest}` : 'Website enquiry'} />

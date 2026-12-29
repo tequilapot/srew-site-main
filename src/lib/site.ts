@@ -58,6 +58,8 @@ export const SITE = {
     'Dispatch in 6 to 30 days depending on the project; warranty of 6 to 12 months by product.',
     'Prices are published on the site, ex-works Hyderabad, plus 18% GST.',
   ],
+  // Chrome WebMCP origin trial token for www.srewprojects.com. Empty until the owner registers the trial; the meta tag is then added to every page.
+  webmcpTrialToken: '',
   gaId: 'G-4EPFCS97B8',
   fbPixel: '953111953422761',
 };

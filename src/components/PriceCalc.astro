@@ -15,18 +15,18 @@ const groups = [...new Set(items.filter((i) => !i.group.startsWith('plant')).map
 const uid = 'pc';
 ---
 <div class="pc layout">
-  <form class="pc__form" id="pc-form" data-wa={SITE.whatsapp} autocomplete="off" novalidate>
+  <form class="pc__form" id="pc-form" data-wa={SITE.whatsapp} autocomplete="off" novalidate toolname="estimate_crusher_plant_price" tooldescription="Returns an indicative ex-works Hyderabad price range, GST extra, for a SREW Projects crusher plant of a given type and capacity, from prices published on the SREW website. It is a budget guide, not a quotation." toolautosubmit>
     <script type="application/json" id="pc-data" set:html={JSON.stringify({ items, gst: data.gstRate })} />
     <a class="pc__jump btn btn--ghost btn--sm" href="#pc-out">Jump to indicative price</a>
     <fieldset class="pc__set">
       <legend>1. Complete crusher plant</legend>
       <div class="pc__kinds" role="radiogroup">
         {kinds.map(([v, label, sub], i) => (
-          <label class="pc__kind"><input type="radio" name="plant" value={v} checked={i === 0} /><span><strong>{label}</strong><small>{sub}</small></span></label>
+          <label class="pc__kind"><input type="radio" name="plant" value={v} checked={i === 0} toolparamdescription="Plant type: stationary, mobile, mini mobile, or none for machines only" /><span><strong>{label}</strong><small>{sub}</small></span></label>
         ))}
       </div>
       <label class="pc__tph" for={uid + '-tph'}><span>Target capacity (TPH)</span>
-        <input id={uid + '-tph'} name="tph" type="number" inputmode="numeric" min="1" max="1000" step="1" value="100" aria-describedby="pc-tph-help" />
+        <input id={uid + '-tph'} name="tph" type="number" inputmode="numeric" min="1" max="1000" step="1" value="100" aria-describedby="pc-tph-help" toolparamdescription="Target plant capacity in tonnes per hour (TPH), from 2 to 250" />
       </label>
       <p class="pc__help" id="pc-tph-help">Plants are priced per published size. Between two published sizes the range spans both prices.</p>
     </fieldset>
@@ -125,7 +125,15 @@ const uid = 'pc';
     form.addEventListener('input', render);
     form.addEventListener('change', render);
     form.addEventListener('reset', () => setTimeout(render));
-    form.addEventListener('submit', (e) => e.preventDefault());
+    // WebMCP: when an AI agent submits the form as a tool, answer with the same text the page shows.
+    form.addEventListener('submit', (e: any) => {
+      e.preventDefault();
+      render();
+      if (e.agentInvoked && typeof e.respondWith === 'function') {
+        const out = [el('pc-big').textContent, el('pc-note').textContent, el('pc-quote').hidden ? '' : el('pc-quote').textContent, 'Indicative, ex-works Hyderabad, GST extra. Final price is confirmed in a written quotation from SREW Projects.'];
+        e.respondWith(Promise.resolve(out.filter(Boolean).join(' ')));
+      }
+    });
     render();
   }
 </script>

@@ -183,11 +183,16 @@ if (lbItems.length) {
 // Lead forms -> existing /api/leads serverless function (same contract as the legacy site).
 document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => {
   const started = Date.now();
-  form.addEventListener('submit', async (e) => {
+  form.addEventListener('submit', (e: any) => {
     e.preventDefault();
+    const done = send();
+    // WebMCP: an AI agent that submitted the form gets the same message the page shows.
+    if (e.agentInvoked && typeof e.respondWith === 'function') e.respondWith(done);
+  });
+  const send = async (): Promise<string> => {
     const status = form.querySelector<HTMLElement>('[data-status]');
     const btn = form.querySelector<HTMLButtonElement>('button[type=submit]');
-    if (!form.reportValidity()) return;
+    if (!form.reportValidity()) return 'Not sent: name, phone and email are required.';
     const data: Record<string, any> = Object.fromEntries(new FormData(form).entries());
     data.formType = form.dataset.lead || 'quote';
     data.formStartedAt = started;
@@ -199,11 +204,14 @@ document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => 
       if (!r.ok || !p.ok) throw new Error(p.error || 'We could not send the enquiry. Please call or WhatsApp us.');
       (window as any).gtag?.('event', 'generate_lead', { method: data.formType, lead_reference: p.leadId || '' });
       form.reset();
-      if (status) { status.textContent = `Thank you. Enquiry received${p.leadId ? `, reference ${p.leadId}` : ''}. Our team will call you shortly.`; status.dataset.state = 'ok'; }
+      const msg = `Thank you. Enquiry received${p.leadId ? `, reference ${p.leadId}` : ''}. Our team will call you shortly.`;
+      if (status) { status.textContent = msg; status.dataset.state = 'ok'; }
+      return msg;
     } catch (err: any) {
       if (status) { status.textContent = err.message; status.dataset.state = 'err'; }
+      return err.message;
     } finally {
       if (btn) { btn.disabled = false; btn.textContent = btn.dataset.label || 'Send'; }
     }
-  });
+  };
 });
