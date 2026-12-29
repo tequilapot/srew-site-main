@@ -711,7 +711,7 @@ figure.block { margin-left: 0; margin-right: 0; }
 
 /* Footer credentials */
 .ftr__creds { display: flex; align-items: center; gap: 1rem; }
-.ftr__badge img { width: 80px; height: 80px; }
+.ftr__badge img { width: 100px; height: 56px; }
 .ftr__iso { display: flex; align-items: center; gap: .65rem; }
 .ftr__iso-ic { color: var(--accent); display: grid; place-items: center; }
 .ftr__iso strong { display: block; color: #fff; font-size: .95rem; }
