@@ -9,7 +9,7 @@
   "alt": "Turnkey cone crusher plant with feed tower built by SREW Projects",
   "srcset": "/images/real/cone-crusher-plant-srew-projects-800.webp 800w, /images/real/cone-crusher-plant-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/cone-crusher-manufacturer-photo.jpg",
+ "ogImage": "/images/og/cone-crusher-manufacturer-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,17 +24,17 @@
    "srcset": "/images/real/cone-crusher-plant-srew-projects-800.webp 800w, /images/real/cone-crusher-plant-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/cone-crusher-manufacturer-hyderabad.webp",
+   "src": "/images/seo/cone-crusher-manufacturer-hyderabad-srew-projects.webp",
    "alt": "Cone crusher in a plant tower - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/hydraulic-cone-crusher-view.webp",
+   "src": "/images/seo/hydraulic-cone-crusher-view-srew-projects.webp",
    "alt": "Hydraulic cone crusher at the works - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/hydraulic-cone-crusher-hyderabad.webp",
+   "src": "/images/seo/hydraulic-cone-crusher-hyderabad-srew-projects.webp",
    "alt": "Hydraulic cone crusher on base frame - SREW Projects",
    "srcset": ""
   }

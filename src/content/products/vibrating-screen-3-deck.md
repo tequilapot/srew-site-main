@@ -9,7 +9,7 @@
   "alt": "3-deck vibrating screen being installed by SREW Projects",
   "srcset": "/images/real/vibrating-screen-installation-srew-projects-800.webp 800w, /images/real/vibrating-screen-installation-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/vibrating-screen-3-deck-photo.jpg",
+ "ogImage": "/images/og/vibrating-screen-3-deck-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,12 +24,12 @@
    "srcset": "/images/real/vibrating-screen-installation-srew-projects-800.webp 800w, /images/real/vibrating-screen-installation-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/vibrating-screen-stone-crusher.webp",
+   "src": "/images/seo/vibrating-screen-stone-crusher-srew-projects.webp",
    "alt": "Vibrating screen at a stone crusher plant - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/vibrating-screen-delivery.webp",
+   "src": "/images/seo/vibrating-screen-delivery-srew-projects.webp",
    "alt": "Vibrating screen loaded for delivery - SREW Projects",
    "srcset": ""
   }

@@ -59,7 +59,7 @@ const ld = [
   { '@type': 'WebPage', '@id': abs(path) + '#webpage', url: abs(path), name: 'Crusher price calculator', dateModified: (lastmod as any)['page/crusher-price-calculator'], isPartOf: { '@id': SITE.url + '/#website' }, mainEntity: { '@id': abs(path) + '#app' }, speakable: { '@type': 'SpeakableSpecification', cssSelector: ['.answer__text', 'h1'] } },
   { '@type': 'FAQPage', mainEntity: faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
-const ogImage = '/images/seo/150-tph-stone-crusher-plant-full-view.webp';
+const ogImage = '/images/seo/150-tph-stone-crusher-plant-full-view-srew-projects.webp';
 // Price and cost articles, linked from the price list so buyers and AI search can reach each machine's price guide.
 const guides = (await getCollection('blogs', (b) => b.data.category === 'Commercial Guides' && !b.data.noindex)).sort((a, b) => a.data.h1.localeCompare(b.data.h1, 'en', { numeric: true }));
 ---

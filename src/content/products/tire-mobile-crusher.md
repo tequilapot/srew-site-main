@@ -9,7 +9,7 @@
   "alt": "30 TPH wheel-mounted mobile crushing unit built by SREW Projects",
   "srcset": "/images/real/mobile-crushing-unit-srew-projects-800.webp 800w, /images/real/mobile-crushing-unit-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/tire-mobile-crusher-photo.jpg",
+ "ogImage": "/images/og/tire-mobile-crusher-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,17 +24,17 @@
    "srcset": "/images/real/mobile-crushing-unit-srew-projects-800.webp 800w, /images/real/mobile-crushing-unit-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/30-tph-mobile-stone-crusher-plant.webp",
+   "src": "/images/seo/30-tph-mobile-stone-crusher-plant-srew-projects.webp",
    "alt": "Mobile stone crusher plant - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/mobile-crusher-plant-chassis-wheels.webp",
+   "src": "/images/seo/mobile-crusher-plant-chassis-wheels-srew-projects.webp",
    "alt": "Mobile crusher chassis with wheels - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/mobile-crusher-feed-hopper.webp",
+   "src": "/images/seo/mobile-crusher-feed-hopper-srew-projects.webp",
    "alt": "Mobile crusher feed hopper - SREW Projects",
    "srcset": ""
   }

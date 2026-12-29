@@ -5,11 +5,11 @@
  "h1": "HSI Impact Crusher (Horizontal Shaft Impactor)",
  "lead": "High-ratio primary or secondary impact crushing for limestone, brick, and recycling operations.",
  "hero": {
-  "src": "/images/seo/hsi-horizontal-impact-crusher.webp",
+  "src": "/images/seo/hsi-horizontal-impact-crusher-srew-projects.webp",
   "alt": "Horizontal shaft impact (HSI) crusher manufactured by SREW Projects",
   "srcset": ""
  },
- "ogImage": "/images/seo/hsi-horizontal-impact-crusher.webp",
+ "ogImage": "/images/seo/hsi-horizontal-impact-crusher-srew-projects.webp",
  "keySpecs": [
   {
    "label": "Capacity",

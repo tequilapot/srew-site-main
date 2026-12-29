@@ -9,7 +9,7 @@
   "alt": "Grease-lubricated jaw crusher lifted into position at the SREW Projects yard",
   "srcset": "/images/real/grease-jaw-crusher-srew-projects-800.webp 800w, /images/real/grease-jaw-crusher-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/grease-jaw-crusher-photo.jpg",
+ "ogImage": "/images/og/grease-jaw-crusher-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,17 +24,17 @@
    "srcset": "/images/real/grease-jaw-crusher-srew-projects-800.webp 800w, /images/real/grease-jaw-crusher-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/primary-jaw-crusher-setup.webp",
+   "src": "/images/seo/primary-jaw-crusher-setup-srew-projects.webp",
    "alt": "Jaw crusher installation with crane at site - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/primary-jaw-crusher-hyderabad.webp",
+   "src": "/images/seo/primary-jaw-crusher-hyderabad-srew-projects.webp",
    "alt": "Jaw crusher body at the SREW Projects works - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/200-tph-stone-crusher-plant.webp",
+   "src": "/images/seo/200-tph-stone-crusher-plant-srew-projects.webp",
    "alt": "Jaw crusher loaded for dispatch - SREW Projects",
    "srcset": ""
   }

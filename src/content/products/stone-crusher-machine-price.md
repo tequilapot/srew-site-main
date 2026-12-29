@@ -9,7 +9,7 @@
   "alt": "Jaw crusher being installed at a stone crusher plant by SREW Projects, Hyderabad",
   "srcset": "/images/real/jaw-crusher-installation-srew-projects-800.webp 800w, /images/real/jaw-crusher-installation-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/jaw-crusher-manufacturer-photo.jpg",
+ "ogImage": "/images/og/jaw-crusher-manufacturer-srew-projects.jpg",
  "faqs": [
   {
    "q": "What is the price of a stone crusher machine?",

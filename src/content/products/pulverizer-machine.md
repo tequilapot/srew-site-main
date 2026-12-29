@@ -5,11 +5,11 @@
  "h1": "Pulverizer Machine and Pulverizing Plant Manufacturer",
  "lead": "SREW Projects pulverizing plants grind limestone, dolomite, calcite, quartz and other minerals into fine powder. A plant includes feed hopper, pulverizer mill, cyclone, bag filter dust collector and electrical panel, fabricated in MS at our Hyderabad works.",
  "hero": {
-  "src": "/images/seo/pulverizer-machine-pulverizing-plant-hyderabad.webp",
+  "src": "/images/seo/pulverizer-machine-pulverizing-plant-hyderabad-srew-projects.webp",
   "alt": "Pulverizer Machine manufactured by SREW Projects, Hyderabad",
   "srcset": ""
  },
- "ogImage": "/images/seo/pulverizer-machine-pulverizing-plant-hyderabad.webp",
+ "ogImage": "/images/seo/pulverizer-machine-pulverizing-plant-hyderabad-srew-projects.webp",
  "faqs": [
   {
    "q": "What is the price of a pulverizing plant?",
@@ -96,7 +96,7 @@
 <tr><td>MS pulverizing plant</td><td>1-5 TPH</td><td>100-325 mesh, 30-60 HP mill, cyclone + bag filter</td><td>Starting from ₹7,50,000 + GST<br/>(₹8,85,000 incl. 18% GST)</td></tr></tbody></table>
 <p>Prices + GST, ex-works Hyderabad.</p>
 <h2>Pulverizer Machine gallery</h2>
-<figure><img width="1600" height="1200" alt="Pulverizer Machine by SREW Projects Hyderabad, dust collector crusher plant" decoding="async" loading="lazy" src="/images/seo/dust-collector-crusher-plant.webp"/><figcaption>Pulverizer Machine by SREW Projects Hyderabad, dust collector crusher plant</figcaption></figure>
+<figure><img width="1200" height="900" alt="Pulverizer Machine by SREW Projects Hyderabad, dust collector crusher plant" decoding="async" loading="lazy" src="/images/seo/dust-collector-crusher-plant-srew-projects.webp"/><figcaption>Pulverizer Machine by SREW Projects Hyderabad, dust collector crusher plant</figcaption></figure>
 
 <p><details><summary>Which materials can be pulverised?</summary><p>Limestone, dolomite, calcite, gypsum, quartz, coal and similar non-metallic minerals.</p>
 </details><details><summary>What is the price of a pulverizing plant?</summary><p>Starting from ₹7,50,000 + GST (₹8,85,000 incl. 18% GST), ex-works Hyderabad, for a complete 1-5 TPH MS plant.</p>

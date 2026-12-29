@@ -5,14 +5,14 @@
  "h1": "Crusher Control Panel Board",
  "lead": "Control panel boards and PLC automation for crushing and screening plants, built in-house.",
  "hero": {
-  "src": "/images/Products/srew-panel-board.webp",
+  "src": "/images/Products/panel-board-srew-projects.webp",
   "alt": "Control Panel Board Heavy Machinery",
   "srcset": ""
  },
- "ogImage": "/images/og/control-panel-automation.jpg",
+ "ogImage": "/images/og/control-panel-automation-srew-projects.jpg",
  "gallery": [
   {
-   "src": "/images/Products/srew-panel-board.webp",
+   "src": "/images/Products/panel-board-srew-projects.webp",
    "alt": "Control Panel Board image 1",
    "srcset": ""
   }

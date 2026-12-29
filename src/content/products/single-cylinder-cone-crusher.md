@@ -9,7 +9,7 @@
   "alt": "Single cylinder hydraulic cone crusher at the SREW Projects works",
   "srcset": "/images/real/single-cylinder-cone-crusher-srew-projects-800.webp 800w, /images/real/single-cylinder-cone-crusher-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/single-cylinder-cone-crusher-photo.jpg",
+ "ogImage": "/images/og/single-cylinder-cone-crusher-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,12 +24,12 @@
    "srcset": "/images/real/single-cylinder-cone-crusher-srew-projects-800.webp 800w, /images/real/single-cylinder-cone-crusher-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/hydraulic-cone-crusher-view.webp",
+   "src": "/images/seo/hydraulic-cone-crusher-view-srew-projects.webp",
    "alt": "Hydraulic cone crusher at the works - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/cone-crusher-plant-site.webp",
+   "src": "/images/seo/cone-crusher-plant-site-srew-projects.webp",
    "alt": "Cone crusher installed at site - SREW Projects",
    "srcset": ""
   }

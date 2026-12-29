@@ -5,29 +5,29 @@
  "h1": "Loading Hopper Manufacturer",
  "lead": "Loading hoppers for feeding crushers and conveyors.",
  "hero": {
-  "src": "/images/home-products/loading-hopper-white.webp",
+  "src": "/images/home-products/loading-hopper-srew-projects.webp",
   "alt": "Loading hopper by SREW Projects on a white background",
   "srcset": ""
  },
- "ogImage": "/images/home-products/loading-hopper-white.webp",
+ "ogImage": "/images/home-products/loading-hopper-srew-projects.webp",
  "gallery": [
   {
-   "src": "/images/Products/srew-hopper.webp",
+   "src": "/images/Products/hopper-srew-projects.webp",
    "alt": "Loading Hopper image 1",
    "srcset": ""
   },
   {
-   "src": "/images/seo/surge-hopper-erection-crane.webp",
+   "src": "/images/seo/surge-hopper-erection-crane-srew-projects.webp",
    "alt": "Surge hopper erection by crane - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/surge-hopper-tower-crusher-plant.webp",
+   "src": "/images/seo/surge-hopper-tower-crusher-plant-srew-projects.webp",
    "alt": "Surge hopper tower at a crusher plant - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/stone-crusher-plant-feed-hopper-structure.webp",
+   "src": "/images/seo/stone-crusher-plant-feed-hopper-structure-srew-projects.webp",
    "alt": "Feed hopper structure - SREW Projects",
    "srcset": ""
   }

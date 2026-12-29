@@ -5,11 +5,11 @@
  "h1": "Coal Crusher and Double Roll Crusher Manufacturer",
  "lead": "Double roll crushers rated 20 TPH for coal and limestone, with other sizes built to order.",
  "hero": {
-  "src": "/images/Products/srew-roller-crusher.webp",
+  "src": "/images/Products/roller-crusher-srew-projects.webp",
   "alt": "Roller Crusher Heavy Machinery",
   "srcset": ""
  },
- "ogImage": "/images/og/roller-crusher-manufacturer.jpg",
+ "ogImage": "/images/og/roller-crusher-manufacturer-srew-projects.jpg",
  "videos": [
   {
    "id": "ECjllQYxTMk",
@@ -25,17 +25,17 @@
    "srcset": "/images/real/roller-crusher-installation-srew-projects-800.webp 800w, /images/real/roller-crusher-installation-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/Products/srew-roller-crusher.webp",
+   "src": "/images/Products/roller-crusher-srew-projects.webp",
    "alt": "Roller Crusher image 1",
    "srcset": ""
   },
   {
-   "src": "/images/seo/double-roll-crusher-side.webp",
+   "src": "/images/seo/double-roll-crusher-side-srew-projects.webp",
    "alt": "Double roll crusher side view - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/double-roll-crusher-manufacturing.webp",
+   "src": "/images/seo/double-roll-crusher-manufacturing-srew-projects.webp",
    "alt": "Double roll crusher manufacturing - SREW Projects",
    "srcset": ""
   }

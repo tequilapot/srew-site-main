@@ -5,11 +5,11 @@
  "h1": "Vibrating Screen Manufacturer",
  "lead": "Vibrating screens for grading aggregate in quarries.",
  "hero": {
-  "src": "/images/Products/vibrating-screen.webp",
+  "src": "/images/Products/vibrating-screen-srew-projects.webp",
   "alt": "Vibrating Screen Heavy Machinery",
   "srcset": ""
  },
- "ogImage": "/images/og/vibrating-screen-manufacturer.jpg",
+ "ogImage": "/images/og/vibrating-screen-manufacturer-srew-projects.jpg",
  "videos": [
   {
    "id": "NyzDQShuCws",
@@ -27,22 +27,22 @@
  ],
  "gallery": [
   {
-   "src": "/images/Products/vibrating-screen.webp",
+   "src": "/images/Products/vibrating-screen-srew-projects.webp",
    "alt": "Vibrating Screen image 1",
    "srcset": ""
   },
   {
-   "src": "/images/seo/vibrating-screen-installation.webp",
+   "src": "/images/seo/vibrating-screen-installation-srew-projects.webp",
    "alt": "Vibrating screen installation - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/vibrating-screen-delivery.webp",
+   "src": "/images/seo/vibrating-screen-delivery-srew-projects.webp",
    "alt": "Vibrating screen loaded for delivery - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/high-frequency-vibrating-screen.webp",
+   "src": "/images/seo/high-frequency-vibrating-screen-srew-projects.webp",
    "alt": "High frequency vibrating screen at site - SREW Projects",
    "srcset": ""
   }

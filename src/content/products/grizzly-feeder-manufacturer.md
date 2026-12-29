@@ -5,11 +5,11 @@
  "h1": "Grizzly Feeder Manufacturer",
  "lead": "Vibratory feeders that take heavy shock loads and screen out fines before the crusher.",
  "hero": {
-  "src": "/images/home-products/grizzly-feeder-white.jpg",
+  "src": "/images/home-products/grizzly-feeder-srew-projects.webp",
   "alt": "Heavy-duty grizzly feeder by SREW Projects on a white background",
   "srcset": ""
  },
- "ogImage": "/images/home-products/grizzly-feeder-white.jpg",
+ "ogImage": "/images/home-products/grizzly-feeder-srew-projects.webp",
  "keySpecs": [
   {
    "label": "Capacity",

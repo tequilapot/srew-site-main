@@ -5,19 +5,19 @@
  "h1": "Sand Dryer Machine",
  "lead": "Sand dryer machines of 5 to 20 TPH for producing dry sand.",
  "hero": {
-  "src": "/images/Products/srew-sand-dryer.webp",
+  "src": "/images/Products/sand-dryer-srew-projects.webp",
   "alt": "Sand Dryer Heavy Machinery",
   "srcset": ""
  },
- "ogImage": "/images/og/sand-dryer-manufacturer.jpg",
+ "ogImage": "/images/og/sand-dryer-manufacturer-srew-projects.jpg",
  "gallery": [
   {
-   "src": "/images/Products/srew-sand-dryer.webp",
+   "src": "/images/Products/sand-dryer-srew-projects.webp",
    "alt": "Sand Dryer image 1",
    "srcset": ""
   },
   {
-   "src": "/images/seo/rotary-drum-sand-dryer-fabrication.webp",
+   "src": "/images/seo/rotary-drum-sand-dryer-fabrication-srew-projects.webp",
    "alt": "Rotary drum sand dryer fabrication - SREW Projects",
    "srcset": ""
   }

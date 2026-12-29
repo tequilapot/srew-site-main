@@ -9,7 +9,7 @@
   "alt": "Vibrating screen loaded for delivery from SREW Projects",
   "srcset": "/images/real/vibrating-screen-delivery-srew-projects-800.webp 800w, /images/real/vibrating-screen-delivery-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/damping-vibrating-screen-photo.jpg",
+ "ogImage": "/images/og/damping-vibrating-screen-srew-projects.jpg",
  "gallery": [
   {
    "src": "/images/real/vibrating-screen-delivery-srew-projects.webp",
@@ -17,12 +17,12 @@
    "srcset": "/images/real/vibrating-screen-delivery-srew-projects-800.webp 800w, /images/real/vibrating-screen-delivery-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/vibrating-screen-installation.webp",
+   "src": "/images/seo/vibrating-screen-installation-srew-projects.webp",
    "alt": "Vibrating screen installation - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/vibrating-screen-stone-crusher.webp",
+   "src": "/images/seo/vibrating-screen-stone-crusher-srew-projects.webp",
    "alt": "Vibrating screen at a stone crusher plant - SREW Projects",
    "srcset": ""
   }

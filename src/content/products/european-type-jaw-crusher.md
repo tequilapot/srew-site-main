@@ -5,11 +5,11 @@
  "h1": "European Type Jaw Crusher",
  "lead": "European type jaw crushers of 50 to 150 TPH for primary crushing in quarries and mining.",
  "hero": {
-  "src": "/images/seo/european-type-jaw-crusher-cutout.webp",
+  "src": "/images/seo/european-type-jaw-crusher-srew-projects.webp",
   "alt": "European Type Jaw Crusher by SREW Projects",
   "srcset": ""
  },
- "ogImage": "/images/seo/european-type-jaw-crusher-og.jpg",
+ "ogImage": "/images/seo/european-type-jaw-crusher-srew-projects.jpg",
  "videos": [
   {
    "id": "5ywq-PwrnUI",
@@ -33,22 +33,22 @@
  ],
  "gallery": [
   {
-   "src": "/images/seo/european-type-jaw-crusher-cutout.webp",
+   "src": "/images/seo/european-type-jaw-crusher-srew-projects.webp",
    "alt": "European Type Jaw Crusher by SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/primary-jaw-crusher-setup.webp",
+   "src": "/images/seo/primary-jaw-crusher-setup-srew-projects.webp",
    "alt": "Jaw crusher installation with crane at site - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/feed-hopper-crusher-plant.webp",
+   "src": "/images/seo/feed-hopper-crusher-plant-srew-projects.webp",
    "alt": "Jaw crusher working under the feed hopper - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/200-tph-stone-crusher-plant.webp",
+   "src": "/images/seo/200-tph-stone-crusher-plant-srew-projects.webp",
    "alt": "Jaw crusher loaded for dispatch - SREW Projects",
    "srcset": ""
   }

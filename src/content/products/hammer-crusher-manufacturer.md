@@ -9,7 +9,7 @@
   "alt": "Hammer crusher / glass crusher machine manufactured by SREW Projects",
   "srcset": "/images/real/glass-crusher-hammer-crusher-srew-projects-800.webp 800w, /images/real/glass-crusher-hammer-crusher-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/hammer-crusher-manufacturer-photo.jpg",
+ "ogImage": "/images/og/hammer-crusher-manufacturer-srew-projects.jpg",
  "gallery": [
   {
    "src": "/images/real/glass-crusher-hammer-crusher-srew-projects.webp",

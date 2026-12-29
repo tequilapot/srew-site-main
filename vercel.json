@@ -1105,6 +1105,586 @@
       "source": "/index",
       "destination": "/",
       "permanent": true
+    },
+    {
+      "source": "/images/Products/srew-cd-recycling.webp",
+      "destination": "/images/Products/cd-recycling-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Products/srew-hopper.webp",
+      "destination": "/images/Products/hopper-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Products/srew-panel-board.webp",
+      "destination": "/images/Products/panel-board-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Products/srew-roller-crusher.webp",
+      "destination": "/images/Products/roller-crusher-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Products/srew-sand-dryer.webp",
+      "destination": "/images/Products/sand-dryer-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Products/srew-silo.webp",
+      "destination": "/images/Products/silo-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/Products/vibrating-screen.webp",
+      "destination": "/images/Products/vibrating-screen-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/home-products/bucket-wheel-sand-washer-white.webp",
+      "destination": "/images/home-products/bucket-wheel-sand-washer-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/home-products/grizzly-feeder-white.jpg",
+      "destination": "/images/home-products/grizzly-feeder-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/home-products/loading-hopper-white.webp",
+      "destination": "/images/home-products/loading-hopper-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/home-products/vsi-480-white.avif",
+      "destination": "/images/home-products/vsi-480-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/belt-conveyor-manufacturer-photo.jpg",
+      "destination": "/images/og/belt-conveyor-manufacturer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/cd-recycling-plant.jpg",
+      "destination": "/images/og/cd-recycling-plant-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/cone-crusher-manufacturer-photo.jpg",
+      "destination": "/images/og/cone-crusher-manufacturer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/cone-crusher-plant-photo.jpg",
+      "destination": "/images/og/cone-crusher-plant-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/control-panel-automation.jpg",
+      "destination": "/images/og/control-panel-automation-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/damping-vibrating-screen-photo.jpg",
+      "destination": "/images/og/damping-vibrating-screen-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/fine-sand-recycling-machine-photo.jpg",
+      "destination": "/images/og/fine-sand-recycling-machine-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/grease-jaw-crusher-photo.jpg",
+      "destination": "/images/og/grease-jaw-crusher-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/hammer-crusher-manufacturer-photo.jpg",
+      "destination": "/images/og/hammer-crusher-manufacturer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/hydraulic-impact-crusher-photo.jpg",
+      "destination": "/images/og/hydraulic-impact-crusher-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/jaw-crusher-manufacturer-photo.jpg",
+      "destination": "/images/og/jaw-crusher-manufacturer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/modular-mobile-crusher-photo.jpg",
+      "destination": "/images/og/modular-mobile-crusher-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/multi-cylinder-hydraulic-cone-crusher-photo.jpg",
+      "destination": "/images/og/multi-cylinder-hydraulic-cone-crusher-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/roller-crusher-manufacturer.jpg",
+      "destination": "/images/og/roller-crusher-manufacturer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/sand-dryer-manufacturer.jpg",
+      "destination": "/images/og/sand-dryer-manufacturer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/series-sand-washer-photo.jpg",
+      "destination": "/images/og/series-sand-washer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/silo-storage-systems.jpg",
+      "destination": "/images/og/silo-storage-systems-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/single-cylinder-cone-crusher-photo.jpg",
+      "destination": "/images/og/single-cylinder-cone-crusher-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/tire-mobile-crusher-photo.jpg",
+      "destination": "/images/og/tire-mobile-crusher-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/triple-shaft-vibrating-screen-photo.jpg",
+      "destination": "/images/og/triple-shaft-vibrating-screen-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/vibrating-screen-3-deck-photo.jpg",
+      "destination": "/images/og/vibrating-screen-3-deck-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/og/vibrating-screen-manufacturer.jpg",
+      "destination": "/images/og/vibrating-screen-manufacturer-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/10-tph-mobile-crusher-plant.webp",
+      "destination": "/images/seo/10-tph-mobile-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/100-tph-cd-waste-recycling-crushing-plant.webp",
+      "destination": "/images/seo/100-tph-cd-waste-recycling-crushing-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/100-tph-stone-crusher-plant-hyderabad.webp",
+      "destination": "/images/seo/100-tph-stone-crusher-plant-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/150-tph-crusher-plant-hsi-installation.webp",
+      "destination": "/images/seo/150-tph-crusher-plant-hsi-installation-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/150-tph-hsi-crusher-plant-setup.webp",
+      "destination": "/images/seo/150-tph-hsi-crusher-plant-setup-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/150-tph-stone-crusher-plant-full-view.webp",
+      "destination": "/images/seo/150-tph-stone-crusher-plant-full-view-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/150-tph-stone-crusher-plant-side-view.webp",
+      "destination": "/images/seo/150-tph-stone-crusher-plant-side-view-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/150-tph-stone-crusher-plant-side.webp",
+      "destination": "/images/seo/150-tph-stone-crusher-plant-side-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/150-tph-stone-crushing-screening-washing-plant.webp",
+      "destination": "/images/seo/150-tph-stone-crushing-screening-washing-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/20-tph-mobile-jaw-crusher-workshop.jpg",
+      "destination": "/images/seo/20-tph-mobile-jaw-crusher-workshop-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/200-tph-stone-crusher-plant-site.jpg",
+      "destination": "/images/seo/200-tph-stone-crusher-plant-site-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/200-tph-stone-crusher-plant.webp",
+      "destination": "/images/seo/200-tph-stone-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/250-tph-stone-crusher-plant-site.jpg",
+      "destination": "/images/seo/250-tph-stone-crusher-plant-site-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp",
+      "destination": "/images/seo/30-tph-mobile-crushing-unit-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/30-tph-mobile-stone-crusher-plant.webp",
+      "destination": "/images/seo/30-tph-mobile-stone-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/5-tph-mobile-jaw-crusher.jpg",
+      "destination": "/images/seo/5-tph-mobile-jaw-crusher-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/50-tph-stone-crusher-plant-render.jpg",
+      "destination": "/images/seo/50-tph-stone-crusher-plant-render-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/60-tph-mobile-crusher-plant-side-view.webp",
+      "destination": "/images/seo/60-tph-mobile-crusher-plant-side-view-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/60-tph-mobile-crushing-plant-hyderabad.webp",
+      "destination": "/images/seo/60-tph-mobile-crushing-plant-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/belt-conveyor-frame-fabrication.webp",
+      "destination": "/images/seo/belt-conveyor-frame-fabrication-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/belt-conveyor-support-columns.webp",
+      "destination": "/images/seo/belt-conveyor-support-columns-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/cone-crusher-manufacturer-hyderabad.webp",
+      "destination": "/images/seo/cone-crusher-manufacturer-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/cone-crusher-plant-site.webp",
+      "destination": "/images/seo/cone-crusher-plant-site-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/conveyor-idler-roller.webp",
+      "destination": "/images/seo/conveyor-idler-roller-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/crusher-plant-installation-west-bengal.jpg",
+      "destination": "/images/seo/crusher-plant-installation-west-bengal-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/dewatering-screen-sand-hyderabad.webp",
+      "destination": "/images/seo/dewatering-screen-sand-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/double-roll-crusher-manufacturing.webp",
+      "destination": "/images/seo/double-roll-crusher-manufacturing-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/double-roll-crusher-side.webp",
+      "destination": "/images/seo/double-roll-crusher-side-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/dust-collector-crusher-plant.webp",
+      "destination": "/images/seo/dust-collector-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/european-type-jaw-crusher-cutout.webp",
+      "destination": "/images/seo/european-type-jaw-crusher-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/european-type-jaw-crusher-og.jpg",
+      "destination": "/images/seo/european-type-jaw-crusher-srew-projects.jpg",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/feed-hopper-crusher-plant.webp",
+      "destination": "/images/seo/feed-hopper-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/high-frequency-vibrating-screen.webp",
+      "destination": "/images/seo/high-frequency-vibrating-screen-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/horizontal-shaft-impact-crusher.webp",
+      "destination": "/images/seo/horizontal-shaft-impact-crusher-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/hsi-crusher-delivery-side.webp",
+      "destination": "/images/seo/hsi-crusher-delivery-side-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/hsi-horizontal-impact-crusher.webp",
+      "destination": "/images/seo/hsi-horizontal-impact-crusher-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/hydraulic-cone-crusher-hyderabad.webp",
+      "destination": "/images/seo/hydraulic-cone-crusher-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/hydraulic-cone-crusher-view.webp",
+      "destination": "/images/seo/hydraulic-cone-crusher-view-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/hydraulic-impact-crusher.webp",
+      "destination": "/images/seo/hydraulic-impact-crusher-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/industrial-shed-fabrication-hyderabad.webp",
+      "destination": "/images/seo/industrial-shed-fabrication-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/industrial-surge-hopper.webp",
+      "destination": "/images/seo/industrial-surge-hopper-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/large-stone-crusher-plant-project.webp",
+      "destination": "/images/seo/large-stone-crusher-plant-project-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/mini-crushing-plant-2-tph-fallback.jpg",
+      "destination": "/images/seo/mini-crushing-plant-2-tph-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/mobile-crusher-feed-hopper.webp",
+      "destination": "/images/seo/mobile-crusher-feed-hopper-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/mobile-crusher-plant-chassis-fabrication.webp",
+      "destination": "/images/seo/mobile-crusher-plant-chassis-fabrication-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/mobile-crusher-plant-chassis-wheels.webp",
+      "destination": "/images/seo/mobile-crusher-plant-chassis-wheels-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/mobile-crusher-plant-cutout.webp",
+      "destination": "/images/seo/mobile-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/ms-sewage-tank-filter.webp",
+      "destination": "/images/seo/ms-sewage-tank-filter-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/primary-jaw-crusher-hyderabad.webp",
+      "destination": "/images/seo/primary-jaw-crusher-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/primary-jaw-crusher-setup.webp",
+      "destination": "/images/seo/primary-jaw-crusher-setup-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/primary-jaw-crusher-side-view.webp",
+      "destination": "/images/seo/primary-jaw-crusher-side-view-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/pulverizer-machine-pulverizing-plant-hyderabad.webp",
+      "destination": "/images/seo/pulverizer-machine-pulverizing-plant-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/rotary-drum-sand-dryer-fabrication.webp",
+      "destination": "/images/seo/rotary-drum-sand-dryer-fabrication-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/rotary-drum-scrubber-sand-washing.webp",
+      "destination": "/images/seo/rotary-drum-scrubber-sand-washing-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/sheet-plate-rolling-machine.webp",
+      "destination": "/images/seo/sheet-plate-rolling-machine-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/slurry-pump-assembly-sand-washing-side.webp",
+      "destination": "/images/seo/slurry-pump-assembly-sand-washing-side-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/slurry-pump-sand-washing-plant.webp",
+      "destination": "/images/seo/slurry-pump-sand-washing-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/spiral-sand-washing-machine-hyderabad.webp",
+      "destination": "/images/seo/spiral-sand-washing-machine-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/spiral-sand-washing-machine-side-hyderabad.webp",
+      "destination": "/images/seo/spiral-sand-washing-machine-side-hyderabad-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/ss-chemical-storage-tank-1000l.webp",
+      "destination": "/images/seo/ss-chemical-storage-tank-1000l-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/ss-chemical-storage-tank-12000l.webp",
+      "destination": "/images/seo/ss-chemical-storage-tank-12000l-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/ss-chemical-storage-tank-800l.webp",
+      "destination": "/images/seo/ss-chemical-storage-tank-800l-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/stone-crusher-plant-conveyor-tower.webp",
+      "destination": "/images/seo/stone-crusher-plant-conveyor-tower-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/stone-crusher-plant-feed-hopper-structure.webp",
+      "destination": "/images/seo/stone-crusher-plant-feed-hopper-structure-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/stone-crusher-plant-primary-hopper-conveyor.webp",
+      "destination": "/images/seo/stone-crusher-plant-primary-hopper-conveyor-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/surge-hopper-erection-crane.webp",
+      "destination": "/images/seo/surge-hopper-erection-crane-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/surge-hopper-fabrication.webp",
+      "destination": "/images/seo/surge-hopper-fabrication-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/surge-hopper-tower-crusher-plant.webp",
+      "destination": "/images/seo/surge-hopper-tower-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/vibrating-screen-delivery.webp",
+      "destination": "/images/seo/vibrating-screen-delivery-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/vibrating-screen-installation.webp",
+      "destination": "/images/seo/vibrating-screen-installation-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/vibrating-screen-stone-crusher.webp",
+      "destination": "/images/seo/vibrating-screen-stone-crusher-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/seo/vsi-crusher-tower-stone-crusher-plant.webp",
+      "destination": "/images/seo/vsi-crusher-tower-stone-crusher-plant-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-burner-range.webp",
+      "destination": "/images/ss/ss-burner-range-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-commercial-kitchen-installation.webp",
+      "destination": "/images/ss/ss-commercial-kitchen-installation-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-dining-table.webp",
+      "destination": "/images/ss/ss-dining-table-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-dirty-dish-landing-table.webp",
+      "destination": "/images/ss/ss-dirty-dish-landing-table-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-dosa-plate.webp",
+      "destination": "/images/ss/ss-dosa-plate-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-dustbin.webp",
+      "destination": "/images/ss/ss-dustbin-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-service-counter.webp",
+      "destination": "/images/ss/ss-service-counter-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-service-trolley.webp",
+      "destination": "/images/ss/ss-service-trolley-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-sink-table.webp",
+      "destination": "/images/ss/ss-sink-table-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-steam-cooking-range.webp",
+      "destination": "/images/ss/ss-steam-cooking-range-srew-projects.webp",
+      "permanent": true
+    },
+    {
+      "source": "/images/ss/ss-steam-idli-cooker.webp",
+      "destination": "/images/ss/ss-steam-idli-cooker-srew-projects.webp",
+      "permanent": true
     }
   ],
   "headers": [

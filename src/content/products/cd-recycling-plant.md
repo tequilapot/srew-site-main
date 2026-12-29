@@ -5,19 +5,19 @@
  "h1": "C&D Waste Recycling Plants for Concrete and Demolition Debris",
  "lead": "Turn concrete rubble and demolition debris into graded recycled aggregate. SREW Projects builds plants in Hyderabad and configures sorting, crushing, metal separation and screening around your feed and desired output.",
  "hero": {
-  "src": "/images/Products/srew-cd-recycling.webp",
+  "src": "/images/Products/cd-recycling-srew-projects.webp",
   "alt": "SREW Projects equipment for construction and demolition waste recycling",
   "srcset": ""
  },
- "ogImage": "/images/og/cd-recycling-plant.jpg",
+ "ogImage": "/images/og/cd-recycling-plant-srew-projects.jpg",
  "gallery": [
   {
-   "src": "/images/Products/srew-cd-recycling.webp",
+   "src": "/images/Products/cd-recycling-srew-projects.webp",
    "alt": "SREW Projects equipment for construction and demolition waste recycling",
    "srcset": ""
   },
   {
-   "src": "/images/seo/100-tph-cd-waste-recycling-crushing-plant.webp",
+   "src": "/images/seo/100-tph-cd-waste-recycling-crushing-plant-srew-projects.webp",
    "alt": "100 TPH C&D waste recycling plant - SREW Projects",
    "srcset": ""
   }

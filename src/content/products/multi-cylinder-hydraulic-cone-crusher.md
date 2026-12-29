@@ -9,7 +9,7 @@
   "alt": "Multi-cylinder hydraulic cone crusher manufactured by SREW Projects",
   "srcset": "/images/real/hydraulic-cone-crusher-srew-projects-800.webp 800w, /images/real/hydraulic-cone-crusher-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/multi-cylinder-hydraulic-cone-crusher-photo.jpg",
+ "ogImage": "/images/og/multi-cylinder-hydraulic-cone-crusher-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,17 +24,17 @@
    "srcset": "/images/real/hydraulic-cone-crusher-srew-projects-800.webp 800w, /images/real/hydraulic-cone-crusher-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/cone-crusher-plant-site.webp",
+   "src": "/images/seo/cone-crusher-plant-site-srew-projects.webp",
    "alt": "Cone crusher installed at site - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/hydraulic-cone-crusher-hyderabad.webp",
+   "src": "/images/seo/hydraulic-cone-crusher-hyderabad-srew-projects.webp",
    "alt": "Hydraulic cone crusher on base frame - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/cone-crusher-manufacturer-hyderabad.webp",
+   "src": "/images/seo/cone-crusher-manufacturer-hyderabad-srew-projects.webp",
    "alt": "Cone crusher in a plant tower - SREW Projects",
    "srcset": ""
   }

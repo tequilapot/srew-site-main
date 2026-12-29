@@ -9,7 +9,7 @@
   "alt": "Turnkey cone crusher plant with feed tower built by SREW Projects",
   "srcset": "/images/real/cone-crusher-plant-srew-projects-800.webp 800w, /images/real/cone-crusher-plant-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/cone-crusher-plant-photo.jpg",
+ "ogImage": "/images/og/cone-crusher-plant-srew-projects.jpg",
  "downloads": [
   {
    "name": "Download plant brochure",
@@ -24,17 +24,17 @@
    "srcset": "/images/real/cone-crusher-plant-srew-projects-800.webp 800w, /images/real/cone-crusher-plant-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/cone-crusher-plant-site.webp",
+   "src": "/images/seo/cone-crusher-plant-site-srew-projects.webp",
    "alt": "Cone crusher installed at site - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/150-tph-stone-crusher-plant-full-view.webp",
+   "src": "/images/seo/150-tph-stone-crusher-plant-full-view-srew-projects.webp",
    "alt": "150 TPH crushing plant full view - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/150-tph-stone-crusher-plant-side-view.webp",
+   "src": "/images/seo/150-tph-stone-crusher-plant-side-view-srew-projects.webp",
    "alt": "Crushing plant side view - SREW Projects",
    "srcset": ""
   }

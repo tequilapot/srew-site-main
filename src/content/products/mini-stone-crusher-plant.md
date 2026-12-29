@@ -6,7 +6,7 @@
  "h1": "Mini Mobile Stone Crusher Plants, 2 to 20 TPH: Models and Prices",
  "lead": "Compact mobile crushing options for smaller material-processing requirements. Choose a 2, 5, 10 or 20 TPH configuration according to your material, feed size, required grading and site access. Capacities and prices are indicative; final equipment selection requires engineering confirmation.",
  "hero": {
-  "src": "/images/seo/5-tph-mobile-jaw-crusher.jpg?v=navy-graphite-20261111",
+  "src": "/images/seo/5-tph-mobile-jaw-crusher-srew-projects.webp",
   "alt": "Illustrative SREW Projects 5 TPH mini mobile crusher in navy and graphite",
   "srcset": ""
  },

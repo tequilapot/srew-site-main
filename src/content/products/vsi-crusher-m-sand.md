@@ -5,11 +5,11 @@
  "h1": "VSI Crusher (Vertical Shaft Impactor)",
  "lead": "Vertical shaft impact crusher for making M-Sand with a cubical shape.",
  "hero": {
-  "src": "/images/home-products/vsi-480-white.avif",
+  "src": "/images/home-products/vsi-480-srew-projects.webp",
   "alt": "VSI crusher by SREW Projects on a white background",
   "srcset": ""
  },
- "ogImage": "/images/home-products/vsi-480-white.avif",
+ "ogImage": "/images/home-products/vsi-480-srew-projects.webp",
  "videos": [
   {
    "id": "cJQ2SIVhz-4",
@@ -32,12 +32,12 @@
    "srcset": "/images/real/vsi-crusher-tower-srew-projects-800.webp 800w, /images/real/vsi-crusher-tower-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/150-tph-stone-crushing-screening-washing-plant.webp",
+   "src": "/images/seo/150-tph-stone-crushing-screening-washing-plant-srew-projects.webp",
    "alt": "Crushing, screening and washing plant for M-sand - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/high-frequency-vibrating-screen.webp",
+   "src": "/images/seo/high-frequency-vibrating-screen-srew-projects.webp",
    "alt": "Vibrating screen after the VSI stage - SREW Projects",
    "srcset": ""
   }

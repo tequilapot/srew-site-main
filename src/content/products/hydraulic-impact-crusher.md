@@ -5,11 +5,11 @@
  "h1": "Hydraulic Impact Crusher",
  "lead": "Impact crushing with hydraulic housing opening for maintenance access. Published range: 50-75 TPH; indicative price ₹10,50,000 + GST, ex-works Hyderabad.",
  "hero": {
-  "src": "/images/seo/hydraulic-impact-crusher.webp",
+  "src": "/images/seo/hydraulic-impact-crusher-srew-projects.webp",
   "alt": "Hydraulic impact crusher manufactured by SREW Projects",
   "srcset": ""
  },
- "ogImage": "/images/og/hydraulic-impact-crusher-photo.jpg",
+ "ogImage": "/images/og/hydraulic-impact-crusher-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -19,27 +19,27 @@
  ],
  "gallery": [
   {
-   "src": "/images/seo/hydraulic-impact-crusher.webp",
+   "src": "/images/seo/hydraulic-impact-crusher-srew-projects.webp",
    "alt": "Hydraulic impact crusher manufactured by SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/horizontal-shaft-impact-crusher.webp",
+   "src": "/images/seo/horizontal-shaft-impact-crusher-srew-projects.webp",
    "alt": "Horizontal shaft impact crusher - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/hsi-crusher-delivery-side.webp",
+   "src": "/images/seo/hsi-crusher-delivery-side-srew-projects.webp",
    "alt": "HSI crusher side view before delivery - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/150-tph-hsi-crusher-plant-setup.webp",
+   "src": "/images/seo/150-tph-hsi-crusher-plant-setup-srew-projects.webp",
    "alt": "HSI crusher plant setup - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/150-tph-crusher-plant-hsi-installation.webp",
+   "src": "/images/seo/150-tph-crusher-plant-hsi-installation-srew-projects.webp",
    "alt": "HSI crusher installation at a 150 TPH plant - SREW Projects",
    "srcset": ""
   }

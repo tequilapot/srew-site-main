@@ -9,7 +9,7 @@
   "alt": "Jaw crusher being installed at a stone crusher plant by SREW Projects, Hyderabad",
   "srcset": "/images/real/jaw-crusher-installation-srew-projects-800.webp 800w, /images/real/jaw-crusher-installation-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/jaw-crusher-manufacturer-photo.jpg",
+ "ogImage": "/images/og/jaw-crusher-manufacturer-srew-projects.jpg",
  "videos": [
   {
    "id": "s8r6FAvzzgo",
@@ -44,22 +44,22 @@
    "srcset": "/images/real/jaw-crusher-installation-srew-projects-800.webp 800w, /images/real/jaw-crusher-installation-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/200-tph-stone-crusher-plant.webp",
+   "src": "/images/seo/200-tph-stone-crusher-plant-srew-projects.webp",
    "alt": "Jaw crusher and plant structure loaded on a truck for dispatch - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/feed-hopper-crusher-plant.webp",
+   "src": "/images/seo/feed-hopper-crusher-plant-srew-projects.webp",
    "alt": "Primary jaw crusher under the feed hopper at a crusher plant - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/primary-jaw-crusher-side-view.webp",
+   "src": "/images/seo/primary-jaw-crusher-side-view-srew-projects.webp",
    "alt": "Jaw crusher lifted by crane during installation - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/primary-jaw-crusher-hyderabad.webp",
+   "src": "/images/seo/primary-jaw-crusher-hyderabad-srew-projects.webp",
    "alt": "Jaw crusher body at the SREW Projects works - SREW Projects",
    "srcset": ""
   }

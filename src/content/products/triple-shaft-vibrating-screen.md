@@ -9,7 +9,7 @@
   "alt": "Vibrating screen working at a stone crusher plant built by SREW Projects",
   "srcset": "/images/real/vibrating-screen-plant-srew-projects-800.webp 800w, /images/real/vibrating-screen-plant-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/triple-shaft-vibrating-screen-photo.jpg",
+ "ogImage": "/images/og/triple-shaft-vibrating-screen-srew-projects.jpg",
  "gallery": [
   {
    "src": "/images/real/vibrating-screen-plant-srew-projects.webp",
@@ -17,12 +17,12 @@
    "srcset": "/images/real/vibrating-screen-plant-srew-projects-800.webp 800w, /images/real/vibrating-screen-plant-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/vibrating-screen-installation.webp",
+   "src": "/images/seo/vibrating-screen-installation-srew-projects.webp",
    "alt": "Vibrating screen installation - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/vibrating-screen-delivery.webp",
+   "src": "/images/seo/vibrating-screen-delivery-srew-projects.webp",
    "alt": "Vibrating screen loaded for delivery - SREW Projects",
    "srcset": ""
   }

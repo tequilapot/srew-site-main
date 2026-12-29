@@ -9,7 +9,7 @@
   "alt": "Belt conveyors at a 100 TPH stone crusher plant built by SREW Projects",
   "srcset": "/images/real/belt-conveyors-crusher-plant-srew-projects-800.webp 800w, /images/real/belt-conveyors-crusher-plant-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/belt-conveyor-manufacturer-photo.jpg",
+ "ogImage": "/images/og/belt-conveyor-manufacturer-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,22 +24,22 @@
    "srcset": "/images/real/belt-conveyors-crusher-plant-srew-projects-800.webp 800w, /images/real/belt-conveyors-crusher-plant-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/belt-conveyor-frame-fabrication.webp",
+   "src": "/images/seo/belt-conveyor-frame-fabrication-srew-projects.webp",
    "alt": "Belt conveyor frames under fabrication - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/conveyor-idler-roller.webp",
+   "src": "/images/seo/conveyor-idler-roller-srew-projects.webp",
    "alt": "Conveyor idler rollers - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/stone-crusher-plant-conveyor-tower.webp",
+   "src": "/images/seo/stone-crusher-plant-conveyor-tower-srew-projects.webp",
    "alt": "Conveyor tower at a stone crusher plant - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/belt-conveyor-support-columns.webp",
+   "src": "/images/seo/belt-conveyor-support-columns-srew-projects.webp",
    "alt": "Conveyor support columns - SREW Projects",
    "srcset": ""
   }

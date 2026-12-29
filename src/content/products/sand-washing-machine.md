@@ -5,11 +5,11 @@
  "h1": "Sand Washing Machine and Sand Washing Plant Manufacturer",
  "lead": "SREW Projects manufactures spiral (screw) and bucket-wheel sand washing machines, slurry pumps and dewatering screens, and integrates them into complete M-sand and river-sand washing plants. Washing removes silt, clay and micro-fines so manufactured sand meets construction specifications.",
  "hero": {
-  "src": "/images/home-products/bucket-wheel-sand-washer-white.webp",
+  "src": "/images/home-products/bucket-wheel-sand-washer-srew-projects.webp",
   "alt": "Bucket wheel sand washer by SREW Projects on a white background",
   "srcset": ""
  },
- "ogImage": "/images/home-products/bucket-wheel-sand-washer-white.webp",
+ "ogImage": "/images/home-products/bucket-wheel-sand-washer-srew-projects.webp",
  "faqs": [
   {
    "q": "Do you supply complete washing plants?",
@@ -112,10 +112,10 @@
 <p>A spiral (screw) washer scrubs harder and suits sand with sticky clay. A bucket wheel washer is gentler, loses fewer useful fines and uses less power. Many plants add a <a href="/dewatering-screen">dewatering screen</a> and hydrocyclone to recover fines and drain water. See our full <a href="/blogs/bucket-wheel-vs-spiral-sand-washer-fines-water-compared">spiral vs bucket wheel comparison</a> and the <a href="/blogs/m-sand-plant-price-guide">M-Sand plant price guide</a>.</p>
 <h2>Sand Washing Machine gallery</h2>
 <div class="fig-grid"><figure><img width="985" height="739" alt="Sand washing machine assembled at the SREW Projects works" decoding="async" loading="lazy" sizes="(max-width: 768px) 100vw, 640px" src="/images/real/sand-washing-machine-srew-projects.webp" srcset="/images/real/sand-washing-machine-srew-projects-800.webp 800w, /images/real/sand-washing-machine-srew-projects.webp 1280w"/><figcaption>Sand washing machine assembled at the SREW Projects works</figcaption></figure>
-<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, slurry pump assembly for sand washing" decoding="async" loading="lazy" src="/images/seo/slurry-pump-assembly-sand-washing-side.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, slurry pump assembly for sand washing</figcaption></figure>
-<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, spiral sand washing machine side hyderabad" decoding="async" loading="lazy" src="/images/seo/spiral-sand-washing-machine-side-hyderabad.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, spiral sand washing machine side hyderabad</figcaption></figure>
-<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, rotary drum scrubber sand washing" decoding="async" loading="lazy" src="/images/seo/rotary-drum-scrubber-sand-washing.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, rotary drum scrubber sand washing</figcaption></figure>
-<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, slurry pump sand washing plant" decoding="async" loading="lazy" src="/images/seo/slurry-pump-sand-washing-plant.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, slurry pump sand washing plant</figcaption></figure></div>
+<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, slurry pump assembly for sand washing" decoding="async" loading="lazy" src="/images/seo/slurry-pump-assembly-sand-washing-side-srew-projects.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, slurry pump assembly for sand washing</figcaption></figure>
+<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, spiral sand washing machine side hyderabad" decoding="async" loading="lazy" src="/images/seo/spiral-sand-washing-machine-side-hyderabad-srew-projects.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, spiral sand washing machine side hyderabad</figcaption></figure>
+<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, rotary drum scrubber sand washing" decoding="async" loading="lazy" src="/images/seo/rotary-drum-scrubber-sand-washing-srew-projects.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, rotary drum scrubber sand washing</figcaption></figure>
+<figure><img width="1600" height="739" alt="Sand Washing Machine by SREW Projects Hyderabad, slurry pump sand washing plant" decoding="async" loading="lazy" src="/images/seo/slurry-pump-sand-washing-plant-srew-projects.webp"/><figcaption>Sand Washing Machine by SREW Projects Hyderabad, slurry pump sand washing plant</figcaption></figure></div>
 <p><details><summary>What is the price of a sand washing machine?</summary><p>10 TPH spiral washer ₹2,50,000; 100 TPH bucket-wheel washer ₹17,00,000; 100-250 TPH washing plant ₹35,00,000 (+ GST, ex-works Hyderabad).</p>
 </details><details><summary>Spiral or bucket wheel?</summary><p>Spiral washers give stronger scrubbing for clayey sand; bucket-wheel washers lose fewer fines and use less power.</p>
 </details><details><summary>Do you supply complete washing plants?</summary><p>Yes, up to 250 TPH, including dewatering screens and slurry pumps.</p>

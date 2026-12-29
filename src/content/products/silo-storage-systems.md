@@ -5,19 +5,19 @@
  "h1": "Silo Storage System",
  "lead": "Silo storage systems for sand and aggregate plants.",
  "hero": {
-  "src": "/images/Products/srew-silo.webp",
+  "src": "/images/Products/silo-srew-projects.webp",
   "alt": "Silo Storage System Heavy Machinery",
   "srcset": ""
  },
- "ogImage": "/images/og/silo-storage-systems.jpg",
+ "ogImage": "/images/og/silo-storage-systems-srew-projects.jpg",
  "gallery": [
   {
-   "src": "/images/Products/srew-silo.webp",
+   "src": "/images/Products/silo-srew-projects.webp",
    "alt": "Silo Storage System image 1",
    "srcset": ""
   },
   {
-   "src": "/images/seo/industrial-surge-hopper.webp",
+   "src": "/images/seo/industrial-surge-hopper-srew-projects.webp",
    "alt": "Industrial surge hopper - SREW Projects",
    "srcset": ""
   }

@@ -5,11 +5,11 @@
  "h1": "Modular Mobile Crusher",
  "lead": "Crushing and screening modules for project-specific plant layouts. Published range: 150-250 TPH; indicative price ₹1,35,00,000 + GST, ex-works Hyderabad.",
  "hero": {
-  "src": "/images/seo/mobile-crusher-plant-cutout.webp",
+  "src": "/images/seo/mobile-crusher-plant-srew-projects.webp",
   "alt": "Modular mobile crushing plant by SREW Projects",
   "srcset": ""
  },
- "ogImage": "/images/og/modular-mobile-crusher-photo.jpg",
+ "ogImage": "/images/og/modular-mobile-crusher-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -19,22 +19,22 @@
  ],
  "gallery": [
   {
-   "src": "/images/seo/mobile-crusher-plant-cutout.webp",
+   "src": "/images/seo/mobile-crusher-plant-srew-projects.webp",
    "alt": "Modular mobile crushing plant by SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/30-tph-mobile-crushing-unit-hyderabad.webp",
+   "src": "/images/seo/30-tph-mobile-crushing-unit-hyderabad-srew-projects.webp",
    "alt": "30 TPH mobile crushing unit - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/60-tph-mobile-crusher-plant-side-view.webp",
+   "src": "/images/seo/60-tph-mobile-crusher-plant-side-view-srew-projects.webp",
    "alt": "60 TPH mobile crusher plant frame - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/mobile-crusher-plant-chassis-fabrication.webp",
+   "src": "/images/seo/mobile-crusher-plant-chassis-fabrication-srew-projects.webp",
    "alt": "Mobile crusher chassis fabrication - SREW Projects",
    "srcset": ""
   }

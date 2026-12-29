@@ -9,7 +9,7 @@
   "alt": "Dewatering screen for fine sand recovery manufactured by SREW Projects",
   "srcset": "/images/real/dewatering-screen-srew-projects-800.webp 800w, /images/real/dewatering-screen-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/fine-sand-recycling-machine-photo.jpg",
+ "ogImage": "/images/og/fine-sand-recycling-machine-srew-projects.jpg",
  "videos": [
   {
    "id": "cpBA2UDgPgI",
@@ -25,12 +25,12 @@
    "srcset": "/images/real/dewatering-screen-srew-projects-800.webp 800w, /images/real/dewatering-screen-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/slurry-pump-sand-washing-plant.webp",
+   "src": "/images/seo/slurry-pump-sand-washing-plant-srew-projects.webp",
    "alt": "Slurry pump for fine sand recovery - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/spiral-sand-washing-machine-hyderabad.webp",
+   "src": "/images/seo/spiral-sand-washing-machine-hyderabad-srew-projects.webp",
    "alt": "Spiral sand washing machine - SREW Projects",
    "srcset": ""
   }

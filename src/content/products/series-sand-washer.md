@@ -9,7 +9,7 @@
   "alt": "Spiral sand washing machine manufactured by SREW Projects, Hyderabad",
   "srcset": "/images/real/spiral-sand-washer-srew-projects-800.webp 800w, /images/real/spiral-sand-washer-srew-projects.webp 1280w"
  },
- "ogImage": "/images/og/series-sand-washer-photo.jpg",
+ "ogImage": "/images/og/series-sand-washer-srew-projects.jpg",
  "downloads": [
   {
    "name": "Specification sheet",
@@ -24,12 +24,12 @@
    "srcset": "/images/real/spiral-sand-washer-srew-projects-800.webp 800w, /images/real/spiral-sand-washer-srew-projects.webp 1280w"
   },
   {
-   "src": "/images/seo/spiral-sand-washing-machine-side-hyderabad.webp",
+   "src": "/images/seo/spiral-sand-washing-machine-side-hyderabad-srew-projects.webp",
    "alt": "Sand washing machine side view - SREW Projects",
    "srcset": ""
   },
   {
-   "src": "/images/seo/rotary-drum-scrubber-sand-washing.webp",
+   "src": "/images/seo/rotary-drum-scrubber-sand-washing-srew-projects.webp",
    "alt": "Rotary drum scrubber for sand washing - SREW Projects",
    "srcset": ""
   }
