@@ -24,7 +24,14 @@
   "screen",
   "dryer"
  ],
- "capacity": "100 TPH"
+ "capacity": "100 TPH",
+ "downloads": [
+  {
+   "name": "Download company brochure",
+   "href": "/brochures/srew-projects-corporate-brochure.pdf",
+   "meta": "PDF, 5.7 MB"
+  }
+ ]
 }
 ---
 

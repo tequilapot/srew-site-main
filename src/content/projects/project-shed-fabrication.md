@@ -18,6 +18,13 @@
  "industry": "fabrication",
  "tags": [
   "ss"
+ ],
+ "downloads": [
+  {
+   "name": "Download company brochure",
+   "href": "/brochures/srew-projects-corporate-brochure.pdf",
+   "meta": "PDF, 5.7 MB"
+  }
  ]
 }
 ---
