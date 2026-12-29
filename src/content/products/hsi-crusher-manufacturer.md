@@ -10,6 +10,16 @@
   "srcset": ""
  },
  "ogImage": "/images/seo/hsi-horizontal-impact-crusher.webp",
+ "keySpecs": [
+  {
+   "label": "Capacity",
+   "value": "50-230 TPH"
+  },
+  {
+   "label": "Price, ex-works Hyderabad",
+   "value": "From ₹10,50,000 + GST"
+  }
+ ],
  "downloads": [
   {
    "name": "Specification sheet",

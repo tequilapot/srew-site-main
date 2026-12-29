@@ -10,6 +10,16 @@
   "srcset": ""
  },
  "ogImage": "/images/home-products/grizzly-feeder-white.jpg",
+ "keySpecs": [
+  {
+   "label": "Capacity",
+   "value": "50-250 TPH"
+  },
+  {
+   "label": "Price, ex-works Hyderabad",
+   "value": "From ₹5,00,000 + GST"
+  }
+ ],
  "downloads": [
   {
    "name": "Specification sheet",
