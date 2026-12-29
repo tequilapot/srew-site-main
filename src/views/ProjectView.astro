@@ -5,6 +5,7 @@ import PageHero from '../components/PageHero.astro';
 import Icon from '../components/Icon.astro';
 import Faq from '../components/Faq.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import DownloadGate from '../components/DownloadGate.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import BlogCard from '../components/BlogCard.astro';
@@ -47,7 +48,7 @@ const ld = {
           </div>
         )}
         {d.downloads.length > 0 && (
-          <div class="block"><h2>Downloads</h2><ul class="dls">{d.downloads.map((x) => <li><a href={x.href} download><Icon name="file" size={22} /><span>{x.name}<small>{x.meta}</small></span></a></li>)}</ul></div>
+          <div class="block"><h2>Downloads</h2><ul class="dls">{d.downloads.map((x) => <li><a href={x.href} download data-gate={x.name}><Icon name="file" size={22} /><span>{x.name}<small>{x.meta}</small></span></a></li>)}</ul></div>
         )}
         <div class="block"><Faq faqs={d.faqs} /></div>
       </div>
@@ -73,4 +74,5 @@ const ld = {
       </div>
     </section>
   )}
+{d.downloads.length > 0 && <DownloadGate />}
 </Base>

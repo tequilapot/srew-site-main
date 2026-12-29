@@ -1,0 +1,25 @@
+---
+// One short form in front of spec sheet and brochure downloads. Each request is saved as a
+// "brochure" lead (brochure downloads sheet) by /api/leads, then the file downloads.
+// Without JavaScript the download links still work directly.
+import Icon from './Icon.astro';
+import { SITE } from '../lib/site';
+---
+<dialog class="dlg" data-dlgate aria-labelledby="dlg-title">
+  <form class="qform dlg__form" data-lead="brochure" novalidate>
+    <button type="button" class="dlg__x" data-dlgate-close aria-label="Close"><Icon name="close" size={20} /></button>
+    <p class="qform__h" id="dlg-title">Download <span data-dlgate-name>the file</span></p>
+    <p class="qform__sub">Tell us who you are and the download starts straight away.</p>
+    <div class="qform__grid">
+      <label><span>Name *</span><input name="name" required maxlength="120" autocomplete="name" /></label>
+      <label><span>Phone *</span><input name="phone" type="tel" required maxlength="60" autocomplete="tel" inputmode="tel" pattern="[0-9+\-\s]{8,}" /></label>
+      <label class="qform__full"><span>Company</span><input name="company" maxlength="160" autocomplete="organization" /></label>
+    </div>
+    <input type="hidden" name="interest" value="" />
+    <input type="hidden" name="subject" value="" />
+    <label class="hp" hidden aria-hidden="true">Website<input name="website" tabindex="-1" autocomplete="off" /></label>
+    <button type="submit" class="btn btn--accent btn--block">Download</button>
+    <p class="qform__status" data-status role="status" aria-live="polite"></p>
+    <p class="qform__alt">Prefer to talk? <a href={SITE.phoneHref}>{SITE.phoneDisplay}</a></p>
+  </form>
+</dialog>

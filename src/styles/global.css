@@ -629,6 +629,13 @@ figure.block { margin-left: 0; margin-right: 0; }
 .ytm__x { position: absolute; top: -48px; right: 0; width: 42px; height: 42px; border-radius: 50%; border: 1px solid rgba(255,255,255,.35); background: rgba(255,255,255,.08); color: #fff; display: grid; place-items: center; cursor: pointer; }
 .ytm__x:hover { background: rgba(255,255,255,.18); }
 /* Lightbox */
+.dlg { padding: 0; border: 0; background: transparent; width: min(440px, calc(100vw - 2rem)); max-height: calc(100dvh - 2rem); overflow: auto; }
+.dlg::backdrop { background: rgba(5,14,28,.72); }
+.dlg__form { position: relative; margin: 0; }
+.dlg__form .qform__grid { grid-template-columns: 1fr; }
+.dlg__form .qform__h { padding-right: 2.75rem; }
+.dlg__x { position: absolute; top: .6rem; right: .6rem; width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: #fff; color: var(--ink); display: grid; place-items: center; cursor: pointer; }
+.dlg__x:focus-visible { outline: 2px solid var(--blue); outline-offset: 2px; }
 .lb { padding: 0; border: 0; background: transparent; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; }
 .lb::backdrop { background: rgba(5,14,28,.9); }
 .lb[open] { display: grid; place-items: center; }

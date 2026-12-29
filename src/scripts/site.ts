@@ -204,7 +204,10 @@ document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => 
       if (!r.ok || !p.ok) throw new Error(p.error || 'We could not send the enquiry. Please call or WhatsApp us.');
       (window as any).gtag?.('event', 'generate_lead', { method: data.formType, lead_reference: p.leadId || '' });
       form.reset();
-      const msg = `Thank you. Enquiry received${p.leadId ? `, reference ${p.leadId}` : ''}. Our team will call you shortly.`;
+      const msg = data.formType === 'brochure'
+        ? 'Thank you. Your download is starting.'
+        : `Thank you. Enquiry received${p.leadId ? `, reference ${p.leadId}` : ''}. Our team will call you shortly.`;
+      form.dispatchEvent(new CustomEvent('lead:ok'));
       if (status) { status.textContent = msg; status.dataset.state = 'ok'; }
       return msg;
     } catch (err: any) {
@@ -215,3 +218,36 @@ document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => 
     }
   };
 });
+
+// Download form: spec sheets and brochures ask for name and phone once per visit, save the
+// request to the brochure downloads sheet through the brochure lead form, then download.
+const gate = document.querySelector<HTMLDialogElement>('[data-dlgate]');
+if (gate && typeof gate.showModal === 'function') {
+  const gform = gate.querySelector<HTMLFormElement>('form')!;
+  const label = gate.querySelector<HTMLElement>('[data-dlgate-name]')!;
+  let file: HTMLAnchorElement | null = null;
+  const fetchFile = (a: HTMLAnchorElement) => {
+    const t = document.createElement('a'); t.href = a.href; t.download = ''; document.body.appendChild(t); t.click(); t.remove();
+    (window as any).gtag?.('event', 'file_download', { file_name: a.pathname, link_text: a.dataset.gate || '' });
+  };
+  document.querySelectorAll<HTMLAnchorElement>('a[data-gate]').forEach((a) => a.addEventListener('click', (e) => {
+    try { if (sessionStorage.getItem('srew-dl')) return; } catch {}
+    e.preventDefault();
+    file = a;
+    const name = a.dataset.gate || 'Specification sheet';
+    label.textContent = name.replace(/^download\s+/i, '').toLowerCase();
+    (gform.elements.namedItem('interest') as HTMLInputElement).value = `Download: ${name} (${a.pathname})`;
+    (gform.elements.namedItem('subject') as HTMLInputElement).value = `Download: ${name}`;
+    const st = gform.querySelector<HTMLElement>('[data-status]'); if (st) { st.textContent = ''; delete st.dataset.state; }
+    gate.showModal();
+    gform.querySelector<HTMLInputElement>('input[name=name]')?.focus();
+  }));
+  gform.addEventListener('lead:ok', () => {
+    try { sessionStorage.setItem('srew-dl', '1'); } catch {}
+    if (file) fetchFile(file);
+    setTimeout(() => gate.close(), 1500);
+  });
+  gate.querySelector('[data-dlgate-close]')!.addEventListener('click', () => gate.close());
+  gate.addEventListener('click', (e) => { if (e.target === gate) gate.close(); });
+  gate.addEventListener('close', () => file?.focus());
+}

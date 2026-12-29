@@ -7,6 +7,7 @@ import Answer from '../components/Answer.astro';
 import Faq from '../components/Faq.astro';
 import Videos from '../components/Videos.astro';
 import QuoteForm from '../components/QuoteForm.astro';
+import DownloadGate from '../components/DownloadGate.astro';
 import ProductCard from '../components/ProductCard.astro';
 import ProjectCard from '../components/ProjectCard.astro';
 import BlogCard from '../components/BlogCard.astro';
@@ -82,7 +83,7 @@ const sections = [
         {d.bullets.length > 0 && <ul class="pd-bullets">{d.bullets.map((b) => <li><Icon name="check" size={16} />{b}</li>)}</ul>}
         <div class="pd-hero__btns">
           <a class="btn btn--accent" href={`/contact?product=${encodeURIComponent(d.name)}`}>Get a quote</a>
-          {d.downloads[0] ? <a class="btn btn--ghost" href={d.downloads[0].href} download><Icon name="download" size={18} /> Spec sheet</a> : <a class="btn btn--ghost" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>}
+          {d.downloads[0] ? <a class="btn btn--ghost" href={d.downloads[0].href} download data-gate={d.downloads[0].name}><Icon name="download" size={18} /> Spec sheet</a> : <a class="btn btn--ghost" href={SITE.whatsapp} target="_blank" rel="noopener"><Icon name="chat" size={18} /> WhatsApp</a>}
           {d.heroVideo ? <button type="button" class="btn btn--play btn--play-dark" data-ytmodal={hv.id} data-title={hv.title}><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</button> : d.videos.length > 0 && <a class="btn btn--play btn--play-dark" href="#videos"><span class="btn--play__ic"><Icon name="play" size={16} /></span> Watch video</a>}
         </div>
       </div>
@@ -126,7 +127,7 @@ const sections = [
         {d.downloads.length > 0 && (
           <div class="block" id="downloads">
             <h2>Downloads</h2>
-            <ul class="dls">{d.downloads.map((x) => <li><a href={x.href} download><Icon name="file" size={22} /><span>{x.name}<small>{x.meta}</small></span></a></li>)}</ul>
+            <ul class="dls">{d.downloads.map((x) => <li><a href={x.href} download data-gate={x.name}><Icon name="file" size={22} /><span>{x.name}<small>{x.meta}</small></span></a></li>)}</ul>
           </div>
         )}
         {d.gallery.length > 0 && (
@@ -172,4 +173,5 @@ const sections = [
       </div>
     </section>
   )}
+{d.downloads.length > 0 && <DownloadGate />}
 </Base>
