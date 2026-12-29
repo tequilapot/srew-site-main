@@ -10,13 +10,6 @@
   "srcset": "/images/projects/steel-shed-fabrication-platform-480.webp 480w, /images/projects/steel-shed-fabrication-platform-800.webp 800w, /images/projects/steel-shed-fabrication-platform-1280.webp 1280w"
  },
  "ogImage": "/images/projects/steel-shed-fabrication-platform-800.webp",
- "downloads": [
-  {
-   "name": "Download company profile",
-   "href": "/brochures/srew-company-profile.pdf",
-   "meta": "PDF, 5077 KB"
-  }
- ],
  "legacyLinks": [
   "projects",
   "ss-fabrication"

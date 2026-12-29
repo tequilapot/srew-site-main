@@ -10,13 +10,6 @@
   "srcset": "/images/projects/100-tph-cd-recycling-plant-rotary-drum-480.webp 480w, /images/projects/100-tph-cd-recycling-plant-rotary-drum-800.webp 800w, /images/projects/100-tph-cd-recycling-plant-rotary-drum-1280.webp 1280w"
  },
  "ogImage": "/images/projects/100-tph-cd-recycling-plant-rotary-drum-800.webp",
- "downloads": [
-  {
-   "name": "Download company profile",
-   "href": "/brochures/srew-company-profile.pdf",
-   "meta": "PDF, 5077 KB"
-  }
- ],
  "legacyLinks": [
   "cd-recycling-plant",
   "project-hyderabad-recycling",

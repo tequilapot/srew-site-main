@@ -10,13 +10,6 @@
   "srcset": "/images/real/cone-crusher-plant-srew-projects-800.webp 800w, /images/real/cone-crusher-plant-srew-projects.webp 1280w"
  },
  "ogImage": "/images/og/cone-crusher-plant-srew-projects.jpg",
- "downloads": [
-  {
-   "name": "Download plant brochure",
-   "href": "/downloads/srew-projects-cone-crusher-plant-brochure.pdf",
-   "meta": "PDF"
-  }
- ],
  "gallery": [
   {
    "src": "/images/real/cone-crusher-plant-srew-projects.webp",

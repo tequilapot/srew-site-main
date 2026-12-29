@@ -7,7 +7,6 @@ User-agent: *
 Allow: /
 Disallow: /api/
 Disallow: /thankyou
-Disallow: /brochures/
 Disallow: /images/clients/
 
 # AI and answer engines are welcome to read and cite this site.
