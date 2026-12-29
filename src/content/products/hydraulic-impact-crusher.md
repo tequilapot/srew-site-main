@@ -14,7 +14,7 @@
   {
    "name": "Specification sheet",
    "href": "/downloads/srew-projects-hsi-crusher-specifications.pdf",
-   "meta": "PDF, 214 KB"
+   "meta": "PDF, 237 KB"
   }
  ],
  "gallery": [

@@ -1,7 +1,7 @@
 ---
 {
  "title": "Stone Crusher Machine Price List 2026 | SREW Projects",
- "description": "Stone crusher machine prices: jaw crusher from ₹7.56 lakh, cone ₹16.5 lakh, VSI ₹12 lakh, HSI ₹10.5 lakh + GST, ex-works Hyderabad.",
+ "description": "Stone crusher machine prices: jaw crusher from ₹7.56 lakh, cone ₹16.5 lakh, VSI ₹12 lakh, HSI ₹18 lakh + GST, ex-works Hyderabad.",
  "h1": "Stone Crusher Machine Price List",
  "lead": "Prices for jaw, cone, VSI, impact and roll crushers and complete crusher plants, built at our works in Hyderabad.",
  "hero": {
@@ -54,7 +54,7 @@
 <tr><td><a href="/multi-cylinder-hydraulic-cone-crusher">Multi-cylinder hydraulic cone crusher</a></td><td>50-150 TPH</td><td>₹48,55,000 + GST</td><td>₹57,28,900</td></tr>
 <tr><td><a href="/vsi-crusher-m-sand">VSI crusher (sand making machine)</a></td><td>30-90 TPH</td><td>₹12,00,000 + GST</td><td>₹14,16,000</td></tr>
 <tr><td><a href="/hydraulic-impact-crusher">Hydraulic impact crusher</a></td><td>50-75 TPH</td><td>₹10,50,000 + GST</td><td>₹12,39,000</td></tr>
-<tr><td><a href="/hsi-crusher-manufacturer">HSI impact crusher</a></td><td>75-120 TPH</td><td>₹18,50,000 + GST</td><td>₹21,83,000</td></tr>
+<tr><td><a href="/hsi-crusher-manufacturer">HSI impact crusher</a></td><td>75-120 TPH</td><td>₹18,00,000 + GST</td><td>₹21,24,000</td></tr>
 <tr><td><a href="/hsi-crusher-manufacturer">HSI crusher, rotor 1400 x 1400 mm</a></td><td>For a 150 TPH plant</td><td>₹24,00,000 + GST</td><td>₹28,32,000</td></tr>
 <tr><td><a href="/roller-crusher-manufacturer">Double roll crusher</a></td><td>20 TPH</td><td>₹13,50,000 + GST</td><td>₹15,93,000</td></tr>
 <tr><td><a href="/glass-crusher-machine">Glass crusher</a></td><td>1-3 TPH</td><td>₹1,85,000 + GST</td><td>₹2,18,300</td></tr>

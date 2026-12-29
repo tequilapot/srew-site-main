@@ -1,14 +1,14 @@
 ---
 {
- "title": "HSI Impact Crusher Price, from ₹10.5 Lakh | SREW Projects",
- "description": "HSI impact crusher prices from SREW Projects: 50 to 75 TPH ₹10.5 lakh, 75 to 120 TPH ₹18.5 lakh, 150 TPH plant size ₹24 lakh + GST, ex-works Hyderabad.",
+ "title": "HSI Impact Crusher Price, from ₹18 Lakh | SREW Projects",
+ "description": "HSI impact crusher prices from SREW Projects: 75 to 120 TPH ₹18 lakh, 150 TPH plant size ₹24 lakh + GST, ex-works Hyderabad.",
  "h1": "HSI impact crusher price list",
  "lead": "Published SREW Projects HSI and hydraulic impact crusher prices by capacity, and when an impact crusher beats a cone.",
  "category": "Commercial Guides",
  "keyword": "hsi crusher price",
- "answer": "SREW Projects publishes a hydraulic impact crusher for 50 to 75 TPH at ₹10,50,000 + GST, an HSI impact crusher for 75 to 120 TPH at ₹18,50,000 + GST, and an HSI crusher with a 1400 x 1400 mm rotor for a 100 to 150 TPH plant at ₹24,00,000 + GST, all ex-works Hyderabad.",
+ "answer": "SREW Projects publishes a hydraulic impact crusher for 50 to 75 TPH at ₹10,50,000 + GST, an HSI impact crusher for 75 to 120 TPH at ₹18,00,000 + GST, and an HSI crusher with a 1400 x 1400 mm rotor for a 100 to 150 TPH plant at ₹24,00,000 + GST, all ex-works Hyderabad.",
  "takeaways": [
-  "SREW Projects HSI impact crushers run from ₹10,50,000 to ₹24,00,000 + GST.",
+  "SREW Projects HSI impact crushers run from ₹18,00,000 to ₹24,00,000 + GST.",
   "An HSI suits medium and softer rock at a lower purchase price than a cone.",
   "Blow bars are kept in stock."
  ],
@@ -28,7 +28,7 @@
  "faqs": [
   {
    "q": "What is the price of an HSI crusher?",
-   "a": "From ₹10,50,000 + GST for a 50 to 75 TPH hydraulic impact crusher, up to ₹24,00,000 + GST for an HSI sized for a 150 TPH plant, ex-works Hyderabad."
+   "a": "From ₹18,00,000 + GST for a 75 to 120 TPH HSI impact crusher, up to ₹24,00,000 + GST for an HSI sized for a 150 TPH plant, ex-works Hyderabad."
   },
   {
    "q": "HSI or cone crusher?",
@@ -40,7 +40,7 @@
   }
  ],
  "published": "2026-12-28",
- "updated": "2026-12-28",
+ "updated": "2026-12-29",
  "isNew": true
 }
 ---
@@ -52,7 +52,7 @@ An **HSI (horizontal shaft impact) crusher** breaks rock with blow bars on a fas
 | Model | Capacity | Price + GST | Incl. 18% GST |
 |---|---|---|---|
 | Hydraulic impact crusher | 50 to 75 TPH | ₹10,50,000 + GST | ₹12,39,000 |
-| HSI impact crusher | 75 to 120 TPH | ₹18,50,000 + GST | ₹21,83,000 |
+| HSI impact crusher | 75 to 120 TPH | ₹18,00,000 + GST | ₹21,24,000 |
 | HSI crusher for a 150 TPH plant, rotor 1400 x 1400 mm | Plant of 100 to 150 TPH | ₹24,00,000 + GST | ₹28,32,000 |
 
 Prices are ex-works Hyderabad with 18% GST extra. Freight, foundations, electrical cabling, and installation, erection and commissioning (chargeable) are quoted separately for your site.

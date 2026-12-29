@@ -1,7 +1,7 @@
 ---
 {
- "title": "HSI Impact Crusher, 50-230 TPH, ₹10.5 Lakh+ | SREW Projects",
- "description": "HSI impact crushers, 50-230 TPH, from ₹10.5 lakh + GST ex-works Hyderabad, for limestone, aggregate shaping and C&D recycling.",
+ "title": "HSI Impact Crusher, 50-230 TPH, ₹18 Lakh+ | SREW Projects",
+ "description": "HSI impact crushers, 50-230 TPH, from ₹18 lakh + GST ex-works Hyderabad, for limestone, aggregate shaping and C&D recycling.",
  "h1": "HSI Impact Crusher (Horizontal Shaft Impactor)",
  "lead": "High-ratio primary or secondary impact crushing for limestone, brick, and recycling operations.",
  "hero": {
@@ -17,14 +17,14 @@
   },
   {
    "label": "Price, ex-works Hyderabad",
-   "value": "From ₹10,50,000 + GST"
+   "value": "From ₹18,00,000 + GST"
   }
  ],
  "downloads": [
   {
    "name": "Specification sheet",
    "href": "/downloads/srew-projects-hsi-crusher-specifications.pdf",
-   "meta": "PDF, 214 KB"
+   "meta": "PDF, 237 KB"
   }
  ],
  "legacyLinks": [
@@ -58,6 +58,6 @@
 <tr><td>SREW-H1200</td><td>250</td><td>120-150</td><td>160 kW / 215 HP</td><td>~15 t</td></tr>
 <tr><td>SREW-H1400</td><td>300</td><td>150-230</td><td>225 kW / 300 HP</td><td>~18 t</td></tr>
 <tr><td>HSI crusher for 150 TPH plant, rotor 1400 x 1400 mm (₹24,00,000 + GST)</td><td>On request</td><td>150-250 (plant 100-150)</td><td>On request</td><td>On request</td></tr></tbody></table>
-<p><strong>Price:</strong> Hydraulic impact crusher 50-75 TPH: ₹10,50,000 + GST (₹12,39,000 incl. 18% GST) · HSI impact crusher 75-120 TPH: ₹18,50,000 + GST (₹21,83,000 incl. 18% GST) · HSI crusher for 150 TPH plant (rotor 1400 x 1400 mm): ₹24,00,000 + GST (₹28,32,000 incl. 18% GST) (ex-works Hyderabad).</p>
+<p><strong>Price:</strong> HSI impact crusher 75-120 TPH: ₹18,00,000 + GST (₹21,24,000 incl. 18% GST) · HSI crusher for 150 TPH plant (rotor 1400 x 1400 mm): ₹24,00,000 + GST (₹28,32,000 incl. 18% GST) (ex-works Hyderabad).</p>
 <p><a href="/hydraulic-impact-crusher">View Hydraulic Impact Crusher specifications and indicative price</a></p>
 <p><strong>See also:</strong> <a href="/project-150-tph-crushing-plant">150 TPH plant</a></p>
