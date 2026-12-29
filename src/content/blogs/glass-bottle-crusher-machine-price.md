@@ -1,6 +1,6 @@
 ---
 {
- "title": "Glass Bottle Crusher Machine Price, from ₹1.85 Lakh",
+ "title": "Glass Bottle Crusher Price: 500 kg/hr to 3 TPH Guide",
  "description": "Glass bottle crusher machine prices from SREW Projects: 1 to 3 TPH from ₹1.85 lakh, 500 kg/hr bottle crusher ₹2.1 lakh + GST, ex-works Hyderabad.",
  "h1": "Glass bottle crusher machine price",
  "lead": "Published SREW Projects glass crusher prices, which machine fits your volume, and what a full glass recycling line adds.",
