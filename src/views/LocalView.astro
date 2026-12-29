@@ -32,7 +32,7 @@ const ld = [
   { '@type': 'FAQPage', mainEntity: pg.faqs.map((f) => ({ '@type': 'Question', name: f.q, acceptedAnswer: { '@type': 'Answer', text: f.a } })) },
 ];
 ---
-<Base title={pg.title} description={pg.description} crumbs={crumbs} jsonld={ld} ogImage={pg.hero.src} updated={(lastmod as any)['page/local']}>
+<Base title={pg.title} description={pg.description} crumbs={crumbs} jsonld={ld} ogImage={pg.hero.src} updated={[(lastmod as any)[`page/${Astro.props.slug}`], (lastmod as any)['page/local']].filter(Boolean).sort().at(-1)}>
   <PageHero title={pg.h1} lead={pg.lead} eyebrow={pg.eyebrow} crumbs={crumbs} image={pg.hero}>
     <p class="phero__btns"><a class="btn btn--accent" href="/contact">Get a quote <Icon name="arrow" size={18} /></a> <a class="btn btn--ghost-light" href={SITE.phoneHref}><Icon name="phone" size={18} /> {SITE.phoneDisplay}</a></p>
   </PageHero>

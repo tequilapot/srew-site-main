@@ -100,7 +100,7 @@ const ld = [
 const hero = { src: '/images/home/stone-crusher-plant-render-1100.webp', srcset: '/images/home/stone-crusher-plant-render-640.webp 640w, /images/home/stone-crusher-plant-render-1100.webp 1100w' };
 const others = countries.filter((x) => x.slug !== Astro.props.slug);
 ---
-<Base title={title} description={description} crumbs={crumbs} jsonld={ld} ogImage={hero.src} updated={(lastmod as any)['page/africa']} lang="en">
+<Base title={title} description={description} crumbs={crumbs} jsonld={ld} ogImage={hero.src} updated={[(lastmod as any)[`page/${Astro.props.slug}`], (lastmod as any)['page/africa']].filter(Boolean).sort().at(-1)} lang="en">
   <Fragment slot="head">
     {!isHub && <meta name="geo.region" content={c!.iso} />}
     <meta name="geo.placename" content={place} />
