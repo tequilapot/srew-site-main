@@ -40,6 +40,7 @@ export const SITE = {
     // LinkedIn: linkedin.com/company/thesrew returns 404 (checked 7 Dec 2026). Add the correct company page URL here and in social.linkedin once the owner confirms it.
     'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
     'https://www.instagram.com/srenggworks/',
+    'https://www.pinterest.com/srenggworks2016/',
     'https://www.indiamart.com/srengineeringworks-266746886/',
     'https://share.google/hDqCzUIV3UuE8WGLg',
   ],

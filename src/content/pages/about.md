@@ -1,6 +1,6 @@
 ---
 {
- "title": "About SREW Projects | Crusher Plant Maker, Hyderabad",
+ "title": "About SREW Projects (S.R.Engineering Works), Hyderabad",
  "description": "About SREW Projects (S.R.Engineering Works), a crushing, screening and material handling equipment manufacturer in Dullapally, Hyderabad.",
  "h1": "About SREW Projects",
  "hero": {
@@ -10,6 +10,10 @@
  },
  "ogImage": "/images/about-company.jpg",
  "faqs": [
+  {
+   "q": "Is SREW Projects the same company as S.R.Engineering Works?",
+   "a": "Yes. SREW Projects is the brand name and S.R.Engineering Works is the legal name of the same business in Dullapally, Hyderabad. People also search for it as SR Engineering Works or S R Engineering Works. Quotations and invoices carry the legal name."
+  },
   {
    "q": "How to contact SREW Projects?",
    "a": "You can reach us through our contact page or visit our headquarters in Dullapally, Hyderabad, for technical consultation."
@@ -50,7 +54,9 @@
 <h2>Who we are</h2>
 <p>Established in 2010, SREW Projects designs, builds and installs standard crushing and screening plants of 30 to 250 TPH, mini mobile plants of 2 to 20 TPH, and sand and material handling equipment at its works in Dullapally, Hyderabad. We work with operators in mining, aggregates, construction and recycling.</p>
 <p>We coordinate equipment selection, fabrication and plant integration around the material, target output and site requirements agreed for each project.</p>
-<p><strong>SREW Projects is a unit of S.R.Engineering Works | GSTIN 36BEIPR4767N1ZL</strong></p>
+<h2>SREW Projects and S.R.Engineering Works</h2>
+<p>SREW Projects is a unit of S.R.Engineering Works. SREW Projects is the name on our machines, website and listings. S.R.Engineering Works is the legal name on quotations, invoices and tenders. Both are the same team at the same works in Dullapally, Hyderabad.</p>
+<p><strong>GSTIN 36BEIPR4767N1ZL</strong></p>
 <h2>What we build</h2>
 <div class="feat-grid">
 <div class="feat"><h4>Turnkey Plants</h4><p>Turnkey crushing and screening plants configured for project requirements.</p></div>
