@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Old Stone Crusher Upgrade: VSI & Washing Retrofit vs. New",
  "description": "Decide whether to retrofit a VSI crusher and sand washing line onto an old stone crusher or invest in a full plant replacement, with cost.",
  "h1": "Upgrading Your Old Stone Crusher: When to Retro-Fit a VSI and Washing Unit vs. Full Replacement",

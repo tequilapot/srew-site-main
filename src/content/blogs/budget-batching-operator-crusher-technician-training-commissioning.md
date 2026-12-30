@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Budgeting Operator and Technician Training at Commissioning",
  "description": "How to plan and budget for operator, maintenance and safety training at plant commissioning: syllabus, days needed.",
  "h1": "How to budget for batching operator and crusher technician training during commissioning",

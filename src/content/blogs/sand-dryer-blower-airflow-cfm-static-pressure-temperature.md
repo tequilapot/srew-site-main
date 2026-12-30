@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Sand Dryer Blower Airflow, Static Pressure & Temperature",
  "description": "How to size and check the blower on a rotary sand dryer: airflow in CFM or m3/hr, static pressure in mmWC, gas temperature, dust loading.",
  "h1": "Airflow, static pressure and temperature in sand dryer blowers: how to read the numbers",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "P-Sand Washing and Grading Plants to Replace River Sand",
  "description": "How P-sand washing, wet classification and dewatering plants produce IS 1542 plastering sand from quarry rock dust to replace scarce river sand.",
  "h1": "Role of P-sand (plaster sand) washing and grading plants in replacing scarce river sand",

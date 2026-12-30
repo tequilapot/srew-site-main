@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Higher Plant Uptime Becomes Extra Monthly Profit",
  "description": "Turn plant uptime into rupees: availability formula, hours lost, margin per tonne, a fill-in worked example and the maintenance steps that raise uptime in.",
  "h1": "How higher plant uptime turns into lakhs of extra monthly profit in peak construction season",

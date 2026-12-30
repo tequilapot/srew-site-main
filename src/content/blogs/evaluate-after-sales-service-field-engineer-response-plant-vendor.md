@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Evaluating After-Sales Service Before You Choose a Plant Vendor",
  "description": "A scorecard to judge a plant vendor's after-sales service before you sign: field engineer response, spares stock, training.",
  "h1": "Evaluating after-sales service and field engineer response times before you finalise a plant vendor",

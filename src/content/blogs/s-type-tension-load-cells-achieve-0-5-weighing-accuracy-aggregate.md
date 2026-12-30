@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How S-Type Tension Load Cells Hit +/- 0.5% Hopper Accuracy",
  "description": "Mechanical mounting, rod-end alignment, summing junction boxes and vibration isolation that let S-type tension load cells hold +/- 0.5% hopper accuracy.",
  "h1": "How S-Type Tension Load Cells Achieve +/- 0.5% Weighing Accuracy in Aggregate and Cement Hoppers",

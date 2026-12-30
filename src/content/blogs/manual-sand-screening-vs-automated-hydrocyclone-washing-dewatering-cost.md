@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Manual Sand Screening vs Hydrocyclone Washing: Cost Comparison",
  "description": "Compare manual or hand-fed sand screening with an automated hydrocyclone and dewatering line on capex, labour, yield, quality and payback.",
  "h1": "Cost comparison: manual sand screening vs automated hydrocyclone washing and dewatering",

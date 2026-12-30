@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Preventing Water and Dust Contamination in Gearboxes",
  "description": "How water and dust get into crusher and mixer gearboxes, how to stop them with breathers, seals and oil checks, and how to read oil condition and act early.",
  "h1": "How to prevent water and dust contamination in crusher and mixer gearboxes",

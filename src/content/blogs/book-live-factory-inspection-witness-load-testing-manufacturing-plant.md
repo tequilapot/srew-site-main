@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How to Book a Live Factory Inspection & Witness Testing at SREW",
  "description": "Step-by-step guide to scheduling a live factory inspection and pre-dispatch testing at SREW Projects in Dullapally, Hyderabad.",
  "h1": "How to book a live factory inspection and witness load testing at our manufacturing plant",

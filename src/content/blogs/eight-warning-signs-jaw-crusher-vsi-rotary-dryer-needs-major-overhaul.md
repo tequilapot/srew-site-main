@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "8 Warning Signs a Jaw Crusher, VSI or Rotary Dryer Needs Overhaul",
  "description": "Eight practical warning signs that a jaw crusher, VSI rotor or rotary dryer needs a major overhaul, with checks, causes and when to plan the shutdown.",
  "h1": "Eight warning signs your jaw crusher, VSI rotor or rotary dryer needs a major overhaul",

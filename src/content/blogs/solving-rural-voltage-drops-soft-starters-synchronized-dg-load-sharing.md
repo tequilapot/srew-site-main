@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rural Voltage Drops: Soft Starters and DG Load Sharing",
  "description": "A worked example of fixing voltage dips at a rural crusher site: measuring, soft starters, power factor correction, DG sizing and load sharing.",
  "h1": "Solving rural 3-phase voltage drops with soft starters and synchronized DG load sharing",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Lessons from Installing Crushing, Washing and Drying Plants",
  "description": "Practical lessons on installing crusher, M-Sand, washing and drying plants: foundations, alignment, power, commissioning.",
  "h1": "Lessons learned from installing crushing, washing, sand drying and concrete support plants",

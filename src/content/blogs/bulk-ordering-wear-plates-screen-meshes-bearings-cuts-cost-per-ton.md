@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Bulk Ordering Wear Parts: Cutting Cost per Ton in Crushing Plants",
  "description": "How planned bulk buying of liners, screen meshes, bearings and belts lowers cost per tonne in crushing plants, with a worked method and stock-control rules.",
  "h1": "How bulk ordering wear plates, screen meshes and bearings cuts your cost per ton",

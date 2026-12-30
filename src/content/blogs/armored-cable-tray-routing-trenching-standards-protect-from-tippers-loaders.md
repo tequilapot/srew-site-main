@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Cable Tray & Trench Routing to Prevent Tipper and Loader Damage",
  "description": "How to route armored cable, cable trays and trenches at crusher plants and silos so tippers, loaders and cranes cannot damage them, with depths.",
  "h1": "Armored cable, tray routing and trenching standards to prevent tipper and loader damage",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Operator Skill Matrix & Certification for Multi-Shift Plants",
  "description": "Build a skill matrix and certification path for plant operators: define levels, assess skills, cross-train shifts.",
  "h1": "Operator skill matrix and certification: building a reliable multi-shift plant team",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Critical Spare Parts Every RMC & Crushing Plant Should Stock",
  "description": "A practical ABC spare parts inventory list for Indian RMC and stone crushing plants: jaw liners, VSI tips, screen meshes, belt idlers.",
  "h1": "Essential Critical Spare Parts Every RMC and Crushing Plant Should Keep in On-Site Stock",

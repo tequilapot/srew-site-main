@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "10 Factors to Check Before Buying a Crushing & Screening Plant",
  "description": "Ten checks before buying a crushing and screening plant in India: rock tests, product sizes, stages, capacity, screens, power, layout, spares.",
  "h1": "10 critical factors to check before buying a crushing and screening plant in India",

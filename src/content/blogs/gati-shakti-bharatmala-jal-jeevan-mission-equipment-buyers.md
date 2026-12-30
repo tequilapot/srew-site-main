@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Gati Shakti, Bharatmala & Jal Jeevan: What Equipment Buyers Should Know",
  "description": "How PM Gati Shakti, Bharatmala and Jal Jeevan Mission drive demand for aggregate, sand and concrete, and what crusher and M-Sand buyers should plan for.",
  "h1": "What PM Gati Shakti, Bharatmala and Jal Jeevan Mission mean for aggregate equipment buyers",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Dust Control for Crusher Plant CTE and CTO Approval",
  "description": "Dust suppression for crusher plants seeking pollution board consent: water sprays, enclosures, bag filters, wind walls, haul road control.",
  "h1": "Dust suppression, wind-breaking walls and bag filters for crusher plant pollution control approval",

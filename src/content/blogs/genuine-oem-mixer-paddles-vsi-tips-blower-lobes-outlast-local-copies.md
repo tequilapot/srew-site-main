@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "OEM Mixer Paddles, VSI Tips & Blower Lobes vs Local Copies",
  "description": "Compare genuine OEM mixer paddles, VSI rotor tips, and Roots blower lobes against local copies on metallurgy, tolerances, wear life, and cost per tonne.",
  "h1": "Why genuine OEM mixer paddles, VSI tips, and blower lobes outlast local copies 3x",

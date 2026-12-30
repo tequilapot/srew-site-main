@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Annual Structural & Mechanical Inspection Checklist for Plants",
  "description": "An annual structural and mechanical inspection checklist for batching, crushing and conveying plants: foundations, welds, bolts, silos, screens.",
  "h1": "Annual structural and mechanical safety inspection checklist for batching and crushing plants",

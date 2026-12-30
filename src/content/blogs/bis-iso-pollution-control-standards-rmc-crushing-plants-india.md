@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "BIS, ISO & Pollution Control Standards for RMC and Crushing Plants",
  "description": "A plain guide to the BIS codes, ISO certifications and pollution control approvals that RMC and stone crushing plants in India deal with.",
  "h1": "Which BIS, ISO and pollution control standards matter for RMC and crushing plants in India",

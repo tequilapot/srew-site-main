@@ -54,7 +54,9 @@ const stepHeads = toc.filter((h) => /^(step\s*\d+|\d+[.)])\s*/i.test(h.text));
 const howToLd = /^how to\b/i.test(d.h1) && stepHeads.length >= 3
   ? [{ '@type': 'HowTo', '@id': abs(`/blogs/${entry.id}`) + '#howto', name: d.h1, description: d.description, image: abs(hero.src), step: stepHeads.map((h, i) => ({ '@type': 'HowToStep', position: i + 1, name: h.text.replace(/^(step\s*\d+\s*[:.)-]?|\d+[.)])\s*/i, ''), url: abs(`/blogs/${entry.id}`) + '#' + h.slug })) }]
   : [];
-const crumbs = [{ name: 'Insights', href: '/blogs' }, { name: d.category, href: `/blogs/category/${catSlug(d.category)}` }, { name: d.h1 }];
+// Archived (noindex) posts can belong to a category with no listed posts, which has no page of its own.
+const hasCategory = (await getCollection('blogs', (b) => !b.data.noindex)).some((b) => b.data.category === d.category);
+const crumbs = [{ name: 'Insights', href: '/blogs' }, ...(hasCategory ? [{ name: d.category, href: `/blogs/category/${catSlug(d.category)}` }] : []), { name: d.h1 }];
 const date = d.published;
 const fmt = (s?: string) => (s ? new Date(s).toLocaleDateString('en-IN', { day: 'numeric', month: 'short', year: 'numeric' }) : '');
 const articleLd = {

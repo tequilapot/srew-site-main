@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How to Size a Stone Crushing Plant: 100, 200 or 300 TPH?",
  "description": "How to size a stone crushing plant from quarry output, working hours, product mix and demand, with worked examples for 100.",
  "h1": "How to size a stone crushing plant: matching 100, 200 and 300 TPH to quarry output",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rotary Airlock Valves & Screw Feeders in Sand Dryer Discharge",
  "description": "How rotary airlock valves and screw feeders work at a sand dryer outlet, how to size them, what wears, and how to choose between them for hot dry sand.",
  "h1": "Understanding rotary airlock valves and screw feeders in sand dryer discharge systems",

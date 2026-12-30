@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Primary Jaw & Secondary Cone Crushers: Ore, Limestone, Granite",
  "description": "How primary jaw crushers and secondary cone crushers split the work in iron ore, limestone and granite quarries: reduction ratios, rock hardness, circuits.",
  "h1": "The role of primary jaw and secondary cone crushers in iron ore, limestone and granite quarries",

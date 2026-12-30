@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Zero-Liquid-Discharge (ZLD) Sand Washing and Water Recycling",
  "description": "How closed-loop zero-liquid-discharge sand washing plants recover up to 90 percent of process water using hydrocyclones, dewatering screens.",
  "h1": "Zero-Liquid-Discharge (ZLD) Sand Washing: How Closed-Loop Water Recycling Solves Water Scarcity",

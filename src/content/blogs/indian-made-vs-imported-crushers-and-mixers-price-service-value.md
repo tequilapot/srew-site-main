@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Indian-Made vs Imported Crushers & Mixers: Price and Service",
  "description": "How to compare Indian-made and imported crushers and mixers on price, spares, service response, warranty and total cost of ownership.",
  "h1": "Indian-made vs imported crushers and RMC mixers: comparing price and service value",

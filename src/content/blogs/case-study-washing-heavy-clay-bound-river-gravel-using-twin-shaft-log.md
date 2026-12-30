@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Washing Clay-Bound River Gravel with Log Washers: Worked Example",
  "description": "An illustrative worked example of scrubbing plastic clay off river gravel with a twin-shaft log washer before VSI crushing, screening and concrete batching.",
  "h1": "Worked example: scrubbing heavy clay-bound river gravel ahead of crushing and batching",

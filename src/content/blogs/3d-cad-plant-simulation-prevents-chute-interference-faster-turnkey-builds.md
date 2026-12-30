@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "3D CAD Plant Simulation: Fewer Clashes & Faster Turnkey Builds",
  "description": "How 3D CAD models of crushing plants catch chute, conveyor and structure clashes before steel is cut, speed approvals and make erection on site faster.",
  "h1": "How 3D CAD plant simulation prevents chute interference and speeds up custom turnkey builds",

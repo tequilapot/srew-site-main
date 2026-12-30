@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Safely Replace Jaw Toggle Plates, Cheek Plates, & VSI Rotor Tips",
  "description": "Step-by-step safety and rigging checklist to replace jaw crusher toggle plates, cheek plates, and VSI rotor tips without crane incidents or rotor imbalance.",
  "h1": "How to safely replace jaw crusher toggle plates, cheek plates, and VSI rotor tips",

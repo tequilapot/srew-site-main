@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Tier-2 & Tier-3 City Growth and Demand for Aggregate and Sand",
  "description": "How growth of tier-2 and tier-3 Indian cities raises demand for aggregate, M-Sand and small concrete units, what it means for plant investors.",
  "h1": "How rapid urbanization in tier-2 and tier-3 cities is driving demand for aggregates, sand and small concrete plants",

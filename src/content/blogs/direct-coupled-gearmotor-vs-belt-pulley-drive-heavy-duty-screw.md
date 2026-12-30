@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Direct-Coupled Gearmotor vs Belt-Pulley Drive on Screw Conveyors",
  "description": "Compare direct-coupled helical gearmotors with belt-and-pulley drives for heavy-duty cement and sand screw conveyors: torque, alignment.",
  "h1": "Direct-coupled gearmotor vs. belt-and-pulley drive on heavy-duty screw conveyors",

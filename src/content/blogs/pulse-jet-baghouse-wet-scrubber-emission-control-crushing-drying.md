@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Pulse-Jet Baghouses & Wet Scrubbers for Crushing and Drying",
  "description": "How pulse-jet baghouse dust collectors and wet scrubbers work in crushing, screening and sand drying, when each suits.",
  "h1": "Pulse-jet baghouse dust collectors and wet scrubbers: controlling emissions in crushing and drying",

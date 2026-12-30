@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Dewatering Screens in Coal Washing and Mineral Beneficiation",
  "description": "What a dewatering screen does in coal washing and mineral beneficiation circuits, how it differs from a sizing screen, and how to choose deck.",
  "h1": "The role of dewatering screens in coal washing and mineral beneficiation circuits",

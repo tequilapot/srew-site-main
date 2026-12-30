@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Metro Rail & High-Speed Rail: Cubical Aggregate & RMC Specs",
  "description": "What metro rail and high-speed rail projects ask of aggregates and ready mix: cubical shape, flakiness limits, grading control.",
  "h1": "How metro rail and high-speed rail projects specify cubical aggregates and ready mix",

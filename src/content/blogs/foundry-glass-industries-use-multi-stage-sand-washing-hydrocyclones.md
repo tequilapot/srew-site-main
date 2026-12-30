@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Multi-Stage Sand Washing, Hydrocyclones & Dryers for Foundry & Glass",
  "description": "How foundry and glass silica sand plants combine multi-stage sand washing, hydrocyclones, dewatering screens and rotary sand dryers to hit strict purity and.",
  "h1": "How foundry and glass industries use multi-stage sand washing, hydrocyclones, and sand dryers",

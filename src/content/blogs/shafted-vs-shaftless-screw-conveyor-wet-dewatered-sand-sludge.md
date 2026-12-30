@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Shafted vs Shaftless Screw Conveyor for Wet Sand and Sludge",
  "description": "Compare shafted and shaftless screw conveyors for wet dewatered sand and sludge: clogging, torque, wear, inclination, cost.",
  "h1": "Shafted or shaftless screw conveyor for wet dewatered sand and sludge",

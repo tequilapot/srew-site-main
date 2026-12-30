@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Shipping Batching Plants, Bolted Silos & Dryers Across India",
  "description": "Logistics guide for moving heavy batching plants, bolted cement silos, and rotary sand dryers across India: trailer selection, ODC permits, packing.",
  "h1": "Shipping heavy batching plants, bolted silos, and rotary dryers across India: logistics guide",

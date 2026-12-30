@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Graded Dried Silica Sand for Artificial Turf, Golf & Sports Arenas",
  "description": "Why turf and sports surface builders specify graded, dried silica sand: infill and bunker uses, grading, moisture.",
  "h1": "How artificial turf, golf course and sports arena builders use graded, dried silica sand",

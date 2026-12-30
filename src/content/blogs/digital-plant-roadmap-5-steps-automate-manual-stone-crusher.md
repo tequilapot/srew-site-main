@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Digital Plant Roadmap: 5 Steps to Automate a Manual Stone Crusher",
  "description": "Five practical steps to automate an existing manual stone crusher: instrument, interlock, control, log and then optimise.",
  "h1": "Digital plant roadmap: five practical steps to automate an existing manual stone crusher",

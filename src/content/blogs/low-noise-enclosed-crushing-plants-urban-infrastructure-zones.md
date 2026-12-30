@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Low-Noise Enclosed Crushing and RMC Plants for Urban Sites",
  "description": "How to choose enclosed, low-noise crushing and RMC plants for city projects: noise sources, enclosure options, dust control, layout.",
  "h1": "Choosing low-noise, enclosed crushing and RMC plants for urban infrastructure zones",

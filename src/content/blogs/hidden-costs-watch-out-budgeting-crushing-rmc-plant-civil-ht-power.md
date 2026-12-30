@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Hidden Costs in Budgeting a Crushing or RMC Plant",
  "description": "Budget beyond machinery quotes: civil foundations, HT transformers, storage silos, sheds, ODC freight, cranes and working capital for crushing and RMC plants.",
  "h1": "Hidden Costs to Watch Out For When Budgeting a Crushing or RMC Plant (Civil, HT Power, Silos)",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Precision Built in India: Machining and QC of Crusher Plants",
  "description": "What precision manufacturing of crushers and process plants looks like in an Indian works: plate cutting, welding, machining, alignment.",
  "h1": "Make in India engineering in practice: precision machining, inspection and local spares for crushers and plants",

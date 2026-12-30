@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Realistic Daily Production, Fuel & Power KPIs for New Plants",
  "description": "How to set achievable daily KPIs for a new RMC or crushing plant: output, kWh per unit, diesel use, downtime and wear life.",
  "h1": "How to set realistic daily production, fuel and power KPIs for new RMC and crushing plants",

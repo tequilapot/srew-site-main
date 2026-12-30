@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Settling Pond vs Thickener & Filter Press for Sand Wash Water",
  "description": "Compare settling ponds with thickener plus filter press for sand washing wastewater: land, water use, sludge handling.",
  "h1": "Settling pond vs thickener plus filter press for sand washing wastewater",

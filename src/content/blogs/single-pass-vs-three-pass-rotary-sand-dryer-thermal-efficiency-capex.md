@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Single-Pass vs Three-Pass Rotary Sand Dryer: Efficiency & CapEx",
  "description": "Compare single-pass and three-pass rotary sand dryers on thermal efficiency, CapEx, footprint, fuel burn.",
  "h1": "Single-Pass vs. Three-Pass Rotary Sand Dryer: Thermal Efficiency and CapEx Compared",

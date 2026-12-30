@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Working Capital for a Commercial RMC Plant: Cement, Aggregate, Credit",
  "description": "How to estimate the working capital an RMC plant needs: stock of cement and aggregate, supplier credit, builder payment days and the cash gap.",
  "h1": "Working capital requirements for running a commercial RMC plant: cement, aggregate and the credit cycle",

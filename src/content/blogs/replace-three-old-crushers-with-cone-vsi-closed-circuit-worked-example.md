@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Replacing 3 Old Crushers With a Cone and VSI Closed Circuit",
  "description": "A hypothetical worked example of replacing three ageing crushers with one cone and VSI closed-circuit line: circuit logic, product shape.",
  "h1": "Replacing three outdated crushers with one cone and VSI closed-circuit line: a worked example",

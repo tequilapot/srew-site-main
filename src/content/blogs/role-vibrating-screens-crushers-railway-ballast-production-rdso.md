@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Vibrating Screens and Crushers for RDSO Railway Ballast",
  "description": "How stone crushing and multi-deck vibrating screening lines produce cubical, clean railway track ballast meeting RDSO size.",
  "h1": "Role of vibrating screens and crushers in railway ballast production to RDSO specifications",

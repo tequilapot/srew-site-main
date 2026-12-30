@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Export Aggregates: Meeting GCC & Southeast Asia Gradation Specs",
  "description": "How Indian quarries set up crushing, screening, washing and testing to meet export aggregate specifications for GCC and Southeast Asian buyers.",
  "h1": "How export-grade aggregate producers meet GCC and Southeast Asian gradation specs",

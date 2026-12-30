@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Customising Crusher Plant Layouts for Irregular or Tight Plots",
  "description": "How plant layouts are adapted for irregular or tight quarry plots: survey, constraints, conveyor angles, vertical stacking, stockpile and truck flow.",
  "h1": "How an engineering team customises plant layouts for irregular or tight quarry plots",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rotary Sand Dryer Refractory and Drum Steel: A Buyer's Guide",
  "description": "Which parts of a rotary sand dryer need refractory, and which drum steel suits each zone. Hot gas temperature, abrasion.",
  "h1": "How to select refractory and drum steel for a rotary sand dryer",

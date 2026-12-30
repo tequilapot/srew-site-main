@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Worked Example: Urgent Crushing & RMC Package Before Monsoon",
  "description": "An illustrative schedule for an urgent turnkey crushing, M-Sand and RMC package ahead of monsoon dam concreting: critical path, parallel work.",
  "h1": "Worked example: delivering an urgent turnkey crushing and RMC package before monsoon dam concreting",

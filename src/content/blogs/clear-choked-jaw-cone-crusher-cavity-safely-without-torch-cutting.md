@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How to Clear a Choked Jaw or Cone Crusher Cavity Safely",
  "description": "Step-by-step safe procedures to clear a stalled or choked jaw or cone crusher cavity using hydraulic release and mechanical tools without dangerous oxy-fuel.",
  "h1": "How to clear a choked jaw or cone crusher cavity safely without torch-cutting risks",

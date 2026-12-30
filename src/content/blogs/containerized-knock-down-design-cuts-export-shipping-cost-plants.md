@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Containerized Knock-Down Design: Cutting Plant Export Freight",
  "description": "How knock-down and container-sized designs reduce sea freight for batching and crushing plants: modular frames, bolted joints.",
  "h1": "How containerized knock-down design reduces export shipping costs for plants",

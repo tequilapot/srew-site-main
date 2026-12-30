@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "50 Hz & 60 Hz Voltage and Tropicalised Motors for Export Plants",
  "description": "What export buyers should specify for crusher and sand plants: supply voltage and frequency, motor speed, tropical insulation, enclosure rating.",
  "h1": "Custom 50 Hz and 60 Hz voltage and tropicalised motor configurations for export plant buyers",

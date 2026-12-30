@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Why Quarry Clusters Upgrade to Hydrocyclone Sand Washers",
  "description": "How quarry clusters in Karnataka, Tamil Nadu and Maharashtra use hydrocyclone sand washers and dewatering screens to hit IS 383 grading.",
  "h1": "Why quarry clusters in Karnataka, Tamil Nadu, and Maharashtra upgrade to hydrocyclone washers",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "SPCB Consent to Establish for Crushers and RMC Plants",
  "description": "A practical guide to State Pollution Control Board Consent to Establish and Consent to Operate for stone crushers and RMC units: documents.",
  "h1": "Navigating State Pollution Control Board (SPCB) Consent to Establish for crushers and RMC plants",

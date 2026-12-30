@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Used or Refurbished RMC Plant & Cone Crusher: Worth Buying?",
  "description": "Evaluate used or refurbished RMC plants and cone crushers honestly: hidden rebuild bills, shaft fatigue, obsolete panels.",
  "h1": "Is a Refurbished or Used RMC Plant or Cone Crusher Worth the Lower Upfront Price?",

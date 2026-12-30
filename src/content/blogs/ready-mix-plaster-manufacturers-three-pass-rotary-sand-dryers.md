@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Three-Pass Rotary Sand Dryers for Ready-Mix Plaster Plants",
  "description": "Why ready-mix plaster and dry mortar plants need dry, graded sand, how three-pass rotary dryers compare with single-pass drums, and what to ask before buying.",
  "h1": "Why ready-mix plaster manufacturers depend on three-pass rotary sand dryers",

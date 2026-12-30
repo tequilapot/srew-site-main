@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Roots Blower vs Centrifugal Blower for Conveying and Dryers",
  "description": "Compare roots and high-pressure centrifugal blowers for pneumatic conveying, silo aeration and dryer air: flow behaviour, pressure, efficiency, noise.",
  "h1": "Roots blower or high-pressure centrifugal blower for pneumatic conveying and dryers",

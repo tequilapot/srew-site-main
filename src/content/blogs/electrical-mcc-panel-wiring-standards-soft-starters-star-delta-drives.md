@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "MCC Panel Wiring, Soft Starters & Star-Delta Drives in Crushers",
  "description": "Practical engineering guide to MCC panel wiring, IP54/IP55 dust sealing, DOL vs star-delta vs soft starters for jaw crushers, cones, screens and conveyors.",
  "h1": "Electrical MCC Panel Wiring Standards, Soft Starters, and Star-Delta Drives in Crushing Plants",

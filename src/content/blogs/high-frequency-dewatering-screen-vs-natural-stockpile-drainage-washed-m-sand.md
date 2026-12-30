@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Dewatering Screen vs Stockpile Drainage for Washed M-Sand",
  "description": "Compare a high-frequency dewatering screen with natural stockpile drainage for washed M-Sand: moisture, speed, space, fines loss.",
  "h1": "High-frequency dewatering screen vs natural stockpile drainage for washed M-Sand",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Reading Dewatering Screen & Hydrocyclone Datasheets Like an Engineer",
  "description": "How to read a dewatering screen and hydrocyclone datasheet: slurry flow, cut point (d50), G-force, PU aperture.",
  "h1": "How to read a technical datasheet for a dewatering screen and hydrocyclone like an engineer",

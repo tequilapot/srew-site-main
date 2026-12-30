@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "7 Reasons a Roots Blower or Crusher Bearing Overheats, & Fixes",
  "description": "Seven common causes of crusher and roots blower bearing overheating, from grease quantity and contamination to misalignment, belt tension and overload.",
  "h1": "Top 7 reasons your roots blower or crusher bearing is overheating, and how to fix it",

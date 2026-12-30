@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "End-to-End Turnkey Plant Setup Guide for First-Time Entrepreneurs",
  "description": "Five-phase turnkey roadmap for first-time M-Sand, crusher and RMC entrepreneurs covering approvals, foundations, published SREW prices, erection and handover.",
  "h1": "End-to-end turnkey plant setup handholding for first-time RMC and M-Sand entrepreneurs",

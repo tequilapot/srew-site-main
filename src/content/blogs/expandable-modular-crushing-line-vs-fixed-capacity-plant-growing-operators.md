@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Modular Expandable Crushing Line vs Fixed-Capacity Plant",
  "description": "Should a growing quarry buy a modular crushing line it can expand, or a fixed-capacity plant? Compare cost, downtime, layout, resale and a staged growth plan.",
  "h1": "Expandable modular crushing line vs fixed-capacity plant for growing quarry operators",

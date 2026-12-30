@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Engineering a 200 TPH 3-Stage Crushing Plant: The Timeline",
  "description": "How a 200 TPH three-stage crushing plant goes from order to dispatch: drawings, fabrication, machining, trials, loading and what causes delays.",
  "h1": "Engineering and dispatching a 200 TPH three-stage crushing plant: how the timeline is planned",

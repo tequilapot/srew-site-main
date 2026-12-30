@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Production Cost Per Ton: Washed M-Sand and Dried Silica Sand",
  "description": "A step-by-step method to calculate cost per ton of washed M-Sand and dried silica sand: capital, power, water, fuel, labour, wear parts and yield.",
  "h1": "Calculating production cost per ton of washed M-Sand and dried silica sand",

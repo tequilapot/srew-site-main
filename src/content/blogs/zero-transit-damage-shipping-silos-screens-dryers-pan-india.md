@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Shipping Silos, Screens and Dryers Pan-India Without Damage",
  "description": "A packing, loading, lashing and receiving checklist for sending silos, vibrating screens and sand dryers across India.",
  "h1": "How to ensure zero transit damage when shipping silos, screens and dryers pan-India",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Screw Conveyor Hanger Bearing Failures & Shaft Deflection Fixes",
  "description": "A practical diagnostic guide to screw conveyor hanger bearing failures and shaft deflection: symptoms, causes, measurements and fixes for cement.",
  "h1": "Diagnosing screw conveyor hanger bearing failures and shaft deflection",

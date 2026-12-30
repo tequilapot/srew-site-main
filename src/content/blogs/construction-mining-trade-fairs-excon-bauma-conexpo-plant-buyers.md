@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Construction & Mining Trade Fairs in India: Guide for Plant Buyers",
  "description": "How quarry, mining and RMC buyers can use Indian trade fairs like EXCON and bauma CONEXPO India to compare crushers.",
  "h1": "Top construction and mining trade fairs in India (EXCON, bauma CONEXPO) for plant buyers",

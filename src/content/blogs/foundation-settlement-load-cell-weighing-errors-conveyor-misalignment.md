@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Foundation Settlement: Weighing Errors & Conveyor Misalignment",
  "description": "How uneven foundation settlement tilts weigh hoppers and twists conveyor frames, the warning signs, how to survey and correct them.",
  "h1": "How foundation settlement causes load cell weighing errors and conveyor misalignment",

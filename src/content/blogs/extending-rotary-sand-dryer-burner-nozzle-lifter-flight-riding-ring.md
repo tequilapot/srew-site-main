@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Extending Rotary Sand Dryer Burner, Lifter & Riding Ring Life",
  "description": "How to extend rotary drum sand dryer burner nozzle, internal lifter flight, and riding ring tyre life with flame alignment, feed control, and trunnion checks.",
  "h1": "Extending rotary sand dryer burner nozzle, lifter flight, and riding ring life",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Fire Safety, Fuel Bunding & Burner Interlocks for Sand Dryers",
  "description": "Fire safety for rotary sand dryers: fuel storage and bunding, burner interlocks, flame failure, dust and hot-sand hazards.",
  "h1": "Fire safety, fuel tank bunding and burner interlocks around rotary sand dryers",

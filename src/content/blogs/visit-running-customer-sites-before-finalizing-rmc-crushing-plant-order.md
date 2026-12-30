@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Visit Running Customer Sites Before Ordering a Plant",
  "description": "How to plan a reference site visit before ordering a crushing or RMC plant: what to ask the owner, what to inspect.",
  "h1": "Visiting running customer sites before you finalise an RMC or crushing plant order",

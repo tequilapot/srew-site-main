@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Shaftless Screw Conveyors for Dewatered Sludge & Sticky Fines",
  "description": "Where shaftless screw conveyors beat belt conveyors and shafted screws when moving filter-press cake.",
  "h1": "Applications of shaftless screw conveyors in dewatered sludge and sticky fines handling",

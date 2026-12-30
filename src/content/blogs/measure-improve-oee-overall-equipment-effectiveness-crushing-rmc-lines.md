@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How to Measure & Improve OEE on Crushing and RMC Lines",
  "description": "Step-by-step guide to calculating Availability, Performance, and Quality OEE on stone crusher, M-Sand, and RMC batching lines.",
  "h1": "How to Measure and Improve OEE (Overall Equipment Effectiveness) on Crushing and RMC Lines",

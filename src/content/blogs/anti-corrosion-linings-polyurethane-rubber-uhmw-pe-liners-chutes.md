@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "PU, Rubber & UHMW-PE Liners for Chutes and Sand Washers",
  "description": "Compare polyurethane (PU), natural rubber and UHMW-PE wear and anti-corrosion liners for stone crusher chutes, hoppers, sand washers and dewatering screens.",
  "h1": "Anti-Corrosion Linings: Polyurethane, Rubber, and UHMW-PE Liners in Chutes and Washers",

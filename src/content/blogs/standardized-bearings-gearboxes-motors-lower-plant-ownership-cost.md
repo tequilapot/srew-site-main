@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Standard Bearings, Gearboxes & Motors Cut Plant Ownership Cost",
  "description": "How using standard-size bearings, gearboxes and IEC motors across a crushing plant cuts spares stock, downtime and ownership cost.",
  "h1": "Why standardised bearings, gearboxes and motors lower long-term plant ownership costs",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Crushing & Washing Line Guide: 50, 150 and 300 TPH Units",
  "description": "How to size and configure crushing and sand washing lines for 50 TPH, 150 TPH and 300 TPH plants: stages, washers, dewatering screens.",
  "h1": "How to Select the Right Crushing and Washing Line for Small (50 TPH), Medium (150 TPH), and Large (300 TPH) Units",

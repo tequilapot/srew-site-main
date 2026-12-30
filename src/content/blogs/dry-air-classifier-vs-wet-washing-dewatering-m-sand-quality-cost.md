@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Dry Air Classifier vs Wet Washing Plant for M-Sand: Quality, Cost",
  "description": "Compare dry air classification with wet washing and dewatering for M-Sand on fines control, water use, shape, capex and running cost, with a decision table.",
  "h1": "Dry M-Sand air classifier vs wet washing and dewatering plant: quality and cost compared",

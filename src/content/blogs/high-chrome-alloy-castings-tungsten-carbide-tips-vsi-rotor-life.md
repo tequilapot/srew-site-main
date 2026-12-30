@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Tungsten Carbide Tips Extend VSI Rotor Life",
  "description": "How high-chrome castings and tungsten carbide tips protect VSI rotors, where wear happens, rock-on-rock versus rock-on-anvil, selection.",
  "h1": "How high-chrome castings and tungsten carbide tips extend VSI rotor life",

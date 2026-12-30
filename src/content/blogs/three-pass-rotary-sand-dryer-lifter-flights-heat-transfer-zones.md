@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Inside a Three-Pass Rotary Sand Dryer: Lifter Flights & Heat Zones",
  "description": "How a three-pass rotary sand dryer works: the nested drum passes, cascading lifter flight shapes.",
  "h1": "Inside a three-pass rotary sand dryer: lifter flights and heat transfer zones",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rapid Erection of a Skid-Mounted Plant: A Seven Day Plan",
  "description": "What a seven day erection of a skid-mounted processing plant requires: pre-built modules, site readiness, cranes, utilities.",
  "h1": "Planning a rapid erection: what a seven day schedule for a skid-mounted plant really requires",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Why Global Contractors Buy Crushing & Batching Plants from India",
  "description": "What overseas contractors look for when sourcing crushing, screening and material handling plants from India: cost, build quality, spares.",
  "h1": "Why global contractors source cost-effective crushing and batching equipment from India",

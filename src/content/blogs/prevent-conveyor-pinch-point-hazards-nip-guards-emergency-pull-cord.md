@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Conveyor Pinch-Point Safety: Nip Guards & Pull-Cord Switches",
  "description": "Where conveyor nip points occur on stone crusher and batching plants, how to fit guards and emergency pull-cord switches.",
  "h1": "How to Prevent Conveyor Pinch-Point Hazards with Nip Guards and Emergency Pull-Cord Switches",

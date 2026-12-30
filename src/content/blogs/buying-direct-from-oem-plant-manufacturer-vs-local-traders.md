@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Buy Direct from an OEM Plant Manufacturer or a Local Trader?",
  "description": "Compare buying crusher and sand plants from a manufacturer versus a trader: price, drawings, warranty, spares.",
  "h1": "Buying direct from an OEM plant manufacturer versus local traders for construction equipment",

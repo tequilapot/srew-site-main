@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Milestone Payment Terms for Crusher Plants: Advance to Commissioning",
  "description": "How milestone payment terms work for stone crusher and industrial plants in India: advance, GA drawing approval, inspection, dispatch.",
  "h1": "Understanding milestone payment terms: advance, GA drawing approval, dispatch and commissioning",

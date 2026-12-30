@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Washing & Drying Equipment for Glass and Foundry Silica Sand",
  "description": "How to select silica sand washing, classifying and drying equipment for glass and foundry grades, covering impurities, contamination.",
  "h1": "Selecting washing and drying equipment for ultra-pure silica sand: glass and foundry grades",

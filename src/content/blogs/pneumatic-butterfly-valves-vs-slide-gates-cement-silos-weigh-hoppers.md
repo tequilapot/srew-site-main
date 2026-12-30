@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Pneumatic Butterfly Valves vs Slide Gates in Silos & Weigh Hoppers",
  "description": "Compare pneumatic butterfly valves and slide gates for cement silos, fly ash bins and weigh hoppers: sealing, dosing accuracy, maintenance.",
  "h1": "Pneumatic butterfly valves vs. slide gates in cement silos and weigh hoppers",

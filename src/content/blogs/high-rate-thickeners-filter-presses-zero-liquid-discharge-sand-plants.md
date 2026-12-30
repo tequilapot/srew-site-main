@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Thickeners & Filter Presses for Zero Liquid Discharge in Sand Plants",
  "description": "How a high-rate thickener and a recessed filter press close the water loop of a sand washing plant for zero liquid discharge.",
  "h1": "How high-rate thickeners and recessed filter presses achieve zero liquid discharge",

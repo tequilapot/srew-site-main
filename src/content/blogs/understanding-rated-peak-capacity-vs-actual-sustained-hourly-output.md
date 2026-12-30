@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Peak Capacity vs. Sustained Output in RMC & Crushing Plants",
  "description": "Why RMC and stone crushing plants deliver 65 to 80 percent of rated brochure capacity over a full shift, and how silos, conveyors.",
  "h1": "Understanding Rated Peak Capacity vs. Actual Sustained Hourly Output in RMC and Crushing Plants",

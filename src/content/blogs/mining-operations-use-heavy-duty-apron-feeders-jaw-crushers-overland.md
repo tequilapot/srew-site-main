@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Apron Feeders, Jaw Crushers and Overland Conveyors in Mining",
  "description": "How mines match heavy-duty apron or grizzly feeders, primary jaw crushers and overland belt conveyors to handle run-of-mine boulders without blockages or.",
  "h1": "How mining operations use heavy-duty apron feeders, jaw crushers, and overland conveyors",

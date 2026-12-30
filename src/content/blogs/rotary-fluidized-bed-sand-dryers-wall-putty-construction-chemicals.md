@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rotary vs Fluidized Bed Sand Dryers in Putty & Chemical Plants",
  "description": "How wall putty and construction chemical plants dry sand and fillers with rotary and fluidized bed dryers, what moisture they need.",
  "h1": "Rotary and fluidized bed sand dryers in wall putty and construction chemical plants",

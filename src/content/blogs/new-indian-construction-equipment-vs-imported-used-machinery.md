@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "New Indian Equipment vs Imported Used Machinery: How to Decide",
  "description": "Compare new Indian-made crushing and construction equipment with imported used machines on warranty, spares, duty.",
  "h1": "Buying new Indian construction equipment vs imported used machinery",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Factories Act, DGMS & Electrical Compliance for Plants",
  "description": "How Indian quarry and stone crusher plant owners separate DGMS mine safety, Factories Act registration.",
  "h1": "Factories Act, DGMS Quarry Rules, and Electrical Inspectorate Compliance for Plant Owners",

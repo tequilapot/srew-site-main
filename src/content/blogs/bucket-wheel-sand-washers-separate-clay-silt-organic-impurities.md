@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Bucket Wheel Sand Washers Remove Clay, Silt & Impurities",
  "description": "How bucket wheel sand washers separate clay, micro-fines and silt from crushed rock fines to meet IS 383 M-Sand silt limits.",
  "h1": "How Bucket Wheel Sand Washers Separate Clay, Silt, and Organic Impurities from Crushed Fines",

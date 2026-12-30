@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Faster Mix Design Changeovers: More Cubic Meters Dispatched per Day",
  "description": "Where an RMC plant loses minutes at every mix design change, and how recipe storage, bin layout.",
  "h1": "How faster mix design changeovers lift daily cubic meter dispatch on RMC plants",

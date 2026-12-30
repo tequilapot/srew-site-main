@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Turnkey Crushing + Washing + RMC Plant vs Buying Aggregates",
  "description": "Should an RMC owner build an own crushing and washing line or buy aggregates? A decision framework with a cost per tonne method.",
  "h1": "Buying a turnkey crushing, washing and RMC plant versus outsourcing aggregates",

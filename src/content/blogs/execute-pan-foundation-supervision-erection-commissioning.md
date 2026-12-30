@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Pan-India Crusher Plant Foundation, Erection & Commissioning",
  "description": "Step-by-step execution of pan-India crusher and sand plant installation: GA drawings, civil foundation checks, crane erection, wiring, cold trials.",
  "h1": "How we execute pan-India foundation supervision, erection, and commissioning",

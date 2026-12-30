@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Retrofit Sand Washing & Dewatering onto a Dry Crushing Plant",
  "description": "How to add a sand washer, dewatering screen, pumps and water recycling to a running dry crusher plant: tie-in point, layout, water budget.",
  "h1": "Retrofitting a sand washing and dewatering unit onto an existing dry crushing plant",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Aggregate Moisture & Temperature Control for Water-Cement Ratio",
  "description": "How RMC plants keep water-cement ratio steady by measuring aggregate moisture, adjusting for heat and storing sand properly.",
  "h1": "Monitoring aggregate moisture and ambient temperature for a consistent concrete water-cement ratio",

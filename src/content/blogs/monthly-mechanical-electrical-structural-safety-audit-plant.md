@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Monthly Mechanical, Electrical & Structural Plant Safety Audit",
  "description": "A practical monthly safety audit for crushing, screening and conveying plants: mechanical, electrical and structural checks, scoring.",
  "h1": "How to run a monthly mechanical, electrical and structural safety audit on your plant",

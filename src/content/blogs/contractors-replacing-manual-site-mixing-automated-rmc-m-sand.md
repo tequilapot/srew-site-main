@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Why Contractors Are Replacing Manual Mixing with RMC & M-Sand",
  "description": "Why Indian contractors replace hand-mixed site concrete and river sand with ready mix supply and M-Sand: quality, speed, labour.",
  "h1": "Why Indian contractors are moving from manual site mixing to RMC and M-Sand plants",

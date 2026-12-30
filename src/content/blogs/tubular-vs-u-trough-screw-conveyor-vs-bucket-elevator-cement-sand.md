@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Tubular vs U-Trough Screw Conveyor vs Bucket Elevator",
  "description": "Compare tubular screw conveyors, U-trough screw conveyors and bucket elevators for cement and sand: layout, incline, dust, wear, cost.",
  "h1": "Tubular screw conveyor, U-trough screw conveyor or bucket elevator for cement and sand",

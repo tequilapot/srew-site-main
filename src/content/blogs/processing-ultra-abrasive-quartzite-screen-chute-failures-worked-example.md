@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Quartzite Screening Without Chute Failures: A Worked Example",
  "description": "A labelled worked example of cutting screen panel, chute and liner wear on ultra-abrasive quartzite: material choices.",
  "h1": "Processing ultra-abrasive quartzite without frequent screen and chute failures: a worked example",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Price and Output Guide: 100, 200 and 300 TPH Crushing Plants",
  "description": "What 100, 200 and 300 TPH crushing and screening plants cost and really produce: SREW published prices, screen sizing.",
  "h1": "Price and output guide: 100 TPH, 200 TPH and 300 TPH crushing and screening plants",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Hydraulic Cylinder Leak Detection and Seal Replacement Guide",
  "description": "How to find and fix hydraulic cylinder leaks on cone crushers and skip hoists: internal and external leaks, drift tests, seal types, replacement steps.",
  "h1": "Hydraulic cylinder leak detection and seal replacement for cone crushers and skip hoists",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Double-Deck vs Triple-Deck Vibrating Screen Kinematics",
  "description": "Compare double-deck and triple-deck inclined vibrating screen kinematics: stroke, G-force, throw angle, bed depth.",
  "h1": "Understanding Double-Deck vs. Triple-Deck Inclined Vibrating Screen Kinematics",

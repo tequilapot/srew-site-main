@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Optimizing Spray Nozzle Pressure & Angle on Washing Screens",
  "description": "Tune spray bar pressure, fan nozzle angle, spacing and strainer filtration on inclined washing screens to strip clay, save water and feed sand washers evenly.",
  "h1": "Optimizing spray nozzle pressure and angle on inclined washing screens",

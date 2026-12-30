@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Construction Equipment Manufacturers in Hyderabad & Telangana",
  "description": "How to choose RMC, crushing, M-Sand and material handling equipment makers in Hyderabad and Telangana: what to check.",
  "h1": "Choosing RMC and construction equipment manufacturers in Hyderabad and Telangana",

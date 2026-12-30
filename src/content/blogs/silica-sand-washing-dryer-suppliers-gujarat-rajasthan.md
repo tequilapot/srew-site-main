@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Silica Sand Washing & Dryer Suppliers: Gujarat and Rajasthan",
  "description": "How glass, foundry and dry-mix sand processors in Gujarat and Rajasthan can compare silica sand washing and rotary dryer suppliers: tests, design, fuel.",
  "h1": "Choosing silica sand washing and rotary dryer suppliers for glass and foundry users in Gujarat and Rajasthan",

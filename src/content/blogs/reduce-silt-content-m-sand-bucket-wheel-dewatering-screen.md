@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Reduce Silt in M-Sand: Bucket Wheel Washer + Dewatering Screen",
  "description": "How a bucket wheel sand washer and dewatering screen reduce silt in M-Sand, the process settings that matter.",
  "h1": "How to cut silt in M-Sand from around 14% to under 2.5% with a bucket wheel washer and dewatering screen",

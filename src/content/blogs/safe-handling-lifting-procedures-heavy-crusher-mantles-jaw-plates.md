@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Safe Lifting of Crusher Mantles, Jaw Plates & Dryer Drums",
  "description": "Rigging, crane selection, sling angles, and lift-plan checks for safely handling heavy cone crusher mantles, jaw plates, and rotary sand dryer drums.",
  "h1": "Safe Handling and Lifting Procedures for Heavy Crusher Mantles, Jaw Plates, and Dryer Drums",

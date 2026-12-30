@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Smart City Rules for Dust-Free Enclosed RMC and Crushing",
  "description": "What smart city and urban projects require from RMC and crushing units: enclosure, dust suppression, covered conveyors, road control.",
  "h1": "How smart city and urban infrastructure projects enforce dust-free, enclosed RMC and crushing units",

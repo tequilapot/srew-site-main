@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Hydrocyclone Sizing: Avoid Under-Sizing and Over-Sizing",
  "description": "How to size a hydrocyclone sand classification system correctly: feed flow, pressure, cut size, cyclone diameter, number of cyclones.",
  "h1": "How to avoid under-sizing or over-sizing a hydrocyclone sand classification system",

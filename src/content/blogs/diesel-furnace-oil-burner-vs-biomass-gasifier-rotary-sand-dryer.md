@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Diesel or Furnace Oil Burner vs Biomass Gasifier for Sand Dryers",
  "description": "Compare diesel and furnace oil burners with biomass wood pellet gasifiers for rotary sand dryers: fuel use per tonne, running cost method, ash.",
  "h1": "Diesel or furnace oil burner vs biomass wood pellet gasifier for rotary sand dryers",

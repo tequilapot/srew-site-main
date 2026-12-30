@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Manual Crusher Yard to Automated M-Sand Plant: Worked Example",
  "description": "A worked example of converting a manual open crusher yard into an enclosed, PLC-automated M-Sand and washing plant with covered conveyors.",
  "h1": "Before and after: transforming a dusty manual crusher yard into an automated M-Sand plant (worked example)",

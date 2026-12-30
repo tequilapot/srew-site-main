@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Pairing Stone Crushing Plants with Asphalt Batch Mix Plants",
  "description": "How road contractors pair a stone crushing plant with an asphalt batch mix plant: fractions needed, cubical shape, gradation, stockpiles.",
  "h1": "How bituminous road contractors pair stone crushing plants with asphalt batch mix plants",

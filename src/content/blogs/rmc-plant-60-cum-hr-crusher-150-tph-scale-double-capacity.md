@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Plan a 60 cu.m/hr RMC Plant or 150 TPH Crusher to Double Later",
  "description": "How to buy a 60 cu.m/hr RMC plant or a 150 TPH crushing plant today and double output later, by building foundations, power.",
  "h1": "Pick a 60 cu.m/hr RMC plant or 150 TPH crusher that can double capacity later",

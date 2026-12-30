@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "VSI vs Roll Crusher for IS 383 Zone II M-Sand",
  "description": "Compare a VSI sand maker and a roll crusher for making IS 383 Zone II M-Sand: particle shape, fines, grading control, wear.",
  "h1": "VSI sand maker vs roll crusher for IS 383 Zone II M-Sand: how to choose",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Crushing, Screening & Dewatering for Odisha and Chhattisgarh Granite",
  "description": "How granite quarry owners in Odisha and Chhattisgarh can choose crushers, screens and dewatering equipment for hard, abrasive rock.",
  "h1": "Choosing crushing, screening and dewatering equipment for granite quarries in Odisha and Chhattisgarh",

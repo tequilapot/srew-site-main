@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Selecting a Vibrating Grizzly Feeder for Sticky, Clay-Bearing Rock",
  "description": "How to choose a vibrating grizzly feeder for wet, clay-bearing quarry rock: pan width, bar spacing, slope, liners.",
  "h1": "How to select the right vibrating grizzly feeder (VGF) for sticky or clay-contaminated quarry rock",

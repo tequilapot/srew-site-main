@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Troubleshooting High Moisture (>15%) on a Dewatering Screen",
  "description": "Why washed sand exits a dewatering screen above 15% moisture and how to fix PU deck blinding, fines load, slope.",
  "h1": "Troubleshooting high moisture (>15%) in sand exiting the dewatering screen",

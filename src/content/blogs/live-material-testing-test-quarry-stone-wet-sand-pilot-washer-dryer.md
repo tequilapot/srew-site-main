@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Live Material Testing for Quarry Stone & Wet Sand Before Buying",
  "description": "What to test on quarry stone and wet sand before ordering a sand washer or rotary dryer: sample weight, sieve curve, clay silt check, moisture.",
  "h1": "Live material testing: test your quarry stone or wet sand on a pilot washer and dryer",

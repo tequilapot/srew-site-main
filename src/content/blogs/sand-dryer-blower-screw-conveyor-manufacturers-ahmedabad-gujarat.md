@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Sand Dryer & Screw Conveyor Suppliers for Ahmedabad & Gujarat",
  "description": "A guide for Gujarat buyers choosing sand dryer, blower and screw conveyor suppliers: silica and dry mortar demand, dryer sizing.",
  "h1": "Choosing sand dryer, blower and screw conveyor suppliers for Ahmedabad and Gujarat",

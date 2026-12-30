@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "M-Sand Washing & Dewatering Plant Buyer's Checklist (2026)",
  "description": "A buyer's checklist for turnkey M-Sand washing and dewatering plants: feed tests, washer type, fines recovery, dewatering screen size, water, pumps.",
  "h1": "The buyer's checklist for turnkey M-Sand washing and dewatering plants",

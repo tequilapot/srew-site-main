@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Grading & Drying Quartz Filter Sand with Trommels and Dryers",
  "description": "How water filtration media producers wash, thermally dry in rotary drums and screen quartz sand into uniform effective-size grades with clean silo storage.",
  "h1": "How water filtration media manufacturers grade and dry quartz sand with trommels and dryers",

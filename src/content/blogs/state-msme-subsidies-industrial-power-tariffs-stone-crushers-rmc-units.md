@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "MSME Subsidies & Power Tariffs for Crusher and Processing Units",
  "description": "What to check about MSME schemes, capital subsidies, interest support and industrial power tariffs when you plan a stone crusher or processing unit in.",
  "h1": "State MSME subsidies and industrial power tariffs for stone crushers and processing units: what to check",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Control Cabin Ventilation, Dust Pressurisation and Cooling",
  "description": "How to design a plant control cabin that keeps operators healthy and instruments accurate: sealing, pressurisation, filtration, air conditioning.",
  "h1": "Control cabin ventilation, dust pressurisation and cooling for operator health and accuracy",

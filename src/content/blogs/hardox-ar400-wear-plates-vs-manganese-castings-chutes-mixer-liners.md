@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Hardox AR400 Wear Plates vs Manganese Castings in Liners",
  "description": "Compare Hardox or AR400 abrasion-resistant steel plates with Hadfield manganese castings for crusher chutes, hoppers and mixer liners: impact.",
  "h1": "Hardox / AR400 wear plates vs. manganese castings in chutes and mixer liners",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Telemetry Apps Count RMC Cubic Metres and Crusher TPH",
  "description": "The engineering behind daily cu.m and TPH figures on a mobile app: belt scale integration, batch records.",
  "h1": "How cloud telemetry and mobile apps count daily RMC cubic metres and crusher TPH, and how to trust the numbers",

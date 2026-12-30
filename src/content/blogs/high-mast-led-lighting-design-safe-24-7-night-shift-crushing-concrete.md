@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "High-Mast LED Lighting for 24/7 Crushing & Batching Plants",
  "description": "How to plan high-mast LED lux levels, pole placement, glare control, and backup power for safe 24/7 night-shift crushing, M-Sand.",
  "h1": "High-Mast LED Lighting Design for Safe 24/7 Night-Shift Crushing and Concrete Batching",

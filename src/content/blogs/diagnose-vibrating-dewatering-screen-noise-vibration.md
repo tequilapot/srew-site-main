@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Diagnose Vibration and Bearing Noise in Screens",
  "description": "A symptom-led guide to diagnosing odd vibration, knocking and bearing noise in vibrating and dewatering screens, with likely causes.",
  "h1": "Diagnosing unusual vibration and bearing noise in vibrating and dewatering screens",

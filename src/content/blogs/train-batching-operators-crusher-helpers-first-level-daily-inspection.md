@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Training Batching Operators & Crusher Helpers on Daily Inspection",
  "description": "Practical playbook to train RMC batching operators and crusher helpers on 10-minute daily walk-around checks, visual wear markers, and early fault escalation.",
  "h1": "How to train batching operators and crusher helpers on first-level daily inspection",

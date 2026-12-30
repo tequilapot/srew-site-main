@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Balancing VSI Rotors & Screen Exciter Shafts: A Practical Guide",
  "description": "How to find and fix unbalance in VSI crusher rotors and vibrating screen exciter shafts: symptoms, wear patterns, vibration checks and a balancing routine.",
  "h1": "How to balance VSI rotors and vibrating screen exciter shafts to eliminate destructive vibration",

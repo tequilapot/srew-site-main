@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Worked Example: VFDs on Crusher Plant Conveyors and Feeders",
  "description": "A labelled worked example of how variable frequency drives on feeders and conveyors can reduce crusher plant energy use, with the arithmetic.",
  "h1": "Worked example: how VFDs on conveyors and feeders can cut crushing plant power use",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rotary Dryers for Bentonite, Dolomite, Gypsum and Minerals",
  "description": "How a rotary drum dryer handles industrial minerals such as bentonite, dolomite and gypsum: stickiness, temperature limits, dust.",
  "h1": "Using rotary dryers to dry bentonite, dolomite, gypsum and other industrial minerals",

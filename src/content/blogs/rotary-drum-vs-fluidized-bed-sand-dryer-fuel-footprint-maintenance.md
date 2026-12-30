@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rotary Drum vs Fluidized Bed Sand Dryer: Fuel, Space, Upkeep",
  "description": "Rotary drum and fluidized bed sand dryers compared on fuel use, footprint, capacity, particle size tolerance, dust handling and maintenance.",
  "h1": "Rotary drum vs fluidized bed sand dryer: fuel efficiency, footprint and maintenance",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Grid Transformer vs Diesel Generator for Remote Crushers",
  "description": "Compare grid transformer and dedicated diesel generator power for remote crusher plants: capital cost, cost per kWh, reliability, sizing.",
  "h1": "Three-phase grid transformer power vs dedicated diesel generator for remote crushers",

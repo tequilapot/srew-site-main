@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Tungsten Carbide, Ceramic Composites & High-Chrome Wear Alloys",
  "description": "How tungsten carbide VSI tips, ceramic-matrix composites and high-chrome alloys extend crusher wear life on hard granite and basalt and cut cost per tonne.",
  "h1": "Innovations in Tungsten Carbide, Ceramic Composites, and High-Chrome Alloys for Extreme Wear Life",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Top 10 Infrastructure Corridors Driving RMC & Crusher Demand",
  "description": "Ten active Indian expressway, freight, industrial, and metro corridors creating sustained demand for aggregate crushers, washed M-Sand, silos, and RMC supply.",
  "h1": "Top 10 booming infrastructure corridors in India driving demand for RMC and crushing plants",

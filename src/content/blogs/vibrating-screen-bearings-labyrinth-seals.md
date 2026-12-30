@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Roller Bearings & Labyrinth Seals in Vibrating Screens",
  "description": "Why vibrating screens depend on spherical roller bearings and labyrinth seals, how bearings fail under load and dust, and what to specify.",
  "h1": "Spherical roller bearings and labyrinth seals in vibrating screens: what they do and what to check",

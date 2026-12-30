@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Local Workshop vs CNC-Cut Factory Structures for RMC & Screening",
  "description": "Compare local workshop steel fabrication with CNC-cut factory-built RMC and screening structures on tolerance, weld quality, erection speed.",
  "h1": "Comparing local workshop fabrication vs. CNC-cut factory-built RMC and screening structures",

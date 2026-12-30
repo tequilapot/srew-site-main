@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "OEM RMC & Crushing Plants vs Local Fabricators: 5-Year Risk",
  "description": "A 5-year risk analysis comparing established OEM crushing and RMC plant makers against local unbranded fabricators: metallurgy.",
  "h1": "Branded OEM RMC and crushing plants vs. local unbranded fabricators: 5-year risk analysis",

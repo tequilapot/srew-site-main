@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Trommel Screens & Log Washers in Riverbed Sand and Gravel",
  "description": "How trommel screens and log washers clean riverbed sand and gravel: scrubbing clay, removing oversize, grading products.",
  "h1": "Trommel screens and log washers in riverbed sand and gravel beneficiation",

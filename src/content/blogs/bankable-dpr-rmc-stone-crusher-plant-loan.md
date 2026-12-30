@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Bankable DPR for an RMC or Stone Crusher Plant Loan: How to Write It",
  "description": "What a lender looks for in a detailed project report for a stone crusher or RMC plant: capex from real quotations, realistic output, DSCR.",
  "h1": "How to write a bankable project report (DPR) for an RMC or stone crushing plant loan",

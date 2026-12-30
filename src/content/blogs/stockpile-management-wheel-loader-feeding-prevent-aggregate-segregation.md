@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Stockpile Management to Prevent Aggregate Segregation",
  "description": "Practical stockpile building and wheel loader feeding practices that prevent aggregate segregation: layers, drop heights, conical pile problems, bins.",
  "h1": "Stockpile management and wheel loader feeding practices that prevent aggregate segregation",

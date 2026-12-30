@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Data-Driven Crushing Plants: What to Measure for Better Margin",
  "description": "Which numbers a crushing or concrete plant should track to raise net margin: tonnes per hour, utilisation, kWh per tonne, wear life, product yield.",
  "h1": "Data-driven crushing plants: what to measure to improve net margin",

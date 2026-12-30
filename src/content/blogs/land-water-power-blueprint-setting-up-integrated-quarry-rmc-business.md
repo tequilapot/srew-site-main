@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Land, Water and Power Blueprint for a Quarry-to-RMC Business",
  "description": "Plan land zoning, stockpile layout, water recycling ponds, transformer kVA and DG backup for an integrated stone quarry.",
  "h1": "Land, water and power blueprint for setting up an integrated quarry-to-RMC business model",

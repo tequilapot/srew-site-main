@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "8 Mistakes First-Time Buyers Make Ordering a Rotary Sand Dryer",
  "description": "Eight costly mistakes first-time buyers make when ordering a rotary drum sand dryer plant: moisture data, capacity, fuel, filters, feed, cooling.",
  "h1": "Top 8 mistakes first-time buyers make when ordering a rotary sand dryer plant",

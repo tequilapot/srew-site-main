@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "5 Daily Habits of Zero-Breakdown RMC & Crusher Plant Operators",
  "description": "Five daily habits that keep RMC and crusher plants running without surprise breakdowns: walk-round, lubrication, wear checks, clean-down and a short log.",
  "h1": "Five daily habits of India's most profitable, zero-breakdown RMC and crusher operators",

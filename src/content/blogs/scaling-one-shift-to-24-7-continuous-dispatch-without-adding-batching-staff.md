@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "From One Shift to 24/7 Operation Without Doubling Staff",
  "description": "What must change to run a crushing or concrete plant 24/7 without tripling headcount: automation, maintenance windows, spares, lighting.",
  "h1": "Scaling from one shift to 24/7 operation without adding staff in proportion: what must change",

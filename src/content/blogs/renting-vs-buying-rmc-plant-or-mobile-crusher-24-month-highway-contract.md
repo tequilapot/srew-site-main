@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Rent or Buy: RMC Plant or Mobile Crusher for a 24-Month Contract",
  "description": "A decision framework for rent versus buy on a 24-month highway job: break-even method, residual value, mobility, and published SREW mobile crusher prices.",
  "h1": "Renting an RMC plant or mobile crusher versus buying new for a 24-month highway contract",

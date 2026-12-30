@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Control Room Wiring Diagrams, Manuals and SOPs: What to Keep",
  "description": "What documents belong in a crusher plant control room, how to laminate, label and version them, and how they cut downtime and electrical accidents.",
  "h1": "Keeping laminated wiring diagrams, spare part manuals and SOPs in the control room",

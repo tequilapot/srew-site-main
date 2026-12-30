@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Waste Heat Recovery and Insulated Drums Cut Sand Dryer Fuel",
  "description": "Where a rotary sand dryer loses heat and how drum insulation, exhaust heat recovery and better dewatering cut fuel use.",
  "h1": "How waste heat recovery and insulated dryer drums cut sand drying fuel consumption",

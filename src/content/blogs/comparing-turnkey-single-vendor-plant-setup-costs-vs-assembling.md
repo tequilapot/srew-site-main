@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Turnkey Single-Vendor Plant vs Self-Assembled Setup Cost",
  "description": "Compare turnkey single-vendor plant setup costs against buying separate crushers, screens, conveyors and panels yourself: steel rework, interlocks.",
  "h1": "Comparing Turnkey Single-Vendor Plant Setup Costs vs. Assembling Individual Machines Yourself",

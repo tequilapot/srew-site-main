@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Inclined vs Horizontal Elliptical Vibrating Screen Compared",
  "description": "Compare inclined circular-motion vibrating screens and horizontal triple-shaft elliptical screens on headroom, screening accuracy.",
  "h1": "Inclined Vibrating Screen vs. Horizontal Elliptical Screen: Screening Accuracy & Headroom",

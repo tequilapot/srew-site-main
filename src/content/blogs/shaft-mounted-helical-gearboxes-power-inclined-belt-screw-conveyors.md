@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Shaft-Mounted Helical Gearboxes for Belt & Screw Conveyors",
  "description": "Why shaft-mounted helical gearboxes (SMR) suit inclined belt and screw conveyors: torque arms, backstops, V-belt speed ratios, seals and sizing checks.",
  "h1": "How Shaft-Mounted Helical Gearboxes Power Inclined Belt and Screw Conveyors",

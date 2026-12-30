@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Preventive Maintenance Saves Lakhs on Mixers and Crushers",
  "description": "Stop costly mid-pour twin-shaft mixer breakdowns and crusher bearing seizures: compare planned liner and seal checks against emergency repair.",
  "h1": "How Preventive Maintenance Saves Lakhs in Emergency Twin-Shaft Mixer and Crusher Repairs",

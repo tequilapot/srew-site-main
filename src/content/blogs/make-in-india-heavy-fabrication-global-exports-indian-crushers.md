@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Make in India Fabrication and Exports of Indian Crushers",
  "description": "Why Indian heavy fabrication of crushers, screens and processing plants is finding export buyers: cost, welding quality, ISO systems.",
  "h1": "How Make in India heavy fabrication is helping Indian crushers and processing plants find export buyers",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Laser Alignment and Grouting in Plant Erection",
  "description": "Why laser alignment and non-shrink grouting decide how long a crusher, conveyor or mixer runs: step-by-step erection sequence.",
  "h1": "The role of laser alignment and foundation grouting during RMC and crusher erection",

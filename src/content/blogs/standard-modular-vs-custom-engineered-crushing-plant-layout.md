@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Standard Modular vs Custom Crushing Plant Layouts: How to Choose",
  "description": "Compare standard modular crusher plants with custom-engineered layouts on lead time, site fit, cost, expansion and risk.",
  "h1": "Standard modular crushing plants vs custom-engineered layouts: how to choose",

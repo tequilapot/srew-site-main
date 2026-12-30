@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Budgeting Civil Works, Ramps & Settling Tanks for a New Plant",
  "description": "How to budget the civil side of a crushing or M-Sand plant: foundations, ramps, retaining walls, settling tanks, drains and roads.",
  "h1": "Budgeting for civil foundations, aggregate ramps and settling tanks when you set up a plant",

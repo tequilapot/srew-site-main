@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Fluidized Bed Dryers in Frac & Resin-Coated Foundry Sand Plants",
  "description": "How fluidized bed dryers control moisture and sand temperature for frac sand and resin-coated foundry sand, and how they pair with washing.",
  "h1": "Role of Fluidized Bed Dryers in Frac Sand and Resin-Coated Foundry Sand Production",

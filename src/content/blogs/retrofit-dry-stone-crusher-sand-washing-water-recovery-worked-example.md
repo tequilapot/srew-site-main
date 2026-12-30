@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Retrofit a Dry Crusher with Sand Washing and Water Recovery",
  "description": "A worked example of adding sand washing, dewatering and a closed water loop to an old dry stone crusher plant, with the steps, a water balance and checks.",
  "h1": "Retrofitting an old dry stone crusher with sand washing and water recovery: a worked example",

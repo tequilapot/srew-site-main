@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Mild Steel vs AR400 Hardox Steel in Sand Washers and Chutes",
  "description": "Mild steel versus AR400 or Hardox wear plate in sand washers and chutes: where abrasion is worst, where liners pay back.",
  "h1": "Mild steel or AR400 and Hardox wear plate for sand washers and chutes: what to pick",

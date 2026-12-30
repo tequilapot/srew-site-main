@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "40 Essential RMC, Crushing & Sand Plant Technical Terms",
  "description": "A practical 40-term technical glossary for Indian RMC, stone crusher and M-Sand plant buyers: CSS, OSS, TPH, flakiness index, silt limit.",
  "h1": "Glossary of 40 Essential Technical Terms Every RMC, Crushing, and Sand Plant Buyer Must Know",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "M-Sand Washing and Dewatering Plant Payback Period Guide",
  "description": "Calculate how fast an M-Sand washing and dewatering screen plant pays back: capital cost, washed sand price premium, fines recovery, water recycling and OPEX.",
  "h1": "Payback Period Guide: How Fast Does an M-Sand Washing and Dewatering Plant Recover Its Cost?",

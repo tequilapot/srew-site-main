@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Controlling Extreme Quarry Dust: Enclosed Screens, Bag Filters, IP65",
  "description": "A worked example of controlling heavy dust in a crushing plant using enclosed screens, bag filters, transfer point sealing.",
  "h1": "Overcoming extreme quarry dust with enclosed screens, bag filters and IP65 panels",

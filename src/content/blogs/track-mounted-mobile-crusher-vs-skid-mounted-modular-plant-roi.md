@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Track-Mounted vs Skid-Mounted Modular Crushing Plant: ROI Analysis",
  "description": "Compare track-mounted mobile crushers and skid-mounted modular plants on capex, relocation cost, setup time, capacity and payback, with a worked ROI method.",
  "h1": "Track-mounted mobile crusher vs skid-mounted modular crushing plant: an ROI analysis",

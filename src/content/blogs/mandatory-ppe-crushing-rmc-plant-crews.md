@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "PPE for Crushing and RMC Plant Crews: What Each Task Needs",
  "description": "Which personal protective equipment crushing and RMC plant crews need: helmets, respirators, ear protection, eye and foot protection, gloves.",
  "h1": "Mandatory PPE for crushing and RMC crews: helmets, respirators, hearing protection and harnesses",

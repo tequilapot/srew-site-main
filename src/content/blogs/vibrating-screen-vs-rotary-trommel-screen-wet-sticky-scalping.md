@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Vibrating Screen vs Rotary Trommel for Wet, Sticky Material",
  "description": "Compare vibrating screens and rotary trommels for wet, sticky and scalping duties: how each works, where each wins, blinding, capacity.",
  "h1": "Vibrating screen or rotary trommel for wet, sticky and scalping duties",

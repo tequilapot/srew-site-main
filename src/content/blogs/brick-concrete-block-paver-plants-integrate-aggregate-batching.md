@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Aggregate Batching for Block, Brick and Paver Plants",
  "description": "How concrete block, fly ash brick and paver plants organise aggregate storage, batching, mixing and conveying, with bin layout, accuracy.",
  "h1": "How brick, concrete block and interlocking paver plants integrate aggregate batching",

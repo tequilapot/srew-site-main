@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Ergonomic Control Cabins: AC, Visibility & Operator Accuracy",
  "description": "How air-conditioned, dust-sealed control cabins with panoramic glass and ergonomic layouts improve batching and crusher operator accuracy, safety and uptime.",
  "h1": "How Ergonomic Control Cabins with AC and Panoramic Visibility Boost Operator Accuracy",

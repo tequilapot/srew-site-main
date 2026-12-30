@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Buying Crusher Plants Direct From the Manufacturer: What to Check",
  "description": "Direct purchase from a crusher plant manufacturer versus a dealer or trader: what changes on price, drawings, spares, warranty and service, with a checklist.",
  "h1": "Why builders and quarry owners prefer buying direct from the manufacturer",

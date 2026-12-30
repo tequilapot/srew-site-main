@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Custom Plant Layout Engineering Beats Base Machinery Price",
  "description": "Why site-specific layout engineering saves conveyor metres, boosts cone choke-feeding, lowers loader diesel and prevents bottlenecks in crushing and RMC.",
  "h1": "Why Custom Plant Layout Engineering Adds Massive Value Beyond Base Machinery Price",

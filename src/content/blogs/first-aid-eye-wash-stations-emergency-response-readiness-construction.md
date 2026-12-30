@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "First-Aid, Eye-Wash & Emergency Readiness on Plant Sites",
  "description": "How to equip stone crusher and concrete batching plant sites with first-aid kits, emergency eye-wash stations, muster points, and rapid rescue drills.",
  "h1": "First-Aid, Eye-Wash Stations, and Emergency Response Readiness on Construction Plant Sites",

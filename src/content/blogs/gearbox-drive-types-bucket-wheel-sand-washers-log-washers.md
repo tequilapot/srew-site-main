@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Gearbox and Drive Types in Bucket Wheel and Log Sand Washers",
  "description": "Compare gearbox and drive options for bucket wheel sand washers and log washers: worm, helical, planetary, chain and belt drives, torque.",
  "h1": "Gearbox and drive types in bucket wheel sand washers and log washers",

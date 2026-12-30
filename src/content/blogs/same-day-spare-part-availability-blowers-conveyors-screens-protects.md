@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Fast Spare Parts (Blowers, Conveyors, Screens) Protect Peak Output",
  "description": "Why breakdowns in silo aeration blowers, belt and screw conveyors, and vibrating screens stall peak-season dispatches.",
  "h1": "Why same-day spare part availability (blowers, conveyors, screens) protects your peak season",

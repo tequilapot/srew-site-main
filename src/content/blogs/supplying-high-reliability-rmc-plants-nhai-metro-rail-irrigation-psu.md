@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "High-Reliability RMC & Aggregate Setups for NHAI, Metro & PSU Work",
  "description": "What NHAI highway, metro rail, irrigation and PSU contractors require for uninterrupted RMC and aggregate supply.",
  "h1": "Supplying high-reliability RMC plants to NHAI, metro rail, irrigation, and PSU contractors",

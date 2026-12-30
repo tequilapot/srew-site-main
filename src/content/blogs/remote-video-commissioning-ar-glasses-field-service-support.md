@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Remote Video Commissioning and AR Glasses for Field Service",
  "description": "How remote video commissioning and AR smart glasses help field service on crushing and conveying plants: setup, checklists, limits.",
  "h1": "How remote video commissioning and AR glasses speed up field service support",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Pre-Dispatch Quality Checks: Weld Testing and Balancing",
  "description": "What a buyer should expect in a pre-dispatch quality routine for crushers, screens and structures: steel checks, weld inspection, balancing.",
  "h1": "Pre-dispatch quality checks: weld testing and balancing before a plant leaves the works",

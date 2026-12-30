@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "CE Marking and Machinery Safety Rules for Export Equipment",
  "description": "A plain guide to CE marking and the EU Machinery Directive for crushers, screens and conveyors: what it requires.",
  "h1": "Understanding CE marking and machinery safety directives for export-bound equipment",

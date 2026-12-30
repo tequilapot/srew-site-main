@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Vibration-Isolated Dewatering & Inclined Screens for Steel Towers",
  "description": "How to mount dewatering and inclined screens on steel towers: dynamic loads, spring isolation, natural frequency, bracing.",
  "h1": "How to select vibration-isolated dewatering and inclined screens for steel-structure towers",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Baghouse vs Wet Venturi Scrubber for Rotary Sand Dryers",
  "description": "Compare baghouse filters and wet venturi scrubbers for rotary sand dryer exhaust: dust capture, water use, sludge, fire risk.",
  "h1": "Baghouse dust collector vs wet venturi scrubber on rotary sand dryers",

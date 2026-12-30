@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Hydrocyclone Cut-Point (D50) and Apex Valve Tuning for Silt",
  "description": "How hydrocyclone D50 cut-point, feed pressure, slurry dilution and apex valve sizing separate 75-micron silt from saleable fine sand in M-Sand washing plants.",
  "h1": "Understanding Hydrocyclone Cut-Point (D50) and Apex Valve Tuning for Silt Removal",

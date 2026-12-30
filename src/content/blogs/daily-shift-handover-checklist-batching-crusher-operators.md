@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Daily Shift Handover Checklist for Plant Operators",
  "description": "Build a shift handover checklist for crusher, screening and batching plant operators: what to record, safety items, equipment status, stock.",
  "h1": "How to create a daily shift handover checklist for crusher and batching plant operators",

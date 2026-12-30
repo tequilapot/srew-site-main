@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Datasheets, GA Drawings & Videos Win Turnkey Plant Orders",
  "description": "Why transparent technical datasheets, early GA drawings and factory video demos build trust with institutional buyers and accelerate high-ticket turnkey.",
  "h1": "How Transparent Plant Datasheets, GA Drawings, and Video Demos Win High-Ticket Turnkey Orders",

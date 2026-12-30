@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Crushing, Screening & RMC Equipment in Indore & Madhya Pradesh",
  "description": "Buying guide for crushing, screening, M-Sand, and RMC support equipment in Indore, Bhopal, Jabalpur, and MP: basalt rock specs, sizing, and supplier checks.",
  "h1": "Best crushing, screening, and RMC equipment manufacturers in Indore and Madhya Pradesh",

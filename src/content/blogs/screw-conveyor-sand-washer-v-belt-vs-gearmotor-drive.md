@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "V-Belt vs Gearmotor Drive for Screw Conveyors & Sand Washers",
  "description": "V-belt and gearbox or a direct-coupled gearmotor on a screw conveyor or sand washer? Compare torque, slip, maintenance, spares and cost for Indian sites.",
  "h1": "V-belt drive vs direct-coupled gearmotor for screw conveyors and sand washers",

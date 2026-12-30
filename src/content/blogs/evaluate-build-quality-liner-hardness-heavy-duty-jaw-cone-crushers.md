@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Evaluate Build Quality & Liner Hardness in Jaw & Cone Crushers",
  "description": "How to inspect frame welds, bearings, eccentric shafts, and manganese liner hardness (Mn13 vs Mn18) when comparing heavy-duty jaw and cone crushers in India.",
  "h1": "How to evaluate build quality and liner hardness in heavy-duty jaw and cone crushers",

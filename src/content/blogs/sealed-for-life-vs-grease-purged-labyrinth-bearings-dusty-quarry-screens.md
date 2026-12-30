@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Sealed-for-Life vs Labyrinth Bearings in Dusty Quarry Screens",
  "description": "Compare sealed-for-life and grease-purged labyrinth bearings on quarry vibrating screens: dust, heat, vibration, maintenance routine, life and cost.",
  "h1": "Sealed-for-life bearings vs grease-purged labyrinth bearings in dusty quarry screens",

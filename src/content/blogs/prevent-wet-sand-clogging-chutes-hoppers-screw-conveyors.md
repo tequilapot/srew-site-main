@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Preventing Wet Sand Clogging in Chutes, Hoppers, & Screw Conveyors",
  "description": "Practical fixes for wet sand bridging and clogging in crusher transfer chutes, surge hoppers, and screw conveyors during monsoon and washed M-Sand production.",
  "h1": "How to prevent wet sand clogging in chutes, hoppers, and screw conveyors",

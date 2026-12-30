@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "UHMW-PE Liners Stop Wet Sand Bridging in Feed Hoppers",
  "description": "Why wet sand bridges and rat-holes in hoppers, how UHMW-PE liners cut wall friction, how to size, fix and replace them.",
  "h1": "How UHMW-PE anti-friction liners prevent wet sand bridging in feed hoppers",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Heatwave Tips: Keep Hydraulic Packs and Crusher Oils Cool",
  "description": "Keep hydraulic power packs and crusher oils cool in a 45 degree heatwave: oil temperature limits, coolers, shade, cleaning, viscosity.",
  "h1": "Peak summer heatwave tips: keeping hydraulic power packs and crusher oils cool at 45 degrees",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Log Washers for Clay-Coated Limestone & Laterite Aggregates",
  "description": "How attrition log washers scrub plastic clay and sticky overburden off limestone and laterite aggregates, paired with vibrating screens.",
  "h1": "Using log washers to clean clay-coated limestone and laterite aggregates",

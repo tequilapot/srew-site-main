@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Genuine OEM Plant Manufacturer or Broker: How to Verify",
  "description": "A checklist to tell a real equipment manufacturer from a trader or broker on online directories: works visit, drawings, GST and factory details.",
  "h1": "How to verify a genuine OEM plant manufacturer versus a broker on IndiaMART and Justdial",

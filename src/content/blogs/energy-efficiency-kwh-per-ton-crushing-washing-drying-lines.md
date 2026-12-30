@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Energy Efficiency (kWh per Ton) in Crushing, Washing & Drying",
  "description": "Learn how to measure and compare kWh per ton across crusher, M-Sand washing and sand drying lines.",
  "h1": "How to assess energy efficiency (kWh per ton) across crushing, washing and drying lines",

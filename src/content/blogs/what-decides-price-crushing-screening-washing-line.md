@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "What Decides the Price of a Crushing, Screening & Washing Line",
  "description": "What moves the price of a complete crushing, screening and washing line: capacity, stages, wear parts, washing circuit, structure, power and site work.",
  "h1": "What decides the price of a complete crushing, screening and washing line",

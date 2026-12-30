@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Conveyor Walkways, Handrails & Shaft Guards: Global Safety Norms",
  "description": "How conveyor walkways, handrails, toe-boards, and rotating shaft guards meet CEMA, ISO, OSHA, and DGMS safety norms in Indian quarry and aggregate plants.",
  "h1": "How Conveyor Walkways, Handrails, and Rotating Shaft Guards Meet Global Safety Norms",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Green Concrete & Sustainable Quarrying: Efficient Crushers, Washers",
  "description": "How quarries and sand plants cut energy, water and waste for greener concrete: efficient crushing circuits, VFDs, washing with water recycling.",
  "h1": "Green concrete and sustainable quarrying: energy-efficient crusher and washer innovations",

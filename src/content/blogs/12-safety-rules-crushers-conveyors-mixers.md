@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "12 Safety Rules Around Crushers, Conveyors and Mixers",
  "description": "Twelve practical safety rules for crushers, belt conveyors and concrete mixers: guarding, lockout, pull cords, housekeeping, dust.",
  "h1": "Twelve essential safety rules around crushers, conveyors and mixers",

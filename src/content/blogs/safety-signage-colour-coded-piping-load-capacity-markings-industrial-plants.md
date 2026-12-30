@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Plant Safety Signage, Pipe Colour Codes and Load Markings",
  "description": "How to set up safety signs, pipe colour codes and load capacity markings across a crushing, batching or processing plant.",
  "h1": "Safety signage, colour-coded piping and load-capacity markings across industrial plants",

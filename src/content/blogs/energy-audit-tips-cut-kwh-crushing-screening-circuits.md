@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Energy Audit Tips to Cut kWh in Crushing and Screening",
  "description": "A practical energy audit for crushing and screening plants: measure kWh per tonne, find idle running, fix choke feeding and screen carry-over, and save power.",
  "h1": "Energy audit tips to cut kWh consumption on existing crushing and screening circuits",

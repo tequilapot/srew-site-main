@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Procurement Roadmap: Greenfield RMC & M-Sand Complex",
  "description": "Procurement roadmap for a greenfield RMC and M-Sand complex in India: land, permits, rock testing, crusher and washing package, silos.",
  "h1": "Complete Procurement Roadmap for Setting Up a Greenfield RMC and M-Sand Complex",

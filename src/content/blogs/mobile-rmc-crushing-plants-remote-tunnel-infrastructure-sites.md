@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Mobile RMC & Crushing Plants for Remote Tunnel Sites",
  "description": "How contractors plan mobile crushing and concrete supply at remote tunnel sites: logistics, power, water, aggregate, M-Sand and which SREW equipment fits.",
  "h1": "Mobile RMC and crushing plants at remote tunnel and infrastructure sites: how contractors plan them",

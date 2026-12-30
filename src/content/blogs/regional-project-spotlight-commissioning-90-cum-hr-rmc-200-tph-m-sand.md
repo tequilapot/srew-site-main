@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Commissioning a 90 cu.m/hr RMC & 200 TPH M-Sand Unit in South India",
  "description": "Engineering blueprint for co-locating a 90 cu.m/hr RMC plant with a 200 TPH M-Sand crushing and washing unit in South India: mass balance, water loop.",
  "h1": "Regional project spotlight: commissioning a 90 cu.m/hr RMC and 200 TPH M-Sand unit in South India",

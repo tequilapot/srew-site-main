@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Non-OEM Seals and Bearings: How They Lead to Shaft Failure",
  "description": "Why wrong seals and bearings destroy shafts in mixers and crushers: tolerances, fits, grease and heat explained.",
  "h1": "Why using non-OEM mixer seals and crusher bearings leads to catastrophic shaft failure",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Predictive Maintenance: Vibration & Temp Sensors for Crushers",
  "description": "How RTD bearing temperature probes, triaxial vibration sensors, and level switches wired into a crusher PLC panel catch bearing wear weeks before seizure.",
  "h1": "Predictive Maintenance: How Vibration and Temperature Sensors Prevent Crusher Bearing Seizures",

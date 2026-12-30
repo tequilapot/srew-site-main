@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Storing Spare Conveyor Belts, Hoses and Electronics Properly",
  "description": "How to store spare conveyor belts, hydraulic hoses and electronic parts at a crusher or dryer plant so they work when needed: rolling, light, heat.",
  "h1": "How to store spare conveyor belts, hydraulic hoses and electronics to prevent degradation",

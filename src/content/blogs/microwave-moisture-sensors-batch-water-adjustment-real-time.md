@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "How Microwave Moisture Sensors Adjust Batch Water in Real Time",
  "description": "How microwave moisture sensors measure sand moisture, how the reading becomes a water correction in each batch, and where they work best in concrete.",
  "h1": "How microwave moisture sensors adjust batch water automatically in real time",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "High-Pressure Centrifugal Blowers in Cement Plants & Dryers",
  "description": "Applications of high-pressure centrifugal blowers in cement plants and rotary dryers: combustion air, dust extraction, cooling and conveying duties.",
  "h1": "Where high-pressure centrifugal blowers are used in cement plants and rotary dryers",

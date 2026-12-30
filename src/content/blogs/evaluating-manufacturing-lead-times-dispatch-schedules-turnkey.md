@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Manufacturing Lead Times & Dispatch for Turnkey Crushing Plants",
  "description": "How to evaluate crushing plant manufacturing lead times, realistic dispatch schedules, civil overlap.",
  "h1": "Evaluating Manufacturing Lead Times and Dispatch Schedules for Turnkey Crushing Plants",

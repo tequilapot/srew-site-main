@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Multi-Product Plants: Crushing, M-Sand Washing & RMC Together",
  "description": "Why builders and quarry owners are combining crushing, M-Sand washing and ready mix in one site, the layout logic, the economics and the risks to plan for.",
  "h1": "The growing demand for multi-product plants combining crushing, M-Sand washing and RMC",

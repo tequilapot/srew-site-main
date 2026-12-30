@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Vibrating Screens & Magnetic Separators in Steel Slag Recovery",
  "description": "How steel slag plants combine jaw or cone crushing, magnetic separation and heavy-duty multi-deck vibrating screens to recover metallic iron and road-grade.",
  "h1": "Using vibrating screens and magnetic separators in steel slag processing and recovery",

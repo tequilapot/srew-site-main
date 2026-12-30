@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Shut Down, Drain & Restart a Sand Washing Plant Safely",
  "description": "Step-by-step shutdown, draining, flushing and restart SOP for bucket wheel sand washers, hydrocyclones.",
  "h1": "How to Safely Shut Down, Drain, and Restart a Sand Washing and Dewatering Plant After Holidays",

@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Exporting Indian Crushers, Washers & RMC Plants to MENA & Africa",
  "description": "Practical export guide for Indian crushers, sand washers, silos, and RMC lines to Middle East, Africa, and SAARC: containerization, voltage, spares, and docs.",
  "h1": "Exporting Indian RMC plants, crushers, and sand washers to the Middle East, Africa, and SAARC",

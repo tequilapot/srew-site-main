@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Digital Maintenance Logs to Predict Crusher Liner & Bearing Changes",
  "description": "How to keep a simple digital maintenance log for crushers: what to record, how to estimate liner and bearing life from tonnes and hours.",
  "h1": "How to keep digital maintenance logs that predict crusher liner and bearing replacements",

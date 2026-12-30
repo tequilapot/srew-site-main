@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Closed-Loop Thickener & Filter Press Water Recycling Example",
  "description": "An illustrative worked example of pairing hydrocyclone fine sand recovery with a thickener and filter press to cut freshwater draw in sand washing plants.",
  "h1": "Worked example: cutting freshwater makeup by up to 90% with a closed-loop thickener and filter press",

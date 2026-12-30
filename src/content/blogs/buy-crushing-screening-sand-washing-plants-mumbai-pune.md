@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Crushing & Sand Washing Plants for Mumbai and Pune Buyers",
  "description": "A buying guide for crushing, screening and sand washing plants in Mumbai, Pune and Maharashtra: basalt quarries, M-Sand demand, approvals.",
  "h1": "Where to buy crushing, screening and sand washing plants for Mumbai and Pune",

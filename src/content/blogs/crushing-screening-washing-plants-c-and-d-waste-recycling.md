@@ -1,5 +1,6 @@
 ---
 {
+ "noindex": true,
  "title": "Crushing, Screening & Washing Plants for C&D Waste Recycling",
  "description": "How crushing, screening and washing stages turn construction and demolition waste into recycled aggregate and sand: flow sheet, contaminants.",
  "h1": "Using crushing, screening and washing plants to recycle construction and demolition waste",
