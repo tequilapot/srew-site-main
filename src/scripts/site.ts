@@ -180,6 +180,22 @@ if (lbItems.length) {
   if (lbItems.length < 2) lb.querySelectorAll<HTMLElement>('.lb__nav').forEach((b) => (b.hidden = true));
 }
 
+// Microsoft Clarity events: name the actions that matter to sales. No personal details are sent.
+const track = (name: string, tags: Record<string, string> = {}) => {
+  const c = (window as any).clarity;
+  if (typeof c !== 'function') return;
+  Object.entries(tags).forEach(([k, v]) => c('set', k, v));
+  c('event', name);
+};
+document.addEventListener('click', (e) => {
+  const href = (e.target as Element | null)?.closest?.('a[href]')?.getAttribute('href') || '';
+  if (href.startsWith('tel:')) track('call_click');
+  else if (href.startsWith('https://wa.me/')) track('whatsapp_click');
+  else if (href.startsWith('mailto:')) track('email_click');
+  else if (/^\/contact(?:[?#]|$)/.test(href)) track('quote_click');
+}, { capture: true });
+document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((f) => f.addEventListener('focusin', () => track('lead_form_started', { lead_form: f.dataset.lead || 'quote' }), { once: true }));
+
 // Lead forms -> existing /api/leads serverless function (same contract as the legacy site).
 document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => {
   const started = Date.now();
@@ -202,6 +218,8 @@ document.querySelectorAll<HTMLFormElement>('form[data-lead]').forEach((form) => 
       const r = await fetch('/api/leads', { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
       const p = await r.json().catch(() => ({}));
       if (!r.ok || !p.ok) throw new Error(p.error || 'We could not send the enquiry. Please call or WhatsApp us.');
+      track('lead_submitted', { lead_form: data.formType });
+      (window as any).clarity?.('upgrade', 'lead submitted');
       (window as any).gtag?.('event', 'generate_lead', { method: data.formType, lead_reference: p.leadId || '' });
       form.reset();
       const msg = data.formType === 'brochure'
@@ -228,6 +246,7 @@ if (gate && typeof gate.showModal === 'function') {
   let file: HTMLAnchorElement | null = null;
   const fetchFile = (a: HTMLAnchorElement) => {
     const t = document.createElement('a'); t.href = a.href; t.download = ''; document.body.appendChild(t); t.click(); t.remove();
+    track('file_download');
     (window as any).gtag?.('event', 'file_download', { file_name: a.pathname, link_text: a.dataset.gate || '' });
   };
   document.querySelectorAll<HTMLAnchorElement>('a[data-gate]').forEach((a) => a.addEventListener('click', (e) => {
