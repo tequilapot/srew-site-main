@@ -65,6 +65,8 @@
 
 <p>SREW Projects designs and manufactures mini mobile plants of 2 to 20 TPH and standard stone crusher plants of 30 to 250 TPH. Choose your capacity below.</p>
 <p>Jump to: <a href="#sizing-worksheet">Sizing worksheet</a> · <a href="#2-tph">2 TPH</a> · <a href="#5-tph">5 TPH</a> · <a href="#10-tph">10 TPH</a> · <a href="#20-tph">20 TPH</a> · <a href="#30-tph">30 TPH</a> · <a href="#50-tph">50 TPH</a> · <a href="#75-tph">75 TPH</a> · <a href="#100-tph">100 TPH</a> · <a href="#150-tph">150 TPH</a> · <a href="#200-tph">200 TPH</a> · <a href="#250-tph">250 TPH</a></p>
+<h2 id="full-set-price">Stone crusher machine full set price</h2>
+<p>A stone crusher machine full set from SREW Projects starts at <strong>₹38,00,000 + GST</strong> for 30 TPH, with a jaw crusher, screen and conveyors. A 100 TPH set is ₹1,15,00,000 + GST and a 250 TPH set is ₹3,25,00,000 + GST, ex-works Hyderabad.</p>
 <h2 id="sizing-worksheet">Crusher plant sizing worksheet: feed versus saleable output</h2>
 <p>Start with the finished tonnes you need in each grade, not the crusher's advertised TPH. Divide the tonnes required in the busiest week by the productive crushing hours available that week. If only part of your fresh feed becomes the grade that matters most, divide the required finished TPH for that grade by its expected yield.</p>
 <p><strong>Worked example:</strong> A site needs 500 tonnes per day of an approved grade over 8 productive hours. That is 62.5 TPH of finished product. If a representative trial shows that 70% of fresh feed becomes that grade, plan for about 89 TPH of fresh feed before adding any agreed margin. Oversize returning through the circuit is an internal load, not extra finished material. This example is not a machine rating or a production guarantee.</p>
