@@ -41,12 +41,18 @@
   }
  ],
  "published": "2026-12-28",
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "isNew": true
 }
 ---
 
 A **mini mobile stone crusher** is a small jaw crusher and screen on a mobile chassis. It crushes stone where it lies, without a fixed plant or heavy foundations. SREW Projects builds them from 2 to 20 TPH.
+
+## Small stone crusher plant setup cost
+
+Machinery for a small stone crusher plant costs from **₹5,20,000 + GST** for 2 TPH to ₹23,00,000 + GST for 20 TPH, ex-works Hyderabad. Budget separately for the site, power or a generator, approvals, freight and working capital. For larger plants, see the [stone crusher plant setup cost guide](/blogs/stone-crusher-plant-setup-cost).
+
+<figure><picture><source type="image/avif" srcset="/images/home/mobile-crushing-plant-640.avif 640w, /images/home/mobile-crushing-plant-1100.avif 1100w" sizes="(max-width: 760px) 92vw, 720px" /><img src="/images/home/mobile-crushing-plant-1100.webp" srcset="/images/home/mobile-crushing-plant-640.webp 640w, /images/home/mobile-crushing-plant-1100.webp 1100w" sizes="(max-width: 760px) 92vw, 720px" alt="Illustrative render of a SREW mobile crushing unit on a wheeled chassis" width="1100" height="902" loading="lazy" decoding="async" /></picture><figcaption>Illustrative render of a SREW mobile crushing unit. Mini plants of 2 to 20 TPH are smaller and the configuration may differ.</figcaption></figure>
 
 ## Mini mobile crusher price list
 
