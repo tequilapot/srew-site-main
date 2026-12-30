@@ -46,16 +46,18 @@
   }
  ],
  "published": "2026-12-01",
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "isNew": true
 }
 ---
 
 A stone crusher plant budget has two halves: the **machinery**, which is easy to price, and the **project costs around it**, which are what usually surprise first-time investors. This guide covers both. Every equipment price below is SREW Projects' own published ex-works Hyderabad price; everything else is a cost head you must get quoted for your own site.
 
-## Machinery cost by plant capacity
+## Stone crusher machine full set price by capacity
 
-These are complete plant configurations from our [stone crusher plant](/stone-crusher-plant) range. Prices are + GST, ex-works Hyderabad.
+A stone crusher machine full set from SREW Projects starts at **₹38,00,000 + GST** for 30 TPH, with a jaw crusher, screen and conveyors. A 100 TPH set is ₹1,15,00,000 + GST and a 250 TPH set is ₹3,25,00,000 + GST, ex-works Hyderabad. These are complete configurations from our [stone crusher plant](/stone-crusher-plant) range.
+
+<figure><picture><source type="image/avif" srcset="/images/home/stone-crusher-plant-scene-640.avif 640w, /images/home/stone-crusher-plant-scene-1100.avif 1100w" sizes="(max-width: 760px) 92vw, 720px" /><img src="/images/home/stone-crusher-plant-scene-1100.webp" srcset="/images/home/stone-crusher-plant-scene-640.webp 640w, /images/home/stone-crusher-plant-scene-1100.webp 1100w" sizes="(max-width: 760px) 92vw, 720px" alt="Illustrative render of a complete SREW stone crusher plant layout with crushers, screens, conveyors and stockpiles" width="1100" height="559" loading="lazy" decoding="async" /></picture><figcaption>Illustrative render of a full plant layout. Your configuration may differ.</figcaption></figure>
 
 | Capacity | Typical configuration | Published price |
 |---|---|---|
@@ -66,7 +68,22 @@ These are complete plant configurations from our [stone crusher plant](/stone-cr
 | 200 TPH | Jaw + cone + VSI + 3-deck screens | ₹3,10,00,000 + GST |
 | 250 TPH | Jaw 42x30 + cone + VSI + 2 screens | ₹3,25,00,000 + GST |
 
-Smaller and mobile options are priced separately: [mini stone crusher plants](/mini-stone-crusher-plant) from ₹5,20,000 + GST (2 TPH) and [mobile stone crusher plants](/mobile-stone-crusher-plant) from ₹38,50,000 + GST. For help choosing the size, see [crusher plant capacity and prices](/crusher-plant-capacity).
+For bigger mobile options, see [mobile stone crusher plants](/mobile-stone-crusher-plant) from ₹38,50,000 + GST. For the largest size, see the [250 TPH stone crusher price guide](/blogs/250-tph-stone-crusher-plant-price). For help choosing, see [crusher plant capacity and prices](/crusher-plant-capacity).
+
+## Small stone crusher plant setup cost
+
+Machinery for a small stone crusher plant starts at **₹5,20,000 + GST** for a 2 TPH mini mobile plant and goes up to ₹23,00,000 + GST for 20 TPH, ex-works Hyderabad. Land, power, approvals, freight and any site work are extra.
+
+| Small plant | Machinery price | Incl. 18% GST |
+|---|---|---|
+| 2 TPH | ₹5,20,000 + GST | ₹6,13,600 |
+| 5 TPH | ₹6,00,000 + GST | ₹7,08,000 |
+| 10 TPH | ₹18,45,000 + GST | ₹21,77,100 |
+| 20 TPH | ₹23,00,000 + GST | ₹27,14,000 |
+
+<figure><picture><source type="image/avif" srcset="/images/home/mobile-crushing-plant-640.avif 640w, /images/home/mobile-crushing-plant-1100.avif 1100w" sizes="(max-width: 760px) 92vw, 720px" /><img src="/images/home/mobile-crushing-plant-1100.webp" srcset="/images/home/mobile-crushing-plant-640.webp 640w, /images/home/mobile-crushing-plant-1100.webp 1100w" sizes="(max-width: 760px) 92vw, 720px" alt="Illustrative render of a SREW mobile crushing unit on a wheeled chassis" width="1100" height="902" loading="lazy" decoding="async" /></picture><figcaption>Illustrative render of a SREW mobile crushing unit. Mini plants of 2 to 20 TPH are smaller and the configuration may differ.</figcaption></figure>
+
+Compare the sizes in the [mini mobile stone crusher price guide](/blogs/mini-mobile-stone-crusher-price). If your site is in Telangana, see our [stone crusher plants in Telangana](/stone-crusher-plant-telangana).
 
 ## What drives the machinery price
 
