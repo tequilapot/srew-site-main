@@ -4,6 +4,8 @@ export const SITE = {
   name: 'SREW Projects',
   alternateName: 'SREW',
   legalName: 'S.R.Engineering Works',
+  // Owner-confirmed founding year (Raj, 30 Dec 2026).
+  founded: '2010',
   tagline: 'Crushing, screening and sand processing plants, engineered in Hyderabad.',
   description:
     'ISO 9001:2015 certified manufacturer of crushing, screening and sand processing equipment in Hyderabad, India.',
@@ -50,6 +52,7 @@ export const SITE = {
   },
   // Owner-confirmed company facts (Raj, 28 Dec 2026). Used in Organization JSON-LD, llms.txt and the company FAQ.
   facts: [
+    'Established in 2010.',
     '30 years in the crusher industry.',
     'Mini mobile stone crushers of 2 to 20 TPH; stone crusher plants and mobile crushers of 30 to 250 TPH. No plants above 250 TPH.',
     'Every machine is built on demand; SREW Projects does not rent machines.',
