@@ -118,7 +118,7 @@ const metaDescription = clamp(description);
   <script>
     import '../scripts/site.ts';
   </script>
-  <script type="application/json" id="analytics-ids" set:html={JSON.stringify({ ga: SITE.gaId, px: SITE.fbPixel }).replace(/</g, '\\u003c')} />
+  <script type="application/json" id="analytics-ids" set:html={JSON.stringify({ ga: SITE.gaId, px: SITE.fbPixel, cl: SITE.clarityId }).replace(/</g, '\\u003c')} />
   <script is:inline>
     // Analytics load after first interaction or 4s idle, so they never block rendering.
     (function () {
@@ -126,6 +126,7 @@ const metaDescription = clamp(description);
       try { ids = JSON.parse(document.getElementById('analytics-ids').textContent || '{}'); } catch (e) {}
       var ga = ids.ga || '';
       var px = ids.px || '';
+      var cl = ids.cl || '';
       var done = false;
       function load() {
         if (done) return; done = true;
@@ -134,6 +135,10 @@ const metaDescription = clamp(description);
         gtag('js', new Date()); gtag('config', ga);
         !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
         fbq('init', px); fbq('track', 'PageView');
+        if (cl) {
+          window.clarity = window.clarity || function () { (window.clarity.q = window.clarity.q || []).push(arguments); };
+          var c = document.createElement('script'); c.async = true; c.src = 'https://www.clarity.ms/tag/' + cl; document.head.appendChild(c);
+        }
       }
       ['scroll', 'pointerdown', 'keydown', 'touchstart'].forEach(function (e) { addEventListener(e, load, { once: true, passive: true }); });
       setTimeout(load, 4000);

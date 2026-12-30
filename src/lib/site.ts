@@ -65,6 +65,8 @@ export const SITE = {
   webmcpTrialToken: '',
   gaId: 'G-4EPFCS97B8',
   fbPixel: '953111953422761',
+  // Microsoft Clarity project ID (heatmaps and session recordings).
+  clarityId: '1017pvs4km6',
 };
 
 export const CATEGORIES: Record<string, { label: string; short: string; blurb: string; image: string }> = {
