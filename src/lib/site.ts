@@ -39,7 +39,7 @@ export const SITE = {
     'https://www.facebook.com/profile.php?id=100070029793724',
     // LinkedIn: linkedin.com/company/thesrew returns 404 (checked 7 Dec 2026). Add the correct company page URL here and in social.linkedin once the owner confirms it.
     'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
-    'https://www.instagram.com/srenggworks/',
+    'https://www.instagram.com/srewprojects/',
     'https://www.indiamart.com/srengineeringworks-266746886/',
     'https://share.google/hDqCzUIV3UuE8WGLg',
   ],
@@ -47,7 +47,7 @@ export const SITE = {
     linkedin: '',
     youtube: 'https://www.youtube.com/channel/UCXv5mgy6tQZUApyfT3Komtw',
     facebook: 'https://www.facebook.com/profile.php?id=100070029793724',
-    instagram: 'https://www.instagram.com/srenggworks/',
+    instagram: 'https://www.instagram.com/srewprojects/',
     indiamart: 'https://www.indiamart.com/srengineeringworks-266746886/',
   },
   // Owner-confirmed company facts (Raj, 28 Dec 2026). Used in Organization JSON-LD, llms.txt and the company FAQ.
