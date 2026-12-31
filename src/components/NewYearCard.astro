@@ -1,0 +1,124 @@
+---
+// Temporary New Year 2027 greeting. Shown until 10 January 2027 (IST), once per visit.
+// After that date the browser never opens it, and any new build leaves it out of the site.
+// To remove by hand: delete this file, its two lines in layouts/Base.astro and public/images/new-year-2027.
+import Icon from './Icon.astro';
+import { SITE } from '../lib/site';
+const ENDS = '2027-01-11T00:00:00+05:30';
+const live = Date.now() < Date.parse(ENDS);
+---
+{live && (
+  <template id="ny27-card" data-ends={ENDS}>
+    <style is:inline>
+      .ny27 { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: transparent; color: var(--ink); overflow: auto; overscroll-behavior: contain; }
+      .ny27::backdrop { background: rgba(6, 16, 32, .66); }
+      .ny27__wrap { min-height: 100%; display: grid; place-items: center; padding: 28px 24px; }
+      .ny27__card { position: relative; width: min(840px, calc((100dvh - 72px) * 1.46), 100%); container-type: inline-size; }
+      .ny27__in { position: relative; aspect-ratio: 1.46; border-radius: 2.2cqw; overflow: hidden; background: #f3f5f9; box-shadow: 0 24px 60px rgba(4, 12, 26, .4); }
+      .ny27__photo { position: absolute; right: -.4cqw; bottom: -.4cqw; height: 101.2%; width: auto; max-width: none; }
+      .ny27__text { position: absolute; left: 6.4cqw; top: 5.2cqw; width: 43cqw; }
+      .ny27__logo { display: block; width: 25cqw; height: auto; margin-left: -.3cqw; }
+      .ny27__unit { margin: .9cqw 0 0; font-size: 1.6cqw; font-weight: 600; line-height: 1.2; }
+      .ny27__happy { margin: 2.3cqw 0 0; font-size: 3.9cqw; font-weight: 500; letter-spacing: .14em; line-height: 1; }
+      .ny27__script { display: block; width: 29.5cqw; height: auto; margin: .7cqw 0 0 -.4cqw; }
+      .ny27__year { margin: .7cqw 0 0; font-size: 12.2cqw; font-weight: 800; letter-spacing: -.03em; line-height: .84; color: #bd8412; }
+      .ny27__msg { margin: 2.4cqw 0 0; width: 36.5cqw; font-size: 1.95cqw; font-weight: 500; line-height: 1.5; }
+      .ny27__tel { display: inline-flex; align-items: center; gap: 1.4cqw; min-height: 44px; margin-top: 1.7cqw; color: var(--ink); text-decoration: none; font-size: 3.1cqw; font-weight: 800; letter-spacing: -.01em; line-height: 1; white-space: nowrap; }
+      .ny27__tel span { flex: none; display: grid; place-items: center; width: 6cqw; height: 6cqw; min-width: 40px; min-height: 40px; border-radius: 50%; background: var(--ink); color: #fff; }
+      .ny27__tel svg { width: 48%; height: 48%; }
+      .ny27__tel:hover { text-decoration: underline; }
+      .ny27__x { position: absolute; z-index: 1; right: -14px; top: -14px; display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 0; border-radius: 50%; background: #fff; color: var(--ink); box-shadow: 0 4px 14px rgba(4, 12, 26, .3); cursor: pointer; }
+      @media (max-width: 639px) {
+        .ny27__wrap { padding: 22px 18px 12px; }
+        .ny27__card { width: min(360px, 100%); }
+        .ny27__in { aspect-ratio: auto; border-radius: 16px; padding-bottom: 20px; }
+        .ny27__pic { position: relative; height: clamp(180px, 36dvh, 290px); overflow: hidden; }
+        .ny27__photo { right: 0; bottom: auto; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: 50% 40%; }
+        .ny27__text { position: static; width: auto; padding: 16px 22px 0; }
+        .ny27__logo { width: 148px; margin-left: -2px; }
+        .ny27__unit { font-size: 12.5px; margin-top: 5px; }
+        .ny27__happy { margin-top: 16px; font-size: 21px; }
+        .ny27__script { width: 172px; margin-top: 3px; }
+        .ny27__year { margin-top: 5px; font-size: 66px; }
+        .ny27__msg { width: auto; margin-top: 14px; font-size: 15px; line-height: 1.45; }
+        .ny27__tel { gap: 11px; margin-top: 14px; font-size: 21px; }
+        .ny27__tel span { width: 44px; height: 44px; }
+        .ny27__x { right: -8px; top: -14px; }
+      }
+      @media (max-width: 639px) and (max-height: 650px) {
+        .ny27__wrap { padding: 22px 14px 12px; }
+        .ny27__in { padding-bottom: 12px; }
+        .ny27__pic { height: 168px; }
+        .ny27__text { padding: 12px 18px 0; }
+        .ny27__logo { width: 124px; }
+        .ny27__happy { margin-top: 10px; font-size: 18px; }
+        .ny27__script { width: 150px; }
+        .ny27__year { font-size: 56px; }
+        .ny27__msg { margin-top: 10px; font-size: 14px; }
+        .ny27__tel { margin-top: 8px; }
+      }
+      @media (prefers-reduced-motion: no-preference) {
+        .ny27[open] .ny27__card { animation: ny27in .28s ease-out; }
+        @keyframes ny27in { from { opacity: 0; transform: translateY(14px); } }
+      }
+    </style>
+    <dialog class="ny27" aria-label="Happy New Year 2027 from SREW Projects">
+      <div class="ny27__wrap" data-ny27-close>
+        <div class="ny27__card">
+          <button type="button" class="ny27__x" data-ny27-close aria-label="Close greeting"><Icon name="close" size={22} /></button>
+          <div class="ny27__in">
+            <div class="ny27__pic"><img class="ny27__photo" src="/images/new-year-2027/crusher-plant-team.webp" width="829" height="994" alt="Two SREW Projects team members looking at a crusher plant, with New Year fireworks" /></div>
+            <div class="ny27__text">
+              <img class="ny27__logo" src="/images/new-year-2027/srew-logo.webp" width="640" height="241" alt="SREW Projects" />
+              <p class="ny27__unit">A unit of {SITE.legalName}</p>
+              <p class="ny27__happy">Happy</p>
+              <svg class="ny27__script" viewBox="-20 -800 4240 975" role="img" aria-label="New Year"><path fill="currentColor" stroke="currentColor" stroke-width="30" stroke-linejoin="round" d="M11 -23Q18 -54 36 -92Q53 -130 74 -167Q95 -204 115 -238Q135 -271 147 -294Q153 -306 166 -330Q178 -355 194 -386Q209 -418 226 -452Q244 -486 260 -518Q275 -549 288 -574Q300 -598 306 -610Q337 -642 358 -628Q378 -614 394 -571Q410 -528 423 -465Q436 -402 451 -336Q466 -270 485 -210Q504 -150 531 -113Q544 -107 562 -126Q581 -145 603 -182Q625 -218 649 -267Q673 -316 698 -370Q722 -424 745 -479Q768 -534 788 -580Q808 -627 822 -662Q837 -697 845 -711Q852 -724 860 -724Q867 -723 872 -716Q877 -708 880 -696Q882 -685 879 -676Q847 -589 819 -519Q791 -449 762 -384Q732 -319 698 -252Q665 -184 622 -102Q590 -63 560 -58Q530 -54 498 -102Q465 -160 446 -212Q427 -264 414 -314Q400 -365 389 -418Q378 -470 362 -531Q353 -537 332 -510Q311 -483 284 -438Q256 -393 226 -337Q196 -281 169 -229Q142 -177 121 -136Q100 -95 91 -79Q86 -70 78 -57Q71 -44 64 -31Q56 -18 50 -9Q45 0 45 0H11Q10 -2 10 -11Q10 -20 11 -23ZM915 -11Q885 -21 870 -42Q854 -62 849 -87Q844 -112 848 -140Q851 -167 859 -192Q889 -224 926 -266Q964 -307 1006 -347Q1048 -387 1094 -422Q1139 -456 1186 -474Q1202 -481 1212 -474Q1221 -466 1225 -450Q1229 -434 1228 -413Q1228 -392 1225 -372Q1222 -352 1217 -336Q1212 -320 1207 -314Q1195 -300 1160 -281Q1126 -262 1084 -240Q1042 -217 1000 -193Q958 -169 931 -146Q904 -122 899 -99Q894 -76 927 -57Q961 -53 1010 -60Q1058 -68 1108 -80Q1159 -93 1206 -106Q1253 -120 1283 -128L1295 -117Q1273 -88 1223 -64Q1173 -40 1115 -24Q1057 -9 1002 -4Q947 0 915 -11ZM1154 -393Q1153 -394 1139 -384Q1125 -375 1104 -360Q1084 -344 1060 -326Q1037 -307 1018 -291Q998 -275 985 -264Q972 -252 974 -252Q990 -249 1016 -256Q1041 -264 1068 -278Q1096 -292 1121 -310Q1146 -327 1160 -344Q1175 -361 1176 -374Q1176 -387 1154 -393ZM1599 -11Q1579 -26 1568 -50Q1557 -74 1552 -101Q1546 -128 1544 -155Q1542 -182 1542 -203Q1540 -205 1536 -205Q1533 -205 1531 -203Q1506 -185 1483 -160Q1460 -135 1438 -109Q1415 -83 1394 -58Q1372 -32 1350 -11Q1336 -6 1321 -8Q1306 -11 1296 -18Q1285 -26 1280 -38Q1276 -51 1283 -68Q1302 -129 1324 -198Q1347 -266 1372 -328Q1381 -350 1392 -352Q1402 -354 1410 -344Q1418 -334 1421 -316Q1424 -299 1418 -282Q1415 -274 1407 -254Q1399 -233 1390 -210Q1381 -186 1373 -165Q1365 -144 1362 -136V-102Q1393 -130 1414 -152Q1435 -174 1454 -196Q1472 -219 1492 -244Q1512 -270 1542 -305Q1565 -332 1578 -334Q1591 -337 1598 -324Q1604 -310 1605 -284Q1606 -259 1606 -230Q1605 -200 1603 -170Q1601 -141 1602 -120Q1602 -98 1606 -88Q1610 -79 1621 -90Q1633 -109 1656 -145Q1679 -181 1708 -224Q1737 -268 1772 -312Q1806 -357 1842 -392Q1878 -428 1914 -448Q1950 -469 1983 -464Q1984 -460 1972 -442Q1959 -424 1938 -400Q1918 -375 1894 -346Q1869 -318 1846 -292Q1822 -266 1804 -245Q1786 -224 1779 -214Q1776 -210 1766 -196Q1757 -183 1744 -164Q1732 -146 1718 -125Q1703 -104 1690 -85Q1677 -66 1668 -52Q1658 -38 1655 -34Q1646 -21 1640 -13Q1634 -5 1628 -2Q1623 1 1616 -1Q1609 -3 1599 -11ZM2231 128Q2219 98 2228 65Q2237 32 2257 -4Q2277 -41 2304 -80Q2331 -119 2355 -160Q2379 -202 2395 -246Q2411 -290 2411 -335Q2407 -344 2393 -366Q2379 -387 2360 -416Q2341 -444 2319 -477Q2297 -510 2276 -542Q2256 -573 2239 -602Q2223 -630 2215 -649Q2207 -668 2210 -676Q2213 -683 2231 -674Q2245 -661 2266 -632Q2287 -604 2309 -568Q2332 -533 2355 -496Q2379 -458 2399 -428Q2419 -399 2434 -382Q2449 -364 2456 -369Q2466 -389 2485 -432Q2505 -476 2528 -528Q2551 -579 2575 -630Q2600 -682 2621 -718Q2643 -754 2659 -766Q2676 -779 2682 -753Q2686 -738 2673 -700Q2660 -663 2636 -610Q2612 -558 2579 -494Q2547 -429 2511 -360Q2476 -291 2440 -222Q2405 -152 2374 -88Q2343 -25 2320 28Q2297 81 2287 117Q2284 127 2277 136Q2271 146 2263 150Q2255 154 2246 150Q2238 145 2231 128ZM2662 -11Q2632 -21 2616 -42Q2601 -62 2596 -87Q2591 -112 2594 -140Q2598 -167 2606 -192Q2636 -224 2673 -266Q2711 -307 2753 -347Q2795 -387 2840 -422Q2886 -456 2933 -474Q2949 -481 2958 -474Q2968 -466 2972 -450Q2976 -434 2975 -413Q2975 -392 2972 -372Q2969 -352 2964 -336Q2959 -320 2954 -314Q2942 -300 2907 -281Q2873 -262 2831 -240Q2789 -217 2747 -193Q2705 -169 2678 -146Q2651 -122 2646 -99Q2641 -76 2674 -57Q2708 -53 2756 -60Q2805 -68 2855 -80Q2906 -93 2953 -106Q3000 -120 3030 -128L3042 -117Q3020 -88 2970 -64Q2920 -40 2862 -24Q2804 -9 2749 -4Q2694 0 2662 -11ZM2901 -393Q2900 -394 2886 -384Q2872 -375 2851 -360Q2831 -344 2807 -326Q2784 -307 2764 -291Q2745 -275 2732 -264Q2719 -252 2721 -252Q2737 -249 2762 -256Q2788 -264 2815 -278Q2843 -292 2868 -310Q2893 -327 2907 -344Q2922 -361 2922 -374Q2923 -387 2901 -393ZM3069 -23Q3045 -43 3042 -82Q3040 -121 3053 -170Q3067 -219 3093 -272Q3120 -326 3155 -374Q3190 -423 3231 -462Q3272 -500 3313 -518Q3354 -537 3393 -532Q3432 -526 3464 -486Q3484 -461 3488 -436Q3492 -410 3487 -384Q3482 -357 3471 -330Q3460 -302 3449 -274Q3439 -246 3432 -217Q3426 -188 3430 -158Q3435 -120 3464 -113Q3493 -106 3533 -117Q3574 -128 3619 -152Q3664 -176 3702 -200Q3741 -224 3766 -242Q3792 -260 3792 -260Q3820 -266 3823 -256Q3827 -247 3812 -228Q3798 -210 3769 -186Q3740 -163 3703 -141Q3666 -119 3624 -101Q3582 -83 3542 -76Q3502 -70 3466 -78Q3431 -85 3408 -113Q3397 -125 3391 -137Q3386 -149 3374 -158Q3359 -144 3338 -122Q3317 -99 3292 -76Q3268 -54 3240 -34Q3213 -14 3184 -4Q3155 6 3125 3Q3096 0 3069 -23ZM3080 -57Q3089 -25 3120 -28Q3151 -30 3192 -58Q3233 -86 3277 -134Q3321 -183 3356 -242Q3391 -302 3409 -368Q3428 -434 3419 -498Q3395 -517 3359 -500Q3323 -482 3282 -442Q3242 -403 3202 -348Q3163 -294 3133 -238Q3103 -183 3087 -134Q3072 -85 3080 -57ZM3743 -11Q3741 -12 3743 -34Q3746 -57 3751 -91Q3756 -125 3764 -166Q3772 -207 3781 -244Q3790 -282 3800 -310Q3811 -339 3821 -350Q3828 -357 3835 -350Q3842 -344 3849 -334Q3856 -325 3863 -318Q3870 -310 3878 -316Q3906 -355 3939 -390Q3973 -426 4014 -452Q4018 -455 4036 -462Q4054 -468 4077 -474Q4100 -481 4124 -486Q4149 -490 4166 -490Q4184 -489 4190 -480Q4197 -472 4184 -452Q4124 -451 4072 -417Q4020 -383 3976 -333Q3932 -283 3896 -224Q3860 -166 3833 -116Q3807 -66 3789 -33Q3772 0 3764 0Q3763 0 3755 -4Q3747 -9 3743 -11Z"/></svg>
+              <p class="ny27__year">2027</p>
+              <p class="ny27__msg">Thank you for being part of our journey. Here’s to new projects, stronger partnerships and greater milestones together in 2027.</p>
+              <a class="ny27__tel" href={SITE.phoneHref} aria-label={`Call SREW Projects, ${SITE.phoneDisplay}`}><span><Icon name="phone" /></span>{SITE.phoneDisplay}</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </dialog>
+  </template>
+)}
+{live && (
+  <script is:inline>
+    (function () {
+      var t = document.getElementById('ny27-card');
+      if (!t || !window.HTMLDialogElement || Date.now() >= Date.parse(t.dataset.ends)) return;
+      // One visit = all pages and tabs, until 30 minutes pass without any page of the site being used.
+      var KEY = 'srew-ny27', GAP = 30 * 60 * 1000, fresh;
+      function touch() { try { localStorage.setItem(KEY, String(Date.now())); } catch (e) {} }
+      try {
+        var last = Number(localStorage.getItem(KEY)) || 0;
+        fresh = !sessionStorage.getItem(KEY) && Date.now() - last > GAP;
+        sessionStorage.setItem(KEY, '1');
+        touch();
+      } catch (e) { return; }
+      addEventListener('pagehide', touch);
+      document.addEventListener('visibilitychange', touch);
+      if (!fresh) return;
+      var root = document.documentElement;
+      function open() {
+        var a = document.activeElement;
+        // Never interrupt an open menu, a video or someone filling in a form.
+        if (document.querySelector('dialog[open]') || root.classList.contains('no-scroll') || (a && /^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName))) { setTimeout(open, 4000); return; }
+        document.body.appendChild(t.content.cloneNode(true));
+        var d = document.querySelector('dialog.ny27'), img = d.querySelector('.ny27__photo'), shown = false;
+        function show() {
+          if (shown) return; shown = true;
+          if (document.querySelector('dialog[open]')) return;
+          d.showModal(); root.classList.add('no-scroll');
+        }
+        d.addEventListener('click', function (e) { if (e.target.closest('button[data-ny27-close]') || e.target.hasAttribute('data-ny27-close')) d.close(); });
+        d.addEventListener('close', function () { root.classList.remove('no-scroll'); d.remove(); });
+        img.decode ? img.decode().then(show, show) : show();
+        setTimeout(show, 3000);
+      }
+      function start() { setTimeout(open, matchMedia('(max-width: 639px)').matches ? 2500 : 1500); }
+      document.readyState === 'complete' ? start() : addEventListener('load', start);
+    })();
+  </script>
+)}

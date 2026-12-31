@@ -6,6 +6,7 @@ import VideoModal from '../components/VideoModal.astro';
 import { SITE, CATEGORIES, CATEGORY_ORDER, abs } from '../lib/site';
 import { returnPolicyLd } from '../lib/commerce';
 import LastUpdated from '../components/LastUpdated.astro';
+import NewYearCard from '../components/NewYearCard.astro';
 
 export interface Crumb { name: string; href?: string }
 interface Props {
@@ -115,6 +116,7 @@ const metaDescription = clamp(description);
   </main>
   <Footer />
   <VideoModal />
+  <NewYearCard />
   <script>
     import '../scripts/site.ts';
   </script>
